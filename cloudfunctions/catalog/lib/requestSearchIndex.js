@@ -1,5 +1,16 @@
 'use strict';
 
+const { issueTicket } = require('./ticket');
+
+const SEARCH_TICKET_TTL_MS = 2 * 60 * 1000;
+
+function callSearchIndex(callFunction, data, pin) {
+  const request = Object.assign({}, data, {
+    ticket: pin ? issueTicket(pin, SEARCH_TICKET_TTL_MS) : '',
+  });
+  return requestSearchIndex(callFunction, request);
+}
+
 async function requestSearchIndex(callFunction, data) {
   if (typeof callFunction !== 'function') {
     return { ok: false, code: 'FAIL' };
@@ -21,5 +32,6 @@ async function requestSearchIndex(callFunction, data) {
 }
 
 module.exports = {
+  callSearchIndex,
   requestSearchIndex,
 };
