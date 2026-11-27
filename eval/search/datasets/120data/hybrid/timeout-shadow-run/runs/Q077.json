@@ -1,0 +1,63 @@
+{
+  "query_id": "Q077",
+  "expected_match": "No",
+  "role": "window",
+  "reason": "OK_EMPTY",
+  "bucket": "legal_empty",
+  "judgeable": true,
+  "triggered": false,
+  "calls": [
+    {
+      "query": "导线测量",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "全站仪导线",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "全站导线",
+      "executed": true,
+      "video_ids": []
+    }
+  ],
+  "fallback_ids": [],
+  "control_top15": [
+    "345cf9926aafabaf00b5db7200724293",
+    "37138adf6aa90299023589e72b18c17b",
+    "2612439e6aa14a4e0288f6ab1749272b"
+  ],
+  "shadow_top15": [
+    "345cf9926aafabaf00b5db7200724293",
+    "37138adf6aa90299023589e72b18c17b",
+    "2612439e6aa14a4e0288f6ab1749272b"
+  ],
+  "control": {
+    "returned": 3,
+    "relevant": 0,
+    "unlabeled": 3,
+    "recall": null,
+    "precision": 0,
+    "hit10": 0,
+    "first_relevant_rank": null
+  },
+  "shadow": {
+    "returned": 3,
+    "relevant": 0,
+    "unlabeled": 3,
+    "recall": null,
+    "precision": 0,
+    "hit10": 0,
+    "first_relevant_rank": null
+  },
+  "diff": {
+    "added_relevant": [],
+    "added_unlabeled": [],
+    "displaced_relevant": []
+  },
+  "first_changed": false,
+  "empty_to_nonempty": false,
+  "model_calls_added_by_shadow": 0
+}

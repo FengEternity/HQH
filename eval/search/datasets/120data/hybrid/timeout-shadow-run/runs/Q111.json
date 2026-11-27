@@ -1,0 +1,64 @@
+{
+  "query_id": "Q111",
+  "expected_match": "Yes",
+  "role": "window",
+  "reason": "OK_EMPTY",
+  "bucket": "legal_empty",
+  "judgeable": true,
+  "triggered": false,
+  "calls": [
+    {
+      "query": "边坡坡度",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "坡度采集",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "边坡测量",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "采集位置",
+      "executed": false,
+      "video_ids": []
+    }
+  ],
+  "fallback_ids": [],
+  "control_top15": [
+    "70d1f9116af116e2002d560f2fdb0f70"
+  ],
+  "shadow_top15": [
+    "70d1f9116af116e2002d560f2fdb0f70"
+  ],
+  "control": {
+    "returned": 1,
+    "relevant": 1,
+    "unlabeled": 0,
+    "recall": 1,
+    "precision": 1,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "shadow": {
+    "returned": 1,
+    "relevant": 1,
+    "unlabeled": 0,
+    "recall": 1,
+    "precision": 1,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "diff": {
+    "added_relevant": [],
+    "added_unlabeled": [],
+    "displaced_relevant": []
+  },
+  "first_changed": false,
+  "empty_to_nonempty": false,
+  "model_calls_added_by_shadow": 0
+}

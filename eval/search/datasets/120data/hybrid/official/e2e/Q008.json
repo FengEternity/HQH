@@ -1,0 +1,202 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q008",
+  "query": "项目分享",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "proposed_ids": [
+      "025756256acb44ed0086d1d46ce831be"
+    ],
+    "accepted_ids": [
+      "025756256acb44ed0086d1d46ce831be"
+    ],
+    "latency_ms": 8838,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 1,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 349,
+        "completion_tokens": 214,
+        "latency_ms": 4693,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户想要找关于\"项目分享\"的讲解视频。原句是\"项目分享\"，这已经是一个比较短的词了。我可以直接用这个词来搜索。\n\n根据规则：\n- find_videos 只认整句连续出现\n- 把原句改写成更短的词\n- 多次调用 find_videos\n\n\"项目分享\"本身已经够短了，我可以直接搜索。但为了更全面地找到相关视频，我可能需要尝试不同的改写。\n\n不过\"项目分享\"已经是简短的连续词了，我先试一次 \"项目分享\"。\n\n等等，根据指令，我可以多次调用。但我也需要根据返回结果来判断。让我先调用一次 \"项目分享\"。\n\n实际上，让我想想是否需要更多变体。\"项目分享\"可以拆成\"项目\"和\"分享\"，但find_videos需要整句连续出现。所以我应该直接用\"项目分享\"搜索。\n\n让我先调用 find_videos(\"项目分享\")"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 554,
+        "completion_tokens": 269,
+        "latency_ms": 4144,
+        "response_model": "hy3",
+        "content": "[\"025756256acb44ed0086d1d46ce831be\"]",
+        "reasoning_content": "找到了一个视频，id为025756256acb44ed0086d1d46ce831be，标题为\"司南仪器项目分享\"。\n\n用户只说了\"项目分享\"，我已经找到了相关视频。让我检查一下是否还需要更多查询。\n\n原句是\"项目分享\"，我改写了查询为\"项目分享\"，找到了一个视频。这个视频标题就是\"司南仪器项目分享\"，内容是关于项目分享的。\n\n看起来已经找到了相关视频。我应该输出JSON数组。\n\n不过，我考虑用户原句可能不是视频里的写法。原句\"项目分享\"已经比较短了，改写成\"项目分享\"连续出现。找到了1个结果。\n\n我应该再尝试一些相关的查询吗？比如\"云端分享\"、\"项目导出\"等？但用户只说了\"项目分享\"，核心就是这个。\n\n由于只有一次查询就找到了，而且符合\"项目分享\"连续出现，我认为相关视频就是这一个。\n\n最后一轮只输出JSON数组。\n\n但是，我需要确认是否找齐。用户只说了\"项目分享\"三个字作为项目分享的讲解视频需求。我找到了一个相关的\"司南仪器项目分享\"视频。\n\n我认为已经找齐了。输出JSON"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": true,
+    "llm_status": "OK",
+    "candidate_ids": [
+      "025756256acb44ed0086d1d46ce831be"
+    ],
+    "order": [
+      "025756256acb44ed0086d1d46ce831be"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 8838,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "025756256acb44ed0086d1d46ce831be"
+    ],
+    "input_sha256": "d1ab035a9a528b0431b8ae96c57147c14bd09b6e44f9c73248087dfafb97883e",
+    "order": [
+      "025756256acb44ed0086d1d46ce831be"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 1728,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "025756256acb44ed0086d1d46ce831be"
+    ],
+    "input_sha256": "d1ab035a9a528b0431b8ae96c57147c14bd09b6e44f9c73248087dfafb97883e",
+    "order": [
+      "025756256acb44ed0086d1d46ce831be"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 8838,
+      "rank_ms": 1728,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q008",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "query_id": "Q014",
+  "expected_match": "Yes",
+  "role": "window",
+  "reason": "TIMEOUT",
+  "bucket": "timeout_with_cards",
+  "judgeable": true,
+  "triggered": true,
+  "calls": [
+    {
+      "query": "数据导出",
+      "executed": true,
+      "video_ids": [
+        "025756256acf69e500d9cb32387b2054",
+        "2612439e6aa8ff88033a6c8a74bd68d0",
+        "345cf9926aa94de70002728e68f8fe51",
+        "37138adf6aa0d81601adb32e7c46965d",
+        "37138adf6aa8c22102304eeb0c13480a",
+        "37138adf6aa9037b02359ad1332f4c93",
+        "c31d1f8a6aa95075000202be452f753f",
+        "c31d1f8a6ab79a740113a0d344abde55"
+      ]
+    },
+    {
+      "query": "导出数据",
+      "executed": true,
+      "video_ids": [
+        "345cf9926aa94de70002728e68f8fe51",
+        "37138adf6aa9037b02359ad1332f4c93"
+      ]
+    },
+    {
+      "query": "导出功能",
+      "executed": true,
+      "video_ids": []
+    }
+  ],
+  "fallback_ids": [
+    "025756256acf69e500d9cb32387b2054",
+    "345cf9926aa94de70002728e68f8fe51",
+    "2612439e6aa8ff88033a6c8a74bd68d0"
+  ],
+  "control_top15": [
+    "37138adf6aa0d81601adb32e7c46965d",
+    "025756256acf69e500d9cb32387b2054",
+    "c31d1f8a6aa95075000202be452f753f",
+    "345cf9926aa94de70002728e68f8fe51",
+    "37138adf6aa9037b02359ad1332f4c93",
+    "2612439e6aa8ff88033a6c8a74bd68d0",
+    "c31d1f8a6ab79a740113a0d344abde55",
+    "37138adf6aa8c22102304eeb0c13480a"
+  ],
+  "shadow_top15": [
+    "025756256acf69e500d9cb32387b2054",
+    "345cf9926aa94de70002728e68f8fe51",
+    "37138adf6aa0d81601adb32e7c46965d",
+    "2612439e6aa8ff88033a6c8a74bd68d0",
+    "c31d1f8a6aa95075000202be452f753f",
+    "37138adf6aa9037b02359ad1332f4c93",
+    "c31d1f8a6ab79a740113a0d344abde55",
+    "37138adf6aa8c22102304eeb0c13480a"
+  ],
+  "control": {
+    "returned": 8,
+    "relevant": 8,
+    "unlabeled": 0,
+    "recall": 1,
+    "precision": 1,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "shadow": {
+    "returned": 8,
+    "relevant": 8,
+    "unlabeled": 0,
+    "recall": 1,
+    "precision": 1,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "diff": {
+    "added_relevant": [],
+    "added_unlabeled": [],
+    "displaced_relevant": []
+  },
+  "first_changed": true,
+  "empty_to_nonempty": false,
+  "model_calls_added_by_shadow": 0
+}

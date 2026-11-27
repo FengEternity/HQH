@@ -1,0 +1,160 @@
+{
+  "complete": true,
+  "layer": "fixed-keyword-rag",
+  "query_id": "Q092",
+  "query": "野外没有电脑，能不能直接更新测量软件？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "candidate_ids": [
+    "2612439e6aa91474033da2c867ee8bb2",
+    "37138adf6aa904690235adc568efbd12",
+    "c1dc89f26aa8fa980318fffa611f12a2",
+    "d023402f6ac6fc190118d5a6548f6881",
+    "d32b92d06aa901b501f5297c434b9ca8"
+  ],
+  "input_sha256": "e2098ae10600f29374dcf66c67e968ae3ce2e19394e28315aaaf77ea895b55c8",
+  "historical_dual_lane_rrf": {
+    "kind": "historical-dual-lane-rrf",
+    "not_group_a": true,
+    "order": [
+      "2612439e6aa91474033da2c867ee8bb2",
+      "d023402f6ac6fc190118d5a6548f6881",
+      "c1dc89f26aa8fa980318fffa611f12a2",
+      "d32b92d06aa901b501f5297c434b9ca8",
+      "37138adf6aa904690235adc568efbd12"
+    ],
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 5,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.8,
+        "precision": 0.8,
+        "ndcg": 0.8687949224876581,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.8,
+        "precision": 0.8,
+        "ndcg": 0.8687949224876581,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": null,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "2612439e6aa91474033da2c867ee8bb2",
+      "c1dc89f26aa8fa980318fffa611f12a2",
+      "d023402f6ac6fc190118d5a6548f6881",
+      "d32b92d06aa901b501f5297c434b9ca8",
+      "37138adf6aa904690235adc568efbd12"
+    ],
+    "candidate_ids": [
+      "2612439e6aa91474033da2c867ee8bb2",
+      "37138adf6aa904690235adc568efbd12",
+      "c1dc89f26aa8fa980318fffa611f12a2",
+      "d023402f6ac6fc190118d5a6548f6881",
+      "d32b92d06aa901b501f5297c434b9ca8"
+    ],
+    "input_sha256": "e2098ae10600f29374dcf66c67e968ae3ce2e19394e28315aaaf77ea895b55c8",
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "2612439e6aa91474033da2c867ee8bb2": "DIRECT",
+        "37138adf6aa904690235adc568efbd12": "PARTIAL",
+        "c1dc89f26aa8fa980318fffa611f12a2": "DIRECT",
+        "d023402f6ac6fc190118d5a6548f6881": "DIRECT",
+        "d32b92d06aa901b501f5297c434b9ca8": "DIRECT"
+      },
+      "parsed_ratings": {
+        "2612439e6aa91474033da2c867ee8bb2": "DIRECT",
+        "37138adf6aa904690235adc568efbd12": "PARTIAL",
+        "c1dc89f26aa8fa980318fffa611f12a2": "DIRECT",
+        "d023402f6ac6fc190118d5a6548f6881": "DIRECT",
+        "d32b92d06aa901b501f5297c434b9ca8": "DIRECT"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "2612439e6aa91474033da2c867ee8bb2",
+        "c1dc89f26aa8fa980318fffa611f12a2",
+        "d023402f6ac6fc190118d5a6548f6881",
+        "d32b92d06aa901b501f5297c434b9ca8",
+        "37138adf6aa904690235adc568efbd12"
+      ],
+      "raw_content": "{\"ratings\": {\"2612439e6aa91474033da2c867ee8bb2\": \"DIRECT\", \"37138adf6aa904690235adc568efbd12\": \"PARTIAL\", \"c1dc89f26aa8fa980318fffa611f12a2\": \"DIRECT\", \"d023402f6ac6fc190118d5a6548f6881\": \"DIRECT\", \"d32b92d06aa901b501f5297c434b9ca8\": \"DIRECT\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"野外没有电脑，能不能直接更新测量软件？\",\"candidates\":[{\"id\":\"2612439e6aa91474033da2c867ee8bb2\",\"title\":\"司南手簿无线升级\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"更新升级\",\"intro\":\"司南手簿无线升级，测量大师联网检测新版本，WiFi 下载安装包直接更新软件，无需数据线，外业现场即可完成手簿程序升级。\"},{\"id\":\"37138adf6aa904690235adc568efbd12\",\"title\":\"司南手簿有线升级\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"升级更新\",\"intro\":\"司南手簿有线升级，USB 连接电脑与手簿，拷贝测量大师安装包到手簿存储，本地安装更新，无需网络，升级稳定可靠。\"},{\"id\":\"c1dc89f26aa8fa980318fffa611f12a2\",\"title\":\"中海达手簿无线升级\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"更新升级\",\"intro\":\"中海达 RTK 手簿无线升级，联网即可在线检测下载 Hi‑Survey 新版本，无需电脑数据线，一键安装立即使用，野外现场便捷更新测绘软件\"},{\"id\":\"d023402f6ac6fc190118d5a6548f6881\",\"title\":\"华测手簿无线升级\",\"brand\":\"华测\",\"model\":\"\",\"tags\":\"\",\"intro\":\"华测手簿无线升级，依托 WiFi / 网络在线检测更新，无需数据线。可升级手簿软件，现场一键操作，简化仪器维护，优化设备性能。\"},{\"id\":\"d32b92d06aa901b501f5297c434b9ca8\",\"title\":\"南方手簿无线升级\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"升级更新\",\"intro\":\"南方手簿无线升级\\n南方手簿无线升级，工程之星联网检测新版本，无线下载安装包，直接更新软件，无需数据线，外业现场即可完成手簿程序升级。\"}]}",
+      "input_sha256": "e2098ae10600f29374dcf66c67e968ae3ce2e19394e28315aaaf77ea895b55c8",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 910,
+      "completion_tokens": 118,
+      "latency_ms": 3342,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.001382,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 5,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.8,
+        "precision": 0.8,
+        "ndcg": 0.8687949224876581,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.8,
+        "precision": 0.8,
+        "ndcg": 0.8687949224876581,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 3342,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  }
+}

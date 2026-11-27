@@ -1,0 +1,220 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q035",
+  "query": "NFC连接",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "proposed_ids": [
+      "95a7b0886ac6fe2600fc648c06278644"
+    ],
+    "accepted_ids": [
+      "95a7b0886ac6fe2600fc648c06278644"
+    ],
+    "latency_ms": 11210,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 1,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 350,
+        "completion_tokens": 74,
+        "latency_ms": 2911,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户原句是\"NFC连接\"，我需要找已上架的讲解视频。\n\n\"NFC连接\"已经是比较短的词了，可以直接用 find_videos 查询。\n\n让我先尝试用\"NFC连接\"作为查询词"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 3,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 561,
+        "completion_tokens": 323,
+        "latency_ms": 4667,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "The user asked \"NFC连接\". I found one video with id \"95a7b0886ac6fe2600f...\"\n\nThe user request is just \"NFC连接\". I should find videos related to this. I found one card. Let me check if there might be more. Maybe I should try different phrasings. But the query \"NFC连接\" already matched. \n\nLet me consider if there are other variations. The user said only \"NFC连接\". I could try \"NFC\" alone or other related terms. But the instruction says to rewrite into shorter words and call find_videos multiple times.\n\nLet me think about what other queries could be relevant. The query \"NFC连接\" returned one result. Maybe I should try \"NFC\" or \"闪联\" or \"近场通信\". Let me try a couple more to be thorough.\n\nActually, the instruction says \"把原句改写成更短的词，多次调用 find_videos\". The original phrase is \"NFC连接\". This is already short. But I could also try \"NFC\" alone. Let me try a few more related terms to make sure I capture all relevant videos.\n\nLet me try \"NFC\" and \"闪联\" and \"NFC闪"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 799,
+        "completion_tokens": 208,
+        "latency_ms": 3631,
+        "response_model": "hy3",
+        "content": "[\"95a7b0886ac6fe2600fc648c06278644\"]",
+        "reasoning_content": "用户要求：找已上架的讲解视频，关于“NFC连接”。\n前面已经调用了：\n1. find_videos(\"NFC连接\") -> 返回 id 95a7b0886ac6fe2600fc648c06278644\n2. find_videos(\"NFC\") -> 返回同 id\n3. find_videos(\"闪联\") -> 返回同 id\n4. find_videos(\"NFC闪联\") -> 次数耗尽，未执行\n\n最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。id 必须来自本轮 find_videos 返回的卡片，不要自己编。\n\n相关视频 id 只有一个：95a7b0886ac6fe2600fc648c06278644\n\n输出格式：JSON 数组\n[\"95a7b0886ac6fe2600fc648c06278644\"]"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": true,
+    "llm_status": "OK",
+    "candidate_ids": [
+      "95a7b0886ac6fe2600fc648c06278644"
+    ],
+    "order": [
+      "95a7b0886ac6fe2600fc648c06278644"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 11210,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "95a7b0886ac6fe2600fc648c06278644"
+    ],
+    "input_sha256": "ec8855ff80279eee54a020057a8c6229d1679f0c87878b8b8813693dab49588a",
+    "order": [
+      "95a7b0886ac6fe2600fc648c06278644"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 1771,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "95a7b0886ac6fe2600fc648c06278644"
+    ],
+    "input_sha256": "ec8855ff80279eee54a020057a8c6229d1679f0c87878b8b8813693dab49588a",
+    "order": [
+      "95a7b0886ac6fe2600fc648c06278644"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 11210,
+      "rank_ms": 1771,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q035",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

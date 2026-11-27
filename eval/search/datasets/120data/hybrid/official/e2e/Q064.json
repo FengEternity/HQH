@@ -1,0 +1,202 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q064",
+  "query": "蓝牙怎么配对RTK主机？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "proposed_ids": [
+      "d023402f6ac6ff08011926a03b07290f"
+    ],
+    "accepted_ids": [
+      "d023402f6ac6ff08011926a03b07290f"
+    ],
+    "latency_ms": 18132,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 3,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 354,
+        "completion_tokens": 221,
+        "latency_ms": 4141,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户问\"蓝牙怎么配对RTK主机？\"。我需要把原句改写成更短的词，多次调用 find_videos。\n\n原句：蓝牙怎么配对RTK主机\n改写：蓝牙配对、RTK主机配对、RTK蓝牙...\n\n让我想想怎么拆分成短查询：\n- \"蓝牙配对\" - 可能查到蓝牙配对的视频\n- \"RTK主机\" - 可能查到RTK主机的视频\n- \"RTK配对\" - 可能查到RTK配对\n\n我应该把原句改写成更短的词，多次调用 find_videos。\n\n可以并行调用多个查询：\n- \"蓝牙配对\"\n- \"RTK主机\"\n- \"RTK配对\"\n\n这些都是独立的调用，可以放在同一个block里。\n\n让我先调用这些"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 747,
+        "completion_tokens": 1383,
+        "latency_ms": 13991,
+        "response_model": "hy3",
+        "content": "[\"d023402f6ac6ff08011926a03b07290f\"]",
+        "reasoning_content": "用户问的是“蓝牙怎么配对RTK主机？”，我改写了查询词：\n- \"蓝牙配对\" -> 返回了 id: d023402f6ac6ff08011926a03b07290f (中海达仪器蓝牙连接，提到手簿通过蓝牙与 RTK 主机建立无线通讯)\n- \"RTK主机\" -> 返回了 2612439e6aa90205033aa34c4b823fe4 (南方主机有线升级), c1dc89f26aa8fdd30319553f692b1e89 (中海达主机无线升级，提到蓝牙连接主机)\n- \"RTK配对\" -> 空\n\n我找相关的视频。\n原问题：蓝牙怎么配对RTK主机？\n\n卡片1: d023402f6ac6ff08011926a03b07290f -> 标题\"中海达仪器蓝牙连接\"，摘要\"中海达仪器蓝牙连接，手簿通过蓝牙与 RTK 主机建立无线通讯...\"。这个非常相关，讲的是蓝牙连接RTK主机。\n卡片2: 2612439e6aa90205033aa34c4b823fe4 -> 南方主机有线升级，讲的是有线升级，不相关。\n卡片3: c1dc89f26aa8fdd30319553f692b1e89 -> 中海达主机无线升级，提到\"通过 Hi‑Survey 手簿 WiFi / 蓝牙连接主机\"，是升级相关，但也涉及蓝牙连接主机，可能沾边，但主要讲升级。用户问的是\"蓝牙怎么配对RTK主机\"，最相关的是卡片1（蓝牙连接RTK主机）。\n\n为了更精确，也许我应该查\"蓝牙连接\"或者\"主机蓝牙\"？\n之前查了\"蓝牙配对\"返回了 d0234... (蓝牙连接)\n查\"RTK主机\"返回了升级的\n查\"RTK配对\"空\n\n还可以查\"主机蓝牙\"或者\"蓝牙连接\"？\n用户原句：蓝牙怎么配对RTK主机？\n改写成：蓝牙配对（查了），RTK主机（查了），RTK配对（查了）。\n还可以查\"主机蓝牙\"？或者\"蓝牙连接\"（查了蓝牙配对，其实蓝牙连接可能更直接，但卡片1已经是蓝牙连接了）。\n\n目前找到的：\nd023402f6ac6ff08011926a03b07290f - 中海达仪器蓝牙连接（手簿蓝牙与RTK主机通讯）-> 相关\nc1dc89f26aa8fdd30319553f692b1e89 - 中海达主机无线升级（蓝牙连接主机）-> 可能相关，但主角是升级\n2612439e6aa90205033aa34c4b823fe4 - 有线升级 -> 不相关\n\n我再查一下\"主机蓝牙\"确保没有遗漏？或者\"蓝牙设置\"？\n指令说：找齐或次数用尽后，最后一轮只输出一个 JSON 数组。\n我已经调用了3次。可以再调用一两次找找看，或者就认定相关的是 d023402f6ac6ff08011926a03b07290f。\n不过为了严谨，再查\"蓝牙连接\"或\"手簿蓝牙\"？\n\n指令：\"你可以把原句改写成更短的词，多次调用 find_videos。\"\n\"不要闲聊。找齐或次数用尽后，最后一轮只输出一个 JSON 数组\"\n\n我现在可以再查一次\"主机蓝牙\"：\n如果查\"主机蓝牙\"返回啥？假设返回d0234和c1dc...\n其实已经够了。用户问蓝牙配对RTK主机，最匹配的是中海达仪器蓝牙连接（d023402f6ac6ff08011926a03b07290f）。\nc1dc89f26aa8fdd30319553f692b1e89 是无线升级，虽然提到蓝牙连接主机，但重点是升级，不算讲解配对。\n所以只取 d023402f6ac6ff08011926a03b07290f。\n\n但等等，我有没有必要再查\"手簿连接\"？没必要了。\n我直接输出最后一轮JSON数组。\n\n根据要求：\"最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。id 必须来自本轮 find_videos 返回的卡片，不要自己编。\"\n\n本轮 find_videos 返回的卡片有：\n1. d023402f6ac6ff08011926a03b07290f (蓝牙配对查询返回)\n2. 2612439e6aa90205033aa34c4b823fe4 (RTK主机查询返回)\n3. c1dc89f26aa8fdd30319553f692b1e89 (RTK主机查询返回)\n\n相关的是 d023402f6ac6ff08011926a03b07290f。\n可能 c1dc89f26aa8fdd30319553f692b1e89 也有蓝牙连接主机的步骤，但主要讲升级。用户问“怎么配对”，配对就是建立连接。d0234 是专门讲蓝牙连接的。c1dc 是无线升级，顺便提了蓝牙。\n严格来说，讲解配对最相关的是 d0234。\n\n我决定只输出包含 d023402f6ac6ff08011926a03b07290f 的数组。\n或者把 c1dc 也加上？用户问“蓝牙怎么配对RTK主机”，c1dc 的摘要说“通过 Hi‑Survey 手簿 WiFi / 蓝牙连接主机，在线检测并更新固件”，这里面包含了蓝牙连接主机的动作，但视频标题是无线升级。如果小程序里视频是分类的，可能蓝牙配对教学就在“蓝牙连接”里。我认为 d0234 是最准确的。\n为了安全，可以只包含 d0234。\n\n最后一轮只输出 JSON 数组。\n[\"d023402f6ac6ff08011926a03b07290f\"]\n\n等等，指令：\"找齐或次数用尽后，最后一轮只输出一个 JSON 数组\"\n我刚才已经调用了3次，现在我可以再调用1次找找，或者直接结束。直接结束比较符合“找齐”的感觉，因为相关视频已经找到。\n我就输出 JSON。\n\n检查格式：只输出一个 JSON 数组，元素是你认定相关的视频 id。\n[\"d023402f6ac6ff08011926a03b07290f\"]\n\n没有闲聊。"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": true,
+    "llm_status": "OK",
+    "candidate_ids": [
+      "d023402f6ac6ff08011926a03b07290f"
+    ],
+    "order": [
+      "d023402f6ac6ff08011926a03b07290f"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.25,
+        "precision": 1,
+        "ndcg": 0.492661526824024,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.25,
+        "precision": 1,
+        "ndcg": 0.492661526824024,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 18132,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "d023402f6ac6ff08011926a03b07290f"
+    ],
+    "input_sha256": "bff89769e1f307387e37baa898e710afd41fc521ee01c2b45045def0900b142e",
+    "order": [
+      "d023402f6ac6ff08011926a03b07290f"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.25,
+        "precision": 1,
+        "ndcg": 0.492661526824024,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.25,
+        "precision": 1,
+        "ndcg": 0.492661526824024,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 1717,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "d023402f6ac6ff08011926a03b07290f"
+    ],
+    "input_sha256": "bff89769e1f307387e37baa898e710afd41fc521ee01c2b45045def0900b142e",
+    "order": [
+      "d023402f6ac6ff08011926a03b07290f"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.25,
+        "precision": 1,
+        "ndcg": 0.492661526824024,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.25,
+        "precision": 1,
+        "ndcg": 0.492661526824024,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 18132,
+      "rank_ms": 1717,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q064",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

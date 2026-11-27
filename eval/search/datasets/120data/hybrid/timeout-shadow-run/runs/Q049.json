@@ -1,0 +1,63 @@
+{
+  "query_id": "Q049",
+  "expected_match": "Yes",
+  "role": "window",
+  "reason": "OK_EMPTY",
+  "bucket": "legal_empty",
+  "judgeable": true,
+  "triggered": false,
+  "calls": [
+    {
+      "query": "测量面周长",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "周长测量",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "面周长",
+      "executed": true,
+      "video_ids": []
+    }
+  ],
+  "fallback_ids": [],
+  "control_top15": [
+    "c1dc89f26aa902e8031a2446592822fc",
+    "37138adf6aa900e00235378612b8a0e1",
+    "d32b92d06aa8c17001f1213444b6d8e0"
+  ],
+  "shadow_top15": [
+    "c1dc89f26aa902e8031a2446592822fc",
+    "37138adf6aa900e00235378612b8a0e1",
+    "d32b92d06aa8c17001f1213444b6d8e0"
+  ],
+  "control": {
+    "returned": 3,
+    "relevant": 3,
+    "unlabeled": 0,
+    "recall": 1,
+    "precision": 1,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "shadow": {
+    "returned": 3,
+    "relevant": 3,
+    "unlabeled": 0,
+    "recall": 1,
+    "precision": 1,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "diff": {
+    "added_relevant": [],
+    "added_unlabeled": [],
+    "displaced_relevant": []
+  },
+  "first_changed": false,
+  "empty_to_nonempty": false,
+  "model_calls_added_by_shadow": 0
+}

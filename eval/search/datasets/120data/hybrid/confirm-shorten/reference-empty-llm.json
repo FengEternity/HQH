@@ -1,0 +1,146 @@
+{
+  "threshold": "0.600",
+  "top_k": 30,
+  "source": "keyword-results.csv + rag-results.csv + A 组 RRF",
+  "queries": [
+    {
+      "query_id": "Q075",
+      "round": 1,
+      "keyword_ids": [],
+      "vector_ids": [],
+      "empty_llm_top15": [],
+      "metrics": {
+        "technical_failure": false,
+        "usable": true,
+        "returned": 0,
+        "precision_defined": false,
+        "precision_convention": "N/A",
+        "eval_window": 15,
+        "ranking": {
+          "recall": 0,
+          "precision": null,
+          "ndcg": 0,
+          "hit_at_1": 0
+        },
+        "end_to_end": {
+          "recall": 0,
+          "precision": null,
+          "ndcg": 0,
+          "hit_at_1": 0
+        },
+        "empty_status": "EMPTY"
+      },
+      "targets": [
+        {
+          "video_id": "2612439e6aa0d5df027dabba60e15ed6",
+          "in_empty_top15": false
+        }
+      ],
+      "historical_accepted_ids": [],
+      "historical_top15": [
+        "025756256acc580f00a3e13243cce5c8",
+        "ff49d0d36acdd6c5006156bd2b258871",
+        "d023402f6ac70595011a0f0c5114290c",
+        "025756256acb44ed0086d1d46ce831be",
+        "650815a96aafa5e500701ad512cf3789",
+        "345cf9926aa94e9200027f73664d7a9c",
+        "f12163ca6ac7012700f720907041fafb"
+      ],
+      "historical_top15_first": "025756256acc580f00a3e13243cce5c8",
+      "same_accepted_under_0600": []
+    },
+    {
+      "query_id": "Q075",
+      "round": 2,
+      "keyword_ids": [],
+      "vector_ids": [],
+      "empty_llm_top15": [],
+      "metrics": {
+        "technical_failure": false,
+        "usable": true,
+        "returned": 0,
+        "precision_defined": false,
+        "precision_convention": "N/A",
+        "eval_window": 15,
+        "ranking": {
+          "recall": 0,
+          "precision": null,
+          "ndcg": 0,
+          "hit_at_1": 0
+        },
+        "end_to_end": {
+          "recall": 0,
+          "precision": null,
+          "ndcg": 0,
+          "hit_at_1": 0
+        },
+        "empty_status": "EMPTY"
+      },
+      "targets": [
+        {
+          "video_id": "2612439e6aa0d5df027dabba60e15ed6",
+          "in_empty_top15": false
+        }
+      ],
+      "historical_accepted_ids": [],
+      "historical_top15": [
+        "025756256acc580f00a3e13243cce5c8",
+        "ff49d0d36acdd6c5006156bd2b258871",
+        "d023402f6ac70595011a0f0c5114290c",
+        "025756256acb44ed0086d1d46ce831be",
+        "650815a96aafa5e500701ad512cf3789",
+        "345cf9926aa94e9200027f73664d7a9c",
+        "f12163ca6ac7012700f720907041fafb"
+      ],
+      "historical_top15_first": "025756256acc580f00a3e13243cce5c8",
+      "same_accepted_under_0600": []
+    },
+    {
+      "query_id": "Q043",
+      "round": 2,
+      "keyword_ids": [],
+      "vector_ids": [],
+      "empty_llm_top15": [],
+      "metrics": {
+        "technical_failure": false,
+        "usable": true,
+        "returned": 0,
+        "precision_defined": false,
+        "precision_convention": "N/A",
+        "eval_window": 15,
+        "ranking": {
+          "recall": 0,
+          "precision": null,
+          "ndcg": 0,
+          "hit_at_1": 0
+        },
+        "end_to_end": {
+          "recall": 0,
+          "precision": null,
+          "ndcg": 0,
+          "hit_at_1": 0
+        },
+        "empty_status": "EMPTY"
+      },
+      "targets": [
+        {
+          "video_id": "2612439e6aa0d5df027dabba60e15ed6",
+          "in_empty_top15": false
+        }
+      ],
+      "historical_accepted_ids": [
+        "2612439e6aa0d5df027dabba60e15ed6",
+        "ff49d0d36acdd6c5006156bd2b258871"
+      ],
+      "historical_top15": [
+        "ff49d0d36acdd6c5006156bd2b258871",
+        "2612439e6aa0d5df027dabba60e15ed6"
+      ],
+      "historical_top15_first": "ff49d0d36acdd6c5006156bd2b258871",
+      "same_accepted_under_0600": [
+        "2612439e6aa0d5df027dabba60e15ed6",
+        "ff49d0d36acdd6c5006156bd2b258871"
+      ]
+    }
+  ]
+}

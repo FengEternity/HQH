@@ -1,0 +1,198 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q022",
+  "query": "面积测量",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_EMPTY",
+    "ranked_by": "",
+    "proposed_ids": [],
+    "accepted_ids": [],
+    "latency_ms": 9698,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 4,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 349,
+        "completion_tokens": 280,
+        "latency_ms": 4642,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户要找关于\"面积测量\"的讲解视频。我需要把原句改写成更短的词，多次调用 find_videos。\n\n\"面积测量\"本身已经比较短了。我可以尝试不同的变体来查找相关视频。\n\n让我想想测量仪器相关的面积测量可能有哪些方面：\n- 面积测量\n- 测量面积\n- 面积计算\n- 测面积\n\n我可以先调用 find_videos 查找\"面积测量\"，然后再根据情况查找其他相关词。\n\n由于这些查询是独立的，我可以并行调用多个。让我先尝试几个相关的短查询。\n\n实际上，我应该先理解用户原句\"面积测量\"。这是测量仪器小程序里的功能。我可以尝试：\n- 面积测量\n- 测量面积\n- 面积计算\n- 面积功能\n\n让我并行调用几个。不过我需要小心，不要太发散。用户原句是\"面积测量\"，核心是面积测量功能。\n\n我先并行查几个：面积测量、测量面积、面积计算、测"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 263,
+        "completion_tokens": 446,
+        "latency_ms": 5056,
+        "response_model": "hy3",
+        "content": "[]",
+        "reasoning_content": "用户要求找已上架的讲解视频，关于“面积测量”。\n原句“面积测量”可能不是视频里的写法。需要改写成更短的词，多次调用find_videos。\nfind_videos只认整句连续出现，把「怎么设置账号」收成「账号设置」才查得到。\n\n我上一轮调用了：\n1. \"面积测量\" -> cards: []\n2. \"测量面积\" -> cards: []\n3. \"面积计算\" -> cards: []\n4. \"测面积\" -> budget_exhausted: true, executed: false (次数用尽)\n\n用户说：“找齐或次数用尽后，最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。id 必须来自本轮 find_videos 返回的卡片，不要自己编。”\n\n本轮 find_videos 返回的卡片：\n第一次：{\"cards\":[]}\n第二次：{\"cards\":[]}\n第三次：{\"cards\":[]}\n第四次：没执行，没有卡片。\n\n所有的 cards 都是空数组。没有任何视频 id 被返回。\n所以相关的视频 id 集合为空。\n\n最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。\n由于没有任何卡片返回 id，我应该输出空数组 `[]`。\n\n检查要求：\n- 不要闲聊。\n- 最后一轮只输出一个 JSON 数组。\n- 元素来自本轮 find_videos 返回的卡片。\n- 不要自己编。\n\n所以输出应该是：\n[]\n或者格式上，JSON数组：[] \n\n确认没有遗漏。用户原句“面积测量”，我改写了“面积测量”、“测量面积”、“面积计算”、“测面积”。次数用尽（假设限制是3次或4次，这里显示budget_exhausted在第四次，说明前三次执行了，第四次没执行。总共可用3次？或者之前有上下文？但在这个对话里，我是第一次回复，调用了4次工具，前3次成功返回空，第4次被拒。所以实际返回卡片的是前三次，都是空）。\n\n所以最终输出 `[]`。\n\n注意：只输出JSON数组，不要其他文字。"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": false,
+    "llm_status": "OK_EMPTY",
+    "candidate_ids": [
+      "37138adf6aa900e00235378612b8a0e1"
+    ],
+    "order": [
+      "37138adf6aa900e00235378612b8a0e1"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.25,
+        "precision": 1,
+        "ndcg": 0.3903800499921017,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.25,
+        "precision": 1,
+        "ndcg": 0.3903800499921017,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 9698,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "37138adf6aa900e00235378612b8a0e1"
+    ],
+    "input_sha256": "f68ea97eebac115da2b5aa62e07875c14ec352c2734ee1be1eb53d188c7c7720",
+    "order": [
+      "37138adf6aa900e00235378612b8a0e1"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.25,
+        "precision": 1,
+        "ndcg": 0.3903800499921017,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.25,
+        "precision": 1,
+        "ndcg": 0.3903800499921017,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 1864,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "37138adf6aa900e00235378612b8a0e1"
+    ],
+    "input_sha256": "f68ea97eebac115da2b5aa62e07875c14ec352c2734ee1be1eb53d188c7c7720",
+    "order": [
+      "37138adf6aa900e00235378612b8a0e1"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.25,
+        "precision": 1,
+        "ndcg": 0.3903800499921017,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.25,
+        "precision": 1,
+        "ndcg": 0.3903800499921017,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 9698,
+      "rank_ms": 1864,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q022",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

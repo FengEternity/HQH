@@ -1,0 +1,110 @@
+{
+  "complete": true,
+  "arm": "C2",
+  "query_id": "Q027",
+  "query": "CAD绘图",
+  "expected_match": "Yes",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "endpoint": "https://api.siliconflow.cn/v1/rerank",
+  "candidate_ids": [
+    "f12163ca6ac7120d00f879771953fe9a"
+  ],
+  "candidate_documents": [
+    "标题：司南仪器CAD绘图\n品牌：司南\n型号：\n标签：\n简介：司南测量软件支持现场 CAD 绘图，可直接采集地形点、线、面要素，实时生成图形，同步保存坐标数据，外业现场快速完成草图绘制，提升测绘成图效率。"
+  ],
+  "metadata_source": "fixed_b_same_pool_user_message",
+  "input_sha256": "124e272893eab7d63b051ae9528a4ec3d06e46e5066ff9057763b15562955231",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "request_body": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "query": "CAD绘图",
+    "documents": [
+      "标题：司南仪器CAD绘图\n品牌：司南\n型号：\n标签：\n简介：司南测量软件支持现场 CAD 绘图，可直接采集地形点、线、面要素，实时生成图形，同步保存坐标数据，外业现场快速完成草图绘制，提升测绘成图效率。"
+    ],
+    "top_n": 1,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a1efa3d7e676c188279588295df860",
+    "results": [
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.9622995853424072
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 82,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 82,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "relevance_scores": [
+    {
+      "index": 0,
+      "video_id": "f12163ca6ac7120d00f879771953fe9a",
+      "relevance_score": 0.9622995853424072
+    }
+  ],
+  "final_order": [
+    "f12163ca6ac7120d00f879771953fe9a"
+  ],
+  "request_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "http_status": 200,
+      "latency_ms": 96,
+      "request_id": "ti_xxajv77m4a3yktxf1s",
+      "error": ""
+    }
+  ],
+  "request_latency_ms": 96,
+  "input_tokens": 82,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 82,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_xxajv77m4a3yktxf1s",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "abort": false,
+  "status": "OK",
+  "failure_reason": "",
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 1,
+    "precision_defined": true,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": 1,
+      "precision": 1,
+      "ndcg": 1,
+      "hit_at_1": 1
+    },
+    "end_to_end": {
+      "recall": 1,
+      "precision": 1,
+      "ndcg": 1,
+      "hit_at_1": 1
+    },
+    "empty_status": "HAS_RESULTS"
+  }
+}

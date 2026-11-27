@@ -1,0 +1,109 @@
+{
+  "architecture": "A",
+  "query_id": "Q082",
+  "query": "图纸上的坐标和仪器测出来的不一致怎么办？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 14362,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 4,
+      "duration_ms": 4
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 340,
+      "duration_ms": 339
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 340,
+      "end_ms": 340,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 2,
+      "end_ms": 14362,
+      "duration_ms": 14360
+    },
+    {
+      "name": "rrf",
+      "start_ms": 14362,
+      "end_ms": 14362,
+      "duration_ms": 0
+    },
+    {
+      "name": "assembly",
+      "start_ms": 14362,
+      "end_ms": 14362,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "025756256acc580f00a3e13243cce5c8"
+  ],
+  "llm_ids": [
+    "025756256acc580f00a3e13243cce5c8"
+  ],
+  "pool_ids": [
+    "025756256acc580f00a3e13243cce5c8"
+  ],
+  "order": [
+    "025756256acc580f00a3e13243cce5c8"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 12,
+      "total": 12
+    },
+    "request_id": "15d43eb6-238f-4af9-b179-6528f720a12d",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "calls": [
+      {
+        "latency_ms": 6777,
+        "request_id": "8d893e79-5f14-4b3a-bbb8-574fb90e7b7b",
+        "input_tokens": 357,
+        "output_tokens": 296,
+        "list_price_estimate_cny": 0.0015409999999999998,
+        "failure": ""
+      },
+      {
+        "latency_ms": 7579,
+        "request_id": "ffc3e86a-ca80-4d25-8b1d-a460909b1807",
+        "input_tokens": 450,
+        "output_tokens": 348,
+        "list_price_estimate_cny": 0.0018419999999999999,
+        "failure": ""
+      }
+    ]
+  },
+  "rerank": {
+    "status": "NOT_USED",
+    "reason": "",
+    "order": [],
+    "call_count": 0,
+    "request_id": null
+  },
+  "metrics": {
+    "recall_at_15": 0.16666666666666666,
+    "precision_returned": 1,
+    "ndcg_at_15": 0.5030904516575293,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

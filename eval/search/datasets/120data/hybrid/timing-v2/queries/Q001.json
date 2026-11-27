@@ -1,0 +1,283 @@
+{
+  "query_id": "Q001",
+  "query": "RTK新建项目",
+  "expected_match": "Yes",
+  "sentence": "rtk新建项目",
+  "cache_hit": false,
+  "stages": {
+    "keyword_ms": 0,
+    "query_embedding_ms": 366,
+    "vector_similarity_ms": 2,
+    "llm_recall_ms": 20005,
+    "rrf_ms": 0,
+    "rerank_v21_B_ms": 2375,
+    "rerank_v21_C1_ms": 2375,
+    "bge_ms": 496,
+    "assembly_A_ms": 0,
+    "assembly_B_ms": 0,
+    "assembly_C1_ms": 0,
+    "assembly_C2_ms": 0
+  },
+  "keyword_ids": [
+    "2f65da756aec4e0c00bd5af3460accd4",
+    "2612439e6aa0d5df027dabba60e15ed6"
+  ],
+  "rag_ids": [
+    "2f65da756aec4e0c00bd5af3460accd4",
+    "650815a96aafa5e500701ad512cf3789",
+    "2612439e6aa0d5df027dabba60e15ed6",
+    "ff49d0d36acdd6c5006156bd2b258871"
+  ],
+  "llm_ids": [],
+  "base_ids": [
+    "2612439e6aa0d5df027dabba60e15ed6",
+    "2f65da756aec4e0c00bd5af3460accd4",
+    "650815a96aafa5e500701ad512cf3789",
+    "ff49d0d36acdd6c5006156bd2b258871"
+  ],
+  "c1_ids": [
+    "2612439e6aa0d5df027dabba60e15ed6",
+    "2f65da756aec4e0c00bd5af3460accd4",
+    "650815a96aafa5e500701ad512cf3789",
+    "ff49d0d36acdd6c5006156bd2b258871"
+  ],
+  "a_order": [
+    "2f65da756aec4e0c00bd5af3460accd4",
+    "2612439e6aa0d5df027dabba60e15ed6",
+    "650815a96aafa5e500701ad512cf3789",
+    "ff49d0d36acdd6c5006156bd2b258871"
+  ],
+  "b_hash": "d9c978e6e5375275bae7542194c8b82db6829f21c1f6d0a3ab3d43c82432a9a2",
+  "c1_hash": "d9c978e6e5375275bae7542194c8b82db6829f21c1f6d0a3ab3d43c82432a9a2",
+  "share_rerank": true,
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "prompt": "5",
+      "total": "5"
+    },
+    "request_id": null,
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "FAILED",
+    "reason": "TIMEOUT",
+    "ranked_by": "",
+    "calls": [
+      {
+        "stage": "llm_recall",
+        "model": "hy3",
+        "latency_ms": 4993,
+        "http_status": 200,
+        "timeout": false,
+        "failure": "",
+        "request_id": "7491f985-b031-4de7-a2e8-b5aace946661",
+        "input_tokens": 351,
+        "output_tokens": 219,
+        "usage": {
+          "prompt_tokens": 351,
+          "completion_tokens": 219,
+          "total_tokens": 570,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 161
+          }
+        },
+        "list_price_estimate_cny": 0.001227,
+        "cost_is_bill": false,
+        "retry_count": 0
+      },
+      {
+        "stage": "llm_recall",
+        "model": "hy3",
+        "latency_ms": 15011,
+        "http_status": 0,
+        "timeout": true,
+        "failure": "TIMEOUT",
+        "request_id": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "usage": null,
+        "list_price_estimate_cny": null,
+        "cost_is_bill": false,
+        "retry_count": 0
+      }
+    ]
+  },
+  "b_rating": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "2f65da756aec4e0c00bd5af3460accd4",
+      "650815a96aafa5e500701ad512cf3789",
+      "ff49d0d36acdd6c5006156bd2b258871"
+    ],
+    "call_count": 1,
+    "calls": [
+      {
+        "stage": "rerank_v21_B",
+        "model": "hy3",
+        "latency_ms": 2374,
+        "http_status": 200,
+        "timeout": false,
+        "failure": "",
+        "request_id": "a40a82e6-220b-498b-8158-c4ec5e8ceedd",
+        "input_tokens": 873,
+        "output_tokens": 98,
+        "usage": {
+          "prompt_tokens": 873,
+          "completion_tokens": 98,
+          "total_tokens": 971,
+          "prompt_tokens_details": {
+            "cached_tokens": 768
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "list_price_estimate_cny": 0.001265,
+        "cost_is_bill": false,
+        "retry_count": 0
+      }
+    ]
+  },
+  "c1_rating": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "2f65da756aec4e0c00bd5af3460accd4",
+      "650815a96aafa5e500701ad512cf3789",
+      "ff49d0d36acdd6c5006156bd2b258871"
+    ],
+    "shared_with_b": true,
+    "call_count": 0,
+    "calls": []
+  },
+  "bge": {
+    "status": "OK",
+    "failure": "",
+    "order": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "2f65da756aec4e0c00bd5af3460accd4",
+      "ff49d0d36acdd6c5006156bd2b258871",
+      "650815a96aafa5e500701ad512cf3789"
+    ],
+    "scores": [
+      {
+        "index": 0,
+        "video_id": "2612439e6aa0d5df027dabba60e15ed6",
+        "relevance_score": 0.9911965131759644
+      },
+      {
+        "index": 1,
+        "video_id": "2f65da756aec4e0c00bd5af3460accd4",
+        "relevance_score": 0.9871499538421631
+      },
+      {
+        "index": 3,
+        "video_id": "ff49d0d36acdd6c5006156bd2b258871",
+        "relevance_score": 0.9870022535324097
+      },
+      {
+        "index": 2,
+        "video_id": "650815a96aafa5e500701ad512cf3789",
+        "relevance_score": 0.9650040864944458
+      }
+    ],
+    "attempts": [
+      {
+        "attempt": 1,
+        "http_status": 200,
+        "latency_ms": 496,
+        "request_id": "ti_gnzo2g53oefa6k3jm4",
+        "failure": ""
+      }
+    ],
+    "stage_ms": 496,
+    "call_count": 1,
+    "input_tokens": 364,
+    "output_tokens": 0,
+    "billed_units": {
+      "input_tokens": 364,
+      "output_tokens": 0,
+      "image_tokens": 0,
+      "search_units": 0,
+      "classifications": 0
+    },
+    "request_id": "ti_gnzo2g53oefa6k3jm4",
+    "list_price_cny": null,
+    "input_sha256": "b94613cbfb02af777a4153c2a9e3c1552a047dbcba0b2d4d4b23abc220a664b8",
+    "abort": false
+  },
+  "orders": {
+    "A": [
+      "2f65da756aec4e0c00bd5af3460accd4",
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "650815a96aafa5e500701ad512cf3789",
+      "ff49d0d36acdd6c5006156bd2b258871"
+    ],
+    "B": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "2f65da756aec4e0c00bd5af3460accd4",
+      "650815a96aafa5e500701ad512cf3789",
+      "ff49d0d36acdd6c5006156bd2b258871"
+    ],
+    "C1": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "2f65da756aec4e0c00bd5af3460accd4",
+      "650815a96aafa5e500701ad512cf3789",
+      "ff49d0d36acdd6c5006156bd2b258871"
+    ],
+    "C2": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "2f65da756aec4e0c00bd5af3460accd4",
+      "ff49d0d36acdd6c5006156bd2b258871",
+      "650815a96aafa5e500701ad512cf3789"
+    ]
+  },
+  "metrics": {
+    "A": {
+      "recall_at_15": 1,
+      "precision_returned": 1,
+      "ndcg_at_15": 1,
+      "hit_at_1": 1,
+      "window": 15
+    },
+    "B": {
+      "recall_at_15": 1,
+      "precision_returned": 1,
+      "ndcg_at_15": 1,
+      "hit_at_1": 1,
+      "window": 15
+    },
+    "C1": {
+      "recall_at_15": 1,
+      "precision_returned": 1,
+      "ndcg_at_15": 1,
+      "hit_at_1": 1,
+      "window": 15
+    },
+    "C2": {
+      "recall_at_15": 1,
+      "precision_returned": 1,
+      "ndcg_at_15": 1,
+      "hit_at_1": 1,
+      "window": 15
+    }
+  },
+  "path_ms": {
+    "vector_ms": 368,
+    "A_ms": 20005,
+    "B_ms": 2743,
+    "C1_ms": 22380,
+    "C2_ms": 20501,
+    "note": "路径值按依赖关系取关键路径。关键词、向量和主动召回互不依赖，向量内部是嵌入完成后再做相似度。共用阶段的这条路径不是四套架构各自独立秒表。"
+  },
+  "shared_run_wall_ms": 23244
+}

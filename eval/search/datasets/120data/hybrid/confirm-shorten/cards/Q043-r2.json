@@ -1,0 +1,47 @@
+{
+  "query_id": "Q043",
+  "round": 2,
+  "calls": [
+    {
+      "query": "四参数",
+      "cards": [
+        {
+          "id": "2612439e6aa0d5df027dabba60e15ed6",
+          "title": "中海达rtk新建项目及参数计算",
+          "brandName": "中海达",
+          "brandId": "37138adf6aa0d40101ad7e4d2b03b5e9",
+          "modelName": "",
+          "tags": [
+            "新建项目与参数计算"
+          ],
+          "summary": "中海达 RTK 在 Hi‑Survey 新建项目，设置椭球与投影参数获取当地中央子午线，采集控制点添加对应点，解算四参数或高程拟合，完成坐标转换，保障外业测量放样精度。",
+          "coverFileId": "cloud://cloudbase-d8g9i5lkw466f2316.636c-cloudbase-d8g9i5lkw466f2316-1479681315/cover/1789625595627-21928d9176348.jpg"
+        },
+        {
+          "id": "ff49d0d36acdd6c5006156bd2b258871",
+          "title": "南方仪器新建项目及参数计算（求转换参数）",
+          "brandName": "南方",
+          "brandId": "d32b92d06aa0d7410178ba642eae598a",
+          "modelName": "",
+          "tags": [],
+          "summary": "南方 RTK 工程之星新建项目，录入椭球与中央子午线，现场采集控制点，输入已知坐标，求解四参数 + 高程拟合，完成大地坐标转施工坐标系，用于测量放样。",
+          "coverFileId": "cloud://cloudbase-d8g9i5lkw466f2316.636c-cloudbase-d8g9i5lkw466f2316-1479681315/cover/1791874757059-31ac9e0dcf257.jpg"
+        }
+      ]
+    },
+    {
+      "query": "四参数计算",
+      "cards": []
+    },
+    {
+      "query": "四参数求解",
+      "cards": []
+    }
+  ],
+  "outside_hash": [
+    "2612439e6aa0d5df027dabba60e15ed6 的 brandId 不在内容哈希内",
+    "2612439e6aa0d5df027dabba60e15ed6 的 coverFileId 不在内容哈希内",
+    "ff49d0d36acdd6c5006156bd2b258871 的 brandId 不在内容哈希内",
+    "ff49d0d36acdd6c5006156bd2b258871 的 coverFileId 不在内容哈希内"
+  ]
+}

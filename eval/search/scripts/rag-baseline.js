@@ -573,7 +573,18 @@ async function main() {
   if (errors.length) process.exitCode = 2;
 }
 
-main().catch((error) => {
-  console.error(error && error.message ? error.message : 'baseline_failed');
-  process.exitCode = 1;
-});
+if (require.main === module) {
+  main().catch((error) => {
+    console.error(error && error.message ? error.message : 'baseline_failed');
+    process.exitCode = 1;
+  });
+}
+
+module.exports = {
+  catalogStats,
+  embedSentence,
+  formatMetric,
+  loadCollection,
+  loadTables,
+  writeCsv,
+};

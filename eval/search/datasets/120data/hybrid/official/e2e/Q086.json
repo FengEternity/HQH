@@ -1,0 +1,283 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q086",
+  "query": "想把现场测到的点按名称和属性记录下来怎么做？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "proposed_ids": [
+      "650815a96aafa5e500701ad512cf3789",
+      "ff49d0d36acdd6c5006156bd2b258871"
+    ],
+    "accepted_ids": [
+      "650815a96aafa5e500701ad512cf3789",
+      "ff49d0d36acdd6c5006156bd2b258871"
+    ],
+    "latency_ms": 13717,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 5,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 358,
+        "completion_tokens": 336,
+        "latency_ms": 4478,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户想找\"把现场测到的点按名称和属性记录下来怎么做\"的讲解视频。\n\n原句：想把现场测到的点按名称和属性记录下来怎么做？\n\n需要改写成更短的词，多次调用 find_videos。\n\n可能的改写：\n- \"测点记录\"\n- \"点位记录\"\n- \"点记录\"\n- \"点属性\"\n- \"点名称\"\n- \"现场测点\"\n- \"记录点\"\n- \"点名称属性\"\n\n我应该把这些拆成短查询。find_videos 只认整句连续出现，所以需要改写。\n\n\"现场测到的点\" -> \"测点\" 或 \"现场测点\"\n\"按名称和属性记录\" -> \"点名称\" \"点属性\" \"点记录\"\n\n让我想想更合理的短查询组合：\n- \"测点记录\"\n- \"点位记录\"\n- \"点名称\"\n- \"点属性\"\n- \"现场测点\"\n\n让我先并行调用几个。\n\n实际上，这些都是独立的调用，我可以在同一块里调用多个。\n\n让我用：\n- \"测点记录\"\n- \"点位记录\"\n- \"点名称\"\n- \"点属性\"\n- \"现场测点\"\n\n先试这些"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 677,
+        "completion_tokens": 832,
+        "latency_ms": 9238,
+        "response_model": "hy3",
+        "content": "[\"650815a96aafa5e500701ad512cf3789\",\"ff49d0d36acdd6c5006156bd2b258871\"]",
+        "reasoning_content": "用户想找关于\"想把现场测到的点按名称和属性记录下来怎么做？\"的讲解视频。\n\n我之前改写了几个短词去查询：\n1. \"测点记录\" - 空\n2. \"点位记录\" - 空\n3. \"点名称\" - 返回了两个视频：\n   - 650815a96aafa5e500701ad512cf3789: 司南新建项目以及参数计算 (summary: 录入控制点、现场采点，计算参数)\n   - ff49d0d36acdd6c5006156bd2b258871: 南方仪器新建项目及参数计算（求转换参数） (summary: 现场采集控制点，输入已知坐标)\n4. \"点属性\" - 超次数未执行\n5. \"现场测点\" - 超次数未执行\n\n根据规则：\"找齐或次数用尽后，最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。id 必须来自本轮 find_videos 返回的卡片，不要自己编。\"\n\n现在我次数用尽了（第4和第5次调用提示 budget_exhausted）。\n我需要判断哪些视频是相关的。\n\n用户原意：\"想把现场测到的点按名称和属性记录下来怎么做？\"\n也就是：记录现场测量的点，带名称和属性。\n\n返回的视频：\n1. \"司南新建项目以及参数计算\" - summary: \"录入控制点、现场采点，计算参数\" -> 这个涉及现场采点、录入控制点，算是记录点？但更侧重参数计算。\n2. \"南方仪器新建项目及参数计算\" - summary: \"现场采集控制点，输入已知坐标\" -> 采集控制点，输入坐标。\n\n这两个视频都是关于\"新建项目、参数计算、采点/控制点录入\"的。它们涉及\"现场采点/采集控制点\"以及\"录入/输入\"坐标或点。虽然不完全是\"按名称和属性记录\"，但RTK手簿中采点、录入控制点其实就是记录测点信息（名称、坐标属性等）。在测绘仪器里，\"现场采点\"、\"录入控制点\"最接近用户说的\"现场测到的点按名称和属性记录下来\"。\n\n相比之下，\"测点记录\"和\"点位记录\"都空，只有\"点名称\"返回了这两个。这两个视频确实涉及在仪器上记录/录入测点（控制点、采点）。\n\n根据指令：\"找齐或次数用尽后，最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。id 必须来自本轮 find_videos 返回的卡片，不要自己编。\"\n\n我认为这两个 id 都相关，因为它们包含了现场采点、录入控制点（即记录点信息）。\nid列表：\n\"650815a96aafa5e500701ad512cf3789\"\n\"ff49d0d36acdd6c5006156bd2b258871\"\n\n我应该输出 JSON 数组：\n[\"650815a96aafa5e500701ad512cf3789\", \"ff49d0d36acdd6c5006156bd2b258871\"]\n\n不要闲聊，只输出 JSON 数组。\n\n检查：是不是只该选一个？用户问\"按名称和属性记录\"，视频摘要说的是\"录入控制点、现场采点\"、\"现场采集控制点，输入已知坐标\"。在RTK中，采点时会给点命名并记录坐标（属性）。这算是相关的讲解视频。既然只有这两个返回了，且都是关于现场采点/录入点的，我就都放进去。\n\n最后一轮只输出一个 JSON 数组。\n[\"650815a96aafa5e500701ad512cf3789\",\"ff49d0d36acdd6c5006156bd2b258871\"]"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": true,
+    "llm_status": "OK",
+    "candidate_ids": [
+      "025756256acf69e500d9cb32387b2054",
+      "2612439e6aa0d9a3027de8f25cc39db4",
+      "650815a96aafa5e500701ad512cf3789",
+      "c31d1f8a6aa950b8000206cb0e113175",
+      "ff49d0d36acdd6c5006156bd2b258871",
+      "ff49d0d36acf527c0087881c001401ef"
+    ],
+    "order": [
+      "650815a96aafa5e500701ad512cf3789",
+      "c31d1f8a6aa950b8000206cb0e113175",
+      "2612439e6aa0d9a3027de8f25cc39db4",
+      "ff49d0d36acdd6c5006156bd2b258871",
+      "ff49d0d36acf527c0087881c001401ef",
+      "025756256acf69e500d9cb32387b2054"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 6,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.5,
+        "precision": 0.3333333333333333,
+        "ndcg": 0.44149241373678083,
+        "hit_at_1": 0
+      },
+      "end_to_end": {
+        "recall": 0.5,
+        "precision": 0.3333333333333333,
+        "ndcg": 0.44149241373678083,
+        "hit_at_1": 0
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 13717,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "025756256acf69e500d9cb32387b2054",
+      "2612439e6aa0d9a3027de8f25cc39db4",
+      "c31d1f8a6aa950b8000206cb0e113175",
+      "ff49d0d36acf527c0087881c001401ef"
+    ],
+    "input_sha256": "1632a75f8b163e50403be360ccc6927b41bad3ae9f09c3c5df4d4582e772f7de",
+    "order": [
+      "2612439e6aa0d9a3027de8f25cc39db4",
+      "c31d1f8a6aa950b8000206cb0e113175",
+      "025756256acf69e500d9cb32387b2054",
+      "ff49d0d36acf527c0087881c001401ef"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 4,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.5,
+        "precision": 0.5,
+        "ndcg": 0.6366824387328317,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.5,
+        "precision": 0.5,
+        "ndcg": 0.6366824387328317,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 2346,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": false,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "025756256acf69e500d9cb32387b2054",
+      "2612439e6aa0d9a3027de8f25cc39db4",
+      "650815a96aafa5e500701ad512cf3789",
+      "c31d1f8a6aa950b8000206cb0e113175",
+      "ff49d0d36acdd6c5006156bd2b258871",
+      "ff49d0d36acf527c0087881c001401ef"
+    ],
+    "input_sha256": "85cbbc15372d1bdb4fb1ce1def7189188b04c9e86b655ebfd3a6ddb27290291c",
+    "order": [
+      "2612439e6aa0d9a3027de8f25cc39db4",
+      "c31d1f8a6aa950b8000206cb0e113175",
+      "650815a96aafa5e500701ad512cf3789",
+      "ff49d0d36acdd6c5006156bd2b258871",
+      "025756256acf69e500d9cb32387b2054",
+      "ff49d0d36acf527c0087881c001401ef"
+    ],
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "025756256acf69e500d9cb32387b2054": "WEAK",
+        "2612439e6aa0d9a3027de8f25cc39db4": "DIRECT",
+        "650815a96aafa5e500701ad512cf3789": "PARTIAL",
+        "c31d1f8a6aa950b8000206cb0e113175": "DIRECT",
+        "ff49d0d36acdd6c5006156bd2b258871": "PARTIAL",
+        "ff49d0d36acf527c0087881c001401ef": "WEAK"
+      },
+      "parsed_ratings": {
+        "025756256acf69e500d9cb32387b2054": "WEAK",
+        "2612439e6aa0d9a3027de8f25cc39db4": "DIRECT",
+        "650815a96aafa5e500701ad512cf3789": "PARTIAL",
+        "c31d1f8a6aa950b8000206cb0e113175": "DIRECT",
+        "ff49d0d36acdd6c5006156bd2b258871": "PARTIAL",
+        "ff49d0d36acf527c0087881c001401ef": "WEAK"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "2612439e6aa0d9a3027de8f25cc39db4",
+        "c31d1f8a6aa950b8000206cb0e113175",
+        "650815a96aafa5e500701ad512cf3789",
+        "ff49d0d36acdd6c5006156bd2b258871",
+        "025756256acf69e500d9cb32387b2054",
+        "ff49d0d36acf527c0087881c001401ef"
+      ],
+      "raw_content": "{\"ratings\": {\"025756256acf69e500d9cb32387b2054\": \"WEAK\", \"2612439e6aa0d9a3027de8f25cc39db4\": \"DIRECT\", \"650815a96aafa5e500701ad512cf3789\": \"PARTIAL\", \"c31d1f8a6aa950b8000206cb0e113175\": \"DIRECT\", \"ff49d0d36acdd6c5006156bd2b258871\": \"PARTIAL\", \"ff49d0d36acf527c0087881c001401ef\": \"WEAK\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"想把现场测到的点按名称和属性记录下来怎么做？\",\"candidates\":[{\"id\":\"025756256acf69e500d9cb32387b2054\",\"title\":\"千寻仪器云盘数据导出\",\"brand\":\"千寻\",\"model\":\"\",\"tags\":\"\",\"intro\":\"千寻测呗 APP 云盘，可将云端存储的点位数据导出为文件，支持下载保存或生成分享码，方便外业成果传输，快速把测量点位数据取出归档。\"},{\"id\":\"2612439e6aa0d9a3027de8f25cc39db4\",\"title\":\"司南点测量\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"基础测量\",\"intro\":\"司南 RTK 点测量，测量大师配置好坐标参数，实地采集点位并录入属性信息，实时保存坐标成果，完成地形地物外业数据采集。\"},{\"id\":\"650815a96aafa5e500701ad512cf3789\",\"title\":\"司南新建项目以及参数计算\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"\",\"intro\":\"司南新建项目以及参数计算\\n司南 RTK 万象手簿新建项目与参数计算实操，录入控制点、现场采点，计算参数，工地测绘新手一看就会。\"},{\"id\":\"c31d1f8a6aa950b8000206cb0e113175\",\"title\":\"千寻仪器点测量\",\"brand\":\"千寻\",\"model\":\"\",\"tags\":\"基础测绘\",\"intro\":\"千寻 RTK 点测量实操讲解，，现场采集地物点，自动记录坐标、点名与属性，外业测绘入门操作。\"},{\"id\":\"ff49d0d36acdd6c5006156bd2b258871\",\"title\":\"南方仪器新建项目及参数计算（求转换参数）\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"\",\"intro\":\"南方 RTK 工程之星新建项目，录入椭球与中央子午线，现场采集控制点，输入已知坐标，求解四参数 + 高程拟合，完成大地坐标转施工坐标系，用于测量放样。\"},{\"id\":\"ff49d0d36acf527c0087881c001401ef\",\"title\":\"千寻仪器云盘数据导入至手簿\",\"brand\":\"千寻\",\"model\":\"\",\"tags\":\"\",\"intro\":\"千寻测呗 APP 数据云盘，上传坐标点位文件存至云端，手簿联网调取云盘数据导入工程，免数据线传输点位，加载放样点库开展野外测量作业。\"}]}",
+      "input_sha256": "85cbbc15372d1bdb4fb1ce1def7189188b04c9e86b655ebfd3a6ddb27290291c",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 1011,
+      "completion_tokens": 145,
+      "latency_ms": 4148,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.001591,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 6,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.5,
+        "precision": 0.3333333333333333,
+        "ndcg": 0.6366824387328317,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.5,
+        "precision": 0.3333333333333333,
+        "ndcg": 0.6366824387328317,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 13717,
+      "rank_ms": 4148,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q086",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

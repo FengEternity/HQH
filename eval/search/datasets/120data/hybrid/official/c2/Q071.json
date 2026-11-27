@@ -1,0 +1,110 @@
+{
+  "complete": true,
+  "arm": "C2",
+  "query_id": "Q071",
+  "query": "按距离自动测点怎么设置？",
+  "expected_match": "Yes",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "endpoint": "https://api.siliconflow.cn/v1/rerank",
+  "candidate_ids": [
+    "d023402f6ac70b1e011ab6ac599bc59e"
+  ],
+  "candidate_documents": [
+    "标题：司南仪器自动测量\n品牌：司南\n型号：\n标签：\n简介：司南自动测量功能，支持按时间或距离间隔自动采集点位，固定解达标后自动记录坐标，减少手动点击操作，适合地形测绘、断面采集，提升外业测点效率。"
+  ],
+  "metadata_source": "fixed_b_same_pool_user_message",
+  "input_sha256": "13d1b8255e9d573fc33c3c1d9b06944d46f8bad7e602f025d229e725122bb791",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "request_body": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "query": "按距离自动测点怎么设置？",
+    "documents": [
+      "标题：司南仪器自动测量\n品牌：司南\n型号：\n标签：\n简介：司南自动测量功能，支持按时间或距离间隔自动采集点位，固定解达标后自动记录坐标，减少手动点击操作，适合地形测绘、断面采集，提升外业测点效率。"
+    ],
+    "top_n": 1,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a1efa3eabb753784934bdf5246fa67",
+    "results": [
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.2981976568698883
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 86,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 86,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "relevance_scores": [
+    {
+      "index": 0,
+      "video_id": "d023402f6ac70b1e011ab6ac599bc59e",
+      "relevance_score": 0.2981976568698883
+    }
+  ],
+  "final_order": [
+    "d023402f6ac70b1e011ab6ac599bc59e"
+  ],
+  "request_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "http_status": 200,
+      "latency_ms": 94,
+      "request_id": "ti_e6qqw9xw5xagx8au7v",
+      "error": ""
+    }
+  ],
+  "request_latency_ms": 94,
+  "input_tokens": 86,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 86,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_e6qqw9xw5xagx8au7v",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "abort": false,
+  "status": "OK",
+  "failure_reason": "",
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 1,
+    "precision_defined": true,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": 1,
+      "precision": 1,
+      "ndcg": 1,
+      "hit_at_1": 1
+    },
+    "end_to_end": {
+      "recall": 1,
+      "precision": 1,
+      "ndcg": 1,
+      "hit_at_1": 1
+    },
+    "empty_status": "HAS_RESULTS"
+  }
+}

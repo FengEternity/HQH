@@ -1,0 +1,132 @@
+{
+  "complete": true,
+  "layer": "fixed-keyword-rag",
+  "query_id": "Q007",
+  "query": "基站平移",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "candidate_ids": [
+    "d023402f6ac70595011a0f0c5114290c"
+  ],
+  "input_sha256": "25b519b7b10894834e0df911232e48c871806e599dab329d9bb4f3bd5b717655",
+  "historical_dual_lane_rrf": {
+    "kind": "historical-dual-lane-rrf",
+    "not_group_a": true,
+    "order": [
+      "d023402f6ac70595011a0f0c5114290c"
+    ],
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": null,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "d023402f6ac70595011a0f0c5114290c"
+    ],
+    "candidate_ids": [
+      "d023402f6ac70595011a0f0c5114290c"
+    ],
+    "input_sha256": "25b519b7b10894834e0df911232e48c871806e599dab329d9bb4f3bd5b717655",
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "d023402f6ac70595011a0f0c5114290c": "DIRECT"
+      },
+      "parsed_ratings": {
+        "d023402f6ac70595011a0f0c5114290c": "DIRECT"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "d023402f6ac70595011a0f0c5114290c"
+      ],
+      "raw_content": "{\"ratings\": {\"d023402f6ac70595011a0f0c5114290c\": \"DIRECT\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"基站平移\",\"candidates\":[{\"id\":\"d023402f6ac70595011a0f0c5114290c\",\"title\":\"司南仪器基站平移功能\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"\",\"intro\":\"司南基站平移功能，在已知控制点采集坐标，软件自动计算平移参数并修正坐标，保障外业测量放样精度，适配单机架站作业。\"}]}",
+      "input_sha256": "25b519b7b10894834e0df911232e48c871806e599dab329d9bb4f3bd5b717655",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 565,
+      "completion_tokens": 29,
+      "latency_ms": 1743,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.000681,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 1743,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  }
+}

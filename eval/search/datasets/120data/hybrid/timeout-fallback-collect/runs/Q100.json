@@ -1,0 +1,86 @@
+{
+  "query_id": "Q100",
+  "group": "有答案",
+  "status": "FAILED",
+  "reason": "TIMEOUT",
+  "ranked_by": "",
+  "turns": [
+    {
+      "turn": 1,
+      "latency_ms": 6395,
+      "remaining_ms": 20000,
+      "outcome": "OK"
+    },
+    {
+      "turn": 2,
+      "latency_ms": 13611,
+      "remaining_ms": 13605,
+      "outcome": "TIMEOUT"
+    }
+  ],
+  "tool_queries": [
+    {
+      "query": "网络差分",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "移动站",
+      "executed": true,
+      "video_ids": [
+        "025756256aca38fc001b486954fdf2ef",
+        "2612439e6aa90205033aa34c4b823fe4",
+        "5ff1e8726ac704a2010a438a43fa1155",
+        "650815a96aa94f6f00016a0609338028"
+      ]
+    },
+    {
+      "query": "服务账号",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "账号配置",
+      "executed": false,
+      "video_ids": []
+    }
+  ],
+  "accepted_ids": [],
+  "fallback_ids": [
+    "025756256aca38fc001b486954fdf2ef",
+    "2612439e6aa90205033aa34c4b823fe4",
+    "5ff1e8726ac704a2010a438a43fa1155"
+  ],
+  "control_top15": [],
+  "experiment_top15": [
+    "025756256aca38fc001b486954fdf2ef",
+    "2612439e6aa90205033aa34c4b823fe4",
+    "5ff1e8726ac704a2010a438a43fa1155"
+  ],
+  "card_count": 4,
+  "usage": {
+    "input_tokens": 361,
+    "output_tokens": 301,
+    "priced_calls": 1,
+    "unpriced_calls": 1,
+    "list_price_cny": 0.001565,
+    "list_price_complete": false
+  },
+  "judged": {
+    "gained_relevant": [
+      "5ff1e8726ac704a2010a438a43fa1155"
+    ],
+    "displaced_relevant": [],
+    "new_unlabeled": [
+      "025756256aca38fc001b486954fdf2ef",
+      "2612439e6aa90205033aa34c4b823fe4"
+    ],
+    "added_videos": [
+      "025756256aca38fc001b486954fdf2ef",
+      "2612439e6aa90205033aa34c4b823fe4",
+      "5ff1e8726ac704a2010a438a43fa1155"
+    ],
+    "first_changed": true,
+    "empty_to_nonempty": true
+  }
+}

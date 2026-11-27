@@ -1,0 +1,73 @@
+{
+  "query_id": "Q021",
+  "expected_match": "Yes",
+  "role": "window",
+  "reason": "OK_NONEMPTY",
+  "bucket": "legal_nonempty",
+  "judgeable": true,
+  "triggered": false,
+  "calls": [
+    {
+      "query": "千寻面测量",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "千寻面",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "面测量",
+      "executed": true,
+      "video_ids": [
+        "37138adf6aa900e00235378612b8a0e1",
+        "6d00d0e56aa9511f0002cfd84495d2da",
+        "c1dc89f26aa902e8031a2446592822fc",
+        "d32b92d06aa8c17001f1213444b6d8e0"
+      ]
+    },
+    {
+      "query": "千寻",
+      "executed": false,
+      "video_ids": []
+    }
+  ],
+  "fallback_ids": [],
+  "control_top15": [
+    "6d00d0e56aa9511f0002cfd84495d2da",
+    "c1dc89f26aa902e8031a2446592822fc",
+    "37138adf6aa900e00235378612b8a0e1"
+  ],
+  "shadow_top15": [
+    "6d00d0e56aa9511f0002cfd84495d2da",
+    "c1dc89f26aa902e8031a2446592822fc",
+    "37138adf6aa900e00235378612b8a0e1"
+  ],
+  "control": {
+    "returned": 3,
+    "relevant": 1,
+    "unlabeled": 2,
+    "recall": 1,
+    "precision": 0.3333333333333333,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "shadow": {
+    "returned": 3,
+    "relevant": 1,
+    "unlabeled": 2,
+    "recall": 1,
+    "precision": 0.3333333333333333,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "diff": {
+    "added_relevant": [],
+    "added_unlabeled": [],
+    "displaced_relevant": []
+  },
+  "first_changed": false,
+  "empty_to_nonempty": false,
+  "model_calls_added_by_shadow": 0
+}

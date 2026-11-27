@@ -1,0 +1,63 @@
+{
+  "query_id": "Q035",
+  "expected_match": "Yes",
+  "role": "window",
+  "reason": "OK_NONEMPTY",
+  "bucket": "legal_nonempty",
+  "judgeable": true,
+  "triggered": false,
+  "calls": [
+    {
+      "query": "NFC连接",
+      "executed": true,
+      "video_ids": [
+        "95a7b0886ac6fe2600fc648c06278644"
+      ]
+    },
+    {
+      "query": "NFC",
+      "executed": true,
+      "video_ids": [
+        "95a7b0886ac6fe2600fc648c06278644"
+      ]
+    },
+    {
+      "query": "NFC配对",
+      "executed": true,
+      "video_ids": []
+    }
+  ],
+  "fallback_ids": [],
+  "control_top15": [
+    "95a7b0886ac6fe2600fc648c06278644"
+  ],
+  "shadow_top15": [
+    "95a7b0886ac6fe2600fc648c06278644"
+  ],
+  "control": {
+    "returned": 1,
+    "relevant": 1,
+    "unlabeled": 0,
+    "recall": 1,
+    "precision": 1,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "shadow": {
+    "returned": 1,
+    "relevant": 1,
+    "unlabeled": 0,
+    "recall": 1,
+    "precision": 1,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "diff": {
+    "added_relevant": [],
+    "added_unlabeled": [],
+    "displaced_relevant": []
+  },
+  "first_changed": false,
+  "empty_to_nonempty": false,
+  "model_calls_added_by_shadow": 0
+}

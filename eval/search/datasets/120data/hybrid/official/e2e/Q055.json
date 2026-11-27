@@ -1,0 +1,274 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q055",
+  "query": "云盘里的文件怎么导入手簿？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "proposed_ids": [
+      "70d1f9116af01a7900208ef364a09f2c",
+      "ff49d0d36acf5194008775f20a2ff555",
+      "d32b92d06aa8ff4301f50bd257be4030"
+    ],
+    "accepted_ids": [
+      "70d1f9116af01a7900208ef364a09f2c",
+      "ff49d0d36acf5194008775f20a2ff555",
+      "d32b92d06aa8ff4301f50bd257be4030"
+    ],
+    "latency_ms": 11161,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 4,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 356,
+        "completion_tokens": 260,
+        "latency_ms": 3311,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户想知道\"云盘里的文件怎么导入手簿？\"。我需要把这个原句改写成更短的词来多次调用 find_videos。\n\n原句：\"云盘里的文件怎么导入手簿？\"\n\n可以拆分成几个短查询：\n1. \"云盘导入\" 或 \"云盘文件\"\n2. \"文件导入\"\n3. \"导入手簿\"\n4. \"手簿导入\"\n\n我应该把这些改写成更短的词，多次调用 find_videos。\n\n可能的查询：\n- \"云盘文件\"\n- \"文件导入\"\n- \"导入手簿\"\n- \"手簿导入\"\n\n让我同时调用这些查询。根据说明，find_videos 只认整句连续出现，改写后短查询连续出现在文案里才命中。\n\n我可以并行调用多个查询：\n- \"云盘导入\"\n- \"文件导入\"\n- \"导入手簿\"\n\n让我先做这些调用"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 1016,
+        "completion_tokens": 765,
+        "latency_ms": 7849,
+        "response_model": "hy3",
+        "content": "[\"70d1f9116af01a7900208ef364a09f2c\", \"ff49d0d36acf5194008775f20a2ff555\", \"d32b92d06aa8ff4301f50bd257be4030\"]",
+        "reasoning_content": "用户原句：“云盘里的文件怎么导入手簿？”\n我做了多次find_videos查询：\n1. \"云盘导入\" -> 返回了两个卡片：\n   - 70d1f9116af01a7900208ef364a09f2c: 华测仪器云盘数据导入 (总结提到用云盘导入数据到手簿，以CAD文件为例)\n   - ff49d0d36acf5194008775f20a2ff555: 千寻仪器CAD文件通过无线云盘导入至手簿 (总结提到上传DWG图纸至云盘，手簿联网直接调取云盘文件导入CAD底图)\n2. \"文件导入\" -> 返回了两个卡片：\n   - d32b92d06aa8ff4301f50bd257be4030: 中海达云盘数据导入 (总结提到云盘上传文件，手簿联网输入提取码无线导入)\n   - ff49d0d36acf5194008775f20a2ff555: 千寻仪器CAD文件通过无线云盘导入至手簿 (同上)\n3. \"导入手簿\" -> 返回空\n4. \"云盘文件\" -> 次数用尽，未执行。\n\n现在我要找齐相关的视频id。\n相关的视频：\n- 70d1f9116af01a7900208ef364a09f2c (华测仪器云盘数据导入，讲云盘导入数据到手簿)\n- ff49d0d36acf5194008775f20a2ff555 (千寻仪器CAD文件通过无线云盘导入至手簿，讲云盘文件导入手簿)\n- d32b92d06aa8ff4301f50bd257be4030 (中海达云盘数据导入，讲云盘上传文件，手簿导入)\n\n这三个视频都涉及“云盘文件导入手簿”的主题。\n用户原句是“云盘里的文件怎么导入手簿？”，这三个视频都是关于从不同品牌的云盘导入文件/数据到手簿的讲解。\n所以相关的视频id就是这三个。\n\n根据指令：“找齐或次数用尽后，最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。id 必须来自本轮 find_videos 返回的卡片，不要自己编。”\n\n本轮 find_videos 返回的卡片中出现的id有：\n- 70d1f9116af01a7900208ef364a09f2c (来自第一次调用)\n- ff49d0d36acf5194008775f20a2ff555 (来自第一次和第二次调用)\n- d32b92d06aa8ff4301f50bd257be4030 (来自第二次调用)\n\n这些都是相关视频id。\n\n最后只输出JSON数组：\n[\"70d1f9116af01a7900208ef364a09f2c\", \"ff49d0d36acf5194008775f20a2ff555\", \"d32b92d06aa8ff4301f50bd257be4030\"]\n\n确认一下：指令说“id 必须来自本轮 find_videos 返回的卡片”，本轮确实是前三次调用（第四次没执行），所以前三次返回的卡片id都有效。\n\n不需要闲聊，只输出JSON数组。"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": true,
+    "llm_status": "OK",
+    "candidate_ids": [
+      "2612439e6aa8ff88033a6c8a74bd68d0",
+      "70d1f9116af01a7900208ef364a09f2c",
+      "d32b92d06aa8ff4301f50bd257be4030",
+      "ff49d0d36acf5194008775f20a2ff555",
+      "ff49d0d36acf527c0087881c001401ef"
+    ],
+    "order": [
+      "70d1f9116af01a7900208ef364a09f2c",
+      "ff49d0d36acf527c0087881c001401ef",
+      "2612439e6aa8ff88033a6c8a74bd68d0",
+      "ff49d0d36acf5194008775f20a2ff555",
+      "d32b92d06aa8ff4301f50bd257be4030"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 5,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.6666666666666666,
+        "precision": 0.8,
+        "ndcg": 0.7409096387260823,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.6666666666666666,
+        "precision": 0.8,
+        "ndcg": 0.7409096387260823,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 11161,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "2612439e6aa8ff88033a6c8a74bd68d0",
+      "ff49d0d36acf527c0087881c001401ef"
+    ],
+    "input_sha256": "24b8386ba60d9af51ddfd26577c1e72d90b9351072b2bfabdeeda7be28972e91",
+    "order": [
+      "ff49d0d36acf527c0087881c001401ef",
+      "2612439e6aa8ff88033a6c8a74bd68d0"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 2,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.16666666666666666,
+        "precision": 0.5,
+        "ndcg": 0.30260241349881345,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.16666666666666666,
+        "precision": 0.5,
+        "ndcg": 0.30260241349881345,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 2282,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": false,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "2612439e6aa8ff88033a6c8a74bd68d0",
+      "70d1f9116af01a7900208ef364a09f2c",
+      "d32b92d06aa8ff4301f50bd257be4030",
+      "ff49d0d36acf5194008775f20a2ff555",
+      "ff49d0d36acf527c0087881c001401ef"
+    ],
+    "input_sha256": "21783d379348d7bc7d1a08dc98168b28ae1688f83d51169f5a6a4f5dc368d831",
+    "order": [
+      "70d1f9116af01a7900208ef364a09f2c",
+      "d32b92d06aa8ff4301f50bd257be4030",
+      "ff49d0d36acf5194008775f20a2ff555",
+      "ff49d0d36acf527c0087881c001401ef",
+      "2612439e6aa8ff88033a6c8a74bd68d0"
+    ],
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "2612439e6aa8ff88033a6c8a74bd68d0": "PARTIAL",
+        "70d1f9116af01a7900208ef364a09f2c": "DIRECT",
+        "d32b92d06aa8ff4301f50bd257be4030": "DIRECT",
+        "ff49d0d36acf5194008775f20a2ff555": "DIRECT",
+        "ff49d0d36acf527c0087881c001401ef": "DIRECT"
+      },
+      "parsed_ratings": {
+        "2612439e6aa8ff88033a6c8a74bd68d0": "PARTIAL",
+        "70d1f9116af01a7900208ef364a09f2c": "DIRECT",
+        "d32b92d06aa8ff4301f50bd257be4030": "DIRECT",
+        "ff49d0d36acf5194008775f20a2ff555": "DIRECT",
+        "ff49d0d36acf527c0087881c001401ef": "DIRECT"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "70d1f9116af01a7900208ef364a09f2c",
+        "d32b92d06aa8ff4301f50bd257be4030",
+        "ff49d0d36acf5194008775f20a2ff555",
+        "ff49d0d36acf527c0087881c001401ef",
+        "2612439e6aa8ff88033a6c8a74bd68d0"
+      ],
+      "raw_content": "{\"ratings\": {\"2612439e6aa8ff88033a6c8a74bd68d0\": \"PARTIAL\", \"70d1f9116af01a7900208ef364a09f2c\": \"DIRECT\", \"d32b92d06aa8ff4301f50bd257be4030\": \"DIRECT\", \"ff49d0d36acf5194008775f20a2ff555\": \"DIRECT\", \"ff49d0d36acf527c0087881c001401ef\": \"DIRECT\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"云盘里的文件怎么导入手簿？\",\"candidates\":[{\"id\":\"2612439e6aa8ff88033a6c8a74bd68d0\",\"title\":\"中海达云盘数据导出\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"\",\"intro\":\"Hi‑Survey 手簿外业成果上传云端生成 4 位分享码，微信小程序获取数据文件，无需数据线，快速把测量数据传回手机。\"},{\"id\":\"70d1f9116af01a7900208ef364a09f2c\",\"title\":\"华测仪器云盘数据导入\",\"brand\":\"华测\",\"model\":\"\",\"tags\":\"\",\"intro\":\"华测这期讲用云盘导入数据到手簿，以CAD文件为例。微信小程序搜华测云，传文件得分享码；手簿进CAD放样，云服务输码下载，用文件后左滑点全图显示。\"},{\"id\":\"d32b92d06aa8ff4301f50bd257be4030\",\"title\":\"中海达云盘数据导入\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"\",\"intro\":\"中海达云盘可通过微信小程序上传文件生成提取码，Hi‑Survey 手簿联网输入提取码无线导入图纸与坐标数据，无需数据线，便捷完成外业数据接收。\"},{\"id\":\"ff49d0d36acf5194008775f20a2ff555\",\"title\":\"千寻仪器CAD文件通过无线云盘导入至手簿\",\"brand\":\"千寻\",\"model\":\"\",\"tags\":\"\",\"intro\":\"千寻测呗 APP 支持 CAD 图纸云端存储，上传 DWG 图纸至云盘，手簿联网直接调取云盘文件导入 CAD 底图，无需数据线，用于现场图纸放样作业。\"},{\"id\":\"ff49d0d36acf527c0087881c001401ef\",\"title\":\"千寻仪器云盘数据导入至手簿\",\"brand\":\"千寻\",\"model\":\"\",\"tags\":\"\",\"intro\":\"千寻测呗 APP 数据云盘，上传坐标点位文件存至云端，手簿联网调取云盘数据导入工程，免数据线传输点位，加载放样点库开展野外测量作业。\"}]}",
+      "input_sha256": "21783d379348d7bc7d1a08dc98168b28ae1688f83d51169f5a6a4f5dc368d831",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 952,
+      "completion_tokens": 124,
+      "latency_ms": 2814,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.001448,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 5,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.6666666666666666,
+        "precision": 0.8,
+        "ndcg": 0.7751482523375254,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.6666666666666666,
+        "precision": 0.8,
+        "ndcg": 0.7751482523375254,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 11161,
+      "rank_ms": 2814,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q055",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

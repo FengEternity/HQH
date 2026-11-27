@@ -1,0 +1,53 @@
+{
+  "source": "timing-e2e-120/attempt-ledger.json",
+  "arms": {
+    "recall_A": {
+      "calls": 258,
+      "queries": 120,
+      "per_query": {
+        "2": 102,
+        "3": 18
+      },
+      "max_per_query": 3,
+      "priced_calls": 216,
+      "missing_usage": 42,
+      "input_tokens": 98013,
+      "output_tokens": 69789,
+      "list_price_cny": 0.377169
+    },
+    "recall_C1": {
+      "calls": 256,
+      "queries": 120,
+      "per_query": {
+        "2": 104,
+        "3": 16
+      },
+      "max_per_query": 3,
+      "priced_calls": 211,
+      "missing_usage": 45,
+      "input_tokens": 99321,
+      "output_tokens": 66867,
+      "list_price_cny": 0.366789
+    },
+    "recall_C2": {
+      "calls": 264,
+      "queries": 120,
+      "per_query": {
+        "2": 96,
+        "3": 24
+      },
+      "max_per_query": 3,
+      "priced_calls": 223,
+      "missing_usage": 41,
+      "input_tokens": 109019,
+      "output_tokens": 72478,
+      "list_price_cny": 0.398931
+    }
+  },
+  "this_round_expected_calls": 258,
+  "this_round_known_list_price_cny": 0.377169,
+  "this_round_missing_usage": 42,
+  "loop_requests_per_query": 7,
+  "request_cap": 840,
+  "cost_is_bill": false
+}

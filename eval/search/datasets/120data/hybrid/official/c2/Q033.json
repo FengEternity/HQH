@@ -1,0 +1,124 @@
+{
+  "complete": true,
+  "arm": "C2",
+  "query_id": "Q033",
+  "query": "WiFi连接",
+  "expected_match": "Yes",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "endpoint": "https://api.siliconflow.cn/v1/rerank",
+  "candidate_ids": [
+    "95a7b0886ac6fcf300fc472c6ff9cf9f",
+    "c1dc89f26aa8fdd30319553f692b1e89"
+  ],
+  "candidate_documents": [
+    "标题：中海达仪器wifi连接\n品牌：中海达\n型号：\n标签：\n简介：中海达仪器 WiFi 连接，手簿通过 WiFi 对接 RTK 主机，无线传输数据。快速建立通讯，方便现场测绘作业，提升放样、测点操作便捷性。",
+    "标题：中海达主机无线升级\n品牌：中海达\n型号：\n标签：升级更新\n简介：中海达 RTK 主机无线固件升级，通过 Hi‑Survey 手簿 WiFi / 蓝牙连接主机，在线检测并更新固件，无需数据线，现场即可完成版本迭代，优化仪器性能。"
+  ],
+  "metadata_source": "fixed_b_same_pool_user_message",
+  "input_sha256": "540553581b4a17c08c7c2f4885bf12e7b51e8f0a3877292bc75452c898fe6a5d",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "request_body": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "query": "WiFi连接",
+    "documents": [
+      "标题：中海达仪器wifi连接\n品牌：中海达\n型号：\n标签：\n简介：中海达仪器 WiFi 连接，手簿通过 WiFi 对接 RTK 主机，无线传输数据。快速建立通讯，方便现场测绘作业，提升放样、测点操作便捷性。",
+      "标题：中海达主机无线升级\n品牌：中海达\n型号：\n标签：升级更新\n简介：中海达 RTK 主机无线固件升级，通过 Hi‑Survey 手簿 WiFi / 蓝牙连接主机，在线检测并更新固件，无需数据线，现场即可完成版本迭代，优化仪器性能。"
+    ],
+    "top_n": 2,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a1efa3dad970edb432c80db0f89b23",
+    "results": [
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.8672850131988525
+      },
+      {
+        "index": 1,
+        "document": null,
+        "relevance_score": 0.1180567741394043
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 163,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 163,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "relevance_scores": [
+    {
+      "index": 0,
+      "video_id": "95a7b0886ac6fcf300fc472c6ff9cf9f",
+      "relevance_score": 0.8672850131988525
+    },
+    {
+      "index": 1,
+      "video_id": "c1dc89f26aa8fdd30319553f692b1e89",
+      "relevance_score": 0.1180567741394043
+    }
+  ],
+  "final_order": [
+    "95a7b0886ac6fcf300fc472c6ff9cf9f",
+    "c1dc89f26aa8fdd30319553f692b1e89"
+  ],
+  "request_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "http_status": 200,
+      "latency_ms": 152,
+      "request_id": "ti_42709ak72lhtx97v2k",
+      "error": ""
+    }
+  ],
+  "request_latency_ms": 152,
+  "input_tokens": 163,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 163,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_42709ak72lhtx97v2k",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "abort": false,
+  "status": "OK",
+  "failure_reason": "",
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 2,
+    "precision_defined": true,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": 0.5,
+      "precision": 1,
+      "ndcg": 0.5486484523511332,
+      "hit_at_1": 1
+    },
+    "end_to_end": {
+      "recall": 0.5,
+      "precision": 1,
+      "ndcg": 0.5486484523511332,
+      "hit_at_1": 1
+    },
+    "empty_status": "HAS_RESULTS"
+  }
+}

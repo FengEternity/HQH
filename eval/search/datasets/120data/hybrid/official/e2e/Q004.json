@@ -1,0 +1,271 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q004",
+  "query": "项目新建",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "proposed_ids": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "2f65da756aec4e0c00bd5af3460accd4",
+      "650815a96aafa5e500701ad512cf3789",
+      "ff49d0d36acdd6c5006156bd2b258871"
+    ],
+    "accepted_ids": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "2f65da756aec4e0c00bd5af3460accd4",
+      "650815a96aafa5e500701ad512cf3789",
+      "ff49d0d36acdd6c5006156bd2b258871"
+    ],
+    "latency_ms": 7184,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 1,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 349,
+        "completion_tokens": 79,
+        "latency_ms": 2404,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户说\"项目新建\"，这是测量仪器讲解小程序。我需要把原句改写成更短的词来查找视频。\n\n\"项目新建\"可以改写成\"新建项目\"。让我先尝试这个查询。\n\n让我先调用 find_videos 查找\"新建项目\"相关的视频。"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 1125,
+        "completion_tokens": 358,
+        "latency_ms": 4780,
+        "response_model": "hy3",
+        "content": "[\"2612439e6aa0d5df027dabba60e15ed6\",\"2f65da756aec4e0c00bd5af3460accd4\",\"650815a96aafa5e500701ad512cf3789\",\"ff49d0d36acdd6c5006156bd2b258871\"]",
+        "reasoning_content": "The user said \"项目新建\" (project new/creating). I rewrote to \"新建项目\" and found 4 videos. These all seem related to creating new projects. Let me check if there are more relevant ones. The query \"新建项目\" returned 4 cards. These are all about creating new projects for different brands. \n\nThe user's request is just \"项目新建\" - so I should find videos about creating new projects. I've got 4 relevant ones. Let me see if there could be more. But the find_videos returns up to 8 cards, and it returned 4. These all relate to \"新建项目\" (creating new projects). \n\nI think these 4 are the relevant ones. Let me consider if I should try other queries. The user said \"项目新建\" which is a short phrase. I rewrote to \"新建项目\". The results all match well.\n\nI think I have enough. Let me output the JSON array with the 4 ids.\n\nActually, let me reconsider - should I search more? The query returned exactly these 4. There might be other videos that mention \"新建项目\" but weren't returned... but find_videos returned all matches (4 cards, under the 8 limit). So these are all the matches for \"新建项目\". \n\nI'll output the JSON"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": true,
+    "llm_status": "OK",
+    "candidate_ids": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "2f65da756aec4e0c00bd5af3460accd4",
+      "650815a96aafa5e500701ad512cf3789",
+      "ff49d0d36acdd6c5006156bd2b258871"
+    ],
+    "order": [
+      "2f65da756aec4e0c00bd5af3460accd4",
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "ff49d0d36acdd6c5006156bd2b258871",
+      "650815a96aafa5e500701ad512cf3789"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 4,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 7184,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "2f65da756aec4e0c00bd5af3460accd4",
+      "ff49d0d36acdd6c5006156bd2b258871"
+    ],
+    "input_sha256": "b26738c34890fbf70b57bfac2bfcee3490798b486bb733690ff9dbfb60b27e7d",
+    "order": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "2f65da756aec4e0c00bd5af3460accd4",
+      "ff49d0d36acdd6c5006156bd2b258871"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 3,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.75,
+        "precision": 1,
+        "ndcg": 0.8318724637288826,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.75,
+        "precision": 1,
+        "ndcg": 0.8318724637288826,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 2515,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": false,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "2f65da756aec4e0c00bd5af3460accd4",
+      "650815a96aafa5e500701ad512cf3789",
+      "ff49d0d36acdd6c5006156bd2b258871"
+    ],
+    "input_sha256": "3762e54005a22dc050b81fd3b7aa10ff4e940133746553c06035db3cb37f3dc8",
+    "order": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "2f65da756aec4e0c00bd5af3460accd4",
+      "650815a96aafa5e500701ad512cf3789",
+      "ff49d0d36acdd6c5006156bd2b258871"
+    ],
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "2612439e6aa0d5df027dabba60e15ed6": "DIRECT",
+        "2f65da756aec4e0c00bd5af3460accd4": "DIRECT",
+        "650815a96aafa5e500701ad512cf3789": "DIRECT",
+        "ff49d0d36acdd6c5006156bd2b258871": "DIRECT"
+      },
+      "parsed_ratings": {
+        "2612439e6aa0d5df027dabba60e15ed6": "DIRECT",
+        "2f65da756aec4e0c00bd5af3460accd4": "DIRECT",
+        "650815a96aafa5e500701ad512cf3789": "DIRECT",
+        "ff49d0d36acdd6c5006156bd2b258871": "DIRECT"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "2612439e6aa0d5df027dabba60e15ed6",
+        "2f65da756aec4e0c00bd5af3460accd4",
+        "650815a96aafa5e500701ad512cf3789",
+        "ff49d0d36acdd6c5006156bd2b258871"
+      ],
+      "raw_content": "{\"ratings\": {\"2612439e6aa0d5df027dabba60e15ed6\": \"DIRECT\", \"2f65da756aec4e0c00bd5af3460accd4\": \"DIRECT\", \"650815a96aafa5e500701ad512cf3789\": \"DIRECT\", \"ff49d0d36acdd6c5006156bd2b258871\": \"DIRECT\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"项目新建\",\"candidates\":[{\"id\":\"2612439e6aa0d5df027dabba60e15ed6\",\"title\":\"中海达rtk新建项目及参数计算\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"新建项目与参数计算\",\"intro\":\"中海达 RTK 在 Hi‑Survey 新建项目，设置椭球与投影参数获取当地中央子午线，采集控制点添加对应点，解算四参数或高程拟合，完成坐标转换，保障外业测量放样精度。\"},{\"id\":\"2f65da756aec4e0c00bd5af3460accd4\",\"title\":\"华测RTK新建项目和参数计算\",\"brand\":\"华测\",\"model\":\"\",\"tags\":\"\",\"intro\":\"华测这期讲RTK新建项目和参数计算。连接仪器达固定解，新建项目并获取中央子午线。输入控制点，点测量复测，点校正匹配已知点与测量点，设高程拟合后应用参数。\"},{\"id\":\"650815a96aafa5e500701ad512cf3789\",\"title\":\"司南新建项目以及参数计算\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"\",\"intro\":\"司南新建项目以及参数计算\\n司南 RTK 万象手簿新建项目与参数计算实操，录入控制点、现场采点，计算参数，工地测绘新手一看就会。\"},{\"id\":\"ff49d0d36acdd6c5006156bd2b258871\",\"title\":\"南方仪器新建项目及参数计算（求转换参数）\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"\",\"intro\":\"南方 RTK 工程之星新建项目，录入椭球与中央子午线，现场采集控制点，输入已知坐标，求解四参数 + 高程拟合，完成大地坐标转施工坐标系，用于测量放样。\"}]}",
+      "input_sha256": "3762e54005a22dc050b81fd3b7aa10ff4e940133746553c06035db3cb37f3dc8",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 871,
+      "completion_tokens": 98,
+      "latency_ms": 2803,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.001263,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 4,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 7184,
+      "rank_ms": 2803,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q004",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "m": 0,
+  "reason": "highest_development_precision",
+  "development_recall": 0.8623787477954143,
+  "candidates": [
+    {
+      "m": 0,
+      "precision": 0.5574104136604139,
+      "recall": 0.8623787477954143,
+      "removed": 0,
+      "lost_hit10": [],
+      "feasible": true
+    },
+    {
+      "m": 1,
+      "precision": 0.7762560741727408,
+      "recall": 0.7648093033509702,
+      "removed": 216,
+      "lost_hit10": [
+        "Q046"
+      ],
+      "feasible": false
+    },
+    {
+      "m": 2,
+      "precision": 0.7600633933967269,
+      "recall": 0.7696704144620812,
+      "removed": 205,
+      "lost_hit10": [
+        "Q046"
+      ],
+      "feasible": false
+    },
+    {
+      "m": 3,
+      "precision": 0.7173204881538215,
+      "recall": 0.7719852292768961,
+      "removed": 190,
+      "lost_hit10": [
+        "Q046"
+      ],
+      "feasible": false
+    }
+  ]
+}

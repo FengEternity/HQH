@@ -1,0 +1,258 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q054",
+  "query": "主机可以无线升级吗？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "proposed_ids": [
+      "345cf9926ab7981901c2db921d775eac",
+      "c1dc89f26aa8fdd30319553f692b1e89",
+      "d32b92d06aa919bb01f6c6fd55a066f8"
+    ],
+    "accepted_ids": [
+      "345cf9926ab7981901c2db921d775eac",
+      "c1dc89f26aa8fdd30319553f692b1e89",
+      "d32b92d06aa919bb01f6c6fd55a066f8"
+    ],
+    "latency_ms": 15974,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 3,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 353,
+        "completion_tokens": 286,
+        "latency_ms": 5858,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户问：\"主机可以无线升级吗？\"\n\n我需要为测量仪器讲解小程序找已上架的讲解视频。用户原句可能不是视频里的写法。我可以把原句改写成更短的词，多次调用 find_videos。\n\nfind_videos 只认整句连续出现：把「怎么设置账号」收成「账号设置」才查得到。\n\n所以用户问\"主机可以无线升级吗？\"，我需要改写成更短的查询词。\n\n可能的改写：\n- \"主机无线升级\"\n- \"无线升级\"\n- \"主机升级\"\n\n让我先尝试几个查询。这些查询之间没有依赖关系，所以我可以在同一个块中调用多个。\n\n让我想想合理的短查询：\n- \"无线升级\" - 最核心的\n- \"主机升级\" - \n- \"主机无线\"\n\n我应该尝试多个查询来找到相关视频。\n\n先调用 find_videos 查询 \"无线升级\"、\"主机升级\"、\"主机无线\"。\n\n实际上，我应该尽量覆盖可能的措辞。让我用以下几个：\n1. \"无线升级\"\n2. \"主机升级\"\n3. \"主机无线\"\n\n这些都是独立的，可以并行"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 2191,
+        "completion_tokens": 1099,
+        "latency_ms": 10115,
+        "response_model": "hy3",
+        "content": "[\"345cf9926ab7981901c2db921d775eac\",\"c1dc89f26aa8fdd30319553f692b1e89\",\"d32b92d06aa919bb01f6c6fd55a066f8\"]",
+        "reasoning_content": "用户问：\"主机可以无线升级吗？\"\n\n我进行了三次查询：\n1. \"无线升级\" -> 返回很多卡片，包括各种品牌的手簿无线升级和主机无线升级（千寻仪器主机固件无线升级 345cf9926ab7981901c2db921d775eac，中海达主机无线升级 c1dc89f26aa8fdd30319553f692b1e89，司南主机无线升级 d32b92d06aa919bb01f6c6fd55a066f8）\n2. \"主机升级\" -> 返回中海达主机固件有线升级（d32b92d06aa8fc4401f4e01e4fbd9237），这个是有线，不相关。\n3. \"主机无线\" -> 返回中海达主机无线升级（c1dc89f26aa8fdd30319553f692b1e89）和司南主机无线升级（d32b92d06aa919bb01f6c6fd55a066f8）\n\n用户的问题是“主机可以无线升级吗？”，相关的视频应该是讲解“主机无线升级”的视频。\n从返回的卡片中，与“主机无线升级”直接相关的视频有：\n- 345cf9926ab7981901c2db921d775eac （千寻仪器主机固件无线升级）\n- c1dc89f26aa8fdd30319553f692b1e89 （中海达主机无线升级）\n- d32b92d06aa919bb01f6c6fd55a066f8 （司南主机无线升级）\n\n另外，第一次查询“无线升级”里还包含了：\n- 2612439e6aa91474033da2c867ee8bb2 （司南手簿无线升级）-> 手簿，不相关\n- 650815a96aa951c20001cd165090c2cf （千寻手簿无线升级）-> 手簿，不相关\n- c1dc89f26aa8fa980318fffa611f12a2 （中海达手簿无线升级）-> 手簿，不相关\n- d023402f6ac6fc190118d5a6548f6881 （华测手簿无线升级）-> 手簿，不相关\n- d32b92d06aa901b501f5297c434b9ca8 （南方手簿无线升级）-> 手簿，不相关\n\n第二次查询“主机升级”返回的是有线升级，不相关。\n第三次查询“主机无线”返回了中海达和司南的主机无线升级。\n\n所以相关的视频 id 应该是：\n- 345cf9926ab7981901c2db921d775eac (千寻仪器主机固件无线升级)\n- c1dc89f26aa8fdd30319553f692b1e89 (中海达主机无线升级)\n- d32b92d06aa919bb01f6c6fd55a066f8 (司南主机无线升级)\n\n这些 id 都来自 find_videos 返回的卡片。\n\n最后一轮只输出一个 JSON 数组，元素是认定的相关视频 id。\n[\"345cf9926ab7981901c2db921d775eac\", \"c1dc89f26aa8fdd30319553f692b1e89\", \"d32b92d06aa919bb01f6c6fd55a066f8\"]\n\n检查有没有遗漏：\n第一次 find_videos(\"无线升级\") 里：\n\"345cf9926ab7981901c2db921d775eac\",\"title\":\"千寻仪器主机固件无线升级\" -> 主机无线升级，相关。\n\"c1dc89f26aa8fdd30319553f692b1e89\",\"title\":\"中海达主机无线升级\" -> 主机无线升级，相关。\n\"d32b92d06aa919bb01f6c6fd55a066f8\",\"title\":\"司南主机无线升级\" -> 主机无线升级，相关。\n\n第三次 find_videos(\"主机无线\") 确认了后两个，并且第一个在第一次里也有了。\n\n有没有其他品牌的主机无线升级？比如华测、南方？\n第一次查询\"无线升级\"返回的手簿升级有华测、南方，但没有华测主机无线升级或南方主机无线升级。\n所以只有千寻、中海达、司南有主机无线升级的视频。\n\n因此，相关视频就是这三个。\n\n输出格式：只输出一个 JSON 数组。\n[\"345cf9926ab7981901c2db921d775eac\",\"c1dc89f26aa8fdd30319553f692b1e89\",\"d32b92d06aa919bb01f6c6fd55a066f8\"]\n\n不需要其他文字。"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": true,
+    "llm_status": "OK",
+    "candidate_ids": [
+      "345cf9926ab7981901c2db921d775eac",
+      "c1dc89f26aa8fdd30319553f692b1e89",
+      "d32b92d06aa919bb01f6c6fd55a066f8"
+    ],
+    "order": [
+      "345cf9926ab7981901c2db921d775eac",
+      "c1dc89f26aa8fdd30319553f692b1e89",
+      "d32b92d06aa919bb01f6c6fd55a066f8"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 3,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 15974,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "345cf9926ab7981901c2db921d775eac"
+    ],
+    "input_sha256": "611ebd6c0ec48b4816661dc2ee43d3d2855c4699f5a9158b8f16c1bfd16c7b77",
+    "order": [
+      "345cf9926ab7981901c2db921d775eac"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.3333333333333333,
+        "precision": 1,
+        "ndcg": 0.4692787260227565,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.3333333333333333,
+        "precision": 1,
+        "ndcg": 0.4692787260227565,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 2328,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": false,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "345cf9926ab7981901c2db921d775eac",
+      "c1dc89f26aa8fdd30319553f692b1e89",
+      "d32b92d06aa919bb01f6c6fd55a066f8"
+    ],
+    "input_sha256": "d1d04623863cd86c10f85be78b83e9ea513c8deffd3432752e38272976a45fad",
+    "order": [
+      "345cf9926ab7981901c2db921d775eac",
+      "c1dc89f26aa8fdd30319553f692b1e89",
+      "d32b92d06aa919bb01f6c6fd55a066f8"
+    ],
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "345cf9926ab7981901c2db921d775eac": "DIRECT",
+        "c1dc89f26aa8fdd30319553f692b1e89": "DIRECT",
+        "d32b92d06aa919bb01f6c6fd55a066f8": "DIRECT"
+      },
+      "parsed_ratings": {
+        "345cf9926ab7981901c2db921d775eac": "DIRECT",
+        "c1dc89f26aa8fdd30319553f692b1e89": "DIRECT",
+        "d32b92d06aa919bb01f6c6fd55a066f8": "DIRECT"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "345cf9926ab7981901c2db921d775eac",
+        "c1dc89f26aa8fdd30319553f692b1e89",
+        "d32b92d06aa919bb01f6c6fd55a066f8"
+      ],
+      "raw_content": "{\"ratings\": {\"345cf9926ab7981901c2db921d775eac\": \"DIRECT\", \"c1dc89f26aa8fdd30319553f692b1e89\": \"DIRECT\", \"d32b92d06aa919bb01f6c6fd55a066f8\": \"DIRECT\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"主机可以无线升级吗？\",\"candidates\":[{\"id\":\"345cf9926ab7981901c2db921d775eac\",\"title\":\"千寻仪器主机固件无线升级\",\"brand\":\"千寻\",\"model\":\"\",\"tags\":\"\",\"intro\":\"千寻仪器本期教大家如何通过无线模式升级主机固件。主机与手簿连接后，系统自动下载安装包，下载成功弹窗提示，点击确认。重启主机后，指示灯蓝绿闪烁表示升级中，提示音响起即升级完成。\"},{\"id\":\"c1dc89f26aa8fdd30319553f692b1e89\",\"title\":\"中海达主机无线升级\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"升级更新\",\"intro\":\"中海达 RTK 主机无线固件升级，通过 Hi‑Survey 手簿 WiFi / 蓝牙连接主机，在线检测并更新固件，无需数据线，现场即可完成版本迭代，优化仪器性能。\"},{\"id\":\"d32b92d06aa919bb01f6c6fd55a066f8\",\"title\":\"司南主机无线升级\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"数据传输\",\"intro\":\"司南 RTK 主机固件无线升级，手簿测量大师蓝牙连接主机，联网下载固件包无线推送升级，主机自动重启，无需数据线，野外可更新接收机固件。\"}]}",
+      "input_sha256": "d1d04623863cd86c10f85be78b83e9ea513c8deffd3432752e38272976a45fad",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 771,
+      "completion_tokens": 76,
+      "latency_ms": 2945,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.001075,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 3,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 15974,
+      "rank_ms": 2945,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q054",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "queries": [
+    "Q037",
+    "Q038",
+    "Q039",
+    "Q040",
+    "Q077",
+    "Q078",
+    "Q079",
+    "Q080",
+    "Q117",
+    "Q118",
+    "Q119",
+    "Q120",
+    "Q002",
+    "Q013",
+    "Q031",
+    "Q051",
+    "Q052",
+    "Q069",
+    "Q095",
+    "Q100"
+  ],
+  "query_runs": 20,
+  "http_per_query": 3,
+  "http_total": 60,
+  "auto_retry": false,
+  "embed_calls": 0,
+  "rerank_calls": 0,
+  "historical_positive_held_out": [
+    "Q084",
+    "Q093",
+    "Q043",
+    "Q075"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "query_id": "Q075",
+  "round": 1,
+  "calls": [
+    {
+      "query": "坐标转换",
+      "cards": [
+        {
+          "id": "2612439e6aa0d5df027dabba60e15ed6",
+          "title": "中海达rtk新建项目及参数计算",
+          "brandName": "中海达",
+          "brandId": "37138adf6aa0d40101ad7e4d2b03b5e9",
+          "modelName": "",
+          "tags": [
+            "新建项目与参数计算"
+          ],
+          "summary": "中海达 RTK 在 Hi‑Survey 新建项目，设置椭球与投影参数获取当地中央子午线，采集控制点添加对应点，解算四参数或高程拟合，完成坐标转换，保障外业测量放样精度。",
+          "coverFileId": "cloud://cloudbase-d8g9i5lkw466f2316.636c-cloudbase-d8g9i5lkw466f2316-1479681315/cover/1789625595627-21928d9176348.jpg"
+        },
+        {
+          "id": "650815a96aafa5e500701ad512cf3789",
+          "title": "司南新建项目以及参数计算",
+          "brandName": "司南",
+          "brandId": "37138adf6aa0d93801adbfe8660cbb42",
+          "modelName": "",
+          "tags": [],
+          "summary": "司南新建项目以及参数计算\n司南 RTK 万象手簿新建项目与参数计算实操，录入控制点、现场采点，计算参数，工地测绘新手一看就会。",
+          "coverFileId": "cloud://cloudbase-d8g9i5lkw466f2316.636c-cloudbase-d8g9i5lkw466f2316-1479681315/cover/1789905191976-957482c97a74c.jpg"
+        }
+      ]
+    },
+    {
+      "query": "施工坐标",
+      "cards": [
+        {
+          "id": "025756256acc580f00a3e13243cce5c8",
+          "title": "司南仪器CAD底图矫正",
+          "brandName": "司南",
+          "brandId": "37138adf6aa0d93801adbfe8660cbb42",
+          "modelName": "",
+          "tags": [],
+          "summary": "司南导航测量大师底图矫正，选取图纸上至少两个控制点，输入实地真实坐标，自动完成 DWG 底图平移、旋转、缩放，把图纸坐标转为工程施工坐标系，现场直接 CAD 放样。",
+          "coverFileId": "cloud://cloudbase-d8g9i5lkw466f2316.636c-cloudbase-d8g9i5lkw466f2316-1479681315/cover/1791776783449-dc0fe6dd4bed8.jpg"
+        },
+        {
+          "id": "ff49d0d36acdd6c5006156bd2b258871",
+          "title": "南方仪器新建项目及参数计算（求转换参数）",
+          "brandName": "南方",
+          "brandId": "d32b92d06aa0d7410178ba642eae598a",
+          "modelName": "",
+          "tags": [],
+          "summary": "南方 RTK 工程之星新建项目，录入椭球与中央子午线，现场采集控制点，输入已知坐标，求解四参数 + 高程拟合，完成大地坐标转施工坐标系，用于测量放样。",
+          "coverFileId": "cloud://cloudbase-d8g9i5lkw466f2316.636c-cloudbase-d8g9i5lkw466f2316-1479681315/cover/1791874757059-31ac9e0dcf257.jpg"
+        }
+      ]
+    },
+    {
+      "query": "坐标换算",
+      "cards": []
+    }
+  ],
+  "outside_hash": [
+    "2612439e6aa0d5df027dabba60e15ed6 的 brandId 不在内容哈希内",
+    "2612439e6aa0d5df027dabba60e15ed6 的 coverFileId 不在内容哈希内",
+    "650815a96aafa5e500701ad512cf3789 的 brandId 不在内容哈希内",
+    "650815a96aafa5e500701ad512cf3789 的 coverFileId 不在内容哈希内",
+    "025756256acc580f00a3e13243cce5c8 的 brandId 不在内容哈希内",
+    "025756256acc580f00a3e13243cce5c8 的 coverFileId 不在内容哈希内",
+    "ff49d0d36acdd6c5006156bd2b258871 的 brandId 不在内容哈希内",
+    "ff49d0d36acdd6c5006156bd2b258871 的 coverFileId 不在内容哈希内"
+  ]
+}

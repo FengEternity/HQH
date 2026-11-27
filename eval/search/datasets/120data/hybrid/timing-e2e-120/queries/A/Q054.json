@@ -1,0 +1,107 @@
+{
+  "architecture": "A",
+  "query_id": "Q054",
+  "query": "主机可以无线升级吗？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 20009,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 4,
+      "duration_ms": 4
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 366,
+      "duration_ms": 366
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 366,
+      "end_ms": 367,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 2,
+      "end_ms": 20009,
+      "duration_ms": 20006
+    },
+    {
+      "name": "rrf",
+      "start_ms": 20009,
+      "end_ms": 20009,
+      "duration_ms": 0
+    },
+    {
+      "name": "assembly",
+      "start_ms": 20009,
+      "end_ms": 20009,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "345cf9926ab7981901c2db921d775eac"
+  ],
+  "llm_ids": [],
+  "pool_ids": [
+    "345cf9926ab7981901c2db921d775eac"
+  ],
+  "order": [
+    "345cf9926ab7981901c2db921d775eac"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 7,
+      "total": 7
+    },
+    "request_id": "4f41c73c-dd1b-4e55-8185-732955c54522",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "FAILED",
+    "reason": "TIMEOUT",
+    "ranked_by": "",
+    "calls": [
+      {
+        "latency_ms": 5580,
+        "request_id": "ebc6791a-64b0-40be-8762-9150593417d5",
+        "input_tokens": 353,
+        "output_tokens": 243,
+        "list_price_estimate_cny": 0.001325,
+        "failure": ""
+      },
+      {
+        "latency_ms": 14423,
+        "request_id": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "list_price_estimate_cny": null,
+        "failure": "TIMEOUT"
+      }
+    ]
+  },
+  "rerank": {
+    "status": "NOT_USED",
+    "reason": "",
+    "order": [],
+    "call_count": 0,
+    "request_id": null
+  },
+  "metrics": {
+    "recall_at_15": 0.3333333333333333,
+    "precision_returned": 1,
+    "ndcg_at_15": 0.4692787260227565,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "timeout"
+}

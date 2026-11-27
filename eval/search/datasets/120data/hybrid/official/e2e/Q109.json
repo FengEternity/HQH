@@ -1,0 +1,247 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q109",
+  "query": "图上点位与实地位置有偏差，怎么调整底图？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "proposed_ids": [
+      "5ff1e8726ac700340109e2d6330baad3"
+    ],
+    "accepted_ids": [
+      "5ff1e8726ac700340109e2d6330baad3"
+    ],
+    "latency_ms": 18136,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 4,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 360,
+        "completion_tokens": 230,
+        "latency_ms": 3323,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户问的是关于测量仪器的问题：\"图上点位与实地位置有偏差，怎么调整底图？\"\n\n我需要把这句话改写成更短的词，多次调用 find_videos。\n\n原句：「图上点位与实地位置有偏差，怎么调整底图？」\n可能改写成：\n- 「底图调整」\n- 「点位偏差」\n- 「底图设置」\n- 「位置偏差」\n- 「底图校正」\n- 「坐标偏差」\n\n由于找视频需要整句连续出现，我应该尝试多个短查询。\n\n让我尝试几个：\n1. 「底图调整」\n2. 「底图校正」\n3. 「点位偏差」\n4. 「位置偏差」\n\n这些之间没有依赖关系，可以并行调用。\n\n让我先调用这几个。"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 456,
+        "completion_tokens": 1352,
+        "latency_ms": 14812,
+        "response_model": "hy3",
+        "content": "[\"5ff1e8726ac700340109e2d6330baad3\"]",
+        "reasoning_content": "根据之前的调用：\n- find_videos(\"底图调整\") -> []\n- find_videos(\"底图校正\") -> []\n- find_videos(\"点位偏差\") -> [{\"id\":\"5ff1e8726ac700340109e2d6330baad3\", title:\"司南仪器CAD实景点放样\", summary:\"...实时显示点位偏差...\"}]\n- find_videos(\"位置偏差\") -> 次数耗尽，未执行\n\n用户原句：“图上点位与实地位置有偏差，怎么调整底图？”\n我们改写的短词：\n- 底图调整（无）\n- 底图校正（无）\n- 点位偏差（有，id: 5ff1e8726ac700340109e2d6330baad3，但这个视频是关于实景点放样、实时显示点位偏差的，不是调整底图的）\n- 位置偏差（没执行）\n\n虽然“点位偏差”返回的视频是关于放样显示偏差的，不是调整底图的，但这是唯一返回的卡片。用户问的是“怎么调整底图”来解决点位与实地偏差。但是返回的视频只是讲“实时显示点位偏差”，没有讲调整底图。然而指令说：“找齐或次数用尽后，最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。id 必须来自本轮 find_videos 返回的卡片，不要自己编。”\n\n我们认定相关的视频？从返回来看，只有\"5ff1e8726ac700340109e2d6330baad3\"是返回的。但是它相关吗？用户问调整底图，这个视频讲放样和点位偏差显示，可能不完全相关，但它是唯一从find_videos得到的id。指令说“元素是你认定相关的视频 id”，但“id必须来自本轮find_videos返回的卡片”。既然只有这一个卡片，且它包含了“点位偏差”关键词，而用户原句有“点位与实地位置有偏差”，多少沾边，但严格说不是讲调整底图的。\n\n不过，我们可能还应该尝试其他词？但次数用尽了（budget_exhausted）。最后一轮只能输出JSON数组。\n\n由于只有这个id被返回，且我们必须从返回的卡片中选，如果不选任何，就输出空数组？指令：“元素是你认定相关的视频 id”。如果我认定它不相关，我可以输出空数组？但“找齐或次数用尽后，最后一轮只输出一个 JSON 数组”，并没有强制必须选。但一般这种任务，尽量找相关的。这里只有这个点位偏差的视频，虽然内容是关于放样时显示偏差，不是调整底图，但用户问题包含“点位偏差”。可能相关度低。\n\n再考虑：我们之前应该尝试“底图偏移”、“图偏”、“校准底图”等，但次数没了。所以只能基于现有返回。\n\n我认为这个视频不是讲调整底图的，可能不相关。但如果不输出它，就输出[]。指令没说必须非空。为了准确，如果不相关就别勉强。但用户是找“调整底图”的讲解视频，这个视频是“CAD实景点放样”讲“实时显示点位偏差”，不是调整底图。所以不相关。\n\n但是，等等，原句：“图上点位与实地位置有偏差，怎么调整底图？” 可能仪器是RTK手簿，底图是CAD图，放样时图上点和实地有偏差，可能需要校正底图或者点校正。视频标题“司南仪器CAD实景点放样”，摘要“手簿导入CAD图纸...实时显示点位偏差”，这可能涉及CAD图导入后的偏差问题，但没提调整底图。可能不完全匹配。\n\n由于必须来自返回的卡片，且我认定相关？我可以不认定它相关，输出空数组。但也许系统期望把仅有的这个当作可能相关？指令：“元素是你认定相关的视频 id”。作为助手，我判断它不相关，所以输出[]。\n\n不过，为了安全，再读指令：“找齐或次数用尽后，最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。 id 必须来自本轮 find_videos 返回的卡片，不要自己编。” 所以如果我认定无相关，就是[]。\n\n我决定输出空数组，因为视频不是讲调整底图的。\n\n但等一下，用户原话“图上点位与实地位置有偏差”，视频里有“实时显示点位偏差”，可能用户看了这个视频想知道怎么调？不，用户是来找讲解视频的。视频本身不是讲解调整底图的。\n\n我输出 []。\n\n但有些评测可能要求如果有任何匹配关键词就放上？指令说“认定相关”，所以有主观判断。我判断不相关。\n\n还是输出空吧。\n\n不，再想想：可能“点位偏差”那个查询返回的视频，虽然摘要没提底图，但标题有CAD实景点放样，可能涉及底图（CAD图纸即底图）和点位偏差。用户问“图上点位与实地位置有偏差，怎么调整底图”，CAD图纸就是底图，放样时图上点（CAD图上的点）与实地偏差，可能视频里讲了怎么处理？摘要说“实时显示点位偏差，免去坐标录入”，没说调整底图。但可能视频内容包含？摘要不全。\n\n鉴于这是唯一候选，且包含“点位偏差”和“CAD”（底图），我或许应该认为它有可能相关，把它放上？但指令是“认定相关”，如果我不确定，但这是唯一找到的，可能用户需要这个？在真实场景，如果找不到完全匹配的，相近的也会给。但严格来说，它没讲调整。\n\n我看还是给出这个id，因为否则什么都给不出，用户问题里有“点位偏差”，视频明确有“点位偏差”，且涉及CAD底图放样。可能相关。\n\n我决定输出包含这个id的数组。\n\n[\"5ff1e8726ac700340109e2d6330baad3\"]\n\n但格式是JSON数组：[\"5ff1e8726ac700340109e2d6330baad3\"]\n\n最后一轮只输出这个JSON，不要其他文字。\n\n所以回复：\n[\"5ff1e8726ac700340109e2d6330baad3\"]\n\n确认：卡片id是\"5ff1e8726ac700340109e2d6330baad3\"。\n\n好，输出。"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": true,
+    "llm_status": "OK",
+    "candidate_ids": [
+      "025756256acc580f00a3e13243cce5c8",
+      "5ff1e8726ac700340109e2d6330baad3"
+    ],
+    "order": [
+      "025756256acc580f00a3e13243cce5c8",
+      "5ff1e8726ac700340109e2d6330baad3"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 2,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 0.5,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 0.5,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 18136,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "025756256acc580f00a3e13243cce5c8"
+    ],
+    "input_sha256": "52f740d83c4b992f65d4049358d725f25baf38db7ce5491cd8a9d3dd2b4ecd1b",
+    "order": [
+      "025756256acc580f00a3e13243cce5c8"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 1607,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": false,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "025756256acc580f00a3e13243cce5c8",
+      "5ff1e8726ac700340109e2d6330baad3"
+    ],
+    "input_sha256": "a2864d06bb9670826b2a1155ff8fc323fda2147573107eb1dc3f7913034f2a7f",
+    "order": [
+      "025756256acc580f00a3e13243cce5c8",
+      "5ff1e8726ac700340109e2d6330baad3"
+    ],
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "025756256acc580f00a3e13243cce5c8": "DIRECT",
+        "5ff1e8726ac700340109e2d6330baad3": "PARTIAL"
+      },
+      "parsed_ratings": {
+        "025756256acc580f00a3e13243cce5c8": "DIRECT",
+        "5ff1e8726ac700340109e2d6330baad3": "PARTIAL"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "025756256acc580f00a3e13243cce5c8",
+        "5ff1e8726ac700340109e2d6330baad3"
+      ],
+      "raw_content": "{\"ratings\": {\"025756256acc580f00a3e13243cce5c8\": \"DIRECT\", \"5ff1e8726ac700340109e2d6330baad3\": \"PARTIAL\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"图上点位与实地位置有偏差，怎么调整底图？\",\"candidates\":[{\"id\":\"025756256acc580f00a3e13243cce5c8\",\"title\":\"司南仪器CAD底图矫正\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"\",\"intro\":\"司南导航测量大师底图矫正，选取图纸上至少两个控制点，输入实地真实坐标，自动完成 DWG 底图平移、旋转、缩放，把图纸坐标转为工程施工坐标系，现场直接 CAD 放样。\"},{\"id\":\"5ff1e8726ac700340109e2d6330baad3\",\"title\":\"司南仪器CAD实景点放样\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"\",\"intro\":\"司南仪器 CAD 实景点放样，手簿导入 CAD 图纸，结合实景影像直观选点放样。依托 AR 实景指引，实时显示点位偏差，免去坐标录入，提升施工现场放样效率。\"}]}",
+      "input_sha256": "a2864d06bb9670826b2a1155ff8fc323fda2147573107eb1dc3f7913034f2a7f",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 683,
+      "completion_tokens": 52,
+      "latency_ms": 2427,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.000891,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 2,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 0.5,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 0.5,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 18136,
+      "rank_ms": 2427,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q109",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

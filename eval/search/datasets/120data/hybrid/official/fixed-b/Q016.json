@@ -1,0 +1,153 @@
+{
+  "complete": true,
+  "layer": "fixed-keyword-rag",
+  "query_id": "Q016",
+  "query": "中海达导出数据",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "candidate_ids": [
+    "2612439e6aa8ff88033a6c8a74bd68d0",
+    "37138adf6aa8c22102304eeb0c13480a",
+    "c1dc89f26aa8f97f0318e3550783736e",
+    "d32b92d06aa8ff4301f50bd257be4030"
+  ],
+  "input_sha256": "4036817911e4db462075da391b5605d29c546f704fb97f67a148dbb4e51c53d8",
+  "historical_dual_lane_rrf": {
+    "kind": "historical-dual-lane-rrf",
+    "not_group_a": true,
+    "order": [
+      "37138adf6aa8c22102304eeb0c13480a",
+      "2612439e6aa8ff88033a6c8a74bd68d0",
+      "c1dc89f26aa8f97f0318e3550783736e",
+      "d32b92d06aa8ff4301f50bd257be4030"
+    ],
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 4,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 0.5,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 0.5,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": null,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "37138adf6aa8c22102304eeb0c13480a",
+      "2612439e6aa8ff88033a6c8a74bd68d0",
+      "c1dc89f26aa8f97f0318e3550783736e",
+      "d32b92d06aa8ff4301f50bd257be4030"
+    ],
+    "candidate_ids": [
+      "2612439e6aa8ff88033a6c8a74bd68d0",
+      "37138adf6aa8c22102304eeb0c13480a",
+      "c1dc89f26aa8f97f0318e3550783736e",
+      "d32b92d06aa8ff4301f50bd257be4030"
+    ],
+    "input_sha256": "4036817911e4db462075da391b5605d29c546f704fb97f67a148dbb4e51c53d8",
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "2612439e6aa8ff88033a6c8a74bd68d0": "HIGH",
+        "37138adf6aa8c22102304eeb0c13480a": "DIRECT",
+        "c1dc89f26aa8f97f0318e3550783736e": "PARTIAL",
+        "d32b92d06aa8ff4301f50bd257be4030": "PARTIAL"
+      },
+      "parsed_ratings": {
+        "2612439e6aa8ff88033a6c8a74bd68d0": "HIGH",
+        "37138adf6aa8c22102304eeb0c13480a": "DIRECT",
+        "c1dc89f26aa8f97f0318e3550783736e": "PARTIAL",
+        "d32b92d06aa8ff4301f50bd257be4030": "PARTIAL"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "37138adf6aa8c22102304eeb0c13480a",
+        "2612439e6aa8ff88033a6c8a74bd68d0",
+        "c1dc89f26aa8f97f0318e3550783736e",
+        "d32b92d06aa8ff4301f50bd257be4030"
+      ],
+      "raw_content": "{\"ratings\": {\"2612439e6aa8ff88033a6c8a74bd68d0\": \"HIGH\", \"37138adf6aa8c22102304eeb0c13480a\": \"DIRECT\", \"c1dc89f26aa8f97f0318e3550783736e\": \"PARTIAL\", \"d32b92d06aa8ff4301f50bd257be4030\": \"PARTIAL\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"中海达导出数据\",\"candidates\":[{\"id\":\"2612439e6aa8ff88033a6c8a74bd68d0\",\"title\":\"中海达云盘数据导出\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"\",\"intro\":\"Hi‑Survey 手簿外业成果上传云端生成 4 位分享码，微信小程序获取数据文件，无需数据线，快速把测量数据传回手机。\"},{\"id\":\"37138adf6aa8c22102304eeb0c13480a\",\"title\":\"中海达仪器数据文件导出\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"数据传输\",\"intro\":\"中海达 RTK 数据导出实操教学，Hi‑Survey 手簿导出坐标文件，数据转电脑，简单易懂。\"},{\"id\":\"c1dc89f26aa8f97f0318e3550783736e\",\"title\":\"中海达数据导入\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"数据传输\",\"intro\":\"中海达有线数据导入，USB 数据线连接电脑与手簿，开启文件传输，拷贝坐标、图纸文件至设备，Hi‑Survey 匹配模板加载数据，稳定可靠，不受网络限制。\"},{\"id\":\"d32b92d06aa8ff4301f50bd257be4030\",\"title\":\"中海达云盘数据导入\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"\",\"intro\":\"中海达云盘可通过微信小程序上传文件生成提取码，Hi‑Survey 手簿联网输入提取码无线导入图纸与坐标数据，无需数据线，便捷完成外业数据接收。\"}]}",
+      "input_sha256": "4036817911e4db462075da391b5605d29c546f704fb97f67a148dbb4e51c53d8",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 817,
+      "completion_tokens": 104,
+      "latency_ms": 2623,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.001233,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 4,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 0.5,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 0.5,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 2623,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  }
+}

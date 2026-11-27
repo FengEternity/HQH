@@ -1,0 +1,16 @@
+{
+  "status": "OK",
+  "reason": "",
+  "ratings": {
+    "025756256aca38fc001b486954fdf2ef": "DIRECT"
+  },
+  "order": [
+    "025756256aca38fc001b486954fdf2ef"
+  ],
+  "ratings_available": true,
+  "input_sha256": "162fab5eabbb92bb71dc42b94bd3a62284c78aa1f0276d8c37945312cd22371a",
+  "request_id": "eb2efe62-3962-47de-80a3-a7e8459118c5",
+  "prompt_tokens": 591,
+  "completion_tokens": 25,
+  "reused": false
+}

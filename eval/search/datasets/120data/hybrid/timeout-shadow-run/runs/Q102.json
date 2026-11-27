@@ -1,0 +1,78 @@
+{
+  "query_id": "Q102",
+  "expected_match": "Yes",
+  "role": "window",
+  "reason": "TIMEOUT",
+  "bucket": "timeout_with_cards",
+  "judgeable": true,
+  "triggered": true,
+  "calls": [
+    {
+      "query": "手簿接收机",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "手簿连接",
+      "executed": true,
+      "video_ids": [
+        "345cf9926ab7981901c2db921d775eac"
+      ]
+    },
+    {
+      "query": "接收机连接",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "无线连接",
+      "executed": false,
+      "video_ids": []
+    },
+    {
+      "query": "蓝牙连接",
+      "executed": false,
+      "video_ids": []
+    },
+    {
+      "query": "搜不到接收机",
+      "executed": false,
+      "video_ids": []
+    }
+  ],
+  "fallback_ids": [
+    "345cf9926ab7981901c2db921d775eac"
+  ],
+  "control_top15": [],
+  "shadow_top15": [
+    "345cf9926ab7981901c2db921d775eac"
+  ],
+  "control": {
+    "returned": 0,
+    "relevant": 0,
+    "unlabeled": 0,
+    "recall": 0,
+    "precision": null,
+    "hit10": 0,
+    "first_relevant_rank": null
+  },
+  "shadow": {
+    "returned": 1,
+    "relevant": 0,
+    "unlabeled": 1,
+    "recall": 0,
+    "precision": 0,
+    "hit10": 0,
+    "first_relevant_rank": null
+  },
+  "diff": {
+    "added_relevant": [],
+    "added_unlabeled": [
+      "345cf9926ab7981901c2db921d775eac"
+    ],
+    "displaced_relevant": []
+  },
+  "first_changed": true,
+  "empty_to_nonempty": true,
+  "model_calls_added_by_shadow": 0
+}

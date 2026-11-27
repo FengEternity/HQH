@@ -1,0 +1,81 @@
+{
+  "label": "当前核验快照上的新构造配对实验",
+  "model_calls_sent": 0,
+  "runnable": 3,
+  "request_cap": 6,
+  "embedding_calls": 0,
+  "reranker_calls": 0,
+  "recall_reruns": 0,
+  "list_price_cny": null,
+  "price_basis": "hy3 输入 ¥1/百万 Token，输出 ¥4/百万 Token。新请求尚无用量，费用未知，不是账单。",
+  "auto_retry": false,
+  "samples": [
+    {
+      "query_id": "Q075",
+      "round": 1,
+      "remaining_ms": 14538,
+      "runnable": true,
+      "reason": "卡片编号、顺序和目标出现情况与原记录一致"
+    },
+    {
+      "query_id": "Q075",
+      "round": 2,
+      "remaining_ms": 16419,
+      "runnable": true,
+      "reason": "卡片编号、顺序和目标出现情况与原记录一致"
+    },
+    {
+      "query_id": "Q043",
+      "round": 2,
+      "remaining_ms": 13997,
+      "runnable": true,
+      "reason": "卡片编号、顺序和目标出现情况与原记录一致"
+    }
+  ],
+  "send_order": [
+    {
+      "query_id": "Q075",
+      "round": 1,
+      "arm": "full",
+      "stage": "Q075:r1:full"
+    },
+    {
+      "query_id": "Q075",
+      "round": 1,
+      "arm": "short",
+      "stage": "Q075:r1:short"
+    },
+    {
+      "query_id": "Q075",
+      "round": 2,
+      "arm": "short",
+      "stage": "Q075:r2:short"
+    },
+    {
+      "query_id": "Q075",
+      "round": 2,
+      "arm": "full",
+      "stage": "Q075:r2:full"
+    },
+    {
+      "query_id": "Q043",
+      "round": 2,
+      "arm": "full",
+      "stage": "Q043:r2:full"
+    },
+    {
+      "query_id": "Q043",
+      "round": 2,
+      "arm": "short",
+      "stage": "Q043:r2:short"
+    }
+  ],
+  "notes": {
+    "label": "当前核验快照上的新构造配对实验",
+    "assistant_content": "复测没有保存 assistant 正文。结构化工具调用在评测协议里写入空字符串，这里同样用空字符串。",
+    "tool_call_id": "历史接口编号没有保存。编号按 constructed-<查询>-r<轮次>-<序号> 新造，同一对两份请求使用同一批编号。",
+    "function_arguments": "历史 arguments 原文没有保存。工具参数只有 query，这里用 JSON.stringify({ query: 已记录的工具词 })。",
+    "reasoning_content": "评测协议不会把 reasoning_content 放进下一轮 messages，因此不构造。",
+    "short_history": "系统要求和第一条用户原问与完整历史组相同。第二条用户消息只放 returned_calls，按原调用顺序保留每次的工具词、卡片字段、内容和重复项。"
+  }
+}

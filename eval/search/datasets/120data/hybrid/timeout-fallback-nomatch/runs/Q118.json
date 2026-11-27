@@ -1,0 +1,47 @@
+{
+  "query_id": "Q118",
+  "reason": "OK_NONEMPTY",
+  "trigger": "none",
+  "triggered": false,
+  "other_reason": "",
+  "control_top15": [
+    {
+      "video_id": "37138adf6aa0d81601adb32e7c46965d",
+      "title": "南方数据导出"
+    }
+  ],
+  "experiment_top15": [
+    {
+      "video_id": "37138adf6aa0d81601adb32e7c46965d",
+      "title": "南方数据导出"
+    }
+  ],
+  "empty_to_nonempty": false,
+  "added_to_nonempty": [],
+  "first_changed": false,
+  "fallback_ids": [],
+  "tool_queries": [
+    {
+      "query": "静态数据",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "坐标处理",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "数据处理",
+      "executed": true,
+      "video_ids": [
+        "37138adf6aa0d81601adb32e7c46965d"
+      ]
+    },
+    {
+      "query": "坐标采集",
+      "executed": false,
+      "video_ids": []
+    }
+  ]
+}

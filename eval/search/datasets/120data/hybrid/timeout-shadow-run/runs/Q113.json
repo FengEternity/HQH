@@ -1,0 +1,67 @@
+{
+  "query_id": "Q113",
+  "expected_match": "Yes",
+  "role": "window",
+  "reason": "OK_NONEMPTY",
+  "bucket": "legal_nonempty",
+  "judgeable": true,
+  "triggered": false,
+  "calls": [
+    {
+      "query": "项目导入",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "导入项目",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "项目文件",
+      "executed": true,
+      "video_ids": [
+        "025756256acb44ed0086d1d46ce831be",
+        "c31d1f8a6ab79a740113a0d344abde55"
+      ]
+    },
+    {
+      "query": "工程导入",
+      "executed": false,
+      "video_ids": []
+    }
+  ],
+  "fallback_ids": [],
+  "control_top15": [
+    "025756256acb44ed0086d1d46ce831be"
+  ],
+  "shadow_top15": [
+    "025756256acb44ed0086d1d46ce831be"
+  ],
+  "control": {
+    "returned": 1,
+    "relevant": 1,
+    "unlabeled": 0,
+    "recall": 1,
+    "precision": 1,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "shadow": {
+    "returned": 1,
+    "relevant": 1,
+    "unlabeled": 0,
+    "recall": 1,
+    "precision": 1,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "diff": {
+    "added_relevant": [],
+    "added_unlabeled": [],
+    "displaced_relevant": []
+  },
+  "first_changed": false,
+  "empty_to_nonempty": false,
+  "model_calls_added_by_shadow": 0
+}

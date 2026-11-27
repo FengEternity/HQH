@@ -1,0 +1,228 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q092",
+  "query": "野外没有电脑，能不能直接更新测量软件？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "proposed_ids": [
+      "2612439e6aa91474033da2c867ee8bb2",
+      "d32b92d06aa901b501f5297c434b9ca8"
+    ],
+    "accepted_ids": [
+      "2612439e6aa91474033da2c867ee8bb2",
+      "d32b92d06aa901b501f5297c434b9ca8"
+    ],
+    "latency_ms": 9962,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 5,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 357,
+        "completion_tokens": 253,
+        "latency_ms": 4050,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户想知道野外没有电脑，能不能直接更新测量软件。我需要找已上架的讲解视频。\n\n原句：\"野外没有电脑，能不能直接更新测量软件？\"\n\n需要改写成更短的词来多次调用 find_videos。\n\n可能的短查询：\n- \"软件更新\"\n- \"更新软件\"\n- \"野外更新\"\n- \"无电脑更新\"\n- \"离线更新\"\n- \"软件升级\"\n\n让我先尝试几个查询。\n\n根据规则，find_videos 只认整句连续出现，需要把原句收成短词。\n\n原句意思：野外没电脑，直接更新测量软件。\n短查询候选：\n- \"更新软件\"\n- \"软件更新\"\n- \"野外更新\"\n- \"离线更新\"\n- \"软件升级\"\n\n我先并行调用几个。"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 842,
+        "completion_tokens": 452,
+        "latency_ms": 5912,
+        "response_model": "hy3",
+        "content": "[\"2612439e6aa91474033da2c867ee8bb2\",\"d32b92d06aa901b501f5297c434b9ca8\"]",
+        "reasoning_content": "用户问：“野外没有电脑，能不能直接更新测量软件？”\n我改写成了几个短词去查：\n1. 更新软件 -> 返回了两个：司南手簿无线升级（2612439e6aa91474033da2c867ee8bb2），南方手簿无线升级（d32b92d06aa901b501f5297c434b9ca8）。这两个都是无线升级，无需数据线，外业现场即可完成。\n2. 软件更新 -> 返回了一个：中海达手簿有线升级（d32b92d06aa8fb0601f4c7cf42f8038a），需要USB线连接电脑。\n3. 野外更新 -> 空\n4. 离线更新 -> 预算耗尽，没执行\n5. 软件升级 -> 预算耗尽，没执行\n\n用户原问题是“野外没有电脑，能不能直接更新测量软件？”\n相关的视频应该是那些讲“无需电脑/数据线、野外/外业直接更新”的。\n从返回结果看：\n- 司南手簿无线升级：无需数据线，外业现场即可完成手簿程序升级。 -> 相关\n- 南方手簿无线升级：无需数据线，外业现场即可完成手簿程序升级。 -> 相关\n- 中海达手簿有线升级：USB线连接电脑... -> 不相关（因为用户说没有电脑，这个需要有电脑）\n\n所以相关的视频id是：\n\"2612439e6aa91474033da2c867ee8bb2\"\n\"d32b92d06aa901b501f5297c434b9ca8\"\n\n最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。\n不要闲聊。\n\n所以输出：\n[\"2612439e6aa91474033da2c867ee8bb2\",\"d32b92d06aa901b501f5297c434b9ca8\"]"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": true,
+    "llm_status": "OK",
+    "candidate_ids": [
+      "2612439e6aa91474033da2c867ee8bb2",
+      "37138adf6aa904690235adc568efbd12",
+      "c1dc89f26aa8fa980318fffa611f12a2",
+      "d023402f6ac6fc190118d5a6548f6881",
+      "d32b92d06aa901b501f5297c434b9ca8"
+    ],
+    "order": [
+      "2612439e6aa91474033da2c867ee8bb2",
+      "d32b92d06aa901b501f5297c434b9ca8",
+      "d023402f6ac6fc190118d5a6548f6881",
+      "c1dc89f26aa8fa980318fffa611f12a2",
+      "37138adf6aa904690235adc568efbd12"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 5,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.8,
+        "precision": 0.8,
+        "ndcg": 0.8687949224876581,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.8,
+        "precision": 0.8,
+        "ndcg": 0.8687949224876581,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 9962,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "2612439e6aa91474033da2c867ee8bb2",
+      "37138adf6aa904690235adc568efbd12",
+      "c1dc89f26aa8fa980318fffa611f12a2",
+      "d023402f6ac6fc190118d5a6548f6881",
+      "d32b92d06aa901b501f5297c434b9ca8"
+    ],
+    "input_sha256": "e2098ae10600f29374dcf66c67e968ae3ce2e19394e28315aaaf77ea895b55c8",
+    "order": [
+      "2612439e6aa91474033da2c867ee8bb2",
+      "c1dc89f26aa8fa980318fffa611f12a2",
+      "d023402f6ac6fc190118d5a6548f6881",
+      "d32b92d06aa901b501f5297c434b9ca8",
+      "37138adf6aa904690235adc568efbd12"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 5,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.8,
+        "precision": 0.8,
+        "ndcg": 0.8687949224876581,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.8,
+        "precision": 0.8,
+        "ndcg": 0.8687949224876581,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 3342,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "2612439e6aa91474033da2c867ee8bb2",
+      "37138adf6aa904690235adc568efbd12",
+      "c1dc89f26aa8fa980318fffa611f12a2",
+      "d023402f6ac6fc190118d5a6548f6881",
+      "d32b92d06aa901b501f5297c434b9ca8"
+    ],
+    "input_sha256": "e2098ae10600f29374dcf66c67e968ae3ce2e19394e28315aaaf77ea895b55c8",
+    "order": [
+      "2612439e6aa91474033da2c867ee8bb2",
+      "c1dc89f26aa8fa980318fffa611f12a2",
+      "d023402f6ac6fc190118d5a6548f6881",
+      "d32b92d06aa901b501f5297c434b9ca8",
+      "37138adf6aa904690235adc568efbd12"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 5,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.8,
+        "precision": 0.8,
+        "ndcg": 0.8687949224876581,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.8,
+        "precision": 0.8,
+        "ndcg": 0.8687949224876581,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 9962,
+      "rank_ms": 3342,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q092",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

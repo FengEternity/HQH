@@ -1,0 +1,101 @@
+{
+  "architecture": "A",
+  "query_id": "Q037",
+  "query": "全站仪后方交会",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 6724,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 4,
+      "duration_ms": 4
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 361,
+      "duration_ms": 361
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 361,
+      "end_ms": 362,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 2,
+      "end_ms": 6724,
+      "duration_ms": 6722
+    },
+    {
+      "name": "rrf",
+      "start_ms": 6724,
+      "end_ms": 6724,
+      "duration_ms": 0
+    },
+    {
+      "name": "assembly",
+      "start_ms": 6724,
+      "end_ms": 6724,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [],
+  "llm_ids": [],
+  "pool_ids": [],
+  "order": [],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 7,
+      "total": 7
+    },
+    "request_id": "4516a505-e91a-412a-ad2b-82c6c0d2c32e",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "OK",
+    "reason": "OK_EMPTY",
+    "ranked_by": "",
+    "calls": [
+      {
+        "latency_ms": 4478,
+        "request_id": "97382283-c48f-4852-96b9-757ccb543edb",
+        "input_tokens": 352,
+        "output_tokens": 302,
+        "list_price_estimate_cny": 0.0015600000000000002,
+        "failure": ""
+      },
+      {
+        "latency_ms": 2240,
+        "request_id": "55ab11be-e451-48c0-8f29-7bd874d61ebb",
+        "input_tokens": 217,
+        "output_tokens": 42,
+        "list_price_estimate_cny": 0.000385,
+        "failure": ""
+      }
+    ]
+  },
+  "rerank": {
+    "status": "NOT_USED",
+    "reason": "",
+    "order": [],
+    "call_count": 0,
+    "request_id": null
+  },
+  "metrics": {
+    "recall_at_15": null,
+    "precision_returned": null,
+    "ndcg_at_15": null,
+    "hit_at_1": 0,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "empty"
+}

@@ -1,0 +1,108 @@
+{
+  "query_id": "Q013",
+  "group": "有答案",
+  "status": "FAILED",
+  "reason": "TIMEOUT",
+  "ranked_by": "",
+  "turns": [
+    {
+      "turn": 1,
+      "latency_ms": 6630,
+      "remaining_ms": 20000,
+      "outcome": "OK"
+    },
+    {
+      "turn": 2,
+      "latency_ms": 13387,
+      "remaining_ms": 13376,
+      "outcome": "TIMEOUT"
+    }
+  ],
+  "tool_queries": [
+    {
+      "query": "数据导入",
+      "executed": true,
+      "video_ids": [
+        "345cf9926aa94e9200027f73664d7a9c",
+        "650815a96ab79acf00fd6fb869c5c3c9",
+        "6d00d0e56aa9502b0002bce042f533fd",
+        "70d1f9116af01a7900208ef364a09f2c",
+        "c1dc89f26aa8f97f0318e3550783736e",
+        "d32b92d06aa0d9060178d6ed0ddea39d",
+        "d32b92d06aa8ff4301f50bd257be4030",
+        "d32b92d06aa9034401f5445d7debc6eb"
+      ]
+    },
+    {
+      "query": "导入数据",
+      "executed": true,
+      "video_ids": [
+        "70d1f9116af01a7900208ef364a09f2c",
+        "c1dc89f26aa8f97f0318e3550783736e",
+        "d32b92d06aa9034401f5445d7debc6eb"
+      ]
+    },
+    {
+      "query": "导入",
+      "executed": true,
+      "video_ids": [
+        "025756256ac9de0f0000fb366d2a10bf",
+        "025756256acb44ed0086d1d46ce831be",
+        "345cf9926aa94e9200027f73664d7a9c",
+        "345cf9926ab495c20137a840277ddf80",
+        "345cf9926ab499a601386c5d0996556d",
+        "37138adf6aa904690235adc568efbd12",
+        "5ff1e8726ac700340109e2d6330baad3",
+        "650815a96ab798ef00fd62ef044df5ff"
+      ]
+    }
+  ],
+  "accepted_ids": [],
+  "fallback_ids": [
+    "345cf9926aa94e9200027f73664d7a9c",
+    "70d1f9116af01a7900208ef364a09f2c",
+    "025756256ac9de0f0000fb366d2a10bf"
+  ],
+  "control_top15": [
+    "6d00d0e56aa9502b0002bce042f533fd",
+    "70d1f9116af01a7900208ef364a09f2c",
+    "d32b92d06aa9034401f5445d7debc6eb",
+    "ff49d0d36acf527c0087881c001401ef",
+    "c1dc89f26aa8f97f0318e3550783736e",
+    "d32b92d06aa0d9060178d6ed0ddea39d"
+  ],
+  "experiment_top15": [
+    "70d1f9116af01a7900208ef364a09f2c",
+    "345cf9926aa94e9200027f73664d7a9c",
+    "6d00d0e56aa9502b0002bce042f533fd",
+    "d32b92d06aa9034401f5445d7debc6eb",
+    "ff49d0d36acf527c0087881c001401ef",
+    "025756256ac9de0f0000fb366d2a10bf",
+    "c1dc89f26aa8f97f0318e3550783736e",
+    "d32b92d06aa0d9060178d6ed0ddea39d"
+  ],
+  "card_count": 19,
+  "usage": {
+    "input_tokens": 349,
+    "output_tokens": 251,
+    "priced_calls": 1,
+    "unpriced_calls": 1,
+    "list_price_cny": 0.001353,
+    "list_price_complete": false
+  },
+  "judged": {
+    "gained_relevant": [
+      "345cf9926aa94e9200027f73664d7a9c"
+    ],
+    "displaced_relevant": [],
+    "new_unlabeled": [
+      "025756256ac9de0f0000fb366d2a10bf"
+    ],
+    "added_videos": [
+      "345cf9926aa94e9200027f73664d7a9c",
+      "025756256ac9de0f0000fb366d2a10bf"
+    ],
+    "first_changed": true,
+    "empty_to_nonempty": false
+  }
+}

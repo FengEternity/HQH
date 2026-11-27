@@ -1,0 +1,58 @@
+{
+  "complete": true,
+  "repetition": 1,
+  "arm": "C1",
+  "query_id": "Q086",
+  "query": "想把现场测到的点按名称和属性记录下来怎么做？",
+  "candidate_ids": [
+    "025756256acf69e500d9cb32387b2054",
+    "2612439e6aa0d9a3027de8f25cc39db4",
+    "650815a96aafa5e500701ad512cf3789",
+    "c31d1f8a6aa950b8000206cb0e113175",
+    "ff49d0d36acdd6c5006156bd2b258871",
+    "ff49d0d36acf527c0087881c001401ef"
+  ],
+  "historical_input_sha256": "85cbbc15372d1bdb4fb1ce1def7189188b04c9e86b655ebfd3a6ddb27290291c",
+  "schema_sha256": "9509ea880b938d2261be38451658a8a967680753e35d5aca5d43588763974eec",
+  "request_body_sha256": "d5a7590fed2a2680b079c8284da2b554a14bba510ca32d2c64c8da115be2104e",
+  "model_id": "hy3",
+  "params": {
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": "json_schema"
+  },
+  "raw_response": "{\"ratings\": {\"025756256acf69e500d9cb32387b2054\": \"WEAK\", \"2612439e6aa0d9a3027de8f25cc39db4\": \"HIGH\", \"650815a96aafa5e500701ad512cf3789\": \"PARTIAL\", \"c31d1f8a6aa950b8000206cb0e113175\": \"DIRECT\", \"ff49d0d36acdd6c5006156bd2b258871\": \"PARTIAL\", \"ff49d0d36acf527c0087881c001401ef\": \"WEAK\"}}",
+  "ratings": {
+    "025756256acf69e500d9cb32387b2054": "WEAK",
+    "2612439e6aa0d9a3027de8f25cc39db4": "HIGH",
+    "650815a96aafa5e500701ad512cf3789": "PARTIAL",
+    "c31d1f8a6aa950b8000206cb0e113175": "DIRECT",
+    "ff49d0d36acdd6c5006156bd2b258871": "PARTIAL",
+    "ff49d0d36acf527c0087881c001401ef": "WEAK"
+  },
+  "format_anomalies": {
+    "status": "OK",
+    "reason": "",
+    "missing": [],
+    "extra": [],
+    "illegal": []
+  },
+  "final_order": [
+    "c31d1f8a6aa950b8000206cb0e113175",
+    "2612439e6aa0d9a3027de8f25cc39db4",
+    "650815a96aafa5e500701ad512cf3789",
+    "ff49d0d36acdd6c5006156bd2b258871",
+    "025756256acf69e500d9cb32387b2054",
+    "ff49d0d36acf527c0087881c001401ef"
+  ],
+  "latency_ms": 3960,
+  "prompt_tokens": 1011,
+  "completion_tokens": 146,
+  "request_id": "",
+  "list_price_estimate_cny": 0.001595,
+  "cost_is_bill": false,
+  "call_count": 1,
+  "retry_count": 0
+}

@@ -1,0 +1,101 @@
+{
+  "query_id": "Q078",
+  "group": "无匹配",
+  "status": "OK",
+  "reason": "OK_EMPTY",
+  "ranked_by": "",
+  "turns": [
+    {
+      "turn": 1,
+      "latency_ms": 7511,
+      "remaining_ms": 20000,
+      "outcome": "OK"
+    },
+    {
+      "turn": 2,
+      "latency_ms": 5138,
+      "remaining_ms": 12488,
+      "outcome": "OK"
+    },
+    {
+      "turn": 3,
+      "latency_ms": 3242,
+      "remaining_ms": 7350,
+      "outcome": "OK"
+    }
+  ],
+  "tool_queries": [
+    {
+      "query": "数字水准仪高差",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "水准仪测高差",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "高差测量",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "数字水准仪",
+      "executed": false,
+      "video_ids": []
+    },
+    {
+      "query": "水准仪",
+      "executed": false,
+      "video_ids": []
+    }
+  ],
+  "accepted_ids": [],
+  "fallback_ids": [],
+  "control_top15": [
+    "345cf9926aafabaf00b5db7200724293",
+    "37138adf6aa148aa01b7e6f0296e7f92",
+    "70d1f9116af116e2002d560f2fdb0f70",
+    "37138adf6aa90299023589e72b18c17b",
+    "6d00d0e56aa9511f0002cfd84495d2da",
+    "c31d1f8a6aa950b8000206cb0e113175",
+    "d023402f6ac70b1e011ab6ac599bc59e",
+    "c1dc89f26aa902e8031a2446592822fc",
+    "2612439e6aa0d9a3027de8f25cc39db4",
+    "2612439e6aa14a4e0288f6ab1749272b",
+    "37138adf6aa900e00235378612b8a0e1",
+    "d32b92d06aa8b4d401f036f500b7f489"
+  ],
+  "experiment_top15": [
+    "345cf9926aafabaf00b5db7200724293",
+    "37138adf6aa148aa01b7e6f0296e7f92",
+    "70d1f9116af116e2002d560f2fdb0f70",
+    "37138adf6aa90299023589e72b18c17b",
+    "6d00d0e56aa9511f0002cfd84495d2da",
+    "c31d1f8a6aa950b8000206cb0e113175",
+    "d023402f6ac70b1e011ab6ac599bc59e",
+    "c1dc89f26aa902e8031a2446592822fc",
+    "2612439e6aa0d9a3027de8f25cc39db4",
+    "2612439e6aa14a4e0288f6ab1749272b",
+    "37138adf6aa900e00235378612b8a0e1",
+    "d32b92d06aa8b4d401f036f500b7f489"
+  ],
+  "card_count": 0,
+  "usage": {
+    "input_tokens": 918,
+    "output_tokens": 666,
+    "priced_calls": 3,
+    "unpriced_calls": 0,
+    "list_price_cny": 0.003582,
+    "list_price_complete": true
+  },
+  "judged": {
+    "gained_relevant": [],
+    "displaced_relevant": [],
+    "new_unlabeled": [],
+    "added_videos": [],
+    "first_changed": false,
+    "empty_to_nonempty": false
+  }
+}

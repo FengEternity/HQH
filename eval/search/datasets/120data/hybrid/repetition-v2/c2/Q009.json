@@ -1,0 +1,324 @@
+{
+  "complete": true,
+  "repetition": 1,
+  "arm": "C2",
+  "query_id": "Q009",
+  "query": "司南导入数据",
+  "candidate_ids": [
+    "025756256aca38fc001b486954fdf2ef",
+    "025756256acb44ed0086d1d46ce831be",
+    "025756256acc580f00a3e13243cce5c8",
+    "2612439e6aa0d9a3027de8f25cc39db4",
+    "2612439e6aa91474033da2c867ee8bb2",
+    "345cf9926aa94de70002728e68f8fe51",
+    "345cf9926aa94e9200027f73664d7a9c",
+    "37138adf6aa90299023589e72b18c17b",
+    "37138adf6aa9037b02359ad1332f4c93",
+    "37138adf6aa904690235adc568efbd12",
+    "5ff1e8726ac700340109e2d6330baad3",
+    "650815a96aafa5e500701ad512cf3789",
+    "650815a96ab798ef00fd62ef044df5ff",
+    "650815a96ab79acf00fd6fb869c5c3c9",
+    "95a7b0886ac7035d00fcf0d4274f2d55",
+    "d023402f6ac70595011a0f0c5114290c",
+    "d023402f6ac70b1e011ab6ac599bc59e",
+    "d32b92d06aa0d9060178d6ed0ddea39d",
+    "d32b92d06aa9034401f5445d7debc6eb",
+    "f12163ca6ac7012700f720907041fafb",
+    "f12163ca6ac7120d00f879771953fe9a",
+    "ff49d0d36acf527c0087881c001401ef"
+  ],
+  "historical_input_sha256": "8486c14b8c3a6e78032afc6c27b9bfecaa932d110d144f4bb7b81a7cae14375c",
+  "schema_sha256": "",
+  "request_body_sha256": "b17c00e908305bb4da9e4bde230666693bf60c4f44ef9dfb11aeead29bfe7e4b",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "params": {
+    "top_n": 22,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a207e3597e7e9eb3d01a07b2306751",
+    "results": [
+      {
+        "index": 6,
+        "document": null,
+        "relevance_score": 0.9971812963485718
+      },
+      {
+        "index": 18,
+        "document": null,
+        "relevance_score": 0.9959760308265686
+      },
+      {
+        "index": 8,
+        "document": null,
+        "relevance_score": 0.9930602312088013
+      },
+      {
+        "index": 5,
+        "document": null,
+        "relevance_score": 0.9880504012107849
+      },
+      {
+        "index": 19,
+        "document": null,
+        "relevance_score": 0.9062039852142334
+      },
+      {
+        "index": 12,
+        "document": null,
+        "relevance_score": 0.8782205581665039
+      },
+      {
+        "index": 1,
+        "document": null,
+        "relevance_score": 0.8709204196929932
+      },
+      {
+        "index": 10,
+        "document": null,
+        "relevance_score": 0.8161038160324097
+      },
+      {
+        "index": 17,
+        "document": null,
+        "relevance_score": 0.7679153084754944
+      },
+      {
+        "index": 3,
+        "document": null,
+        "relevance_score": 0.6731294393539429
+      },
+      {
+        "index": 14,
+        "document": null,
+        "relevance_score": 0.5630276203155518
+      },
+      {
+        "index": 16,
+        "document": null,
+        "relevance_score": 0.5433260798454285
+      },
+      {
+        "index": 13,
+        "document": null,
+        "relevance_score": 0.5387604236602783
+      },
+      {
+        "index": 20,
+        "document": null,
+        "relevance_score": 0.5252154469490051
+      },
+      {
+        "index": 7,
+        "document": null,
+        "relevance_score": 0.2626039981842041
+      },
+      {
+        "index": 9,
+        "document": null,
+        "relevance_score": 0.21432678401470184
+      },
+      {
+        "index": 15,
+        "document": null,
+        "relevance_score": 0.184757262468338
+      },
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.16675254702568054
+      },
+      {
+        "index": 11,
+        "document": null,
+        "relevance_score": 0.16397953033447266
+      },
+      {
+        "index": 2,
+        "document": null,
+        "relevance_score": 0.13609179854393005
+      },
+      {
+        "index": 4,
+        "document": null,
+        "relevance_score": 0.07681040465831757
+      },
+      {
+        "index": 21,
+        "document": null,
+        "relevance_score": 0.01216974575072527
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 1872,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 1872,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "http_status": 200,
+  "relevance_scores": [
+    {
+      "index": 6,
+      "video_id": "345cf9926aa94e9200027f73664d7a9c",
+      "relevance_score": 0.9971812963485718
+    },
+    {
+      "index": 18,
+      "video_id": "d32b92d06aa9034401f5445d7debc6eb",
+      "relevance_score": 0.9959760308265686
+    },
+    {
+      "index": 8,
+      "video_id": "37138adf6aa9037b02359ad1332f4c93",
+      "relevance_score": 0.9930602312088013
+    },
+    {
+      "index": 5,
+      "video_id": "345cf9926aa94de70002728e68f8fe51",
+      "relevance_score": 0.9880504012107849
+    },
+    {
+      "index": 19,
+      "video_id": "f12163ca6ac7012700f720907041fafb",
+      "relevance_score": 0.9062039852142334
+    },
+    {
+      "index": 12,
+      "video_id": "650815a96ab798ef00fd62ef044df5ff",
+      "relevance_score": 0.8782205581665039
+    },
+    {
+      "index": 1,
+      "video_id": "025756256acb44ed0086d1d46ce831be",
+      "relevance_score": 0.8709204196929932
+    },
+    {
+      "index": 10,
+      "video_id": "5ff1e8726ac700340109e2d6330baad3",
+      "relevance_score": 0.8161038160324097
+    },
+    {
+      "index": 17,
+      "video_id": "d32b92d06aa0d9060178d6ed0ddea39d",
+      "relevance_score": 0.7679153084754944
+    },
+    {
+      "index": 3,
+      "video_id": "2612439e6aa0d9a3027de8f25cc39db4",
+      "relevance_score": 0.6731294393539429
+    },
+    {
+      "index": 14,
+      "video_id": "95a7b0886ac7035d00fcf0d4274f2d55",
+      "relevance_score": 0.5630276203155518
+    },
+    {
+      "index": 16,
+      "video_id": "d023402f6ac70b1e011ab6ac599bc59e",
+      "relevance_score": 0.5433260798454285
+    },
+    {
+      "index": 13,
+      "video_id": "650815a96ab79acf00fd6fb869c5c3c9",
+      "relevance_score": 0.5387604236602783
+    },
+    {
+      "index": 20,
+      "video_id": "f12163ca6ac7120d00f879771953fe9a",
+      "relevance_score": 0.5252154469490051
+    },
+    {
+      "index": 7,
+      "video_id": "37138adf6aa90299023589e72b18c17b",
+      "relevance_score": 0.2626039981842041
+    },
+    {
+      "index": 9,
+      "video_id": "37138adf6aa904690235adc568efbd12",
+      "relevance_score": 0.21432678401470184
+    },
+    {
+      "index": 15,
+      "video_id": "d023402f6ac70595011a0f0c5114290c",
+      "relevance_score": 0.184757262468338
+    },
+    {
+      "index": 0,
+      "video_id": "025756256aca38fc001b486954fdf2ef",
+      "relevance_score": 0.16675254702568054
+    },
+    {
+      "index": 11,
+      "video_id": "650815a96aafa5e500701ad512cf3789",
+      "relevance_score": 0.16397953033447266
+    },
+    {
+      "index": 2,
+      "video_id": "025756256acc580f00a3e13243cce5c8",
+      "relevance_score": 0.13609179854393005
+    },
+    {
+      "index": 4,
+      "video_id": "2612439e6aa91474033da2c867ee8bb2",
+      "relevance_score": 0.07681040465831757
+    },
+    {
+      "index": 21,
+      "video_id": "ff49d0d36acf527c0087881c001401ef",
+      "relevance_score": 0.01216974575072527
+    }
+  ],
+  "final_order": [
+    "345cf9926aa94e9200027f73664d7a9c",
+    "d32b92d06aa9034401f5445d7debc6eb",
+    "37138adf6aa9037b02359ad1332f4c93",
+    "345cf9926aa94de70002728e68f8fe51",
+    "f12163ca6ac7012700f720907041fafb",
+    "650815a96ab798ef00fd62ef044df5ff",
+    "025756256acb44ed0086d1d46ce831be",
+    "5ff1e8726ac700340109e2d6330baad3",
+    "d32b92d06aa0d9060178d6ed0ddea39d",
+    "2612439e6aa0d9a3027de8f25cc39db4",
+    "95a7b0886ac7035d00fcf0d4274f2d55",
+    "d023402f6ac70b1e011ab6ac599bc59e",
+    "650815a96ab79acf00fd6fb869c5c3c9",
+    "f12163ca6ac7120d00f879771953fe9a",
+    "37138adf6aa90299023589e72b18c17b",
+    "37138adf6aa904690235adc568efbd12",
+    "d023402f6ac70595011a0f0c5114290c",
+    "025756256aca38fc001b486954fdf2ef",
+    "650815a96aafa5e500701ad512cf3789",
+    "025756256acc580f00a3e13243cce5c8",
+    "2612439e6aa91474033da2c867ee8bb2",
+    "ff49d0d36acf527c0087881c001401ef"
+  ],
+  "failure_reason": "",
+  "latency_ms": 884,
+  "input_tokens": 1872,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 1872,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_k5hzr1estn955e82gb",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "call_count": 1,
+  "retry_count": 0
+}

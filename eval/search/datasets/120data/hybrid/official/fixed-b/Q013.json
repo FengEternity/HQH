@@ -1,0 +1,146 @@
+{
+  "complete": true,
+  "layer": "fixed-keyword-rag",
+  "query_id": "Q013",
+  "query": "导入数据",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "candidate_ids": [
+    "70d1f9116af01a7900208ef364a09f2c",
+    "c1dc89f26aa8f97f0318e3550783736e",
+    "d32b92d06aa9034401f5445d7debc6eb"
+  ],
+  "input_sha256": "385a65cb995ffa19e1e5f304fafb05425ae9620d7be71b8187ad8c9fc87dcba8",
+  "historical_dual_lane_rrf": {
+    "kind": "historical-dual-lane-rrf",
+    "not_group_a": true,
+    "order": [
+      "70d1f9116af01a7900208ef364a09f2c",
+      "d32b92d06aa9034401f5445d7debc6eb",
+      "c1dc89f26aa8f97f0318e3550783736e"
+    ],
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 3,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.3,
+        "precision": 1,
+        "ndcg": 0.46900009332067477,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.3,
+        "precision": 1,
+        "ndcg": 0.46900009332067477,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": null,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "70d1f9116af01a7900208ef364a09f2c",
+      "c1dc89f26aa8f97f0318e3550783736e",
+      "d32b92d06aa9034401f5445d7debc6eb"
+    ],
+    "candidate_ids": [
+      "70d1f9116af01a7900208ef364a09f2c",
+      "c1dc89f26aa8f97f0318e3550783736e",
+      "d32b92d06aa9034401f5445d7debc6eb"
+    ],
+    "input_sha256": "385a65cb995ffa19e1e5f304fafb05425ae9620d7be71b8187ad8c9fc87dcba8",
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "70d1f9116af01a7900208ef364a09f2c": "DIRECT",
+        "c1dc89f26aa8f97f0318e3550783736e": "DIRECT",
+        "d32b92d06aa9034401f5445d7debc6eb": "DIRECT"
+      },
+      "parsed_ratings": {
+        "70d1f9116af01a7900208ef364a09f2c": "DIRECT",
+        "c1dc89f26aa8f97f0318e3550783736e": "DIRECT",
+        "d32b92d06aa9034401f5445d7debc6eb": "DIRECT"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "70d1f9116af01a7900208ef364a09f2c",
+        "c1dc89f26aa8f97f0318e3550783736e",
+        "d32b92d06aa9034401f5445d7debc6eb"
+      ],
+      "raw_content": "{\"ratings\": {\"70d1f9116af01a7900208ef364a09f2c\": \"DIRECT\", \"c1dc89f26aa8f97f0318e3550783736e\": \"DIRECT\", \"d32b92d06aa9034401f5445d7debc6eb\": \"DIRECT\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"导入数据\",\"candidates\":[{\"id\":\"70d1f9116af01a7900208ef364a09f2c\",\"title\":\"华测仪器云盘数据导入\",\"brand\":\"华测\",\"model\":\"\",\"tags\":\"\",\"intro\":\"华测这期讲用云盘导入数据到手簿，以CAD文件为例。微信小程序搜华测云，传文件得分享码；手簿进CAD放样，云服务输码下载，用文件后左滑点全图显示。\"},{\"id\":\"c1dc89f26aa8f97f0318e3550783736e\",\"title\":\"中海达数据导入\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"数据传输\",\"intro\":\"中海达有线数据导入，USB 数据线连接电脑与手簿，开启文件传输，拷贝坐标、图纸文件至设备，Hi‑Survey 匹配模板加载数据，稳定可靠，不受网络限制。\"},{\"id\":\"d32b92d06aa9034401f5445d7debc6eb\",\"title\":\"司南RTK数据导入\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"数据传输\",\"intro\":\"司南 RTK 有线数据导入，USB 连接手簿与电脑，拷贝坐标文件到手簿，在测量大师匹配字段导入点位，即可可加载放样数据。\"}]}",
+      "input_sha256": "385a65cb995ffa19e1e5f304fafb05425ae9620d7be71b8187ad8c9fc87dcba8",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 760,
+      "completion_tokens": 78,
+      "latency_ms": 2185,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.001072,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 3,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.3,
+        "precision": 1,
+        "ndcg": 0.46900009332067477,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.3,
+        "precision": 1,
+        "ndcg": 0.46900009332067477,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 2185,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  }
+}

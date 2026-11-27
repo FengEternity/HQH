@@ -1,0 +1,132 @@
+{
+  "complete": true,
+  "layer": "fixed-keyword-rag",
+  "query_id": "Q065",
+  "query": "怎么用NFC连接仪器？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "candidate_ids": [
+    "95a7b0886ac6fe2600fc648c06278644"
+  ],
+  "input_sha256": "92c4147b05c06a080c134f8ac113c1d467c99213603f72ef1361e181bf064b74",
+  "historical_dual_lane_rrf": {
+    "kind": "historical-dual-lane-rrf",
+    "not_group_a": true,
+    "order": [
+      "95a7b0886ac6fe2600fc648c06278644"
+    ],
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": null,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "95a7b0886ac6fe2600fc648c06278644"
+    ],
+    "candidate_ids": [
+      "95a7b0886ac6fe2600fc648c06278644"
+    ],
+    "input_sha256": "92c4147b05c06a080c134f8ac113c1d467c99213603f72ef1361e181bf064b74",
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "95a7b0886ac6fe2600fc648c06278644": "DIRECT"
+      },
+      "parsed_ratings": {
+        "95a7b0886ac6fe2600fc648c06278644": "DIRECT"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "95a7b0886ac6fe2600fc648c06278644"
+      ],
+      "raw_content": "{\"ratings\": {\"95a7b0886ac6fe2600fc648c06278644\": \"DIRECT\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"怎么用NFC连接仪器？\",\"candidates\":[{\"id\":\"95a7b0886ac6fe2600fc648c06278644\",\"title\":\"中海达仪器NFC连接\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"\",\"intro\":\"中海达仪器 NFC 闪联，手簿贴近 RTK 主机即可触发，自动启动测量软件并完成配对。省去手动搜索设备步骤，现场一键快速连通，简化测绘作业操作。\"}]}",
+      "input_sha256": "92c4147b05c06a080c134f8ac113c1d467c99213603f72ef1361e181bf064b74",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 575,
+      "completion_tokens": 28,
+      "latency_ms": 2062,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.000687,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 2062,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  }
+}

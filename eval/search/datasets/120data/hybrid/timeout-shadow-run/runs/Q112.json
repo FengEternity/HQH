@@ -1,0 +1,95 @@
+{
+  "query_id": "Q112",
+  "expected_match": "Yes",
+  "role": "window",
+  "reason": "TIMEOUT",
+  "bucket": "timeout_with_cards",
+  "judgeable": true,
+  "triggered": true,
+  "calls": [
+    {
+      "query": "点位文件",
+      "executed": true,
+      "video_ids": [
+        "ff49d0d36acf527c0087881c001401ef"
+      ]
+    },
+    {
+      "query": "点库",
+      "executed": true,
+      "video_ids": [
+        "025756256ac9de0f0000fb366d2a10bf",
+        "025756256acb44ed0086d1d46ce831be",
+        "025756256acf69e500d9cb32387b2054",
+        "2612439e6aa0d9a3027de8f25cc39db4",
+        "345cf9926aa94e9200027f73664d7a9c",
+        "345cf9926ab49eb4013909814d532a20",
+        "37138adf6aa0d81601adb32e7c46965d",
+        "650815a96aafa5e500701ad512cf3789"
+      ]
+    },
+    {
+      "query": "放样点库",
+      "executed": true,
+      "video_ids": [
+        "025756256ac9de0f0000fb366d2a10bf",
+        "95a7b0886ac8c17d012944450298f83f",
+        "ff49d0d36acf527c0087881c001401ef"
+      ]
+    },
+    {
+      "query": "点库导入",
+      "executed": false,
+      "video_ids": []
+    }
+  ],
+  "fallback_ids": [
+    "ff49d0d36acf527c0087881c001401ef",
+    "025756256ac9de0f0000fb366d2a10bf",
+    "025756256acb44ed0086d1d46ce831be"
+  ],
+  "control_top15": [
+    "650815a96ab798ef00fd62ef044df5ff",
+    "7656f58f6accdbf70021023577434562",
+    "7656f58f6ac9e03a0000d559784db0f3"
+  ],
+  "shadow_top15": [
+    "650815a96ab798ef00fd62ef044df5ff",
+    "ff49d0d36acf527c0087881c001401ef",
+    "025756256ac9de0f0000fb366d2a10bf",
+    "7656f58f6accdbf70021023577434562",
+    "025756256acb44ed0086d1d46ce831be",
+    "7656f58f6ac9e03a0000d559784db0f3"
+  ],
+  "control": {
+    "returned": 3,
+    "relevant": 0,
+    "unlabeled": 3,
+    "recall": 0,
+    "precision": 0,
+    "hit10": 0,
+    "first_relevant_rank": null
+  },
+  "shadow": {
+    "returned": 6,
+    "relevant": 1,
+    "unlabeled": 5,
+    "recall": 0.125,
+    "precision": 0.16666666666666666,
+    "hit10": 1,
+    "first_relevant_rank": 2
+  },
+  "diff": {
+    "added_relevant": [
+      "ff49d0d36acf527c0087881c001401ef"
+    ],
+    "added_unlabeled": [
+      "025756256ac9de0f0000fb366d2a10bf",
+      "025756256acb44ed0086d1d46ce831be"
+    ],
+    "displaced_relevant": []
+  },
+  "first_changed": false,
+  "empty_to_nonempty": false,
+  "model_calls_added_by_shadow": 0
+}

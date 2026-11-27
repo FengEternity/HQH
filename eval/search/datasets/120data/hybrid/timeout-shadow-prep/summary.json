@@ -1,0 +1,38 @@
+{
+  "entry": "runEvalRecall",
+  "live_traffic": false,
+  "control": "0.600/Top-30 keyword-results.csv + rag-results.csv + RRF",
+  "production_timeout_keeps_cards": true,
+  "shadow_model_calls": 0,
+  "launch_request_cap": 840,
+  "launch_started": false,
+  "expected_calls": 258,
+  "known_list_price_cny": 0.377169,
+  "missing_usage": 42,
+  "checks": [
+    {
+      "query_id": "Q002",
+      "triggered": true,
+      "control_returned": 0,
+      "shadow_hit10": 1,
+      "first_relevant_rank": 1,
+      "counted_in_saved_replay": false
+    },
+    {
+      "query_id": "Q069",
+      "triggered": true,
+      "control_returned": 0,
+      "shadow_hit10": 1,
+      "first_relevant_rank": 1,
+      "counted_in_saved_replay": false
+    },
+    {
+      "query_id": "Q100",
+      "triggered": true,
+      "control_returned": 0,
+      "shadow_hit10": 1,
+      "first_relevant_rank": 3,
+      "counted_in_saved_replay": false
+    }
+  ]
+}

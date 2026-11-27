@@ -1,0 +1,132 @@
+{
+  "complete": true,
+  "layer": "fixed-keyword-rag",
+  "query_id": "Q076",
+  "query": "RTK坐标怎么加带号？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "candidate_ids": [
+    "70d1f9116af11fa9002de54575d90d1d"
+  ],
+  "input_sha256": "99383e57c14f8cbd98674be5e9aea62ac3758dd280981e78c612bbbbccc222a4",
+  "historical_dual_lane_rrf": {
+    "kind": "historical-dual-lane-rrf",
+    "not_group_a": true,
+    "order": [
+      "70d1f9116af11fa9002de54575d90d1d"
+    ],
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": null,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "70d1f9116af11fa9002de54575d90d1d"
+    ],
+    "candidate_ids": [
+      "70d1f9116af11fa9002de54575d90d1d"
+    ],
+    "input_sha256": "99383e57c14f8cbd98674be5e9aea62ac3758dd280981e78c612bbbbccc222a4",
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "70d1f9116af11fa9002de54575d90d1d": "DIRECT"
+      },
+      "parsed_ratings": {
+        "70d1f9116af11fa9002de54575d90d1d": "DIRECT"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "70d1f9116af11fa9002de54575d90d1d"
+      ],
+      "raw_content": "{\"ratings\": {\"70d1f9116af11fa9002de54575d90d1d\": \"DIRECT\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"RTK坐标怎么加带号？\",\"candidates\":[{\"id\":\"70d1f9116af11fa9002de54575d90d1d\",\"title\":\"南方仪器如何加带号\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"\",\"intro\":\"南方这期讲给RTK添加代号。返回主页点项目栏，开坐标系统，点击影参数，点东向常数，输入图纸多的前两位并确定，再确定更新坐标。点测量栏点测量，坐标变8位与图纸一致。\"}]}",
+      "input_sha256": "99383e57c14f8cbd98674be5e9aea62ac3758dd280981e78c612bbbbccc222a4",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 590,
+      "completion_tokens": 30,
+      "latency_ms": 1794,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.00071,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 1794,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  }
+}

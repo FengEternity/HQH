@@ -1,0 +1,215 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q046",
+  "query": "怎么把采集的点保存下来？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_EMPTY",
+    "ranked_by": "",
+    "proposed_ids": [],
+    "accepted_ids": [],
+    "latency_ms": 8095,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 3,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 354,
+        "completion_tokens": 151,
+        "latency_ms": 3118,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户问\"怎么把采集的点保存下来？\"\n\n我需要把这个原句改写成更短的词，多次调用 find_videos。\n\n\"怎么把采集的点保存下来\" → 可以改写成\"采集点保存\"或\"点保存\"或\"采集保存\"\n\n让我先尝试几个短查询：\n- \"采集点保存\"\n- \"点保存\"\n- \"采集保存\"\n\n这些是独立的调用，我可以并行调用。\n\n让我先调用几个可能的查询"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 216,
+        "completion_tokens": 77,
+        "latency_ms": 2262,
+        "response_model": "hy3",
+        "content": "<tool_calls:6124c78e>\n<tool_call:6124c78e>find_videos<tool_sep:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n<arg_value:6124c78e>数据保存",
+        "reasoning_content": "没有找到任何视频。再尝试其他改写。\n\n原句：怎么把采集的点保存下来？\n可能相关：\n- 数据保存\n- 测量点保存\n- 保存数据\n- 采集数据\n- 点位保存\n- 存储\n\n再试几次。"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 240,
+        "completion_tokens": 113,
+        "latency_ms": 2713,
+        "response_model": "hy3",
+        "content": "[]",
+        "reasoning_content": "用户要求只输出一个JSON数组，元素来自本轮find_videos返回的卡片中的视频id。\n本轮调用了三次find_videos：\n1. 采集点保存 -> cards: []\n2. 点保存 -> cards: []\n3. 采集保存 -> cards: []\n\n所有返回的cards都是空数组，没有任何视频id。\n所以最终JSON数组应该是空数组。\n\n用户说：\"工具调用已经结束。不要再调用工具。只输出一个 JSON 数组，元素是本次卡片中的视频 id。\"\n因此我应该输出：[]"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": false,
+    "llm_status": "OK_EMPTY",
+    "candidate_ids": [
+      "025756256acf69e500d9cb32387b2054"
+    ],
+    "order": [
+      "025756256acf69e500d9cb32387b2054"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0,
+        "precision": 0,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "end_to_end": {
+        "recall": 0,
+        "precision": 0,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 8095,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "025756256acf69e500d9cb32387b2054"
+    ],
+    "input_sha256": "ca912988ca17d8037cc338e74946f9a8a47d1bbf65a4a86ddb874d8db4eaf52b",
+    "order": [
+      "025756256acf69e500d9cb32387b2054"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0,
+        "precision": 0,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "end_to_end": {
+        "recall": 0,
+        "precision": 0,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 2946,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "025756256acf69e500d9cb32387b2054"
+    ],
+    "input_sha256": "ca912988ca17d8037cc338e74946f9a8a47d1bbf65a4a86ddb874d8db4eaf52b",
+    "order": [
+      "025756256acf69e500d9cb32387b2054"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0,
+        "precision": 0,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "end_to_end": {
+        "recall": 0,
+        "precision": 0,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 8095,
+      "rank_ms": 2946,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q046",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

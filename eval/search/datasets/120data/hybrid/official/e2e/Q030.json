@@ -1,0 +1,250 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q030",
+  "query": "手簿有线升级",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "proposed_ids": [
+      "37138adf6aa904690235adc568efbd12",
+      "6d00d0e56aa951f90002e94a6c663627",
+      "d32b92d06aa8fb0601f4c7cf42f8038a",
+      "d32b92d06aa9016b01f5256220895aa6"
+    ],
+    "accepted_ids": [
+      "37138adf6aa904690235adc568efbd12",
+      "6d00d0e56aa951f90002e94a6c663627",
+      "d32b92d06aa8fb0601f4c7cf42f8038a",
+      "d32b92d06aa9016b01f5256220895aa6"
+    ],
+    "latency_ms": 12031,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 3,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 351,
+        "completion_tokens": 177,
+        "latency_ms": 3031,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户要找关于\"手簿有线升级\"的讲解视频。我需要把原句改写成更短的词来多次调用find_videos。\n\n\"手簿有线升级\"可以拆分/改写为：\n- \"手簿升级\"\n- \"有线升级\"\n- \"手簿有线\"\n\n让我先尝试几个查询。根据规则，find_videos只认整句连续出现，所以需要把原句收短。\n\n我可以同时调用多个查询：\n- \"手簿升级\"\n- \"有线升级\"\n- \"手簿有线\"\n\n这几个查询之间没有依赖关系，可以并行调用。"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 1989,
+        "completion_tokens": 941,
+        "latency_ms": 8999,
+        "response_model": "hy3",
+        "content": "[\"37138adf6aa904690235adc568efbd12\",\"6d00d0e56aa951f90002e94a6c663627\",\"d32b92d06aa8fb0601f4c7cf42f8038a\",\"d32b92d06aa9016b01f5256220895aa6\"]",
+        "reasoning_content": "用户原句：\"手簿有线升级\"\n\n我改写了几个短词查询：\n1. \"手簿升级\" -> 返回空 []\n2. \"有线升级\" -> 返回了多个视频，包括各种品牌的手簿有线升级和主机有线升级\n3. \"手簿有线\" -> 返回了多个手簿有线升级视频\n\n用户想要的是\"手簿有线升级\"相关的讲解视频。\n从返回结果看：\n- \"有线升级\" 返回了：\n  - 2612439e6aa90205033aa34c4b823fe4 南方主机有线升级 (主机，不是手簿)\n  - 37138adf6aa904690235adc568efbd12 司南手簿有线升级 (手簿)\n  - 6d00d0e56aa951f90002e94a6c663627 千寻手簿有线升级 (手簿)\n  - d32b92d06aa8fb0601f4c7cf42f8038a 中海达手簿有线升级 (手簿)\n  - d32b92d06aa8fc4401f4e01e4fbd9237 中海达主机固件有线升级 (主机)\n  - d32b92d06aa9016b01f5256220895aa6 南方手簿有线升级 (手簿)\n\n- \"手簿有线\" 返回了：\n  - 37138adf6aa904690235adc568efbd12 司南手簿有线升级\n  - 6d00d0e56aa951f90002e94a6c663627 千寻手簿有线升级\n  - d32b92d06aa8fb0601f4c7cf42f8038a 中海达手簿有线升级\n  - d32b92d06aa9016b01f5256220895aa6 南方手簿有线升级\n\n用户原意是\"手簿有线升级\"，所以应该找手簿相关的，排除主机相关的。\n相关的视频id应该是：\n37138adf6aa904690235adc568efbd12 (司南手簿有线升级)\n6d00d0e56aa951f90002e94a6c663627 (千寻手簿有线升级)\nd32b92d06aa8fb0601f4c7cf42f8038a (中海达手簿有线升级)\nd32b92d06aa9016b01f5256220895aa6 (南方手簿有线升级)\n\n这三个查询已经找齐了相关的手簿有线升级视频，没有遗漏（因为\"手簿有线\"明确返回了这四个手簿的，\"有线升级\"里的手簿也是这四个，主机两个排除）。\n\n最后一轮只输出一个 JSON 数组，元素是我认定相关的视频 id。\nid 必须来自本轮 find_videos 返回的卡片。\n\n相关的 id：\n\"37138adf6aa904690235adc568efbd12\"\n\"6d00d0e56aa951f90002e94a6c663627\"\n\"d32b92d06aa8fb0601f4c7cf42f8038a\"\n\"d32b92d06aa9016b01f5256220895aa6\"\n\n按数组输出。\n不要闲聊。\n\n格式：[\"37138adf6aa904690235adc568efbd12\",\"6d00d0e56aa951f90002e94a6c663627\",\"d32b92d06aa8fb0601f4c7cf42f8038a\",\"d32b92d06aa9016b01f5256220895aa6\"]\n\n确认一下：用户说“手簿有线升级”，主播视频标题有“司南手簿有线升级”等，都是手簿。主机那个不是。所以过滤掉主机。\n找齐了，次数用尽（我用了3次，没有限制说最多几次，但通常找齐即可）。最后一轮只输出JSON数组。\n\n写答案。"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": true,
+    "llm_status": "OK",
+    "candidate_ids": [
+      "2612439e6aa91474033da2c867ee8bb2",
+      "37138adf6aa904690235adc568efbd12",
+      "650815a96aa951c20001cd165090c2cf",
+      "6d00d0e56aa951f90002e94a6c663627",
+      "d023402f6ac6fc190118d5a6548f6881",
+      "d32b92d06aa8fb0601f4c7cf42f8038a",
+      "d32b92d06aa9016b01f5256220895aa6",
+      "d32b92d06aa901b501f5297c434b9ca8"
+    ],
+    "order": [
+      "37138adf6aa904690235adc568efbd12",
+      "6d00d0e56aa951f90002e94a6c663627",
+      "d32b92d06aa9016b01f5256220895aa6",
+      "d32b92d06aa8fb0601f4c7cf42f8038a",
+      "d32b92d06aa901b501f5297c434b9ca8",
+      "d023402f6ac6fc190118d5a6548f6881",
+      "2612439e6aa91474033da2c867ee8bb2",
+      "650815a96aa951c20001cd165090c2cf"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 8,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 0.5,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 0.5,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 12031,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "2612439e6aa91474033da2c867ee8bb2",
+      "37138adf6aa904690235adc568efbd12",
+      "650815a96aa951c20001cd165090c2cf",
+      "6d00d0e56aa951f90002e94a6c663627",
+      "d023402f6ac6fc190118d5a6548f6881",
+      "d32b92d06aa8fb0601f4c7cf42f8038a",
+      "d32b92d06aa9016b01f5256220895aa6",
+      "d32b92d06aa901b501f5297c434b9ca8"
+    ],
+    "input_sha256": "c4c586a5a3e829e8946e29b5bb17b1d05ce647e1d067d5b2f27d502316f5d930",
+    "order": [
+      "37138adf6aa904690235adc568efbd12",
+      "d32b92d06aa9016b01f5256220895aa6",
+      "6d00d0e56aa951f90002e94a6c663627",
+      "d32b92d06aa8fb0601f4c7cf42f8038a",
+      "2612439e6aa91474033da2c867ee8bb2",
+      "650815a96aa951c20001cd165090c2cf",
+      "d023402f6ac6fc190118d5a6548f6881",
+      "d32b92d06aa901b501f5297c434b9ca8"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 8,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 0.5,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 0.5,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 4298,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "2612439e6aa91474033da2c867ee8bb2",
+      "37138adf6aa904690235adc568efbd12",
+      "650815a96aa951c20001cd165090c2cf",
+      "6d00d0e56aa951f90002e94a6c663627",
+      "d023402f6ac6fc190118d5a6548f6881",
+      "d32b92d06aa8fb0601f4c7cf42f8038a",
+      "d32b92d06aa9016b01f5256220895aa6",
+      "d32b92d06aa901b501f5297c434b9ca8"
+    ],
+    "input_sha256": "c4c586a5a3e829e8946e29b5bb17b1d05ce647e1d067d5b2f27d502316f5d930",
+    "order": [
+      "37138adf6aa904690235adc568efbd12",
+      "d32b92d06aa9016b01f5256220895aa6",
+      "6d00d0e56aa951f90002e94a6c663627",
+      "d32b92d06aa8fb0601f4c7cf42f8038a",
+      "2612439e6aa91474033da2c867ee8bb2",
+      "650815a96aa951c20001cd165090c2cf",
+      "d023402f6ac6fc190118d5a6548f6881",
+      "d32b92d06aa901b501f5297c434b9ca8"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 8,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 0.5,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 0.5,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 12031,
+      "rank_ms": 4298,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q030",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

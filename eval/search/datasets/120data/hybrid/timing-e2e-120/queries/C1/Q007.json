@@ -1,0 +1,113 @@
+{
+  "architecture": "C1",
+  "query_id": "Q007",
+  "query": "基站平移",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 12576,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 4,
+      "duration_ms": 4
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 265,
+      "duration_ms": 265
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 265,
+      "end_ms": 265,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 2,
+      "end_ms": 10798,
+      "duration_ms": 10795
+    },
+    {
+      "name": "rerank_v21",
+      "start_ms": 10798,
+      "end_ms": 12576,
+      "duration_ms": 1777
+    },
+    {
+      "name": "assembly",
+      "start_ms": 12576,
+      "end_ms": 12576,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [
+    "d023402f6ac70595011a0f0c5114290c"
+  ],
+  "rag_ids": [
+    "d023402f6ac70595011a0f0c5114290c"
+  ],
+  "llm_ids": [
+    "d023402f6ac70595011a0f0c5114290c"
+  ],
+  "pool_ids": [
+    "d023402f6ac70595011a0f0c5114290c"
+  ],
+  "order": [
+    "d023402f6ac70595011a0f0c5114290c"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 4,
+      "total": 4
+    },
+    "request_id": "3168fbcf-412f-44b5-a5cf-6a2cf6abe392",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "calls": [
+      {
+        "latency_ms": 4559,
+        "request_id": "459f9610-84e5-4e4d-804a-08a4057461f5",
+        "input_tokens": 349,
+        "output_tokens": 195,
+        "list_price_estimate_cny": 0.001129,
+        "failure": ""
+      },
+      {
+        "latency_ms": 6232,
+        "request_id": "2d8d089a-2c3f-4f73-a006-27f7cfb47358",
+        "input_tokens": 883,
+        "output_tokens": 440,
+        "list_price_estimate_cny": 0.002643,
+        "failure": ""
+      }
+    ]
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "d023402f6ac70595011a0f0c5114290c"
+    ],
+    "call_count": 1,
+    "request_id": "ba8328d1-b125-4960-a3d1-b3bb7326f33a"
+  },
+  "metrics": {
+    "recall_at_15": 1,
+    "precision_returned": 1,
+    "ndcg_at_15": 1,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

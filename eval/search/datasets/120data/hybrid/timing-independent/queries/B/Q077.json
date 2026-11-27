@@ -1,0 +1,94 @@
+{
+  "architecture": "B",
+  "query_id": "Q077",
+  "query": "全站仪怎么进行导线测量？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 2495,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 2,
+      "duration_ms": 2
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 392,
+      "duration_ms": 392
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 392,
+      "end_ms": 393,
+      "duration_ms": 0
+    },
+    {
+      "name": "rerank_v21",
+      "start_ms": 393,
+      "end_ms": 2495,
+      "duration_ms": 2102
+    },
+    {
+      "name": "assembly",
+      "start_ms": 2495,
+      "end_ms": 2495,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "345cf9926aafabaf00b5db7200724293",
+    "37138adf6aa90299023589e72b18c17b",
+    "2612439e6aa14a4e0288f6ab1749272b"
+  ],
+  "llm_ids": [],
+  "pool_ids": [
+    "2612439e6aa14a4e0288f6ab1749272b",
+    "345cf9926aafabaf00b5db7200724293",
+    "37138adf6aa90299023589e72b18c17b"
+  ],
+  "order": [
+    "2612439e6aa14a4e0288f6ab1749272b",
+    "345cf9926aafabaf00b5db7200724293",
+    "37138adf6aa90299023589e72b18c17b"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 10,
+      "total": 10
+    },
+    "request_id": "d6d8fc0d-16b9-493c-ae47-fdad00e0d2ef",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "NOT_USED",
+    "reason": "",
+    "ranked_by": "",
+    "calls": []
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "2612439e6aa14a4e0288f6ab1749272b",
+      "345cf9926aafabaf00b5db7200724293",
+      "37138adf6aa90299023589e72b18c17b"
+    ],
+    "call_count": 1,
+    "request_id": "cea009a5-3bae-4a81-ba5f-068089a09e8e"
+  },
+  "metrics": {
+    "recall_at_15": null,
+    "precision_returned": 0,
+    "ndcg_at_15": null,
+    "hit_at_1": 0,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

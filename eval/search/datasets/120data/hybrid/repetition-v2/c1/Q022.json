@@ -1,0 +1,43 @@
+{
+  "complete": true,
+  "repetition": 1,
+  "arm": "C1",
+  "query_id": "Q022",
+  "query": "面积测量",
+  "candidate_ids": [
+    "37138adf6aa900e00235378612b8a0e1"
+  ],
+  "historical_input_sha256": "f68ea97eebac115da2b5aa62e07875c14ec352c2734ee1be1eb53d188c7c7720",
+  "schema_sha256": "c044c2f968ba93c19205aca0ff63f41a12bf58a671896e93a04a506341411966",
+  "request_body_sha256": "5b312c899f4d3c983da85612fa58f1e7ffad85b3672280e29f64c60df4085815",
+  "model_id": "hy3",
+  "params": {
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": "json_schema"
+  },
+  "raw_response": "{\"ratings\": {\"37138adf6aa900e00235378612b8a0e1\": \"DIRECT\"}}",
+  "ratings": {
+    "37138adf6aa900e00235378612b8a0e1": "DIRECT"
+  },
+  "format_anomalies": {
+    "status": "OK",
+    "reason": "",
+    "missing": [],
+    "extra": [],
+    "illegal": []
+  },
+  "final_order": [
+    "37138adf6aa900e00235378612b8a0e1"
+  ],
+  "latency_ms": 2015,
+  "prompt_tokens": 566,
+  "completion_tokens": 29,
+  "request_id": "",
+  "list_price_estimate_cny": 0.000682,
+  "cost_is_bill": false,
+  "call_count": 1,
+  "retry_count": 0
+}

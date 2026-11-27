@@ -1,0 +1,132 @@
+{
+  "complete": true,
+  "layer": "fixed-keyword-rag",
+  "query_id": "Q070",
+  "query": "怎么让仪器自动采点？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "candidate_ids": [
+    "d023402f6ac70b1e011ab6ac599bc59e"
+  ],
+  "input_sha256": "e4466211595c821d8f5f421f680d1227fc2e0cc2c9ccf90e57a826cfb5293076",
+  "historical_dual_lane_rrf": {
+    "kind": "historical-dual-lane-rrf",
+    "not_group_a": true,
+    "order": [
+      "d023402f6ac70b1e011ab6ac599bc59e"
+    ],
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": null,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "d023402f6ac70b1e011ab6ac599bc59e"
+    ],
+    "candidate_ids": [
+      "d023402f6ac70b1e011ab6ac599bc59e"
+    ],
+    "input_sha256": "e4466211595c821d8f5f421f680d1227fc2e0cc2c9ccf90e57a826cfb5293076",
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "d023402f6ac70b1e011ab6ac599bc59e": "DIRECT"
+      },
+      "parsed_ratings": {
+        "d023402f6ac70b1e011ab6ac599bc59e": "DIRECT"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "d023402f6ac70b1e011ab6ac599bc59e"
+      ],
+      "raw_content": "{\"ratings\": {\"d023402f6ac70b1e011ab6ac599bc59e\": \"DIRECT\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"怎么让仪器自动采点？\",\"candidates\":[{\"id\":\"d023402f6ac70b1e011ab6ac599bc59e\",\"title\":\"司南仪器自动测量\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"\",\"intro\":\"司南自动测量功能，支持按时间或距离间隔自动采集点位，固定解达标后自动记录坐标，减少手动点击操作，适合地形测绘、断面采集，提升外业测点效率。\"}]}",
+      "input_sha256": "e4466211595c821d8f5f421f680d1227fc2e0cc2c9ccf90e57a826cfb5293076",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 576,
+      "completion_tokens": 29,
+      "latency_ms": 1763,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.000692,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 1763,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  }
+}

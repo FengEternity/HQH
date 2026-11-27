@@ -1,0 +1,26 @@
+{
+  "baseline": 0.6,
+  "goal": {
+    "label": "0.518092",
+    "raw": 0.5180921763704607,
+    "hex": "3fe094360b3a6310",
+    "comparison": "cosine >= raw，然后按 cosine desc、publishedAt desc、video_id asc 取前 30",
+    "defined_by": [
+      {
+        "query_id": "Q090",
+        "video_id": "2612439e6aa8ff88033a6c8a74bd68d0",
+        "cosine": 0.5180921763704607
+      }
+    ],
+    "recall": 0.850977366255144,
+    "valid_returns": 108,
+    "no_match_nonempty": 5,
+    "rounded_list_diffs": 0
+  },
+  "best": {
+    "label": "0.383247",
+    "raw": 0.38324738490716886,
+    "hex": "3fd887200a1d0b4b",
+    "recall": 0.9346009700176366
+  }
+}

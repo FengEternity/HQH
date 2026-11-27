@@ -1,0 +1,45 @@
+{
+  "complete": true,
+  "arm": "C1",
+  "query_id": "Q010",
+  "plan": "new",
+  "status": "OK",
+  "reason": "",
+  "order": [
+    "d32b92d06aa0d9060178d6ed0ddea39d",
+    "650815a96ab79acf00fd6fb869c5c3c9",
+    "025756256acb44ed0086d1d46ce831be",
+    "345cf9926aa94e9200027f73664d7a9c",
+    "345cf9926aa94de70002728e68f8fe51",
+    "37138adf6aa0d81601adb32e7c46965d",
+    "c31d1f8a6ab79a740113a0d344abde55",
+    "6d00d0e56aa9502b0002bce042f533fd",
+    "d32b92d06aa9034401f5445d7debc6eb",
+    "ff49d0d36acf527c0087881c001401ef"
+  ],
+  "call_count": 1,
+  "input_tokens": 1364,
+  "output_tokens": 251,
+  "list_price_cny": 0.002368,
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 10,
+    "precision_defined": true,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": 1,
+      "precision": 0.2,
+      "ndcg": 1,
+      "hit_at_1": 1
+    },
+    "end_to_end": {
+      "recall": 1,
+      "precision": 0.2,
+      "ndcg": 1,
+      "hit_at_1": 1
+    },
+    "empty_status": "HAS_RESULTS"
+  }
+}

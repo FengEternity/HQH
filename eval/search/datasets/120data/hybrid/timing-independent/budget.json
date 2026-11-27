@@ -1,0 +1,17 @@
+{
+  "printed_before_model_calls": true,
+  "http_auto_retry": false,
+  "limits": {
+    "embed": 48,
+    "recall_A": 36,
+    "recall_C1": 36,
+    "recall_C2": 36,
+    "b_rerank": 12,
+    "c1_rerank": 12,
+    "c2": 12
+  },
+  "recall_total_limit": 108,
+  "concurrency": "四套架构串行，12 条查询串行。同一条内部的关键词、向量和主动召回并行，外层单调时钟从架构收到查询计到结果可返回。",
+  "cache": "每套架构自己冷嵌入。不复用另一套的召回或重排，也不读旧的查询向量缓存。",
+  "note": "上限按已发尝试累计。空池不发排序请求。待核尝试继续占预算，不自动重发。"
+}

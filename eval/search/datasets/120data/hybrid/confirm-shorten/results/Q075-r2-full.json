@@ -1,0 +1,13 @@
+{
+  "query_id": "Q075",
+  "round": 2,
+  "arm": "full",
+  "timed_out": false,
+  "latency_ms": 14709,
+  "content": "<tool_calls:6124c78e>\n<tool_call:6124c78e>find_videos<tool_sep:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n<arg_value:6124c78e>施工坐标",
+  "judged": {
+    "status": "FAILED",
+    "reason": "FINAL_FORMAT",
+    "accepted": []
+  }
+}

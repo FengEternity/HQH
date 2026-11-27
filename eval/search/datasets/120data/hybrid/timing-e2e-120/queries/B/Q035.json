@@ -1,0 +1,86 @@
+{
+  "architecture": "B",
+  "query_id": "Q035",
+  "query": "NFC连接",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 2068,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 2,
+      "duration_ms": 2
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 389,
+      "duration_ms": 389
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 389,
+      "end_ms": 389,
+      "duration_ms": 0
+    },
+    {
+      "name": "rerank_v21",
+      "start_ms": 389,
+      "end_ms": 2068,
+      "duration_ms": 1679
+    },
+    {
+      "name": "assembly",
+      "start_ms": 2068,
+      "end_ms": 2068,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [
+    "95a7b0886ac6fe2600fc648c06278644"
+  ],
+  "rag_ids": [],
+  "llm_ids": [],
+  "pool_ids": [
+    "95a7b0886ac6fe2600fc648c06278644"
+  ],
+  "order": [
+    "95a7b0886ac6fe2600fc648c06278644"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 4,
+      "total": 4
+    },
+    "request_id": "d06c5fec-393d-4e73-99bf-be3f7acc9f0d",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "NOT_USED",
+    "reason": "",
+    "ranked_by": "",
+    "calls": []
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "95a7b0886ac6fe2600fc648c06278644"
+    ],
+    "call_count": 1,
+    "request_id": "ff21e32a-b7fb-44b7-bf7f-e7c3244ec144"
+  },
+  "metrics": {
+    "recall_at_15": 1,
+    "precision_returned": 1,
+    "ndcg_at_15": 1,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

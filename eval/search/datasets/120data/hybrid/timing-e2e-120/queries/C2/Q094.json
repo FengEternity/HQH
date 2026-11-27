@@ -1,0 +1,113 @@
+{
+  "architecture": "C2",
+  "query_id": "Q094",
+  "query": "主机和手簿已经连上，如何把新固件传给主机？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 20465,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 8,
+      "duration_ms": 8
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 470,
+      "duration_ms": 470
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 470,
+      "end_ms": 471,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 4,
+      "end_ms": 20026,
+      "duration_ms": 20022
+    },
+    {
+      "name": "bge",
+      "start_ms": 20026,
+      "end_ms": 20465,
+      "duration_ms": 438
+    },
+    {
+      "name": "assembly",
+      "start_ms": 20465,
+      "end_ms": 20465,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "d32b92d06aa919bb01f6c6fd55a066f8"
+  ],
+  "llm_ids": [],
+  "pool_ids": [
+    "d32b92d06aa919bb01f6c6fd55a066f8"
+  ],
+  "order": [
+    "d32b92d06aa919bb01f6c6fd55a066f8"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 18,
+      "total": 18
+    },
+    "request_id": "38deb1ca-9e76-4eea-ba33-9a38ebcab1f8",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "FAILED",
+    "reason": "TIMEOUT",
+    "ranked_by": "",
+    "calls": [
+      {
+        "latency_ms": 9594,
+        "request_id": "bd6a3c5e-71d3-405d-9c30-1d7e58c20891",
+        "input_tokens": 363,
+        "output_tokens": 439,
+        "list_price_estimate_cny": 0.002119,
+        "failure": ""
+      },
+      {
+        "latency_ms": 10420,
+        "request_id": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "list_price_estimate_cny": null,
+        "failure": "TIMEOUT"
+      }
+    ]
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "d32b92d06aa919bb01f6c6fd55a066f8"
+    ],
+    "call_count": 1,
+    "request_id": "ti_iyhhxi4u5no0fg14bm",
+    "input_tokens": 102,
+    "output_tokens": 0,
+    "list_price_cny": null,
+    "http_status": 200
+  },
+  "metrics": {
+    "recall_at_15": 0.3333333333333333,
+    "precision_returned": 1,
+    "ndcg_at_15": 0.4692787260227565,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "timeout"
+}

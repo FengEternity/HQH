@@ -1,0 +1,181 @@
+{
+  "complete": true,
+  "layer": "fixed-keyword-rag",
+  "query_id": "Q050",
+  "query": "中海达数据怎么传到电脑？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "candidate_ids": [
+    "2612439e6aa8ff88033a6c8a74bd68d0",
+    "37138adf6aa8c22102304eeb0c13480a",
+    "95a7b0886ac6fcf300fc472c6ff9cf9f",
+    "c1dc89f26aa8f97f0318e3550783736e",
+    "d023402f6ac6ff08011926a03b07290f",
+    "d32b92d06aa8fb0601f4c7cf42f8038a",
+    "d32b92d06aa8fc4401f4e01e4fbd9237",
+    "d32b92d06aa8ff4301f50bd257be4030"
+  ],
+  "input_sha256": "2d90c143faa2575cac2c9cd82bb20335afc2e9d30ddc0ce4c5f1697c47f03983",
+  "historical_dual_lane_rrf": {
+    "kind": "historical-dual-lane-rrf",
+    "not_group_a": true,
+    "order": [
+      "c1dc89f26aa8f97f0318e3550783736e",
+      "2612439e6aa8ff88033a6c8a74bd68d0",
+      "37138adf6aa8c22102304eeb0c13480a",
+      "d32b92d06aa8ff4301f50bd257be4030",
+      "95a7b0886ac6fcf300fc472c6ff9cf9f",
+      "d32b92d06aa8fb0601f4c7cf42f8038a",
+      "d023402f6ac6ff08011926a03b07290f",
+      "d32b92d06aa8fc4401f4e01e4fbd9237"
+    ],
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 8,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 0.375,
+        "ndcg": 0.6151177610114408,
+        "hit_at_1": 0
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 0.375,
+        "ndcg": 0.6151177610114408,
+        "hit_at_1": 0
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": null,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "37138adf6aa8c22102304eeb0c13480a",
+      "2612439e6aa8ff88033a6c8a74bd68d0",
+      "95a7b0886ac6fcf300fc472c6ff9cf9f",
+      "c1dc89f26aa8f97f0318e3550783736e",
+      "d023402f6ac6ff08011926a03b07290f",
+      "d32b92d06aa8fb0601f4c7cf42f8038a",
+      "d32b92d06aa8fc4401f4e01e4fbd9237",
+      "d32b92d06aa8ff4301f50bd257be4030"
+    ],
+    "candidate_ids": [
+      "2612439e6aa8ff88033a6c8a74bd68d0",
+      "37138adf6aa8c22102304eeb0c13480a",
+      "95a7b0886ac6fcf300fc472c6ff9cf9f",
+      "c1dc89f26aa8f97f0318e3550783736e",
+      "d023402f6ac6ff08011926a03b07290f",
+      "d32b92d06aa8fb0601f4c7cf42f8038a",
+      "d32b92d06aa8fc4401f4e01e4fbd9237",
+      "d32b92d06aa8ff4301f50bd257be4030"
+    ],
+    "input_sha256": "2d90c143faa2575cac2c9cd82bb20335afc2e9d30ddc0ce4c5f1697c47f03983",
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "2612439e6aa8ff88033a6c8a74bd68d0": "PARTIAL",
+        "37138adf6aa8c22102304eeb0c13480a": "DIRECT",
+        "95a7b0886ac6fcf300fc472c6ff9cf9f": "PARTIAL",
+        "c1dc89f26aa8f97f0318e3550783736e": "PARTIAL",
+        "d023402f6ac6ff08011926a03b07290f": "PARTIAL",
+        "d32b92d06aa8fb0601f4c7cf42f8038a": "UNRELATED",
+        "d32b92d06aa8fc4401f4e01e4fbd9237": "UNRELATED",
+        "d32b92d06aa8ff4301f50bd257be4030": "UNRELATED"
+      },
+      "parsed_ratings": {
+        "2612439e6aa8ff88033a6c8a74bd68d0": "PARTIAL",
+        "37138adf6aa8c22102304eeb0c13480a": "DIRECT",
+        "95a7b0886ac6fcf300fc472c6ff9cf9f": "PARTIAL",
+        "c1dc89f26aa8f97f0318e3550783736e": "PARTIAL",
+        "d023402f6ac6ff08011926a03b07290f": "PARTIAL",
+        "d32b92d06aa8fb0601f4c7cf42f8038a": "UNRELATED",
+        "d32b92d06aa8fc4401f4e01e4fbd9237": "UNRELATED",
+        "d32b92d06aa8ff4301f50bd257be4030": "UNRELATED"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "37138adf6aa8c22102304eeb0c13480a",
+        "2612439e6aa8ff88033a6c8a74bd68d0",
+        "95a7b0886ac6fcf300fc472c6ff9cf9f",
+        "c1dc89f26aa8f97f0318e3550783736e",
+        "d023402f6ac6ff08011926a03b07290f",
+        "d32b92d06aa8fb0601f4c7cf42f8038a",
+        "d32b92d06aa8fc4401f4e01e4fbd9237",
+        "d32b92d06aa8ff4301f50bd257be4030"
+      ],
+      "raw_content": "{\"ratings\": {\"2612439e6aa8ff88033a6c8a74bd68d0\": \"PARTIAL\", \"37138adf6aa8c22102304eeb0c13480a\": \"DIRECT\", \"95a7b0886ac6fcf300fc472c6ff9cf9f\": \"PARTIAL\", \"c1dc89f26aa8f97f0318e3550783736e\": \"PARTIAL\", \"d023402f6ac6ff08011926a03b07290f\": \"PARTIAL\", \"d32b92d06aa8fb0601f4c7cf42f8038a\": \"UNRELATED\", \"d32b92d06aa8fc4401f4e01e4fbd9237\": \"UNRELATED\", \"d32b92d06aa8ff4301f50bd257be4030\": \"UNRELATED\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"中海达数据怎么传到电脑？\",\"candidates\":[{\"id\":\"2612439e6aa8ff88033a6c8a74bd68d0\",\"title\":\"中海达云盘数据导出\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"\",\"intro\":\"Hi‑Survey 手簿外业成果上传云端生成 4 位分享码，微信小程序获取数据文件，无需数据线，快速把测量数据传回手机。\"},{\"id\":\"37138adf6aa8c22102304eeb0c13480a\",\"title\":\"中海达仪器数据文件导出\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"数据传输\",\"intro\":\"中海达 RTK 数据导出实操教学，Hi‑Survey 手簿导出坐标文件，数据转电脑，简单易懂。\"},{\"id\":\"95a7b0886ac6fcf300fc472c6ff9cf9f\",\"title\":\"中海达仪器wifi连接\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"\",\"intro\":\"中海达仪器 WiFi 连接，手簿通过 WiFi 对接 RTK 主机，无线传输数据。快速建立通讯，方便现场测绘作业，提升放样、测点操作便捷性。\"},{\"id\":\"c1dc89f26aa8f97f0318e3550783736e\",\"title\":\"中海达数据导入\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"数据传输\",\"intro\":\"中海达有线数据导入，USB 数据线连接电脑与手簿，开启文件传输，拷贝坐标、图纸文件至设备，Hi‑Survey 匹配模板加载数据，稳定可靠，不受网络限制。\"},{\"id\":\"d023402f6ac6ff08011926a03b07290f\",\"title\":\"中海达仪器蓝牙连接\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"\",\"intro\":\"中海达仪器蓝牙连接，手簿通过蓝牙与 RTK 主机建立无线通讯，传输测点数据。连接稳定，适配野外测绘，满足放样、采集等常规测量作业需求。\"},{\"id\":\"d32b92d06aa8fb0601f4c7cf42f8038a\",\"title\":\"中海达手簿有线升级\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"升级更新\",\"intro\":\"中海达手簿有线升级，USB 线连接电脑，官网下载安装包拷贝至手簿，本地执行安装，完成手簿系统与 Hi‑Survey 软件更新。\"},{\"id\":\"d32b92d06aa8fc4401f4e01e4fbd9237\",\"title\":\"中海达主机固件有线升级\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"更新升级\",\"intro\":\"中海达主机固件有线升级，USB 数据线直连电脑，将固件包拷贝至主机任意盘，断开连线重启主机，设备自动识别并完成主机固件更新。\"},{\"id\":\"d32b92d06aa8ff4301f50bd257be4030\",\"title\":\"中海达云盘数据导入\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"\",\"intro\":\"中海达云盘可通过微信小程序上传文件生成提取码，Hi‑Survey 手簿联网输入提取码无线导入图纸与坐标数据，无需数据线，便捷完成外业数据接收。\"}]}",
+      "input_sha256": "2d90c143faa2575cac2c9cd82bb20335afc2e9d30ddc0ce4c5f1697c47f03983",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 1171,
+      "completion_tokens": 210,
+      "latency_ms": 3244,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.0020109999999999998,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 8,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 0.375,
+        "ndcg": 0.9673387413348702,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 0.375,
+        "ndcg": 0.9673387413348702,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 3244,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  }
+}

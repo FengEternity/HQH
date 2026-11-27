@@ -1,0 +1,186 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q084",
+  "query": "外业采集的点位如何交给内业做图？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_EMPTY",
+    "ranked_by": "",
+    "proposed_ids": [],
+    "accepted_ids": [],
+    "latency_ms": 11807,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 4,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 359,
+        "completion_tokens": 533,
+        "latency_ms": 6746,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户问：\"外业采集的点位如何交给内业做图？\"\n\n我需要为这个测量仪器讲解小程序找已上架的讲解视频。用户原句可能不是视频里的写法，我需要把原句改写成更短的词，多次调用 find_videos。\n\n原句：\"外业采集的点位如何交给内业做图？\"\n\n可以拆分成短查询：\n- \"外业采集\" \n- \"点位\"\n- \"内业做图\"\n- \"外业点位\"\n- \"点位导入\"\n- \"数据导出\"\n- \"数据导入\"\n\n让我想想测量仪器的场景。外业采集点位，交给内业做图。这里可能涉及的流程是：\n- 外业采集数据\n- 数据导出/传输\n- 内业导入数据\n- 成图/绘图\n\n我应该把原句改写成更短的词，多次调用 find_videos。\n\n可能的短查询：\n1. \"外业采集\"\n2. \"点位数据\"\n3. \"内业成图\"\n4. \"数据导出\"\n5. \"数据导入\"\n6. \"点位导入\"\n\n让我先尝试几个。我应该把这些独立的调用放在同一个block里，因为它们之间没有依赖关系。\n\n让我先改写：\n- \"外业采集点位\" -> 可能太长\n- \"外业采集\"\n- \"内业做图\" -> \"内业制图\" 或 \"内业成图\"\n- \"点位导出\"\n- \"数据交接\"\n\n让我从最相关的开始：\n1. \"外业采集\"\n2. \"内业制图\"\n3. \"点位数据\"\n4. \"数据导出\"\n\n我先调用这几个。\n\n实际上，让我更系统一点。用户问的是流程：外业采集的点位如何交给内业做图。\n\n关键概念：\n- 外业 (field)\n- 内业 (office)\n- 点位 (points)\n- 采集 (collection)\n- 做图/制图 (mapping/drawing)\n- 交接/传输/导出/导入 (transfer/export/import)\n\n短查询尝试：\n1. \"外业采集\"\n2. \"内业制图\"\n3. \"点位导入\"\n4. \"数据导出\"\n\n让我并行调用这些"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 275,
+        "completion_tokens": 406,
+        "latency_ms": 5061,
+        "response_model": "hy3",
+        "content": "[]",
+        "reasoning_content": "用户要求：找已上架的讲解视频，关于“外业采集的点位如何交给内业做图？”\n用户原句：“外业采集的点位如何交给内业做图？”\n我改写成更短的词，多次调用 find_videos。\nfind_videos 只认整句连续出现：把「怎么设置账号」收成「账号设置」才查得到。\n\n上一轮我调用了：\n1. 外业采集 -> cards: []\n2. 内业制图 -> cards: []\n3. 点位导入 -> cards: []\n4. 数据导出 -> 次数用尽，未执行。\n\n现在次数用尽（budget_exhausted: true），找齐或次数用尽后，最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。id 必须来自本轮 find_videos 返回的卡片，不要自己编。\n\n本轮（上一轮）find_videos 返回的卡片全是空（cards: []），没有返回任何视频 id。\n所以相关的视频 id 集合为空。\n最后一轮只输出一个 JSON 数组，元素是认定的相关视频 id。既然没有卡片返回，数组就是空数组。\n\n注意：上一轮我已经调用了 find_videos，现在达到了次数上限，我需要“最后一轮只输出一个 JSON 数组”。\n不需要再调用工具了，直接输出 JSON 数组。\n\n数组应该是 []，因为没有任何 id 被返回。\n\n确认规则：“最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。id 必须来自本轮 find_videos 返回的卡片，不要自己编。”\n本轮 find_videos 返回的卡片都是空，所以没有 id。输出 []。\n\n等等，System 说“找齐或次数用尽后，最后一轮只输出一个 JSON 数组”。这里次数用尽了，所以我应该直接输出 JSON 数组，不再调用工具，也不闲聊。\n\n所以输出：\n[]"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": false,
+    "llm_status": "OK_EMPTY",
+    "candidate_ids": [],
+    "order": [],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 0,
+      "precision_defined": false,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0,
+        "precision": null,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "end_to_end": {
+        "recall": 0,
+        "precision": null,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "empty_status": "EMPTY"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 11807,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "NO_CANDIDATES",
+    "reason": "NO_CANDIDATES",
+    "candidate_ids": [],
+    "input_sha256": "",
+    "order": [],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 0,
+      "precision_defined": false,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0,
+        "precision": null,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "end_to_end": {
+        "recall": 0,
+        "precision": null,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "empty_status": "EMPTY"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": true,
+    "status": "NO_CANDIDATES",
+    "reason": "NO_CANDIDATES",
+    "candidate_ids": [],
+    "input_sha256": "",
+    "order": [],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 0,
+      "precision_defined": false,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0,
+        "precision": null,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "end_to_end": {
+        "recall": 0,
+        "precision": null,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "empty_status": "EMPTY"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 11807,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q084",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

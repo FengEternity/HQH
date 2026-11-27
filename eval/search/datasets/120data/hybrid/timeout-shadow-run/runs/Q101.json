@@ -1,0 +1,64 @@
+{
+  "query_id": "Q101",
+  "expected_match": "Yes",
+  "role": "window",
+  "reason": "OK_EMPTY",
+  "bucket": "legal_empty",
+  "judgeable": true,
+  "triggered": false,
+  "calls": [
+    {
+      "query": "手簿配对",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "主机配对",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "自动配对",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "快速配对",
+      "executed": false,
+      "video_ids": []
+    }
+  ],
+  "fallback_ids": [],
+  "control_top15": [
+    "f12163ca6ac7021800f7337465f0c3eb"
+  ],
+  "shadow_top15": [
+    "f12163ca6ac7021800f7337465f0c3eb"
+  ],
+  "control": {
+    "returned": 1,
+    "relevant": 0,
+    "unlabeled": 1,
+    "recall": 0,
+    "precision": 0,
+    "hit10": 0,
+    "first_relevant_rank": null
+  },
+  "shadow": {
+    "returned": 1,
+    "relevant": 0,
+    "unlabeled": 1,
+    "recall": 0,
+    "precision": 0,
+    "hit10": 0,
+    "first_relevant_rank": null
+  },
+  "diff": {
+    "added_relevant": [],
+    "added_unlabeled": [],
+    "displaced_relevant": []
+  },
+  "first_changed": false,
+  "empty_to_nonempty": false,
+  "model_calls_added_by_shadow": 0
+}

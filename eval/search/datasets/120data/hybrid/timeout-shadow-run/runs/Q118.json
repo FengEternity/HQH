@@ -1,0 +1,77 @@
+{
+  "query_id": "Q118",
+  "expected_match": "No",
+  "role": "window",
+  "reason": "TIMEOUT",
+  "bucket": "timeout_with_cards",
+  "judgeable": true,
+  "triggered": true,
+  "calls": [
+    {
+      "query": "静态数据采集",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "数据处理",
+      "executed": true,
+      "video_ids": [
+        "37138adf6aa0d81601adb32e7c46965d"
+      ]
+    },
+    {
+      "query": "坐标转换",
+      "executed": true,
+      "video_ids": [
+        "2612439e6aa0d5df027dabba60e15ed6",
+        "650815a96aafa5e500701ad512cf3789"
+      ]
+    },
+    {
+      "query": "坐标处理",
+      "executed": false,
+      "video_ids": []
+    }
+  ],
+  "fallback_ids": [
+    "37138adf6aa0d81601adb32e7c46965d",
+    "2612439e6aa0d5df027dabba60e15ed6",
+    "650815a96aafa5e500701ad512cf3789"
+  ],
+  "control_top15": [],
+  "shadow_top15": [
+    "37138adf6aa0d81601adb32e7c46965d",
+    "2612439e6aa0d5df027dabba60e15ed6",
+    "650815a96aafa5e500701ad512cf3789"
+  ],
+  "control": {
+    "returned": 0,
+    "relevant": 0,
+    "unlabeled": 0,
+    "recall": null,
+    "precision": null,
+    "hit10": 0,
+    "first_relevant_rank": null
+  },
+  "shadow": {
+    "returned": 3,
+    "relevant": 0,
+    "unlabeled": 3,
+    "recall": null,
+    "precision": 0,
+    "hit10": 0,
+    "first_relevant_rank": null
+  },
+  "diff": {
+    "added_relevant": [],
+    "added_unlabeled": [
+      "37138adf6aa0d81601adb32e7c46965d",
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "650815a96aafa5e500701ad512cf3789"
+    ],
+    "displaced_relevant": []
+  },
+  "first_changed": true,
+  "empty_to_nonempty": true,
+  "model_calls_added_by_shadow": 0
+}

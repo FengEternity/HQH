@@ -1,0 +1,27 @@
+{
+  "printed_before_model_calls": true,
+  "sample": "full",
+  "queries": 120,
+  "http_auto_retry": false,
+  "limits": {
+    "embed": 480,
+    "recall_A": 360,
+    "recall_C1": 360,
+    "recall_C2": 360,
+    "b_rerank": 120,
+    "c1_rerank": 120,
+    "c2": 120
+  },
+  "recall_total_limit": 1080,
+  "concurrency": "四套架构串行，120 条查询串行。同一条内部的关键词、向量和主动召回并行，外层单调时钟从架构收到查询计到结果可返回。",
+  "cache": "每套架构自己冷嵌入。不复用另一套的召回或重排，也不读旧的查询向量缓存。12 条试运行的结果不并入这次全量分位。",
+  "estimate_not_a_bill": {
+    "hy3_if_three_recall_passes_match_official_known_cny": 1.656204,
+    "hy3_official_recall_note": "正式实验单遍召回已知 ¥0.552068，按三套各自再跑一遍估算。超时缺 Token 的部分仍然未知。",
+    "b_if_about_80_nonempty_cny": 0.099433,
+    "c1_if_about_95_nonempty_cny": 0.118455,
+    "embed_list_price_cny": null,
+    "c2_list_price_cny": null
+  },
+  "note": "上限按已发尝试累计。空池不发排序请求。待核尝试继续占预算，不自动重发。上面的金额是估算，不是账单，也不是硬上限。超过次数上限就停止。"
+}

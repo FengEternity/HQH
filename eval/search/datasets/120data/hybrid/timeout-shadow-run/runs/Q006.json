@@ -1,0 +1,83 @@
+{
+  "query_id": "Q006",
+  "expected_match": "Yes",
+  "role": "window",
+  "reason": "OK_NONEMPTY",
+  "bucket": "legal_nonempty",
+  "judgeable": true,
+  "triggered": false,
+  "calls": [
+    {
+      "query": "中海达参数",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "参数计算",
+      "executed": true,
+      "video_ids": [
+        "2612439e6aa0d5df027dabba60e15ed6",
+        "2f65da756aec4e0c00bd5af3460accd4",
+        "37138adf6aa900e00235378612b8a0e1",
+        "650815a96aafa5e500701ad512cf3789",
+        "d32b92d06aa8c17001f1213444b6d8e0",
+        "ff49d0d36acdd6c5006156bd2b258871"
+      ]
+    },
+    {
+      "query": "中海达",
+      "executed": true,
+      "video_ids": [
+        "2612439e6aa0d5df027dabba60e15ed6",
+        "2612439e6aa8ff88033a6c8a74bd68d0",
+        "345cf9926ab495c20137a840277ddf80",
+        "345cf9926ab499a601386c5d0996556d",
+        "37138adf6aa8b330022ebcc46e61c492",
+        "37138adf6aa8c22102304eeb0c13480a",
+        "5ff1e8726ac704a2010a438a43fa1155",
+        "650815a96aafc78300737791465cb258"
+      ]
+    }
+  ],
+  "fallback_ids": [],
+  "control_top15": [
+    "2612439e6aa0d5df027dabba60e15ed6",
+    "37138adf6aa8c22102304eeb0c13480a",
+    "f12163ca6ac7042b00f75df60649eb7e",
+    "5ff1e8726ac704a2010a438a43fa1155",
+    "d32b92d06aa8c17001f1213444b6d8e0"
+  ],
+  "shadow_top15": [
+    "2612439e6aa0d5df027dabba60e15ed6",
+    "37138adf6aa8c22102304eeb0c13480a",
+    "f12163ca6ac7042b00f75df60649eb7e",
+    "5ff1e8726ac704a2010a438a43fa1155",
+    "d32b92d06aa8c17001f1213444b6d8e0"
+  ],
+  "control": {
+    "returned": 5,
+    "relevant": 2,
+    "unlabeled": 3,
+    "recall": 1,
+    "precision": 0.4,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "shadow": {
+    "returned": 5,
+    "relevant": 2,
+    "unlabeled": 3,
+    "recall": 1,
+    "precision": 0.4,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "diff": {
+    "added_relevant": [],
+    "added_unlabeled": [],
+    "displaced_relevant": []
+  },
+  "first_changed": false,
+  "empty_to_nonempty": false,
+  "model_calls_added_by_shadow": 0
+}

@@ -1,0 +1,110 @@
+{
+  "complete": true,
+  "arm": "C2",
+  "query_id": "Q022",
+  "query": "面积测量",
+  "expected_match": "Yes",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "endpoint": "https://api.siliconflow.cn/v1/rerank",
+  "candidate_ids": [
+    "37138adf6aa900e00235378612b8a0e1"
+  ],
+  "candidate_documents": [
+    "标题：南方面测量\n品牌：南方\n型号：\n标签：基础测量\n简介：南方 RTK 面测量，工程之星采集地块边界拐点自动构面，实时计算面积周长，保存面要素，高效完成土地确权、堆场等面状测绘作业。"
+  ],
+  "metadata_source": "fixed_b_same_pool_user_message",
+  "input_sha256": "e4be960a4c53e8d2e350c104027eb509e4fd2665dace97abd29869c1daa6ab06",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "request_body": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "query": "面积测量",
+    "documents": [
+      "标题：南方面测量\n品牌：南方\n型号：\n标签：基础测量\n简介：南方 RTK 面测量，工程之星采集地块边界拐点自动构面，实时计算面积周长，保存面要素，高效完成土地确权、堆场等面状测绘作业。"
+    ],
+    "top_n": 1,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a1efa3d507715eb8552e61f80328f2",
+    "results": [
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.3294440507888794
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 76,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 76,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "relevance_scores": [
+    {
+      "index": 0,
+      "video_id": "37138adf6aa900e00235378612b8a0e1",
+      "relevance_score": 0.3294440507888794
+    }
+  ],
+  "final_order": [
+    "37138adf6aa900e00235378612b8a0e1"
+  ],
+  "request_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "http_status": 200,
+      "latency_ms": 91,
+      "request_id": "ti_wysr0irmlhpc4jtv90",
+      "error": ""
+    }
+  ],
+  "request_latency_ms": 91,
+  "input_tokens": 76,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 76,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_wysr0irmlhpc4jtv90",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "abort": false,
+  "status": "OK",
+  "failure_reason": "",
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 1,
+    "precision_defined": true,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": 0.25,
+      "precision": 1,
+      "ndcg": 0.3903800499921017,
+      "hit_at_1": 1
+    },
+    "end_to_end": {
+      "recall": 0.25,
+      "precision": 1,
+      "ndcg": 0.3903800499921017,
+      "hit_at_1": 1
+    },
+    "empty_status": "HAS_RESULTS"
+  }
+}

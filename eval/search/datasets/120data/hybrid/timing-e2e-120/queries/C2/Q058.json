@@ -1,0 +1,167 @@
+{
+  "architecture": "C2",
+  "query_id": "Q058",
+  "query": "怎么在图纸上选点放样？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 13405,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 7,
+      "duration_ms": 7
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 325,
+      "duration_ms": 325
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 325,
+      "end_ms": 325,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 4,
+      "end_ms": 12804,
+      "duration_ms": 12800
+    },
+    {
+      "name": "bge",
+      "start_ms": 12804,
+      "end_ms": 13405,
+      "duration_ms": 600
+    },
+    {
+      "name": "assembly",
+      "start_ms": 13405,
+      "end_ms": 13405,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "7656f58f6ac9e03a0000d559784db0f3",
+    "345cf9926ab495c20137a840277ddf80",
+    "650815a96ab798ef00fd62ef044df5ff",
+    "d32b92d06aa9003801f5167547131844",
+    "345cf9926ab499a601386c5d0996556d",
+    "f12163ca6ac7012700f720907041fafb",
+    "7656f58f6acdaa4e0028e8fa5b6018d3",
+    "7656f58f6accdbf70021023577434562",
+    "5ff1e8726ac700340109e2d6330baad3",
+    "95a7b0886ac8c17d012944450298f83f",
+    "650815a96aafc78300737791465cb258",
+    "345cf9926ab49eb4013909814d532a20",
+    "025756256ac9de0f0000fb366d2a10bf",
+    "7656f58f6aca2b750003dcff266a28e0"
+  ],
+  "llm_ids": [
+    "5ff1e8726ac700340109e2d6330baad3"
+  ],
+  "pool_ids": [
+    "025756256ac9de0f0000fb366d2a10bf",
+    "345cf9926ab495c20137a840277ddf80",
+    "345cf9926ab499a601386c5d0996556d",
+    "345cf9926ab49eb4013909814d532a20",
+    "5ff1e8726ac700340109e2d6330baad3",
+    "650815a96aafc78300737791465cb258",
+    "650815a96ab798ef00fd62ef044df5ff",
+    "7656f58f6ac9e03a0000d559784db0f3",
+    "7656f58f6aca2b750003dcff266a28e0",
+    "7656f58f6accdbf70021023577434562",
+    "7656f58f6acdaa4e0028e8fa5b6018d3",
+    "95a7b0886ac8c17d012944450298f83f",
+    "d32b92d06aa9003801f5167547131844",
+    "f12163ca6ac7012700f720907041fafb"
+  ],
+  "order": [
+    "7656f58f6ac9e03a0000d559784db0f3",
+    "345cf9926ab499a601386c5d0996556d",
+    "d32b92d06aa9003801f5167547131844",
+    "f12163ca6ac7012700f720907041fafb",
+    "345cf9926ab495c20137a840277ddf80",
+    "5ff1e8726ac700340109e2d6330baad3",
+    "650815a96ab798ef00fd62ef044df5ff",
+    "025756256ac9de0f0000fb366d2a10bf",
+    "95a7b0886ac8c17d012944450298f83f",
+    "7656f58f6acdaa4e0028e8fa5b6018d3",
+    "7656f58f6accdbf70021023577434562",
+    "650815a96aafc78300737791465cb258",
+    "345cf9926ab49eb4013909814d532a20",
+    "7656f58f6aca2b750003dcff266a28e0"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 10,
+      "total": 10
+    },
+    "request_id": "d452c201-4ed9-43c5-8240-0c689a53eec2",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "calls": [
+      {
+        "latency_ms": 5974,
+        "request_id": "1606e6b4-1f6e-45f2-ad06-0c1ef42ee6c8",
+        "input_tokens": 356,
+        "output_tokens": 273,
+        "list_price_estimate_cny": 0.001448,
+        "failure": ""
+      },
+      {
+        "latency_ms": 6819,
+        "request_id": "5c678824-08c9-4cf1-a6d5-385dfb8d4454",
+        "input_tokens": 456,
+        "output_tokens": 363,
+        "list_price_estimate_cny": 0.001908,
+        "failure": ""
+      }
+    ]
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "7656f58f6ac9e03a0000d559784db0f3",
+      "345cf9926ab499a601386c5d0996556d",
+      "d32b92d06aa9003801f5167547131844",
+      "f12163ca6ac7012700f720907041fafb",
+      "345cf9926ab495c20137a840277ddf80",
+      "5ff1e8726ac700340109e2d6330baad3",
+      "650815a96ab798ef00fd62ef044df5ff",
+      "025756256ac9de0f0000fb366d2a10bf",
+      "95a7b0886ac8c17d012944450298f83f",
+      "7656f58f6acdaa4e0028e8fa5b6018d3",
+      "7656f58f6accdbf70021023577434562",
+      "650815a96aafc78300737791465cb258",
+      "345cf9926ab49eb4013909814d532a20",
+      "7656f58f6aca2b750003dcff266a28e0"
+    ],
+    "call_count": 1,
+    "request_id": "ti_2yxmlqo2nc1run6bup",
+    "input_tokens": 1351,
+    "output_tokens": 0,
+    "list_price_cny": null,
+    "http_status": 200
+  },
+  "metrics": {
+    "recall_at_15": 1,
+    "precision_returned": 0.7142857142857143,
+    "ndcg_at_15": 0.980332494727632,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

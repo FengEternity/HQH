@@ -1,0 +1,72 @@
+{
+  "query_id": "Q072",
+  "expected_match": "Yes",
+  "role": "window",
+  "reason": "OK_EMPTY",
+  "bucket": "legal_empty",
+  "judgeable": true,
+  "triggered": false,
+  "calls": [
+    {
+      "query": "RTK道路边线",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "道路边线测量",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "RTK测道路",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "RTK边线",
+      "executed": false,
+      "video_ids": []
+    }
+  ],
+  "fallback_ids": [],
+  "control_top15": [
+    "d32b92d06aa8b4d401f036f500b7f489",
+    "2612439e6aa14a4e0288f6ab1749272b",
+    "345cf9926aafabaf00b5db7200724293",
+    "37138adf6aa90299023589e72b18c17b",
+    "d32b92d06aa8c17001f1213444b6d8e0"
+  ],
+  "shadow_top15": [
+    "d32b92d06aa8b4d401f036f500b7f489",
+    "2612439e6aa14a4e0288f6ab1749272b",
+    "345cf9926aafabaf00b5db7200724293",
+    "37138adf6aa90299023589e72b18c17b",
+    "d32b92d06aa8c17001f1213444b6d8e0"
+  ],
+  "control": {
+    "returned": 5,
+    "relevant": 4,
+    "unlabeled": 1,
+    "recall": 1,
+    "precision": 0.8,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "shadow": {
+    "returned": 5,
+    "relevant": 4,
+    "unlabeled": 1,
+    "recall": 1,
+    "precision": 0.8,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "diff": {
+    "added_relevant": [],
+    "added_unlabeled": [],
+    "displaced_relevant": []
+  },
+  "first_changed": false,
+  "empty_to_nonempty": false,
+  "model_calls_added_by_shadow": 0
+}

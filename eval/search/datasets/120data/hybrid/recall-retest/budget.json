@@ -1,0 +1,16 @@
+{
+  "query_runs": 8,
+  "http_per_run": 3,
+  "http_total": 24,
+  "auto_retry": false,
+  "budget_ms": 20000,
+  "max_tool_calls": 3,
+  "historical_recall_runs": 12,
+  "historical_http": 25,
+  "priced_http": 19,
+  "unpriced_http": 6,
+  "historical_list_price_cny": 0.038482,
+  "this_round_estimate_cny": 0.02565466666666667,
+  "cost_is_bill": false,
+  "note": "按这四条在全量计时中三次架构的已知 Token 等比例折到 8 次运行。超时没有 Token，不记为 0 元。这是估算，不是账单，也不是硬上限。"
+}

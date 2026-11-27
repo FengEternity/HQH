@@ -1,0 +1,222 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q016",
+  "query": "中海达导出数据",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "proposed_ids": [
+      "2612439e6aa8ff88033a6c8a74bd68d0",
+      "37138adf6aa8c22102304eeb0c13480a"
+    ],
+    "accepted_ids": [
+      "2612439e6aa8ff88033a6c8a74bd68d0",
+      "37138adf6aa8c22102304eeb0c13480a"
+    ],
+    "latency_ms": 18577,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 3,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 351,
+        "completion_tokens": 493,
+        "latency_ms": 5577,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户想找关于\"中海达导出数据\"的讲解视频。我需要把原句改写成更短的词，多次调用 find_videos。\n\n\"中海达导出数据\"可以拆解为：\n- 中海达\n- 导出数据\n- 数据导出\n- 中海达导出\n\n让我先尝试几个查询。根据规则，find_videos 只认整句连续出现，把原句收成更短的词。\n\n我可以同时调用多个查询，因为它们之间没有依赖关系。\n\n让我尝试：\n1. \"中海达\"\n2. \"导出数据\"\n3. \"数据导出\"\n4. \"中海达导出\"\n\n不过\"中海达\"太短了，可能不够具体。让我想想。用户原句是\"中海达导出数据\"，改写为更短的词。\n\n可能的改写：\n- \"中海达\" - 可能太泛\n- \"导出数据\" - 可能命中\n- \"数据导出\" - 可能命中\n- \"中海达导出\" - 可能命中\n- \"中海达数据\"\n\n让我先做一批查询。考虑到要分步多次调用，我先并行几个独立的查询。\n\n实际上，我应该把\"中海达导出数据\"收成更短的词。比如：\n- \"中海达\"\n- \"导出数据\"\n- \"数据导出\"\n\n我先做这三个独立查询。\n\n不过规则说\"把原句改写成更短的词，多次调用 find_videos\"。所以我应该多次调用，每次用更短的词。\n\n让我先并行调用几个。由于这些查询相互独立，我可以同批次调用。\n\n我先调用：\n1. \"中海达导出\"\n2. \"导出数据\"\n3. \"数据导出\"\n\n这三个并行。然后看结果再决定。\n\n实际上为了覆盖更全，我也可以加上\"中海达\"单独查。但\"中海达\"太宽泛，返回的可能是任意中海达视频。不过这也算相关。\n\n让我先并行调用几个。考虑到不要闲聊，直接调用。\n\n我先做：\n- \"中海达导出\"\n- \"导出数据\"\n- \"数据导出\"\n\n这三个。然后根据结果再查\"中海达\"或其他"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 2279,
+        "completion_tokens": 1250,
+        "latency_ms": 12999,
+        "response_model": "hy3",
+        "content": "[\"2612439e6aa8ff88033a6c8a74bd68d0\",\"37138adf6aa8c22102304eeb0c13480a\"]",
+        "reasoning_content": "用户原句：中海达导出数据\n我需要找中海达相关的导出数据的视频。\n从返回的卡片中筛选中海达品牌的、与数据导出相关的视频：\n\n第一次查询 \"中海达导出\" 返回：\n- c1dc89f26aa8f97f0318e3550783736e: 中海达数据导入 (不是导出，是导入)\n- d32b92d06aa8fb0601f4c7cf42f8038a: 中海达手簿有线升级 (不是导出)\n\n第二次查询 \"导出数据\" 返回：\n- 345cf9926aa94de70002728e68f8fe51: 司南云盘数据导出 (司南)\n- 37138adf6aa9037b02359ad1332f4c93: 司南RTK数据导出 (司南)\n\n第三次查询 \"数据导出\" 返回：\n- 025756256acf69e500d9cb32387b2054: 千寻仪器云盘数据导出 (千寻)\n- 2612439e6aa8ff88033a6c8a74bd68d0: 中海达云盘数据导出 (中海达，相关！)\n- 345cf9926aa94de70002728e68f8fe51: 司南云盘数据导出 (司南)\n- 37138adf6aa0d81601adb32e7c46965d: 南方数据导出 (南方)\n- 37138adf6aa8c22102304eeb0c13480a: 中海达仪器数据文件导出 (中海达，相关！)\n- 37138adf6aa9037b02359ad1332f4c93: 司南RTK数据导出 (司南)\n- c31d1f8a6aa95075000202be452f753f: 千寻仪器数据导出 (千寻)\n- c31d1f8a6ab79a740113a0d344abde55: 南方仪器云盘实景导出 (南方)\n\n中海达相关的导出视频：\n1. 2612439e6aa8ff88033a6c8a74bd68d0: 中海达云盘数据导出\n2. 37138adf6aa8c22102304eeb0c13480a: 中海达仪器数据文件导出\n\n另外，第一次查询\"中海达导出\"没有直接返回导出视频，但第三次查询\"数据导出\"返回了两个中海达的。\n我们还需要确认有没有其他中海达导出相关的，比如\"中海达RTK导出\"或者\"中海达数据文件\"等。\n再看第一次查询\"中海达导出\"：只返回了导入和升级。也许查\"中海达数据\"？\n不过用户原意是“中海达导出数据”，已经查了“中海达导出”、“导出数据”、“数据导出”。\n找齐相关视频：\n- 2612439e6aa8ff88033a6c8a74bd68d0 (中海达云盘数据导出)\n- 37138adf6aa8c22102304eeb0c13480a (中海达仪器数据文件导出)\n\n有没有遗漏？比如查\"中海达RTK\"？\n在第三次\"数据导出\"里已经有\"中海达仪器数据文件导出\"，summary说\"中海达 RTK 数据导出实操教学\"。\n还有\"中海达云盘数据导出\"。\n可以再查一下\"中海达RTK\"或者\"中海达文件\"确认吗？指令说“找齐或次数用尽后，最后一轮只输出一个 JSON 数组”。我目前已经调用了3次（每轮3次工具调用算是一轮？不，我是并行调用了3个find_videos，这算一轮里的多次调用。指令说“多次调用 find_videos... 找齐或次数用尽后，最后一轮只输出一个 JSON 数组”）。\n\n我刚才在一轮里并行调用了3次。现在需要判断找齐没有。\n中海达导出数据，相关的视频应该是品牌为中海达且涉及导出的。\n找出的：\n2612439e6aa8ff88033a6c8a74bd68d0 (中海达云盘数据导出)\n37138adf6aa8c22102304eeb0c13480a (中海达仪器数据文件导出)\n\n为了保险，可以再查\"中海达RTK导出\"或者\"中海达文件导出\"，但可能没必要，因为\"数据导出\"已经返回了所有含\"数据导出\"的卡片，里面中海达的就这两个。第一次查\"中海达导出\"没找到导出视频（可能因为标题没连续出现\"中海达导出\"），但\"数据导出\"里包含了品牌中海达且标题有导出的。\n其实\"中海达云盘数据导出\"标题是\"中海达云盘数据导出\"，包含了\"中海达\"和\"数据导出\"；\"中海达仪器数据文件导出\"标题是\"中海达仪器数据文件导出\"。\n\n我认为已经找齐了中海达的导出数据相关视频。\n最后一轮只输出 JSON 数组，元素是你认定相关的视频 id。\nid 必须来自本轮 find_videos 返回的卡片。\n\n相关 id:\n\"2612439e6aa8ff88033a6c8a74bd68d0\"\n\"37138adf6aa8c22102304eeb0c13480a\"\n\n输出格式：\n[\"2612439e6aa8ff88033a6c8a74bd68d0\",\"37138adf6aa8c22102304eeb0c13480a\"]\n\n不需要其他闲聊。"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": true,
+    "llm_status": "OK",
+    "candidate_ids": [
+      "2612439e6aa8ff88033a6c8a74bd68d0",
+      "37138adf6aa8c22102304eeb0c13480a",
+      "c1dc89f26aa8f97f0318e3550783736e",
+      "d32b92d06aa8ff4301f50bd257be4030"
+    ],
+    "order": [
+      "2612439e6aa8ff88033a6c8a74bd68d0",
+      "37138adf6aa8c22102304eeb0c13480a",
+      "c1dc89f26aa8f97f0318e3550783736e",
+      "d32b92d06aa8ff4301f50bd257be4030"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 4,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 0.5,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 0.5,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 18577,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "2612439e6aa8ff88033a6c8a74bd68d0",
+      "37138adf6aa8c22102304eeb0c13480a",
+      "c1dc89f26aa8f97f0318e3550783736e",
+      "d32b92d06aa8ff4301f50bd257be4030"
+    ],
+    "input_sha256": "4036817911e4db462075da391b5605d29c546f704fb97f67a148dbb4e51c53d8",
+    "order": [
+      "37138adf6aa8c22102304eeb0c13480a",
+      "2612439e6aa8ff88033a6c8a74bd68d0",
+      "c1dc89f26aa8f97f0318e3550783736e",
+      "d32b92d06aa8ff4301f50bd257be4030"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 4,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 0.5,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 0.5,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 2623,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "2612439e6aa8ff88033a6c8a74bd68d0",
+      "37138adf6aa8c22102304eeb0c13480a",
+      "c1dc89f26aa8f97f0318e3550783736e",
+      "d32b92d06aa8ff4301f50bd257be4030"
+    ],
+    "input_sha256": "4036817911e4db462075da391b5605d29c546f704fb97f67a148dbb4e51c53d8",
+    "order": [
+      "37138adf6aa8c22102304eeb0c13480a",
+      "2612439e6aa8ff88033a6c8a74bd68d0",
+      "c1dc89f26aa8f97f0318e3550783736e",
+      "d32b92d06aa8ff4301f50bd257be4030"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 4,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 0.5,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 0.5,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 18577,
+      "rank_ms": 2623,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q016",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

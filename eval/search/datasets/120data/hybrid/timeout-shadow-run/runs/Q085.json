@@ -1,0 +1,70 @@
+{
+  "query_id": "Q085",
+  "expected_match": "Yes",
+  "role": "window",
+  "reason": "TIMEOUT",
+  "bucket": "timeout_with_cards",
+  "judgeable": true,
+  "triggered": true,
+  "calls": [
+    {
+      "query": "点位表导入",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "手簿导入",
+      "executed": true,
+      "video_ids": [
+        "5ff1e8726ac700340109e2d6330baad3",
+        "f12163ca6ac7012700f720907041fafb"
+      ]
+    },
+    {
+      "query": "点位表",
+      "executed": true,
+      "video_ids": []
+    }
+  ],
+  "fallback_ids": [
+    "5ff1e8726ac700340109e2d6330baad3",
+    "f12163ca6ac7012700f720907041fafb"
+  ],
+  "control_top15": [
+    "ff49d0d36acf527c0087881c001401ef"
+  ],
+  "shadow_top15": [
+    "5ff1e8726ac700340109e2d6330baad3",
+    "ff49d0d36acf527c0087881c001401ef",
+    "f12163ca6ac7012700f720907041fafb"
+  ],
+  "control": {
+    "returned": 1,
+    "relevant": 1,
+    "unlabeled": 0,
+    "recall": 0.125,
+    "precision": 1,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "shadow": {
+    "returned": 3,
+    "relevant": 1,
+    "unlabeled": 2,
+    "recall": 0.125,
+    "precision": 0.3333333333333333,
+    "hit10": 1,
+    "first_relevant_rank": 2
+  },
+  "diff": {
+    "added_relevant": [],
+    "added_unlabeled": [
+      "5ff1e8726ac700340109e2d6330baad3",
+      "f12163ca6ac7012700f720907041fafb"
+    ],
+    "displaced_relevant": []
+  },
+  "first_changed": true,
+  "empty_to_nonempty": false,
+  "model_calls_added_by_shadow": 0
+}

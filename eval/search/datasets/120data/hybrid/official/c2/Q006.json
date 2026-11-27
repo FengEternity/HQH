@@ -1,0 +1,166 @@
+{
+  "complete": true,
+  "arm": "C2",
+  "query_id": "Q006",
+  "query": "中海达参数计算",
+  "expected_match": "Yes",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "endpoint": "https://api.siliconflow.cn/v1/rerank",
+  "candidate_ids": [
+    "2612439e6aa0d5df027dabba60e15ed6",
+    "37138adf6aa8c22102304eeb0c13480a",
+    "5ff1e8726ac704a2010a438a43fa1155",
+    "d32b92d06aa8c17001f1213444b6d8e0",
+    "f12163ca6ac7042b00f75df60649eb7e"
+  ],
+  "candidate_documents": [
+    "标题：中海达rtk新建项目及参数计算\n品牌：中海达\n型号：\n标签：新建项目与参数计算\n简介：中海达 RTK 在 Hi‑Survey 新建项目，设置椭球与投影参数获取当地中央子午线，采集控制点添加对应点，解算四参数或高程拟合，完成坐标转换，保障外业测量放样精度。",
+    "标题：中海达仪器数据文件导出\n品牌：中海达\n型号：\n标签：数据传输\n简介：中海达 RTK 数据导出实操教学，Hi‑Survey 手簿导出坐标文件，数据转电脑，简单易懂。",
+    "标题：中海达仪器一键固定设置\n品牌：中海达\n型号：\n标签：\n简介：中海达一键固定设置，在手簿软件配置基准、差分等参数。仪器自动搜索信号并完成解算，快速进入固定作业模式。",
+    "标题：中海达rtk面测量实操\n品牌：中海达\n型号：\n标签：\n简介：中海达 RTK 面测量实操教学，Hi‑Survey 手簿采集边界点，自动计算面积周长，工地测绘简单易懂。",
+    "标题：中海达仪器一键固定功能\n品牌：中海达\n型号：\n标签：\n简介：中海达一键固定功能，可快速完成 RTK 解算，自动获取固定解状态。简化外业操作，缩短等待时间，保障测点与放样作业达到厘米级测量精度。"
+  ],
+  "metadata_source": "fixed_b_same_pool_user_message",
+  "input_sha256": "ccfc1ad5b6c2f8969bbab47d608272619284d74f26afc743c841fd0842a48369",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "request_body": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "query": "中海达参数计算",
+    "documents": [
+      "标题：中海达rtk新建项目及参数计算\n品牌：中海达\n型号：\n标签：新建项目与参数计算\n简介：中海达 RTK 在 Hi‑Survey 新建项目，设置椭球与投影参数获取当地中央子午线，采集控制点添加对应点，解算四参数或高程拟合，完成坐标转换，保障外业测量放样精度。",
+      "标题：中海达仪器数据文件导出\n品牌：中海达\n型号：\n标签：数据传输\n简介：中海达 RTK 数据导出实操教学，Hi‑Survey 手簿导出坐标文件，数据转电脑，简单易懂。",
+      "标题：中海达仪器一键固定设置\n品牌：中海达\n型号：\n标签：\n简介：中海达一键固定设置，在手簿软件配置基准、差分等参数。仪器自动搜索信号并完成解算，快速进入固定作业模式。",
+      "标题：中海达rtk面测量实操\n品牌：中海达\n型号：\n标签：\n简介：中海达 RTK 面测量实操教学，Hi‑Survey 手簿采集边界点，自动计算面积周长，工地测绘简单易懂。",
+      "标题：中海达仪器一键固定功能\n品牌：中海达\n型号：\n标签：\n简介：中海达一键固定功能，可快速完成 RTK 解算，自动获取固定解状态。简化外业操作，缩短等待时间，保障测点与放样作业达到厘米级测量精度。"
+    ],
+    "top_n": 5,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a1efa3cb457c00b6084b7f02d3ac37",
+    "results": [
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.9916302561759949
+      },
+      {
+        "index": 2,
+        "document": null,
+        "relevance_score": 0.49836403131484985
+      },
+      {
+        "index": 3,
+        "document": null,
+        "relevance_score": 0.4471931457519531
+      },
+      {
+        "index": 4,
+        "document": null,
+        "relevance_score": 0.27995622158050537
+      },
+      {
+        "index": 1,
+        "document": null,
+        "relevance_score": 0.07232066988945007
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 408,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 408,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "relevance_scores": [
+    {
+      "index": 0,
+      "video_id": "2612439e6aa0d5df027dabba60e15ed6",
+      "relevance_score": 0.9916302561759949
+    },
+    {
+      "index": 2,
+      "video_id": "5ff1e8726ac704a2010a438a43fa1155",
+      "relevance_score": 0.49836403131484985
+    },
+    {
+      "index": 3,
+      "video_id": "d32b92d06aa8c17001f1213444b6d8e0",
+      "relevance_score": 0.4471931457519531
+    },
+    {
+      "index": 4,
+      "video_id": "f12163ca6ac7042b00f75df60649eb7e",
+      "relevance_score": 0.27995622158050537
+    },
+    {
+      "index": 1,
+      "video_id": "37138adf6aa8c22102304eeb0c13480a",
+      "relevance_score": 0.07232066988945007
+    }
+  ],
+  "final_order": [
+    "2612439e6aa0d5df027dabba60e15ed6",
+    "5ff1e8726ac704a2010a438a43fa1155",
+    "d32b92d06aa8c17001f1213444b6d8e0",
+    "f12163ca6ac7042b00f75df60649eb7e",
+    "37138adf6aa8c22102304eeb0c13480a"
+  ],
+  "request_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "http_status": 200,
+      "latency_ms": 127,
+      "request_id": "ti_jw1nyv4y4l8kt1w2ys",
+      "error": ""
+    }
+  ],
+  "request_latency_ms": 127,
+  "input_tokens": 408,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 408,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_jw1nyv4y4l8kt1w2ys",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "abort": false,
+  "status": "OK",
+  "failure_reason": "",
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 5,
+    "precision_defined": true,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": 1,
+      "precision": 0.4,
+      "ndcg": 0.95583058934618,
+      "hit_at_1": 1
+    },
+    "end_to_end": {
+      "recall": 1,
+      "precision": 0.4,
+      "ndcg": 0.95583058934618,
+      "hit_at_1": 1
+    },
+    "empty_status": "HAS_RESULTS"
+  }
+}

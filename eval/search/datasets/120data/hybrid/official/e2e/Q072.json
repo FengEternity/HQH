@@ -1,0 +1,230 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q072",
+  "query": "RTK怎么测道路边线？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "FAILED",
+    "reason": "TIMEOUT",
+    "ranked_by": "",
+    "proposed_ids": [],
+    "accepted_ids": [],
+    "latency_ms": 20013,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 3,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 355,
+        "completion_tokens": 252,
+        "latency_ms": 3321,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户问的是\"RTK怎么测道路边线？\"。我需要把这个原句改写成更短的词来多次调用find_videos。\n\nRTK是一种测量仪器（实时动态差分定位）。用户想知道怎么用RTK测量道路边线。\n\n我需要把原句改写成更短的连续词组：\n- \"RTK道路边线\"\n- \"道路边线测量\"\n- \"RTK测量\"\n\n让我想想怎么拆分最有效。原句\"RTK怎么测道路边线\"，可以拆成：\n1. \"RTK道路边线\" - 核心组合\n2. \"道路边线测量\" - 测量方法\n3. \"RTK测量\" - 基础查询\n\n我可以并行调用这些查询，因为它们之间没有依赖关系。\n\n让我先尝试几个词：\n- \"RTK道路边线\"\n- \"道路边线\"\n- \"RTK测量\"\n\n先调用这些看看返回"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 3,
+        "prompt_tokens": 389,
+        "completion_tokens": 839,
+        "latency_ms": 13495,
+        "response_model": "hy3",
+        "content": "<tool_calls:6124c78e>\n<tool_call:6124c78e>find_videos<tool_sep:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n<arg_value:6124c78e>道路测量</arg_value:6124c78e>\n</tool_call:6124c78e>\n<tool_call:6124c78e>find_videos<tool_sep:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n<arg_value:6124c78e>边线采集</arg_value:6124c78e>\n</tool_call:6124c78e>\n<tool_call:6124c78e>find_videos<tool_sep:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n<arg_value:6124c78e>RTK放样</arg_value:6124c78e>\n</tool_call:6124c78e>\n</tool_calls:6124c78e>",
+        "reasoning_content": "用户问“RTK怎么测道路边线？”，我尝试了三个查询：\n1. \"RTK道路边线\" -> 空\n2. \"道路边线测量\" -> 空\n3. \"RTK测量\" -> 返回了一个视频：id为\"650815a96aafa5e500701ad512cf3789\"，标题是\"司南新建项目以及参数计算\"，摘要提到\"司南 RTK 万象手簿新建项目与参数计算实操，录入控制点、现场采点，计算参数，工地测绘新手一看就会。\"\n\n这个视频是关于RTK新建项目和参数计算的，虽然不完全是“测道路边线”，但属于RTK测量相关的基础操作。用户原句是“RTK怎么测道路边线”，我改写成短词查了。现在返回的只有这一个相关视频（RTK测量类的）。\n\n因为要求“找齐或次数用尽后，最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。id 必须来自本轮 find_videos 返回的卡片，不要自己编。”\n\n我认定相关的视频 id 就是 \"650815a96aafa5e500701ad512cf3789\"，因为它是在RTK测量查询下返回的，属于RTK测量讲解，虽然不直接是道路边线，但可能是相关基础，或者是目前能找到的唯一RTK相关视频。用户要求找“已上架的讲解视频”来讲解小程序，我找的是相关视频。\n\n我应该输出 JSON 数组，只包含这个 id。\n\n注意：最后一轮只输出一个 JSON 数组，不要闲聊。\n所以输出：\n[\"650815a96aafa5e500701ad512cf3789\"]\n\n等等，我是否需要再查一些词？比如“道路测量”、“边线采集”、“碎部测量”等？用户说“把原句改写成更短的词，多次调用 find_videos”，我刚才用了3次。还可以再试一些，但也可能次数用尽（虽然没有明确说次数限制，但说“找齐或次数用尽后”）。为了更全面，我是否应该再查几个？比如“道路测量”、“放样”、“碎部点”？但原问题核心是RTK测道路边线。已查RTK测量只返回一个。或许查“道路放样”或“中线测量”或“采集点”？\n\n但根据指令，“不要闲聊。找齐或次数用尽后，最后一轮只输出一个 JSON 数组”。我刚才那一轮是多次调用（3次）。我可以在这一轮再调用几次，然后在最终轮输出JSON。或者认为已经找得差不多了，直接输出最终JSON？为了更好满足“多次调用 find_videos”和找齐，我可以再补几个查询，比如“道路测量”、“边线放样”、“坐标采集”。\n\n指令说：“你可以把原句改写成更短的词，多次调用 find_videos... 找齐或次数用尽后，最后一轮只输出一个 JSON 数组”\n\n我刚才那一轮调用了3次，返回了一些结果。我应该继续调用以尝试找齐，然后再输出最终JSON。或者，我刚才那一轮已经是“多次调用”，现在我可以再调用一些，然后最终输出。但注意，在最终输出之前，我可以进行更多工具调用。让我再试几个短词：\n- \"道路测量\"\n- \"边线采集\"\n- \"RTK放样\"\n\n这样更符合“多次调用”。\n\n让我再调用：\n1. find_videos \"道路测量\"\n2. find_videos \"边线采集\"\n3. find_videos \"RTK放样\"\n\n然后再输出JSON。\n\n但注意，如果我在这一轮调用了，下一轮就必须只输出JSON。好，我现在进行补充调用。"
+      },
+      {
+        "status": "FAILED",
+        "reason": "TIMEOUT",
+        "phase": "model_request",
+        "prompt_tokens": "",
+        "completion_tokens": "",
+        "latency_ms": 3196
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": false,
+    "llm_status": "TIMEOUT",
+    "candidate_ids": [
+      "2612439e6aa14a4e0288f6ab1749272b",
+      "345cf9926aafabaf00b5db7200724293",
+      "37138adf6aa90299023589e72b18c17b",
+      "d32b92d06aa8b4d401f036f500b7f489",
+      "d32b92d06aa8c17001f1213444b6d8e0"
+    ],
+    "order": [
+      "d32b92d06aa8b4d401f036f500b7f489",
+      "2612439e6aa14a4e0288f6ab1749272b",
+      "345cf9926aafabaf00b5db7200724293",
+      "37138adf6aa90299023589e72b18c17b",
+      "d32b92d06aa8c17001f1213444b6d8e0"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 5,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 0.8,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 0.8,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 20013,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "2612439e6aa14a4e0288f6ab1749272b",
+      "345cf9926aafabaf00b5db7200724293",
+      "37138adf6aa90299023589e72b18c17b",
+      "d32b92d06aa8b4d401f036f500b7f489",
+      "d32b92d06aa8c17001f1213444b6d8e0"
+    ],
+    "input_sha256": "5d1e8b33c65371e1f3446fe0bb2638c46c3c7cea7728ecd4e91b09b424cafd87",
+    "order": [
+      "2612439e6aa14a4e0288f6ab1749272b",
+      "37138adf6aa90299023589e72b18c17b",
+      "d32b92d06aa8b4d401f036f500b7f489",
+      "345cf9926aafabaf00b5db7200724293",
+      "d32b92d06aa8c17001f1213444b6d8e0"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 5,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 0.8,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 0.8,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 2961,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "2612439e6aa14a4e0288f6ab1749272b",
+      "345cf9926aafabaf00b5db7200724293",
+      "37138adf6aa90299023589e72b18c17b",
+      "d32b92d06aa8b4d401f036f500b7f489",
+      "d32b92d06aa8c17001f1213444b6d8e0"
+    ],
+    "input_sha256": "5d1e8b33c65371e1f3446fe0bb2638c46c3c7cea7728ecd4e91b09b424cafd87",
+    "order": [
+      "2612439e6aa14a4e0288f6ab1749272b",
+      "37138adf6aa90299023589e72b18c17b",
+      "d32b92d06aa8b4d401f036f500b7f489",
+      "345cf9926aafabaf00b5db7200724293",
+      "d32b92d06aa8c17001f1213444b6d8e0"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 5,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 0.8,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 0.8,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 20013,
+      "rank_ms": 2961,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q072",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

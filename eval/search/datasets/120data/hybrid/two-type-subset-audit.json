@@ -1,0 +1,358 @@
+{
+  "subset": {
+    "rule": "query_type === DIRECT || query_type === NATURAL_LANGUAGE",
+    "source": "benchmark-queries_v14_finalized.csv",
+    "queries": 80,
+    "direct": 40,
+    "natural_language": 40,
+    "yes": 72,
+    "no": 8,
+    "no_match_ids": [
+      "Q037",
+      "Q038",
+      "Q039",
+      "Q040",
+      "Q077",
+      "Q078",
+      "Q079",
+      "Q080"
+    ],
+    "excluded": "SEMANTIC_REWRITE"
+  },
+  "b_matches_e2e": true,
+  "per_query_sources": {
+    "baseline_v2": "baseline-v2/rag-baseline-v2-summary.csv",
+    "historical": "official/fixed-b historical_dual_lane_rrf.order",
+    "A_C1": "official/e2e",
+    "B": "official/fixed-b B.order，已与 e2e B.order 逐条一致",
+    "C2": "official/c2"
+  },
+  "metrics": {
+    "baseline_v2": {
+      "recall": 0.558873,
+      "precision": 0.772741,
+      "precision_defined": 51,
+      "ndcg": 0.567869,
+      "hit_at_1": 0.652778,
+      "hit_count": 47,
+      "valid_return": 51,
+      "valid_return_rate": 0.708333,
+      "yes": 72
+    },
+    "historical": {
+      "recall": 0.674498,
+      "precision": 0.798496,
+      "precision_defined": 60,
+      "ndcg": 0.686618,
+      "hit_at_1": 0.777778,
+      "hit_count": 56,
+      "valid_return": 60,
+      "valid_return_rate": 0.833333,
+      "yes": 72
+    },
+    "A": {
+      "recall": 0.779244,
+      "precision": 0.798649,
+      "precision_defined": 65,
+      "ndcg": 0.778226,
+      "hit_at_1": 0.833333,
+      "hit_count": 60,
+      "valid_return": 65,
+      "valid_return_rate": 0.902778,
+      "yes": 72
+    },
+    "B": {
+      "recall": 0.671026,
+      "precision": 0.797385,
+      "precision_defined": 60,
+      "ndcg": 0.697514,
+      "hit_at_1": 0.819444,
+      "hit_count": 59,
+      "valid_return": 60,
+      "valid_return_rate": 0.833333,
+      "yes": 72
+    },
+    "C1": {
+      "recall": 0.775772,
+      "precision": 0.797623,
+      "precision_defined": 65,
+      "ndcg": 0.789298,
+      "hit_at_1": 0.861111,
+      "hit_count": 62,
+      "valid_return": 65,
+      "valid_return_rate": 0.902778,
+      "yes": 72
+    },
+    "C2": {
+      "recall": 0.779244,
+      "precision": 0.798649,
+      "precision_defined": 65,
+      "ndcg": 0.776466,
+      "hit_at_1": 0.819444,
+      "hit_count": 59,
+      "valid_return": 65,
+      "valid_return_rate": 0.902778,
+      "yes": 72
+    }
+  },
+  "pool_recall": {
+    "three_lane": 0.779244,
+    "dual_lane": 0.674498
+  },
+  "no_match": {
+    "baseline_v2": {
+      "queries": 8,
+      "correct_empty": 7,
+      "correct_empty_rate": 0.875,
+      "false_recall_queries": 1,
+      "false_recall_query_rate": 0.125,
+      "false_recall_total": 3,
+      "error_queries": 0
+    },
+    "historical": {
+      "queries": 8,
+      "correct_empty": 7,
+      "correct_empty_rate": 0.875,
+      "false_recall_queries": 1,
+      "false_recall_query_rate": 0.125,
+      "false_recall_total": 3,
+      "error_queries": 0
+    },
+    "A": {
+      "queries": 8,
+      "correct_empty": 7,
+      "correct_empty_rate": 0.875,
+      "false_recall_queries": 1,
+      "false_recall_query_rate": 0.125,
+      "false_recall_total": 3,
+      "error_queries": 0
+    },
+    "B": {
+      "queries": 8,
+      "correct_empty": 7,
+      "correct_empty_rate": 0.875,
+      "false_recall_queries": 1,
+      "false_recall_query_rate": 0.125,
+      "false_recall_total": 3,
+      "error_queries": 0
+    },
+    "C1": {
+      "queries": 8,
+      "correct_empty": 7,
+      "correct_empty_rate": 0.875,
+      "false_recall_queries": 1,
+      "false_recall_query_rate": 0.125,
+      "false_recall_total": 3,
+      "error_queries": 0
+    },
+    "C2": {
+      "queries": 8,
+      "correct_empty": 7,
+      "correct_empty_rate": 0.875,
+      "false_recall_queries": 1,
+      "false_recall_query_rate": 0.125,
+      "false_recall_total": 3,
+      "error_queries": 0
+    }
+  },
+  "compare": {
+    "c1_minus_a": {
+      "recall": {
+        "left_wins": 0,
+        "ties": 71,
+        "right_wins": 1,
+        "bootstrap": {
+          "compared": 72,
+          "mean_difference": -0.003472,
+          "ci95_low": -0.010417,
+          "ci95_high": 0,
+          "draws": 10000,
+          "seed": 20261118
+        }
+      },
+      "ndcg": {
+        "left_wins": 9,
+        "ties": 61,
+        "right_wins": 2,
+        "bootstrap": {
+          "compared": 72,
+          "mean_difference": 0.011072,
+          "ci95_low": 0.00081,
+          "ci95_high": 0.024313,
+          "draws": 10000,
+          "seed": 20261118
+        }
+      },
+      "hit": {
+        "left_wins": 2,
+        "ties": 70,
+        "right_wins": 0,
+        "bootstrap": {
+          "compared": 72,
+          "mean_difference": 0.027778,
+          "ci95_low": 0,
+          "ci95_high": 0.069444,
+          "draws": 10000,
+          "seed": 20261118
+        }
+      },
+      "precision": {
+        "left_wins": 0,
+        "ties": 64,
+        "right_wins": 1,
+        "bootstrap": {
+          "compared": 65,
+          "mean_difference": -0.001026,
+          "ci95_low": -0.003077,
+          "ci95_high": 0,
+          "draws": 10000,
+          "seed": 20261118
+        }
+      }
+    },
+    "c2_minus_a": {
+      "recall": {
+        "left_wins": 0,
+        "ties": 72,
+        "right_wins": 0,
+        "bootstrap": {
+          "compared": 72,
+          "mean_difference": 0,
+          "ci95_low": 0,
+          "ci95_high": 0,
+          "draws": 10000,
+          "seed": 20261118
+        }
+      },
+      "ndcg": {
+        "left_wins": 8,
+        "ties": 57,
+        "right_wins": 7,
+        "bootstrap": {
+          "compared": 72,
+          "mean_difference": -0.00176,
+          "ci95_low": -0.014567,
+          "ci95_high": 0.008447,
+          "draws": 10000,
+          "seed": 20261118
+        }
+      },
+      "hit": {
+        "left_wins": 0,
+        "ties": 71,
+        "right_wins": 1,
+        "bootstrap": {
+          "compared": 72,
+          "mean_difference": -0.013889,
+          "ci95_low": -0.041667,
+          "ci95_high": 0,
+          "draws": 10000,
+          "seed": 20261118
+        }
+      }
+    },
+    "c2_minus_c1": {
+      "recall": {
+        "left_wins": 1,
+        "ties": 71,
+        "right_wins": 0,
+        "bootstrap": {
+          "compared": 72,
+          "mean_difference": 0.003472,
+          "ci95_low": 0,
+          "ci95_high": 0.010417,
+          "draws": 10000,
+          "seed": 20261118
+        }
+      },
+      "ndcg": {
+        "left_wins": 3,
+        "ties": 59,
+        "right_wins": 10,
+        "bootstrap": {
+          "compared": 72,
+          "mean_difference": -0.012832,
+          "ci95_low": -0.028163,
+          "ci95_high": -0.001072,
+          "draws": 10000,
+          "seed": 20261118
+        }
+      },
+      "hit": {
+        "left_wins": 0,
+        "ties": 69,
+        "right_wins": 3,
+        "bootstrap": {
+          "compared": 72,
+          "mean_difference": -0.041667,
+          "ci95_low": -0.097222,
+          "ci95_high": 0,
+          "draws": 10000,
+          "seed": 20261118
+        }
+      },
+      "precision": {
+        "left_wins": 1,
+        "ties": 64,
+        "right_wins": 0,
+        "bootstrap": {
+          "compared": 65,
+          "mean_difference": 0.001026,
+          "ci95_low": 0,
+          "ci95_high": 0.003077,
+          "draws": 10000,
+          "seed": 20261118
+        }
+      }
+    },
+    "a_minus_b": {
+      "recall": {
+        "left_wins": 12,
+        "ties": 60,
+        "right_wins": 0,
+        "bootstrap": {
+          "compared": 72,
+          "mean_difference": 0.108218,
+          "ci95_low": 0.050694,
+          "ci95_high": 0.173843,
+          "draws": 10000,
+          "seed": 20261118
+        }
+      },
+      "ndcg": {
+        "left_wins": 13,
+        "ties": 50,
+        "right_wins": 9,
+        "bootstrap": {
+          "compared": 72,
+          "mean_difference": 0.080711,
+          "ci95_low": 0.023957,
+          "ci95_high": 0.145904,
+          "draws": 10000,
+          "seed": 20261118
+        }
+      },
+      "hit": {
+        "left_wins": 4,
+        "ties": 65,
+        "right_wins": 3,
+        "bootstrap": {
+          "compared": 72,
+          "mean_difference": 0.013889,
+          "ci95_low": -0.055556,
+          "ci95_high": 0.083333,
+          "draws": 10000,
+          "seed": 20261118
+        }
+      }
+    }
+  },
+  "latency_saved_ms": {
+    "note": "以下分位来自已经保存的请求耗时，不是新的计时。完整 95 次 BGE 请求的正式 P95 仍是 253 毫秒。",
+    "published_bge_p95_95_calls": 253,
+    "subset_bge_calls": 66,
+    "subset_bge_p95": 253,
+    "subset_c1_rank_p95": 5725
+  },
+  "scoring": "scoreArm / noMatchStats，与 hybrid-four-group-audit.js 相同。Bootstrap 种子 20261118，10000 次。"
+}

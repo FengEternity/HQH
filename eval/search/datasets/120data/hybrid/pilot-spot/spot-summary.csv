@@ -1,0 +1,10 @@
+﻿query_id,query,recall_status,recall_reason,recall_final,recall_unanswered,recall_executed,recall_prompt_tokens,recall_completion_tokens,recall_latency_ms,rerank_b_status,rerank_b_reason,rerank_b_calls,rerank_b_coverage,rerank_b_prompt_tokens,rerank_b_completion_tokens,rerank_b_latency_ms,rerank_c1_status,rerank_c1_reason,rerank_c1_calls,rerank_c1_coverage,rerank_c1_prompt_tokens,rerank_c1_completion_tokens,rerank_c1_latency_ms
+Q019,RTK点测量,FAILED,TIMEOUT,[],0,3,,,20002,OK,,1,1,2120,469,6264,OK,,1,1,2120,469,5930
+Q042,项目参数在哪里设置？,OK,OK_EMPTY,[],0,3,566,387,6145,SKIPPED,SKIPPED,0,,0,0,0,SKIPPED,SKIPPED,0,,0,0,0
+Q074,图纸底图怎么校正？,OK,OK_EMPTY,[],0,3,849,561,9551,SKIPPED,SKIPPED,0,,0,0,0,SKIPPED,SKIPPED,0,,0,0,0
+Q059,怎么用实景画面找放样点？,FAILED,TIMEOUT,[],0,3,,,20002,OK,,1,1,1368,268,3876,OK,,1,1,1368,268,3945
+Q084,外业采集的点位如何交给内业做图？,OK,OK_EMPTY,[],0,3,636,826,16896,SKIPPED,SKIPPED,0,,0,0,0,SKIPPED,SKIPPED,0,,0,0,0
+Q092,野外没有电脑，能不能直接更新测量软件？,OK,OK_NONEMPTY,"[""d32b92d06aa8fb0601f4c7cf42f8038a""]",0,3,806,1143,12351,SKIPPED,SKIPPED,0,,0,0,0,SKIPPED,SKIPPED,0,,0,0,0
+Q037,全站仪后方交会,FAILED,TIMEOUT,[],0,3,,,20004,SKIPPED,SKIPPED,0,,0,0,0,SKIPPED,SKIPPED,0,,0,0,0
+Q079,无人机怎么生成正射影像？,OK,OK_EMPTY,[],0,3,1035,994,12457,SKIPPED,SKIPPED,0,,0,0,0,SKIPPED,SKIPPED,0,,0,0,0
+Q077,全站仪怎么进行导线测量？,OK,OK_EMPTY,[],0,3,1103,1589,17899,SKIPPED,SKIPPED,0,,0,0,0,SKIPPED,SKIPPED,0,,0,0,0

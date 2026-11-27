@@ -1,0 +1,236 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q107",
+  "query": "现场测完边界点，怎样把它们连成封闭地块？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "proposed_ids": [
+      "d32b92d06aa8c17001f1213444b6d8e0"
+    ],
+    "accepted_ids": [
+      "d32b92d06aa8c17001f1213444b6d8e0"
+    ],
+    "latency_ms": 10248,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 4,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 360,
+        "completion_tokens": 442,
+        "latency_ms": 5574,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户问：\"现场测完边界点，怎样把它们连成封闭地块？\"\n\n我需要把这个句子改写成更短的词，多次调用 find_videos。\n\n原句：现场测完边界点，怎样把它们连成封闭地块？\n\n可能的短查询：\n- 边界点\n- 封闭地块\n- 连成地块\n- 边界连接\n- 地块绘制\n\n让我想想视频文案里可能出现的写法。测量仪器讲解小程序，可能是关于RTK、全站仪等测量设备的。\n\n\"现场测完边界点\" -> \"边界点测量\" 或 \"边界点\"\n\"连成封闭地块\" -> \"封闭地块\" 或 \"地块闭合\" 或 \"连成地块\"\n\n我应该尝试多个短查询。让我先并行调用几个。\n\nfind_videos 只认整句连续出现，所以要把长句收成短词。\n\n我试试：\n1. \"边界点\"\n2. \"封闭地块\"\n3. \"地块连接\"\n4. \"边界连成\"\n\n不，我应该更有策略。先拆分核心概念：\n- 边界点 (boundary points)\n- 封闭地块 (closed plot/polygon)\n- 连成/连线 (connect/line)\n- 地块绘制 (plot drawing)\n\n让我并行调用几个不同的查询。由于这些调用之间没有依赖关系，我可以一次性调用多个。\n\n让我先试：\n- \"边界点\"\n- \"封闭地块\"\n- \"地块闭合\"\n- \"连线成图\"\n\n实际上，我不确定视频里用的具体词。让我多试几个。\n\n第一批调用（并行）：\n1. find_videos(\"边界点\")\n2. find_videos(\"封闭地块\")\n3. find_videos(\"地块连接\")\n4. find_videos(\"边界连线\")\n\n让我开始"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 440,
+        "completion_tokens": 469,
+        "latency_ms": 4673,
+        "response_model": "hy3",
+        "content": "[\"d32b92d06aa8c17001f1213444b6d8e0\"]",
+        "reasoning_content": "用户的问题是：“现场测完边界点，怎样把它们连成封闭地块？”\n我进行了改写并尝试了多次 find_videos 调用。\n第一次调用：\n- query: \"边界点\" -> 返回了一个卡片：id 为 \"d32b92d06aa8c17001f1213444b6d8e0\"，title 为 \"中海达rtk面测量实操\"，summary: \"中海达 RTK 面测量实操教学，Hi‑Survey 手簿采集边界点，自动计算面积周长，工地测绘简单易懂。\"\n- query: \"封闭地块\" -> 空\n- query: \"地块连接\" -> 空\n- query: \"边界连线\" -> 因为预算耗尽（前面用了3次，加上这次是第4次，但提示说调用次数已达上限，这次没执行。等一下，我发了4个调用？不，我发了4个工具调用请求在一条消息里。系统说 budget_exhausted，说明最多只能调用几次？看返回：第一个执行了，第二个空，第三个空，第四个 budget_exhausted 没执行。可能限制是3次调用？或者总的允许次数是3次？不管怎样，我已经拿到了一个相关的视频。\n\n用户原句：“现场测完边界点，怎样把它们连成封闭地块？”\n相关的视频：\n- d32b92d06aa8c17001f1213444b6d8e0 (中海达rtk面测量实操，提到采集边界点，自动计算面积周长，也就是连成封闭地块/面测量)\n\n根据指令：“找齐或次数用尽后，最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。id 必须来自本轮 find_videos 返回的卡片，不要自己编。”\n\n我认定相关的视频 id 就是 \"d32b92d06aa8c17001f1213444b6d8e0\"。\n最后一轮只输出一个 JSON 数组。\n\n格式：[\"d32b92d06aa8c17001f1213444b6d8e0\"]\n\n不需要闲聊。直接输出 JSON 数组。"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": true,
+    "llm_status": "OK",
+    "candidate_ids": [
+      "d32b92d06aa8c17001f1213444b6d8e0"
+    ],
+    "order": [
+      "d32b92d06aa8c17001f1213444b6d8e0"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.25,
+        "precision": 1,
+        "ndcg": 0.3903800499921017,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.25,
+        "precision": 1,
+        "ndcg": 0.3903800499921017,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 10248,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "NO_CANDIDATES",
+    "reason": "NO_CANDIDATES",
+    "candidate_ids": [],
+    "input_sha256": "",
+    "order": [],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 0,
+      "precision_defined": false,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0,
+        "precision": null,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "end_to_end": {
+        "recall": 0,
+        "precision": null,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "empty_status": "EMPTY"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": false,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "d32b92d06aa8c17001f1213444b6d8e0"
+    ],
+    "input_sha256": "11c6806ff843724ff297a9393fe19b68526adc36d6c1c3c6a24c04bfb252aee3",
+    "order": [
+      "d32b92d06aa8c17001f1213444b6d8e0"
+    ],
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "d32b92d06aa8c17001f1213444b6d8e0": "PARTIAL"
+      },
+      "parsed_ratings": {
+        "d32b92d06aa8c17001f1213444b6d8e0": "PARTIAL"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "d32b92d06aa8c17001f1213444b6d8e0"
+      ],
+      "raw_content": "{\"ratings\": {\"d32b92d06aa8c17001f1213444b6d8e0\": \"PARTIAL\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"现场测完边界点，怎样把它们连成封闭地块？\",\"candidates\":[{\"id\":\"d32b92d06aa8c17001f1213444b6d8e0\",\"title\":\"中海达rtk面测量实操\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"\",\"intro\":\"中海达 RTK 面测量实操教学，Hi‑Survey 手簿采集边界点，自动计算面积周长，工地测绘简单易懂。\"}]}",
+      "input_sha256": "11c6806ff843724ff297a9393fe19b68526adc36d6c1c3c6a24c04bfb252aee3",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 574,
+      "completion_tokens": 33,
+      "latency_ms": 2641,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.000706,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.25,
+        "precision": 1,
+        "ndcg": 0.3903800499921017,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.25,
+        "precision": 1,
+        "ndcg": 0.3903800499921017,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 10248,
+      "rank_ms": 2641,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q107",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "complete": true,
+  "arm": "C2",
+  "query_id": "Q082",
+  "query": "图纸上的坐标和仪器测出来的不一致怎么办？",
+  "expected_match": "Yes",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "endpoint": "https://api.siliconflow.cn/v1/rerank",
+  "candidate_ids": [
+    "025756256acc580f00a3e13243cce5c8"
+  ],
+  "candidate_documents": [
+    "标题：司南仪器CAD底图矫正\n品牌：司南\n型号：\n标签：\n简介：司南导航测量大师底图矫正，选取图纸上至少两个控制点，输入实地真实坐标，自动完成 DWG 底图平移、旋转、缩放，把图纸坐标转为工程施工坐标系，现场直接 CAD 放样。"
+  ],
+  "metadata_source": "fixed_b_same_pool_user_message",
+  "input_sha256": "ad9219594a6c96e8b6ad0d5f297797c93937ed087af015688176b2589bd68386",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "request_body": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "query": "图纸上的坐标和仪器测出来的不一致怎么办？",
+    "documents": [
+      "标题：司南仪器CAD底图矫正\n品牌：司南\n型号：\n标签：\n简介：司南导航测量大师底图矫正，选取图纸上至少两个控制点，输入实地真实坐标，自动完成 DWG 底图平移、旋转、缩放，把图纸坐标转为工程施工坐标系，现场直接 CAD 放样。"
+    ],
+    "top_n": 1,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a1efa3ed5b7af2ba73503b65768913",
+    "results": [
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.050783850252628326
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 107,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 107,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "relevance_scores": [
+    {
+      "index": 0,
+      "video_id": "025756256acc580f00a3e13243cce5c8",
+      "relevance_score": 0.050783850252628326
+    }
+  ],
+  "final_order": [
+    "025756256acc580f00a3e13243cce5c8"
+  ],
+  "request_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "http_status": 200,
+      "latency_ms": 90,
+      "request_id": "ti_if6icu67qditqnvc6e",
+      "error": ""
+    }
+  ],
+  "request_latency_ms": 90,
+  "input_tokens": 107,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 107,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_if6icu67qditqnvc6e",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "abort": false,
+  "status": "OK",
+  "failure_reason": "",
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 1,
+    "precision_defined": true,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": 0.16666666666666666,
+      "precision": 1,
+      "ndcg": 0.5030904516575293,
+      "hit_at_1": 1
+    },
+    "end_to_end": {
+      "recall": 0.16666666666666666,
+      "precision": 1,
+      "ndcg": 0.5030904516575293,
+      "hit_at_1": 1
+    },
+    "empty_status": "HAS_RESULTS"
+  }
+}

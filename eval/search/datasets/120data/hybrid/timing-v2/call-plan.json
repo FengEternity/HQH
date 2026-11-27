@@ -1,0 +1,15 @@
+{
+  "plan": {
+    "embed": 12,
+    "b_rerank": 9,
+    "c1_extra": 2,
+    "c2": 9
+  },
+  "limits": {
+    "embed": 12,
+    "recall_http_expected": 28,
+    "b_rerank": 9,
+    "c1_extra": 4,
+    "c2": 10
+  }
+}

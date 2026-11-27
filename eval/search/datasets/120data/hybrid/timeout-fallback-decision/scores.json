@@ -1,0 +1,660 @@
+{
+  "threshold": "0.600",
+  "top_k": 30,
+  "limit": 3,
+  "yes": [
+    {
+      "query_id": "Q002",
+      "round": 1,
+      "reason": "TIMEOUT",
+      "entered_confirmation": true,
+      "has_cards": true,
+      "trigger": "timeout",
+      "apply": true,
+      "detail": "",
+      "fallback_ids": [
+        "2612439e6aa0d5df027dabba60e15ed6",
+        "2f65da756aec4e0c00bd5af3460accd4",
+        "37138adf6aa900e00235378612b8a0e1"
+      ],
+      "before": {
+        "returned": 0,
+        "relevant": 0,
+        "judged_irrelevant": 0,
+        "unlabeled": 0,
+        "precision": null,
+        "hit10": 0,
+        "first_relevant_rank": null
+      },
+      "after": {
+        "returned": 3,
+        "relevant": 2,
+        "judged_irrelevant": 0,
+        "unlabeled": 1,
+        "precision": 0.6666666666666666,
+        "hit10": 1,
+        "first_relevant_rank": 1
+      },
+      "before_ids": [],
+      "after_ids": [
+        "2612439e6aa0d5df027dabba60e15ed6",
+        "2f65da756aec4e0c00bd5af3460accd4",
+        "37138adf6aa900e00235378612b8a0e1"
+      ]
+    },
+    {
+      "query_id": "Q013",
+      "round": 1,
+      "reason": "TIMEOUT",
+      "entered_confirmation": true,
+      "has_cards": true,
+      "trigger": "timeout",
+      "apply": true,
+      "detail": "",
+      "fallback_ids": [
+        "345cf9926aa94e9200027f73664d7a9c",
+        "70d1f9116af01a7900208ef364a09f2c",
+        "025756256ac9de0f0000fb366d2a10bf"
+      ],
+      "before": {
+        "returned": 3,
+        "relevant": 3,
+        "judged_irrelevant": 0,
+        "unlabeled": 0,
+        "precision": 1,
+        "hit10": 1,
+        "first_relevant_rank": 1
+      },
+      "after": {
+        "returned": 5,
+        "relevant": 4,
+        "judged_irrelevant": 0,
+        "unlabeled": 1,
+        "precision": 0.8,
+        "hit10": 1,
+        "first_relevant_rank": 1
+      },
+      "before_ids": [
+        "70d1f9116af01a7900208ef364a09f2c",
+        "d32b92d06aa9034401f5445d7debc6eb",
+        "c1dc89f26aa8f97f0318e3550783736e"
+      ],
+      "after_ids": [
+        "70d1f9116af01a7900208ef364a09f2c",
+        "345cf9926aa94e9200027f73664d7a9c",
+        "d32b92d06aa9034401f5445d7debc6eb",
+        "025756256ac9de0f0000fb366d2a10bf",
+        "c1dc89f26aa8f97f0318e3550783736e"
+      ]
+    },
+    {
+      "query_id": "Q031",
+      "round": 1,
+      "reason": "OK_NONEMPTY",
+      "entered_confirmation": true,
+      "has_cards": true,
+      "trigger": "legal_list",
+      "apply": false,
+      "detail": "",
+      "fallback_ids": [],
+      "before": {
+        "returned": 5,
+        "relevant": 5,
+        "judged_irrelevant": 0,
+        "unlabeled": 0,
+        "precision": 1,
+        "hit10": 1,
+        "first_relevant_rank": 1
+      },
+      "after": {
+        "returned": 5,
+        "relevant": 5,
+        "judged_irrelevant": 0,
+        "unlabeled": 0,
+        "precision": 1,
+        "hit10": 1,
+        "first_relevant_rank": 1
+      },
+      "before_ids": [
+        "2612439e6aa90205033aa34c4b823fe4",
+        "345cf9926ab7981901c2db921d775eac",
+        "c1dc89f26aa8fdd30319553f692b1e89",
+        "d32b92d06aa8fc4401f4e01e4fbd9237",
+        "d32b92d06aa919bb01f6c6fd55a066f8"
+      ],
+      "after_ids": [
+        "2612439e6aa90205033aa34c4b823fe4",
+        "345cf9926ab7981901c2db921d775eac",
+        "c1dc89f26aa8fdd30319553f692b1e89",
+        "d32b92d06aa8fc4401f4e01e4fbd9237",
+        "d32b92d06aa919bb01f6c6fd55a066f8"
+      ]
+    },
+    {
+      "query_id": "Q051",
+      "round": 1,
+      "reason": "TIMEOUT",
+      "entered_confirmation": true,
+      "has_cards": true,
+      "trigger": "timeout",
+      "apply": true,
+      "detail": "",
+      "fallback_ids": [
+        "d32b92d06aa8fb0601f4c7cf42f8038a",
+        "5ff1e8726ac704a2010a438a43fa1155",
+        "d023402f6ac6fc190118d5a6548f6881"
+      ],
+      "before": {
+        "returned": 6,
+        "relevant": 6,
+        "judged_irrelevant": 0,
+        "unlabeled": 0,
+        "precision": 1,
+        "hit10": 1,
+        "first_relevant_rank": 1
+      },
+      "after": {
+        "returned": 8,
+        "relevant": 7,
+        "judged_irrelevant": 0,
+        "unlabeled": 1,
+        "precision": 0.875,
+        "hit10": 1,
+        "first_relevant_rank": 1
+      },
+      "before_ids": [
+        "d023402f6ac6fc190118d5a6548f6881",
+        "37138adf6aa904690235adc568efbd12",
+        "2612439e6aa91474033da2c867ee8bb2",
+        "d32b92d06aa901b501f5297c434b9ca8",
+        "d32b92d06aa9016b01f5256220895aa6",
+        "650815a96aa951c20001cd165090c2cf"
+      ],
+      "after_ids": [
+        "d023402f6ac6fc190118d5a6548f6881",
+        "d32b92d06aa8fb0601f4c7cf42f8038a",
+        "37138adf6aa904690235adc568efbd12",
+        "5ff1e8726ac704a2010a438a43fa1155",
+        "2612439e6aa91474033da2c867ee8bb2",
+        "d32b92d06aa901b501f5297c434b9ca8",
+        "d32b92d06aa9016b01f5256220895aa6",
+        "650815a96aa951c20001cd165090c2cf"
+      ]
+    },
+    {
+      "query_id": "Q052",
+      "round": 1,
+      "reason": "OK_NONEMPTY",
+      "entered_confirmation": true,
+      "has_cards": true,
+      "trigger": "legal_list",
+      "apply": false,
+      "detail": "",
+      "fallback_ids": [],
+      "before": {
+        "returned": 9,
+        "relevant": 5,
+        "judged_irrelevant": 0,
+        "unlabeled": 4,
+        "precision": 0.5555555555555556,
+        "hit10": 1,
+        "first_relevant_rank": 1
+      },
+      "after": {
+        "returned": 9,
+        "relevant": 5,
+        "judged_irrelevant": 0,
+        "unlabeled": 4,
+        "precision": 0.5555555555555556,
+        "hit10": 1,
+        "first_relevant_rank": 1
+      },
+      "before_ids": [
+        "2612439e6aa91474033da2c867ee8bb2",
+        "d023402f6ac6fc190118d5a6548f6881",
+        "d32b92d06aa901b501f5297c434b9ca8",
+        "650815a96aa951c20001cd165090c2cf",
+        "37138adf6aa904690235adc568efbd12",
+        "d32b92d06aa9016b01f5256220895aa6",
+        "6d00d0e56aa951f90002e94a6c663627",
+        "c1dc89f26aa8fa980318fffa611f12a2",
+        "d32b92d06aa8fb0601f4c7cf42f8038a"
+      ],
+      "after_ids": [
+        "2612439e6aa91474033da2c867ee8bb2",
+        "d023402f6ac6fc190118d5a6548f6881",
+        "d32b92d06aa901b501f5297c434b9ca8",
+        "650815a96aa951c20001cd165090c2cf",
+        "37138adf6aa904690235adc568efbd12",
+        "d32b92d06aa9016b01f5256220895aa6",
+        "6d00d0e56aa951f90002e94a6c663627",
+        "c1dc89f26aa8fa980318fffa611f12a2",
+        "d32b92d06aa8fb0601f4c7cf42f8038a"
+      ]
+    },
+    {
+      "query_id": "Q069",
+      "round": 1,
+      "reason": "TIMEOUT",
+      "entered_confirmation": true,
+      "has_cards": true,
+      "trigger": "timeout",
+      "apply": true,
+      "detail": "",
+      "fallback_ids": [
+        "2612439e6aa0d5df027dabba60e15ed6",
+        "2f65da756aec4e0c00bd5af3460accd4",
+        "650815a96aafa5e500701ad512cf3789"
+      ],
+      "before": {
+        "returned": 0,
+        "relevant": 0,
+        "judged_irrelevant": 0,
+        "unlabeled": 0,
+        "precision": null,
+        "hit10": 0,
+        "first_relevant_rank": null
+      },
+      "after": {
+        "returned": 3,
+        "relevant": 3,
+        "judged_irrelevant": 0,
+        "unlabeled": 0,
+        "precision": 1,
+        "hit10": 1,
+        "first_relevant_rank": 1
+      },
+      "before_ids": [],
+      "after_ids": [
+        "2612439e6aa0d5df027dabba60e15ed6",
+        "2f65da756aec4e0c00bd5af3460accd4",
+        "650815a96aafa5e500701ad512cf3789"
+      ]
+    },
+    {
+      "query_id": "Q095",
+      "round": 1,
+      "reason": "OK_NONEMPTY",
+      "entered_confirmation": true,
+      "has_cards": true,
+      "trigger": "legal_list",
+      "apply": false,
+      "detail": "",
+      "fallback_ids": [],
+      "before": {
+        "returned": 1,
+        "relevant": 1,
+        "judged_irrelevant": 0,
+        "unlabeled": 0,
+        "precision": 1,
+        "hit10": 1,
+        "first_relevant_rank": 1
+      },
+      "after": {
+        "returned": 1,
+        "relevant": 1,
+        "judged_irrelevant": 0,
+        "unlabeled": 0,
+        "precision": 1,
+        "hit10": 1,
+        "first_relevant_rank": 1
+      },
+      "before_ids": [
+        "d32b92d06aa8ff4301f50bd257be4030"
+      ],
+      "after_ids": [
+        "d32b92d06aa8ff4301f50bd257be4030"
+      ]
+    },
+    {
+      "query_id": "Q100",
+      "round": 1,
+      "reason": "TIMEOUT",
+      "entered_confirmation": true,
+      "has_cards": true,
+      "trigger": "timeout",
+      "apply": true,
+      "detail": "",
+      "fallback_ids": [
+        "025756256aca38fc001b486954fdf2ef",
+        "2612439e6aa90205033aa34c4b823fe4",
+        "5ff1e8726ac704a2010a438a43fa1155"
+      ],
+      "before": {
+        "returned": 0,
+        "relevant": 0,
+        "judged_irrelevant": 0,
+        "unlabeled": 0,
+        "precision": null,
+        "hit10": 0,
+        "first_relevant_rank": null
+      },
+      "after": {
+        "returned": 3,
+        "relevant": 1,
+        "judged_irrelevant": 0,
+        "unlabeled": 2,
+        "precision": 0.3333333333333333,
+        "hit10": 1,
+        "first_relevant_rank": 3
+      },
+      "before_ids": [],
+      "after_ids": [
+        "025756256aca38fc001b486954fdf2ef",
+        "2612439e6aa90205033aa34c4b823fe4",
+        "5ff1e8726ac704a2010a438a43fa1155"
+      ]
+    }
+  ],
+  "directed": [
+    {
+      "query_id": "Q075",
+      "round": 1,
+      "reason": "TIMEOUT",
+      "entered_confirmation": true,
+      "has_cards": true,
+      "trigger": "timeout",
+      "apply": true,
+      "detail": "",
+      "fallback_ids": [
+        "2612439e6aa0d5df027dabba60e15ed6",
+        "025756256acc580f00a3e13243cce5c8",
+        "650815a96aafa5e500701ad512cf3789"
+      ],
+      "before": {
+        "returned": 0,
+        "relevant": 0,
+        "judged_irrelevant": 0,
+        "unlabeled": 0,
+        "precision": null,
+        "hit10": 0,
+        "first_relevant_rank": null
+      },
+      "after": {
+        "returned": 3,
+        "relevant": 3,
+        "judged_irrelevant": 0,
+        "unlabeled": 0,
+        "precision": 1,
+        "hit10": 1,
+        "first_relevant_rank": 1
+      },
+      "before_ids": [],
+      "after_ids": [
+        "2612439e6aa0d5df027dabba60e15ed6",
+        "025756256acc580f00a3e13243cce5c8",
+        "650815a96aafa5e500701ad512cf3789"
+      ]
+    },
+    {
+      "query_id": "Q075",
+      "round": 2,
+      "reason": "TIMEOUT",
+      "entered_confirmation": true,
+      "has_cards": true,
+      "trigger": "timeout",
+      "apply": true,
+      "detail": "",
+      "fallback_ids": [
+        "2612439e6aa0d5df027dabba60e15ed6",
+        "650815a96aafa5e500701ad512cf3789"
+      ],
+      "before": {
+        "returned": 0,
+        "relevant": 0,
+        "judged_irrelevant": 0,
+        "unlabeled": 0,
+        "precision": null,
+        "hit10": 0,
+        "first_relevant_rank": null
+      },
+      "after": {
+        "returned": 2,
+        "relevant": 2,
+        "judged_irrelevant": 0,
+        "unlabeled": 0,
+        "precision": 1,
+        "hit10": 1,
+        "first_relevant_rank": 1
+      },
+      "before_ids": [],
+      "after_ids": [
+        "2612439e6aa0d5df027dabba60e15ed6",
+        "650815a96aafa5e500701ad512cf3789"
+      ],
+      "also_tool_fragment": true,
+      "counted_once": true
+    },
+    {
+      "query_id": "Q084",
+      "round": 1,
+      "reason": "TIMEOUT",
+      "entered_confirmation": true,
+      "has_cards": true,
+      "trigger": "timeout",
+      "apply": true,
+      "detail": "",
+      "fallback_ids": [
+        "025756256acf69e500d9cb32387b2054",
+        "2612439e6aa8ff88033a6c8a74bd68d0",
+        "345cf9926aa94de70002728e68f8fe51"
+      ],
+      "before": {
+        "returned": 0,
+        "relevant": 0,
+        "judged_irrelevant": 0,
+        "unlabeled": 0,
+        "precision": null,
+        "hit10": 0,
+        "first_relevant_rank": null
+      },
+      "after": {
+        "returned": 3,
+        "relevant": 3,
+        "judged_irrelevant": 0,
+        "unlabeled": 0,
+        "precision": 1,
+        "hit10": 1,
+        "first_relevant_rank": 1
+      },
+      "before_ids": [],
+      "after_ids": [
+        "025756256acf69e500d9cb32387b2054",
+        "2612439e6aa8ff88033a6c8a74bd68d0",
+        "345cf9926aa94de70002728e68f8fe51"
+      ]
+    },
+    {
+      "query_id": "Q084",
+      "round": 2,
+      "reason": "TIMEOUT",
+      "entered_confirmation": true,
+      "has_cards": true,
+      "trigger": "timeout",
+      "apply": true,
+      "detail": "",
+      "fallback_ids": [
+        "025756256acf69e500d9cb32387b2054",
+        "37138adf6aa0d81601adb32e7c46965d",
+        "2612439e6aa8ff88033a6c8a74bd68d0"
+      ],
+      "before": {
+        "returned": 0,
+        "relevant": 0,
+        "judged_irrelevant": 0,
+        "unlabeled": 0,
+        "precision": null,
+        "hit10": 0,
+        "first_relevant_rank": null
+      },
+      "after": {
+        "returned": 3,
+        "relevant": 3,
+        "judged_irrelevant": 0,
+        "unlabeled": 0,
+        "precision": 1,
+        "hit10": 1,
+        "first_relevant_rank": 1
+      },
+      "before_ids": [],
+      "after_ids": [
+        "025756256acf69e500d9cb32387b2054",
+        "37138adf6aa0d81601adb32e7c46965d",
+        "2612439e6aa8ff88033a6c8a74bd68d0"
+      ]
+    },
+    {
+      "query_id": "Q093",
+      "round": 1,
+      "reason": "TIMEOUT",
+      "entered_confirmation": true,
+      "has_cards": true,
+      "trigger": "timeout",
+      "apply": true,
+      "detail": "",
+      "fallback_ids": [
+        "2612439e6aa90205033aa34c4b823fe4",
+        "345cf9926ab7981901c2db921d775eac",
+        "c1dc89f26aa8fdd30319553f692b1e89"
+      ],
+      "before": {
+        "returned": 0,
+        "relevant": 0,
+        "judged_irrelevant": 0,
+        "unlabeled": 0,
+        "precision": null,
+        "hit10": 0,
+        "first_relevant_rank": null
+      },
+      "after": {
+        "returned": 3,
+        "relevant": 2,
+        "judged_irrelevant": 0,
+        "unlabeled": 1,
+        "precision": 0.6666666666666666,
+        "hit10": 1,
+        "first_relevant_rank": 2
+      },
+      "before_ids": [],
+      "after_ids": [
+        "2612439e6aa90205033aa34c4b823fe4",
+        "345cf9926ab7981901c2db921d775eac",
+        "c1dc89f26aa8fdd30319553f692b1e89"
+      ]
+    },
+    {
+      "query_id": "Q093",
+      "round": 2,
+      "reason": "TIMEOUT",
+      "entered_confirmation": true,
+      "has_cards": true,
+      "trigger": "timeout",
+      "apply": true,
+      "detail": "",
+      "fallback_ids": [
+        "2612439e6aa91474033da2c867ee8bb2",
+        "d32b92d06aa901b501f5297c434b9ca8"
+      ],
+      "before": {
+        "returned": 0,
+        "relevant": 0,
+        "judged_irrelevant": 0,
+        "unlabeled": 0,
+        "precision": null,
+        "hit10": 0,
+        "first_relevant_rank": null
+      },
+      "after": {
+        "returned": 2,
+        "relevant": 0,
+        "judged_irrelevant": 0,
+        "unlabeled": 2,
+        "precision": 0,
+        "hit10": 0,
+        "first_relevant_rank": null
+      },
+      "before_ids": [],
+      "after_ids": [
+        "2612439e6aa91474033da2c867ee8bb2",
+        "d32b92d06aa901b501f5297c434b9ca8"
+      ]
+    },
+    {
+      "query_id": "Q043",
+      "round": 1,
+      "reason": "OK_EMPTY",
+      "entered_confirmation": true,
+      "has_cards": false,
+      "trigger": "legal_list",
+      "apply": false,
+      "detail": "",
+      "fallback_ids": [],
+      "before": {
+        "returned": 0,
+        "relevant": 0,
+        "judged_irrelevant": 0,
+        "unlabeled": 0,
+        "precision": null,
+        "hit10": 0,
+        "first_relevant_rank": null
+      },
+      "after": {
+        "returned": 0,
+        "relevant": 0,
+        "judged_irrelevant": 0,
+        "unlabeled": 0,
+        "precision": null,
+        "hit10": 0,
+        "first_relevant_rank": null
+      },
+      "before_ids": [],
+      "after_ids": []
+    },
+    {
+      "query_id": "Q043",
+      "round": 2,
+      "reason": "OK_NONEMPTY",
+      "entered_confirmation": true,
+      "has_cards": true,
+      "trigger": "legal_list",
+      "apply": false,
+      "detail": "",
+      "fallback_ids": [],
+      "before": {
+        "returned": 2,
+        "relevant": 2,
+        "judged_irrelevant": 0,
+        "unlabeled": 0,
+        "precision": 1,
+        "hit10": 1,
+        "first_relevant_rank": 1
+      },
+      "after": {
+        "returned": 2,
+        "relevant": 2,
+        "judged_irrelevant": 0,
+        "unlabeled": 0,
+        "precision": 1,
+        "hit10": 1,
+        "first_relevant_rank": 1
+      },
+      "before_ids": [
+        "2612439e6aa0d5df027dabba60e15ed6",
+        "ff49d0d36acdd6c5006156bd2b258871"
+      ],
+      "after_ids": [
+        "2612439e6aa0d5df027dabba60e15ed6",
+        "ff49d0d36acdd6c5006156bd2b258871"
+      ]
+    }
+  ],
+  "yes_macro_before": {
+    "defined": 5,
+    "mean": 0.9111111111111111
+  },
+  "yes_macro_after": {
+    "defined": 8,
+    "mean": 0.7788194444444444
+  },
+  "low_grade_rows": 0
+}

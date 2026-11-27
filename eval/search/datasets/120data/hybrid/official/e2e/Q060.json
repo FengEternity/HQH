@@ -1,0 +1,236 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q060",
+  "query": "CORS账号和密码在哪填？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "proposed_ids": [
+      "650815a96aa94f6f00016a0609338028"
+    ],
+    "accepted_ids": [
+      "650815a96aa94f6f00016a0609338028"
+    ],
+    "latency_ms": 9833,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 5,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 354,
+        "completion_tokens": 290,
+        "latency_ms": 5227,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户问：\"CORS账号和密码在哪填？\"\n\n我需要把这个原句改写成更短的词，多次调用 find_videos。\n\n原句可能是\"CORS账号和密码在哪填？\"\n\n改写成短词：\n- \"CORS账号\"\n- \"CORS密码\"\n- \"账号密码\"\n- \"账号填写\"\n- \"密码填写\"\n\nfind_videos 只认整句连续出现。把「怎么设置账号」收成「账号设置」才查得到。\n\n所以改写：\n- \"CORS账号\" \n- \"CORS密码\"\n- \"账号填写\" 或 \"密码填写\"\n- \"CORS设置\"\n\n我可以并行调用多个 find_videos，因为这些查询之间没有依赖关系。\n\n让我想想合理的短查询：\n1. \"CORS账号\"\n2. \"CORS密码\"\n3. \"账号填写\"\n4. \"密码填写\"\n5. \"CORS设置\"\n\n这些都是独立的，可以一起调用。\n\n让我先调用"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 496,
+        "completion_tokens": 383,
+        "latency_ms": 4605,
+        "response_model": "hy3",
+        "content": "[\"650815a96aa94f6f00016a0609338028\"]",
+        "reasoning_content": "用户原句：\"CORS账号和密码在哪填？\"\n我进行了改写：\n- \"CORS账号\" -> 返回了卡片 id: 650815a96aa94f6f00016a0609338028, title: \"南方仪器cors账号设置\", tags: [\"cors账号\"], summary 提到 \"填入 IP、端口、账号密码\"\n- \"CORS密码\" -> 空\n- \"账号填写\" -> 空\n- \"密码填写\" -> 次数耗尽，未执行\n- \"CORS设置\" -> 次数耗尽，未执行\n\n总共5次调用，前3次执行了，后2次因为预算耗尽没执行。\n找齐或次数用尽后，最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。id 必须来自本轮 find_videos 返回的卡片。\n\n本轮 find_videos 返回的卡片只有第一个调用返回的：\n{\"id\":\"650815a96aa94f6f00016a0609338028\",\"title\":\"南方仪器cors账号设置\",... summary:\"南方 RTK 在工程之星配置 CORS 账号，填入 IP、端口、账号密码，选取源节点，保存模板并连接，获取差分信号实现单移动站厘米级外业测量。\"}\n\n这个视频是关于 CORS 账号设置，并且提到了填入账号密码，符合用户问的 \"CORS账号和密码在哪填？\"（配置CORS账号，填入账号密码）。\n\n所以相关的视频 id 是 \"650815a96aa94f6f00016a0609338028\"。\n\n最后一轮只输出一个 JSON 数组：\n[\"650815a96aa94f6f00016a0609338028\"]\n\n不要闲聊。"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": true,
+    "llm_status": "OK",
+    "candidate_ids": [
+      "650815a96aa94f6f00016a0609338028"
+    ],
+    "order": [
+      "650815a96aa94f6f00016a0609338028"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 9833,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "NO_CANDIDATES",
+    "reason": "NO_CANDIDATES",
+    "candidate_ids": [],
+    "input_sha256": "",
+    "order": [],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 0,
+      "precision_defined": false,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0,
+        "precision": null,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "end_to_end": {
+        "recall": 0,
+        "precision": null,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "empty_status": "EMPTY"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": false,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "650815a96aa94f6f00016a0609338028"
+    ],
+    "input_sha256": "35ed794b7515ca61a03ea441dc4973a8c0a9165b2b2dc4be4efa257df6f6b331",
+    "order": [
+      "650815a96aa94f6f00016a0609338028"
+    ],
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "650815a96aa94f6f00016a0609338028": "DIRECT"
+      },
+      "parsed_ratings": {
+        "650815a96aa94f6f00016a0609338028": "DIRECT"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "650815a96aa94f6f00016a0609338028"
+      ],
+      "raw_content": "{\"ratings\": {\"650815a96aa94f6f00016a0609338028\": \"DIRECT\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"CORS账号和密码在哪填？\",\"candidates\":[{\"id\":\"650815a96aa94f6f00016a0609338028\",\"title\":\"南方仪器cors账号设置\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"cors账号\",\"intro\":\"南方 RTK 在工程之星配置 CORS 账号，填入 IP、端口、账号密码，选取源节点，保存模板并连接，获取差分信号实现单移动站厘米级外业测量。\"}]}",
+      "input_sha256": "35ed794b7515ca61a03ea441dc4973a8c0a9165b2b2dc4be4efa257df6f6b331",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 576,
+      "completion_tokens": 27,
+      "latency_ms": 1679,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.000684,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 9833,
+      "rank_ms": 1679,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q060",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

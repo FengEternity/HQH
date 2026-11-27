@@ -1,0 +1,33 @@
+{
+  "model_calls": 0,
+  "embedding_calls": 0,
+  "rerank_calls": 0,
+  "c1": {
+    "skip_empty": 7,
+    "reuse": 20,
+    "new": 93,
+    "blocked_metadata": 0,
+    "blocked_prompt_or_schema": 0,
+    "blocked_length": 0
+  },
+  "c2": {
+    "skip_empty": 7,
+    "reuse": 20,
+    "new": 93,
+    "blocked_metadata": 0,
+    "blocked_prompt_or_schema": 0,
+    "blocked_length": 0
+  },
+  "hard_cap": {
+    "c1": 93,
+    "c2": 93,
+    "retry": 0
+  },
+  "over_length": [],
+  "max_pool": 30,
+  "historical_max_pool": 23,
+  "max_c2_pair_chars": 179,
+  "published_example_max_length": 512,
+  "cost_is_bill": false,
+  "c2_list_price_cny": null
+}

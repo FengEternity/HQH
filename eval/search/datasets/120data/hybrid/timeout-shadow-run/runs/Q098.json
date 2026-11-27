@@ -1,0 +1,80 @@
+{
+  "query_id": "Q098",
+  "expected_match": "Yes",
+  "role": "window",
+  "reason": "TIMEOUT",
+  "bucket": "timeout_with_cards",
+  "judgeable": true,
+  "triggered": true,
+  "calls": [
+    {
+      "query": "图上选点",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "坐标拾取",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "选点",
+      "executed": true,
+      "video_ids": [
+        "345cf9926ab495c20137a840277ddf80",
+        "345cf9926ab499a601386c5d0996556d",
+        "5ff1e8726ac700340109e2d6330baad3",
+        "7656f58f6ac9e03a0000d559784db0f3",
+        "7656f58f6aca2b750003dcff266a28e0",
+        "d32b92d06aa9003801f5167547131844",
+        "f12163ca6ac7012700f720907041fafb"
+      ]
+    },
+    {
+      "query": "坐标输入",
+      "executed": false,
+      "video_ids": []
+    }
+  ],
+  "fallback_ids": [
+    "345cf9926ab495c20137a840277ddf80",
+    "345cf9926ab499a601386c5d0996556d",
+    "5ff1e8726ac700340109e2d6330baad3"
+  ],
+  "control_top15": [],
+  "shadow_top15": [
+    "345cf9926ab495c20137a840277ddf80",
+    "345cf9926ab499a601386c5d0996556d",
+    "5ff1e8726ac700340109e2d6330baad3"
+  ],
+  "control": {
+    "returned": 0,
+    "relevant": 0,
+    "unlabeled": 0,
+    "recall": 0,
+    "precision": null,
+    "hit10": 0,
+    "first_relevant_rank": null
+  },
+  "shadow": {
+    "returned": 3,
+    "relevant": 3,
+    "unlabeled": 0,
+    "recall": 0.42857142857142855,
+    "precision": 1,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "diff": {
+    "added_relevant": [
+      "345cf9926ab495c20137a840277ddf80",
+      "345cf9926ab499a601386c5d0996556d",
+      "5ff1e8726ac700340109e2d6330baad3"
+    ],
+    "added_unlabeled": [],
+    "displaced_relevant": []
+  },
+  "first_changed": true,
+  "empty_to_nonempty": true,
+  "model_calls_added_by_shadow": 0
+}

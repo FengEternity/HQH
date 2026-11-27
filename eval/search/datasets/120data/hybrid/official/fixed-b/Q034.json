@@ -1,0 +1,153 @@
+{
+  "complete": true,
+  "layer": "fixed-keyword-rag",
+  "query_id": "Q034",
+  "query": "蓝牙连接",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "candidate_ids": [
+    "025756256aca38fc001b486954fdf2ef",
+    "c1dc89f26aa8fdd30319553f692b1e89",
+    "d023402f6ac6ff08011926a03b07290f",
+    "d32b92d06aa919bb01f6c6fd55a066f8"
+  ],
+  "input_sha256": "97e1c34a0101ffb17bcde0b1f5b797c99af7bf952cab57eaa826d9f69c49d294",
+  "historical_dual_lane_rrf": {
+    "kind": "historical-dual-lane-rrf",
+    "not_group_a": true,
+    "order": [
+      "d023402f6ac6ff08011926a03b07290f",
+      "025756256aca38fc001b486954fdf2ef",
+      "d32b92d06aa919bb01f6c6fd55a066f8",
+      "c1dc89f26aa8fdd30319553f692b1e89"
+    ],
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 4,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.5,
+        "precision": 0.5,
+        "ndcg": 0.583594857110204,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.5,
+        "precision": 0.5,
+        "ndcg": 0.583594857110204,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": null,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "d023402f6ac6ff08011926a03b07290f",
+      "025756256aca38fc001b486954fdf2ef",
+      "c1dc89f26aa8fdd30319553f692b1e89",
+      "d32b92d06aa919bb01f6c6fd55a066f8"
+    ],
+    "candidate_ids": [
+      "025756256aca38fc001b486954fdf2ef",
+      "c1dc89f26aa8fdd30319553f692b1e89",
+      "d023402f6ac6ff08011926a03b07290f",
+      "d32b92d06aa919bb01f6c6fd55a066f8"
+    ],
+    "input_sha256": "97e1c34a0101ffb17bcde0b1f5b797c99af7bf952cab57eaa826d9f69c49d294",
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "025756256aca38fc001b486954fdf2ef": "PARTIAL",
+        "c1dc89f26aa8fdd30319553f692b1e89": "PARTIAL",
+        "d023402f6ac6ff08011926a03b07290f": "DIRECT",
+        "d32b92d06aa919bb01f6c6fd55a066f8": "PARTIAL"
+      },
+      "parsed_ratings": {
+        "025756256aca38fc001b486954fdf2ef": "PARTIAL",
+        "c1dc89f26aa8fdd30319553f692b1e89": "PARTIAL",
+        "d023402f6ac6ff08011926a03b07290f": "DIRECT",
+        "d32b92d06aa919bb01f6c6fd55a066f8": "PARTIAL"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "d023402f6ac6ff08011926a03b07290f",
+        "025756256aca38fc001b486954fdf2ef",
+        "c1dc89f26aa8fdd30319553f692b1e89",
+        "d32b92d06aa919bb01f6c6fd55a066f8"
+      ],
+      "raw_content": "{\"ratings\": {\"025756256aca38fc001b486954fdf2ef\": \"PARTIAL\", \"c1dc89f26aa8fdd30319553f692b1e89\": \"PARTIAL\", \"d023402f6ac6ff08011926a03b07290f\": \"DIRECT\", \"d32b92d06aa919bb01f6c6fd55a066f8\": \"PARTIAL\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"蓝牙连接\",\"candidates\":[{\"id\":\"025756256aca38fc001b486954fdf2ef\",\"title\":\"司南仪器如何注册\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"\",\"intro\":\"司南导航 RTK 接收机通过测量大师软件完成仪器注册，蓝牙连接主机后读取 SN 序列号，向厂商申请注册码，扫码或录入注册码并重启接收机，激活 RTK、惯导、AR 实景放样等测量功能。\"},{\"id\":\"c1dc89f26aa8fdd30319553f692b1e89\",\"title\":\"中海达主机无线升级\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"升级更新\",\"intro\":\"中海达 RTK 主机无线固件升级，通过 Hi‑Survey 手簿 WiFi / 蓝牙连接主机，在线检测并更新固件，无需数据线，现场即可完成版本迭代，优化仪器性能。\"},{\"id\":\"d023402f6ac6ff08011926a03b07290f\",\"title\":\"中海达仪器蓝牙连接\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"\",\"intro\":\"中海达仪器蓝牙连接，手簿通过蓝牙与 RTK 主机建立无线通讯，传输测点数据。连接稳定，适配野外测绘，满足放样、采集等常规测量作业需求。\"},{\"id\":\"d32b92d06aa919bb01f6c6fd55a066f8\",\"title\":\"司南主机无线升级\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"数据传输\",\"intro\":\"司南 RTK 主机固件无线升级，手簿测量大师蓝牙连接主机，联网下载固件包无线推送升级，主机自动重启，无需数据线，野外可更新接收机固件。\"}]}",
+      "input_sha256": "97e1c34a0101ffb17bcde0b1f5b797c99af7bf952cab57eaa826d9f69c49d294",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 850,
+      "completion_tokens": 99,
+      "latency_ms": 2503,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.001246,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 4,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.5,
+        "precision": 0.5,
+        "ndcg": 0.5982318540006005,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.5,
+        "precision": 0.5,
+        "ndcg": 0.5982318540006005,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 2503,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  }
+}

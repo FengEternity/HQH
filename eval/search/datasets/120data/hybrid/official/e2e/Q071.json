@@ -1,0 +1,215 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q071",
+  "query": "按距离自动测点怎么设置？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_EMPTY",
+    "ranked_by": "",
+    "proposed_ids": [],
+    "accepted_ids": [],
+    "latency_ms": 16401,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 3,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 355,
+        "completion_tokens": 281,
+        "latency_ms": 3838,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户问\"按距离自动测点怎么设置？\"，我需要把原句改写成更短的词来多次调用 find_videos。\n\n\"按距离自动测点怎么设置？\" \n可以拆分成：\n- \"距离测点\"\n- \"自动测点\"\n- \"测点设置\"\n- \"距离设置\"\n\n实际上按照规则，要把\"怎么设置账号\"收成\"账号设置\"（把\"怎么设置\"收成\"设置\"放后面）。\n\n所以\"按距离自动测点怎么设置\" → 可以改写为：\n- \"距离测点设置\"\n- \"自动测点设置\"\n- \"距离自动测点\"\n\n让我想想更短的查询词：\n- \"距离测点\"\n- \"自动测点\"\n- \"测点设置\"\n\n这些独立调用可能都能命中。我应该把原句改写成更短的词，多次调用 find_videos。\n\n我可以并行调用多个查询：\n- \"距离测点\"\n- \"自动测点\"\n- \"测点设置\"\n\n这些是独立的，可以放在同一个block里。\n\n让我同时调用这几个查询"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 3,
+        "prompt_tokens": 219,
+        "completion_tokens": 668,
+        "latency_ms": 8347,
+        "response_model": "hy3",
+        "content": "<tool_calls:6124c78e>\n<tool_call:6124c78e>find_videos<tool_sep:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n<arg_value:6124c78e>测点</arg_value:6124c78e>\n</tool_call:6124c78e>\n<tool_call:6124c78e>find_videos</arg_value:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n<arg_value:6124c78e>距离设置</arg_value:6124c78e>\n</tool_call:6124c78e>\n<tool_call:6124c78e>find_videos</arg_value:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n<arg_value:6124c78e>自动设置</arg_value:6124c78e>\n</tool_call:6124c78e>\n<tool_call:6124c78e>find_videos</arg_value:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n<arg_value:6124c78e>距离测量",
+        "reasoning_content": "用户原句：“按距离自动测点怎么设置？”\n\n我之前改写成：\n- 距离测点 -> 空\n- 自动测点 -> 空\n- 测点设置 -> 空\n\n还是没找到。再试试别的更短或更可能的词。\n“按距离” “自动设置” “距离设置” “测量点” “测点” “自动” “距离”\n\n小程序测量仪器讲解，可能叫“自动测量”、“距离测量”、“放样”、“测点”\n再试：\n- 距离测量\n- 自动测量\n- 测点\n- 设置\n\n或者“按距离自动” “自动功能”\n\n让我再试几组：\n1. 距离测量\n2. 自动测量\n3. 测点\n4. 设置\n\n等次数用尽或找齐。目前用了3次，还可以继续。\n注意规则：find_videos 只认整句连续出现：把「怎么设置账号」收成「账号设置」才查得到。\n原句“按距离自动测点怎么设置？”\n核心词可能是“自动测点”已经试过空，“测点设置”空，“距离测点”空。\n可能视频里叫“自动布点”或“距离放样”或“测量设置”或“仪器设置”。\n但只能根据原句改写。原句元素：按距离、自动、测点、设置。\n组合：\n- 距离自动\n- 测量设置\n- 自动设置\n- 距离设置\n\n再试：\n- 自动设置\n- 距离测量\n- 测量点\n- 仪器设置\n\n或者更短：\n- 测点\n- 距离\n- 自动\n\n试一下：\nfind_videos(\"自动\")\nfind_videos(\"测点\")\nfind_videos(\"距离\")\nfind_videos(\"设置\")\n\n但如果返回空就空。先试这几个单字/词。\n或者“放样”可能不是原句改写。还是从原句提取：按、距离、自动、测点、怎么、设置。去掉“怎么”“按”。\n组合短词：距离自动、自动测、测点、设置。\n之前测点设置、自动测点、距离测点都空。\n试试“距离设置”、“自动设置”、“测量设置”（测点≈测量点？但原句没测量，只有测点。不过测点就是测量点，但改写应尽量用原词。用户说“原句可能不是视频里的写法。你可以把原句改写成更短的词”，所以可以用原句里的字重组或缩短，但不能无中生有太多？其实“测点”就是“测量点”的缩写，但原句有“测点”，就用“测点”）\n试：\n- 测点\n- 距离\n- 自动\n- 设置\n\n调用4次。"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 398,
+        "completion_tokens": 216,
+        "latency_ms": 4215,
+        "response_model": "hy3",
+        "content": "[]",
+        "reasoning_content": "调用次数已用尽（前面2轮共调用了3+3=6次？等等，第一轮3次，第二轮我发了3次但都被budget_exhausted，说明上限可能是5次或者6次？第一轮执行了3次，第二轮前两次没执行？实际上第二轮三个都显示budget_exhausted，说明总数到了上限。\n\n第一轮执行了3次find_videos，返回都是空。\n第二轮我想执行3次，但都budget_exhausted，说明额度可能是3次或5次？不管怎样，现在次数用尽，且没有任何返回的卡片（cards都是空）。\n\n根据指令：“找齐或次数用尽后，最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。id 必须来自本轮 find_videos 返回的卡片，不要自己编。”\n\n因为所有find_videos返回的cards都是空数组，或者没有执行，所以没有拿到任何id。\n因此相关的视频id数组应该是空数组。\n\n最后一轮只输出JSON数组。\n[]"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": false,
+    "llm_status": "OK_EMPTY",
+    "candidate_ids": [
+      "d023402f6ac70b1e011ab6ac599bc59e"
+    ],
+    "order": [
+      "d023402f6ac70b1e011ab6ac599bc59e"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 16401,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "d023402f6ac70b1e011ab6ac599bc59e"
+    ],
+    "input_sha256": "dd48d7422e7eb52e5070e3e0b6263decd4cfa9bb434918701ebf2ae0a26fc94c",
+    "order": [
+      "d023402f6ac70b1e011ab6ac599bc59e"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 2554,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "d023402f6ac70b1e011ab6ac599bc59e"
+    ],
+    "input_sha256": "dd48d7422e7eb52e5070e3e0b6263decd4cfa9bb434918701ebf2ae0a26fc94c",
+    "order": [
+      "d023402f6ac70b1e011ab6ac599bc59e"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 16401,
+      "rank_ms": 2554,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q071",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

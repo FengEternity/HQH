@@ -1,0 +1,509 @@
+{
+  "no_match": [
+    {
+      "group": "无匹配",
+      "query_id": "Q037",
+      "official": "OK_EMPTY",
+      "timing": {
+        "A": {
+          "reason": "OK_EMPTY",
+          "cards": false,
+          "calls": 2
+        },
+        "C1": {
+          "reason": "OK_EMPTY",
+          "cards": false,
+          "calls": 2
+        },
+        "C2": {
+          "reason": "OK_EMPTY",
+          "cards": false,
+          "calls": 3
+        }
+      },
+      "replay": "历史回放证据不足"
+    },
+    {
+      "group": "无匹配",
+      "query_id": "Q038",
+      "official": "OK_EMPTY",
+      "timing": {
+        "A": {
+          "reason": "OK_EMPTY",
+          "cards": false,
+          "calls": 3
+        },
+        "C1": {
+          "reason": "OK_EMPTY",
+          "cards": false,
+          "calls": 2
+        },
+        "C2": {
+          "reason": "OK_EMPTY",
+          "cards": false,
+          "calls": 2
+        }
+      },
+      "replay": "历史回放证据不足"
+    },
+    {
+      "group": "无匹配",
+      "query_id": "Q039",
+      "official": "OK_EMPTY",
+      "timing": {
+        "A": {
+          "reason": "OK_EMPTY",
+          "cards": false,
+          "calls": 2
+        },
+        "C1": {
+          "reason": "OK_EMPTY",
+          "cards": false,
+          "calls": 2
+        },
+        "C2": {
+          "reason": "OK_EMPTY",
+          "cards": false,
+          "calls": 3
+        }
+      },
+      "replay": "历史回放证据不足"
+    },
+    {
+      "group": "无匹配",
+      "query_id": "Q040",
+      "official": "OK_EMPTY",
+      "timing": {
+        "A": {
+          "reason": "OK_EMPTY",
+          "cards": false,
+          "calls": 3
+        },
+        "C1": {
+          "reason": "OK_EMPTY",
+          "cards": false,
+          "calls": 3
+        },
+        "C2": {
+          "reason": "OK_EMPTY",
+          "cards": false,
+          "calls": 3
+        }
+      },
+      "replay": "历史回放证据不足"
+    },
+    {
+      "group": "无匹配",
+      "query_id": "Q077",
+      "official": "OK_EMPTY",
+      "timing": {
+        "A": {
+          "reason": "OK_EMPTY",
+          "cards": false,
+          "calls": 2
+        },
+        "C1": {
+          "reason": "TIMEOUT",
+          "cards": false,
+          "calls": 3
+        },
+        "C2": {
+          "reason": "TIMEOUT",
+          "cards": false,
+          "calls": 3
+        }
+      },
+      "replay": "历史回放证据不足"
+    },
+    {
+      "group": "无匹配",
+      "query_id": "Q078",
+      "official": "OK_EMPTY",
+      "timing": {
+        "A": {
+          "reason": "OK_EMPTY",
+          "cards": false,
+          "calls": 2
+        },
+        "C1": {
+          "reason": "OK_EMPTY",
+          "cards": false,
+          "calls": 3
+        },
+        "C2": {
+          "reason": "OK_EMPTY",
+          "cards": false,
+          "calls": 3
+        }
+      },
+      "replay": "历史回放证据不足"
+    },
+    {
+      "group": "无匹配",
+      "query_id": "Q079",
+      "official": "OK_EMPTY",
+      "timing": {
+        "A": {
+          "reason": "OK_EMPTY",
+          "cards": false,
+          "calls": 2
+        },
+        "C1": {
+          "reason": "OK_EMPTY",
+          "cards": false,
+          "calls": 2
+        },
+        "C2": {
+          "reason": "OK_EMPTY",
+          "cards": false,
+          "calls": 2
+        }
+      },
+      "replay": "历史回放证据不足"
+    },
+    {
+      "group": "无匹配",
+      "query_id": "Q080",
+      "official": "OK_EMPTY",
+      "timing": {
+        "A": {
+          "reason": "OK_EMPTY",
+          "cards": false,
+          "calls": 3
+        },
+        "C1": {
+          "reason": "OK_EMPTY",
+          "cards": false,
+          "calls": 2
+        },
+        "C2": {
+          "reason": "OK_EMPTY",
+          "cards": false,
+          "calls": 3
+        }
+      },
+      "replay": "历史回放证据不足"
+    },
+    {
+      "group": "无匹配",
+      "query_id": "Q117",
+      "official": "OK_EMPTY",
+      "timing": {
+        "A": {
+          "reason": "OK_EMPTY",
+          "cards": false,
+          "calls": 2
+        },
+        "C1": {
+          "reason": "OK_EMPTY",
+          "cards": false,
+          "calls": 2
+        },
+        "C2": {
+          "reason": "OK_EMPTY",
+          "cards": false,
+          "calls": 3
+        }
+      },
+      "replay": "历史回放证据不足"
+    },
+    {
+      "group": "无匹配",
+      "query_id": "Q118",
+      "official": "OK_NONEMPTY",
+      "timing": {
+        "A": {
+          "reason": "OK_EMPTY",
+          "cards": false,
+          "calls": 2
+        },
+        "C1": {
+          "reason": "TIMEOUT",
+          "cards": false,
+          "calls": 2
+        },
+        "C2": {
+          "reason": "TIMEOUT",
+          "cards": false,
+          "calls": 2
+        }
+      },
+      "replay": "历史回放证据不足"
+    },
+    {
+      "group": "无匹配",
+      "query_id": "Q119",
+      "official": "OK_EMPTY",
+      "timing": {
+        "A": {
+          "reason": "OK_EMPTY",
+          "cards": false,
+          "calls": 2
+        },
+        "C1": {
+          "reason": "OK_EMPTY",
+          "cards": false,
+          "calls": 2
+        },
+        "C2": {
+          "reason": "OK_EMPTY",
+          "cards": false,
+          "calls": 2
+        }
+      },
+      "replay": "历史回放证据不足"
+    },
+    {
+      "group": "无匹配",
+      "query_id": "Q120",
+      "official": "OK_EMPTY",
+      "timing": {
+        "A": {
+          "reason": "OK_EMPTY",
+          "cards": false,
+          "calls": 2
+        },
+        "C1": {
+          "reason": "OK_EMPTY",
+          "cards": false,
+          "calls": 2
+        },
+        "C2": {
+          "reason": "OK_EMPTY",
+          "cards": false,
+          "calls": 2
+        }
+      },
+      "replay": "历史回放证据不足"
+    }
+  ],
+  "yes_controls": [
+    {
+      "group": "有答案对照",
+      "query_id": "Q002",
+      "official": "OK_NONEMPTY",
+      "timing": {
+        "A": {
+          "reason": "TIMEOUT",
+          "cards": false,
+          "calls": 2
+        },
+        "C1": {
+          "reason": "TIMEOUT",
+          "cards": false,
+          "calls": 2
+        },
+        "C2": {
+          "reason": "OK_NONEMPTY",
+          "cards": false,
+          "calls": 2
+        }
+      },
+      "replay": "历史回放证据不足"
+    },
+    {
+      "group": "有答案对照",
+      "query_id": "Q013",
+      "official": "OK_NONEMPTY",
+      "timing": {
+        "A": {
+          "reason": "OK_NONEMPTY",
+          "cards": false,
+          "calls": 2
+        },
+        "C1": {
+          "reason": "TIMEOUT",
+          "cards": false,
+          "calls": 2
+        },
+        "C2": {
+          "reason": "OK_NONEMPTY",
+          "cards": false,
+          "calls": 2
+        }
+      },
+      "replay": "历史回放证据不足"
+    },
+    {
+      "group": "有答案对照",
+      "query_id": "Q031",
+      "official": "OK_NONEMPTY",
+      "timing": {
+        "A": {
+          "reason": "OK_NONEMPTY",
+          "cards": false,
+          "calls": 2
+        },
+        "C1": {
+          "reason": "OK_NONEMPTY",
+          "cards": false,
+          "calls": 2
+        },
+        "C2": {
+          "reason": "TIMEOUT",
+          "cards": false,
+          "calls": 2
+        }
+      },
+      "replay": "历史回放证据不足"
+    },
+    {
+      "group": "有答案对照",
+      "query_id": "Q051",
+      "official": "TIMEOUT",
+      "timing": {
+        "A": {
+          "reason": "TIMEOUT",
+          "cards": false,
+          "calls": 3
+        },
+        "C1": {
+          "reason": "OK_NONEMPTY",
+          "cards": false,
+          "calls": 3
+        },
+        "C2": {
+          "reason": "OK_NONEMPTY",
+          "cards": false,
+          "calls": 2
+        }
+      },
+      "replay": "历史回放证据不足"
+    },
+    {
+      "group": "有答案对照",
+      "query_id": "Q052",
+      "official": "OK_NONEMPTY",
+      "timing": {
+        "A": {
+          "reason": "TIMEOUT",
+          "cards": false,
+          "calls": 2
+        },
+        "C1": {
+          "reason": "OK_NONEMPTY",
+          "cards": false,
+          "calls": 2
+        },
+        "C2": {
+          "reason": "OK_NONEMPTY",
+          "cards": false,
+          "calls": 2
+        }
+      },
+      "replay": "历史回放证据不足"
+    },
+    {
+      "group": "有答案对照",
+      "query_id": "Q069",
+      "official": "OK_NONEMPTY",
+      "timing": {
+        "A": {
+          "reason": "TIMEOUT",
+          "cards": false,
+          "calls": 2
+        },
+        "C1": {
+          "reason": "OK_NONEMPTY",
+          "cards": false,
+          "calls": 2
+        },
+        "C2": {
+          "reason": "TIMEOUT",
+          "cards": false,
+          "calls": 2
+        }
+      },
+      "replay": "历史回放证据不足"
+    },
+    {
+      "group": "有答案对照",
+      "query_id": "Q095",
+      "official": "OK_NONEMPTY",
+      "timing": {
+        "A": {
+          "reason": "TIMEOUT",
+          "cards": false,
+          "calls": 2
+        },
+        "C1": {
+          "reason": "TIMEOUT",
+          "cards": false,
+          "calls": 2
+        },
+        "C2": {
+          "reason": "OK_NONEMPTY",
+          "cards": false,
+          "calls": 2
+        }
+      },
+      "replay": "历史回放证据不足"
+    },
+    {
+      "group": "有答案对照",
+      "query_id": "Q100",
+      "official": "OK_NONEMPTY",
+      "timing": {
+        "A": {
+          "reason": "OK_NONEMPTY",
+          "cards": false,
+          "calls": 2
+        },
+        "C1": {
+          "reason": "TIMEOUT",
+          "cards": false,
+          "calls": 2
+        },
+        "C2": {
+          "reason": "OK_EMPTY",
+          "cards": false,
+          "calls": 2
+        }
+      },
+      "replay": "历史回放证据不足"
+    }
+  ],
+  "completed": {
+    "gained_runs": 8,
+    "gained_unique": 6,
+    "displaced_runs": 0,
+    "displaced_unique": 0,
+    "unlabeled_runs": 2,
+    "unlabeled_unique": 2
+  },
+  "cost": {
+    "historical_runs": 60,
+    "historical_http": 135,
+    "priced_http": 120,
+    "unpriced_http": 15,
+    "max_http_per_run": 3,
+    "historical_list_price_cny": 0.204344,
+    "one_run_estimate_cny": 0.06811466666666667,
+    "cost_is_bill": false
+  },
+  "planned_queries": [
+    "Q037",
+    "Q038",
+    "Q039",
+    "Q040",
+    "Q077",
+    "Q078",
+    "Q079",
+    "Q080",
+    "Q117",
+    "Q118",
+    "Q119",
+    "Q120",
+    "Q002",
+    "Q013",
+    "Q031",
+    "Q051",
+    "Q052",
+    "Q069",
+    "Q095",
+    "Q100"
+  ],
+  "rounds_per_query": 1,
+  "http_per_query": 3,
+  "http_total": 60
+}

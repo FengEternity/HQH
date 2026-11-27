@@ -1,0 +1,249 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q024",
+  "query": "CAD点放样",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "FAILED",
+    "reason": "TIMEOUT",
+    "ranked_by": "",
+    "proposed_ids": [],
+    "accepted_ids": [],
+    "latency_ms": 20003,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 4,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 351,
+        "completion_tokens": 210,
+        "latency_ms": 3490,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户想找关于\"CAD点放样\"的讲解视频。我需要把原句改写成更短的词，多次调用 find_videos。\n\n\"CAD点放样\"本身就是比较短的词了。我可以尝试不同的改写：\n- \"CAD点放样\"\n- \"点放样\"\n- \"CAD放样\"\n\n让我先尝试几个查询。这些查询之间没有依赖关系，所以可以并行调用。\n\n让我把\"CAD点放样\"拆分成几个短查询：\n1. \"CAD点放样\"\n2. \"点放样\"\n3. \"CAD放样\"\n4. \"放样\"\n\n我可以先并行调用这些"
+      },
+      {
+        "status": "FAILED",
+        "reason": "TIMEOUT",
+        "phase": "model_request",
+        "prompt_tokens": "",
+        "completion_tokens": "",
+        "latency_ms": 16512
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": false,
+    "llm_status": "TIMEOUT",
+    "candidate_ids": [
+      "345cf9926ab495c20137a840277ddf80",
+      "345cf9926ab499a601386c5d0996556d",
+      "5ff1e8726ac700340109e2d6330baad3",
+      "650815a96aafc78300737791465cb258",
+      "650815a96ab798ef00fd62ef044df5ff",
+      "7656f58f6ac9e03a0000d559784db0f3",
+      "7656f58f6aca2b750003dcff266a28e0",
+      "7656f58f6accdbf70021023577434562",
+      "7656f58f6acdaa4e0028e8fa5b6018d3",
+      "d32b92d06aa9003801f5167547131844",
+      "f12163ca6ac7012700f720907041fafb"
+    ],
+    "order": [
+      "7656f58f6ac9e03a0000d559784db0f3",
+      "d32b92d06aa9003801f5167547131844",
+      "f12163ca6ac7012700f720907041fafb",
+      "345cf9926ab499a601386c5d0996556d",
+      "345cf9926ab495c20137a840277ddf80",
+      "5ff1e8726ac700340109e2d6330baad3",
+      "7656f58f6aca2b750003dcff266a28e0",
+      "7656f58f6accdbf70021023577434562",
+      "7656f58f6acdaa4e0028e8fa5b6018d3",
+      "650815a96aafc78300737791465cb258",
+      "650815a96ab798ef00fd62ef044df5ff"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 11,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 0.6363636363636364,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 0.6363636363636364,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 20003,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "345cf9926ab495c20137a840277ddf80",
+      "345cf9926ab499a601386c5d0996556d",
+      "5ff1e8726ac700340109e2d6330baad3",
+      "650815a96aafc78300737791465cb258",
+      "650815a96ab798ef00fd62ef044df5ff",
+      "7656f58f6ac9e03a0000d559784db0f3",
+      "7656f58f6aca2b750003dcff266a28e0",
+      "7656f58f6accdbf70021023577434562",
+      "7656f58f6acdaa4e0028e8fa5b6018d3",
+      "d32b92d06aa9003801f5167547131844",
+      "f12163ca6ac7012700f720907041fafb"
+    ],
+    "input_sha256": "2502c76fe4ada5dc31ebab3bbfc3c572c436b2a283703d42959fc12d9e43d486",
+    "order": [
+      "345cf9926ab495c20137a840277ddf80",
+      "345cf9926ab499a601386c5d0996556d",
+      "5ff1e8726ac700340109e2d6330baad3",
+      "7656f58f6ac9e03a0000d559784db0f3",
+      "7656f58f6aca2b750003dcff266a28e0",
+      "d32b92d06aa9003801f5167547131844",
+      "f12163ca6ac7012700f720907041fafb",
+      "650815a96aafc78300737791465cb258",
+      "650815a96ab798ef00fd62ef044df5ff",
+      "7656f58f6accdbf70021023577434562",
+      "7656f58f6acdaa4e0028e8fa5b6018d3"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 11,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 0.6363636363636364,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 0.6363636363636364,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 4231,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "345cf9926ab495c20137a840277ddf80",
+      "345cf9926ab499a601386c5d0996556d",
+      "5ff1e8726ac700340109e2d6330baad3",
+      "650815a96aafc78300737791465cb258",
+      "650815a96ab798ef00fd62ef044df5ff",
+      "7656f58f6ac9e03a0000d559784db0f3",
+      "7656f58f6aca2b750003dcff266a28e0",
+      "7656f58f6accdbf70021023577434562",
+      "7656f58f6acdaa4e0028e8fa5b6018d3",
+      "d32b92d06aa9003801f5167547131844",
+      "f12163ca6ac7012700f720907041fafb"
+    ],
+    "input_sha256": "2502c76fe4ada5dc31ebab3bbfc3c572c436b2a283703d42959fc12d9e43d486",
+    "order": [
+      "345cf9926ab495c20137a840277ddf80",
+      "345cf9926ab499a601386c5d0996556d",
+      "5ff1e8726ac700340109e2d6330baad3",
+      "7656f58f6ac9e03a0000d559784db0f3",
+      "7656f58f6aca2b750003dcff266a28e0",
+      "d32b92d06aa9003801f5167547131844",
+      "f12163ca6ac7012700f720907041fafb",
+      "650815a96aafc78300737791465cb258",
+      "650815a96ab798ef00fd62ef044df5ff",
+      "7656f58f6accdbf70021023577434562",
+      "7656f58f6acdaa4e0028e8fa5b6018d3"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 11,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 0.6363636363636364,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 0.6363636363636364,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 20003,
+      "rank_ms": 4231,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q024",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

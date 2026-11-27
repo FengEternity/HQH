@@ -1,0 +1,152 @@
+{
+  "complete": true,
+  "arm": "C2",
+  "query_id": "Q049",
+  "query": "怎么查看测量面的周长？",
+  "expected_match": "Yes",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "endpoint": "https://api.siliconflow.cn/v1/rerank",
+  "candidate_ids": [
+    "37138adf6aa900e00235378612b8a0e1",
+    "6d00d0e56aa9511f0002cfd84495d2da",
+    "c1dc89f26aa902e8031a2446592822fc",
+    "d32b92d06aa8c17001f1213444b6d8e0"
+  ],
+  "candidate_documents": [
+    "标题：南方面测量\n品牌：南方\n型号：\n标签：基础测量\n简介：南方 RTK 面测量，工程之星采集地块边界拐点自动构面，实时计算面积周长，保存面要素，高效完成土地确权、堆场等面状测绘作业。",
+    "标题：千寻仪器面测量\n品牌：千寻\n型号：\n标签：基础测量\n简介：千寻仪器本期讲解RTK面测量操作。连接手簿并调整至固定状态，点击测量栏开启面测量，确保手部感高与实际感高一致，开启倾斜测量并输入实际感高。采集过程中保持右上角固定解状态，测点完成后点击“完成”查看数据，进入面库查看测量面详情。",
+    "标题：司南面测量\n品牌：司南\n型号：\n标签：基础测量\n简介：司南 RTK 面测量，测量大师采集地块边界拐点自动构面，实时计算面积周长，保存面要素，完成土地堆场等面状测绘作业。",
+    "标题：中海达rtk面测量实操\n品牌：中海达\n型号：\n标签：\n简介：中海达 RTK 面测量实操教学，Hi‑Survey 手簿采集边界点，自动计算面积周长，工地测绘简单易懂。"
+  ],
+  "metadata_source": "e2e_c1_user_message",
+  "input_sha256": "cb07274daa13067a6efd6b9ac9256a1cad519fa801204231a04ed25ceb7cdef6",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "request_body": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "query": "怎么查看测量面的周长？",
+    "documents": [
+      "标题：南方面测量\n品牌：南方\n型号：\n标签：基础测量\n简介：南方 RTK 面测量，工程之星采集地块边界拐点自动构面，实时计算面积周长，保存面要素，高效完成土地确权、堆场等面状测绘作业。",
+      "标题：千寻仪器面测量\n品牌：千寻\n型号：\n标签：基础测量\n简介：千寻仪器本期讲解RTK面测量操作。连接手簿并调整至固定状态，点击测量栏开启面测量，确保手部感高与实际感高一致，开启倾斜测量并输入实际感高。采集过程中保持右上角固定解状态，测点完成后点击“完成”查看数据，进入面库查看测量面详情。",
+      "标题：司南面测量\n品牌：司南\n型号：\n标签：基础测量\n简介：司南 RTK 面测量，测量大师采集地块边界拐点自动构面，实时计算面积周长，保存面要素，完成土地堆场等面状测绘作业。",
+      "标题：中海达rtk面测量实操\n品牌：中海达\n型号：\n标签：\n简介：中海达 RTK 面测量实操教学，Hi‑Survey 手簿采集边界点，自动计算面积周长，工地测绘简单易懂。"
+    ],
+    "top_n": 4,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a1efa3df0e75f19be95989a3882a0c",
+    "results": [
+      {
+        "index": 1,
+        "document": null,
+        "relevance_score": 0.2737484872341156
+      },
+      {
+        "index": 3,
+        "document": null,
+        "relevance_score": 0.1830296367406845
+      },
+      {
+        "index": 2,
+        "document": null,
+        "relevance_score": 0.12282854318618774
+      },
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.03910024091601372
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 357,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 357,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "relevance_scores": [
+    {
+      "index": 1,
+      "video_id": "6d00d0e56aa9511f0002cfd84495d2da",
+      "relevance_score": 0.2737484872341156
+    },
+    {
+      "index": 3,
+      "video_id": "d32b92d06aa8c17001f1213444b6d8e0",
+      "relevance_score": 0.1830296367406845
+    },
+    {
+      "index": 2,
+      "video_id": "c1dc89f26aa902e8031a2446592822fc",
+      "relevance_score": 0.12282854318618774
+    },
+    {
+      "index": 0,
+      "video_id": "37138adf6aa900e00235378612b8a0e1",
+      "relevance_score": 0.03910024091601372
+    }
+  ],
+  "final_order": [
+    "6d00d0e56aa9511f0002cfd84495d2da",
+    "d32b92d06aa8c17001f1213444b6d8e0",
+    "c1dc89f26aa902e8031a2446592822fc",
+    "37138adf6aa900e00235378612b8a0e1"
+  ],
+  "request_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "http_status": 200,
+      "latency_ms": 123,
+      "request_id": "ti_44oxmwwdtcndgld0r1",
+      "error": ""
+    }
+  ],
+  "request_latency_ms": 123,
+  "input_tokens": 357,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 357,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_44oxmwwdtcndgld0r1",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "abort": false,
+  "status": "OK",
+  "failure_reason": "",
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 4,
+    "precision_defined": true,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": 1,
+      "precision": 0.75,
+      "ndcg": 0.7328286204777911,
+      "hit_at_1": 0
+    },
+    "end_to_end": {
+      "recall": 1,
+      "precision": 0.75,
+      "ndcg": 0.7328286204777911,
+      "hit_at_1": 0
+    },
+    "empty_status": "HAS_RESULTS"
+  }
+}

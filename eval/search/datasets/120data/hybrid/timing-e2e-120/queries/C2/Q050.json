@@ -1,0 +1,143 @@
+{
+  "architecture": "C2",
+  "query_id": "Q050",
+  "query": "中海达数据怎么传到电脑？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 13937,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 7,
+      "duration_ms": 7
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 389,
+      "duration_ms": 389
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 389,
+      "end_ms": 390,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 4,
+      "end_ms": 13439,
+      "duration_ms": 13434
+    },
+    {
+      "name": "bge",
+      "start_ms": 13439,
+      "end_ms": 13937,
+      "duration_ms": 498
+    },
+    {
+      "name": "assembly",
+      "start_ms": 13937,
+      "end_ms": 13937,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "c1dc89f26aa8f97f0318e3550783736e",
+    "2612439e6aa8ff88033a6c8a74bd68d0",
+    "37138adf6aa8c22102304eeb0c13480a",
+    "d32b92d06aa8ff4301f50bd257be4030",
+    "95a7b0886ac6fcf300fc472c6ff9cf9f",
+    "d32b92d06aa8fb0601f4c7cf42f8038a",
+    "d023402f6ac6ff08011926a03b07290f",
+    "d32b92d06aa8fc4401f4e01e4fbd9237"
+  ],
+  "llm_ids": [
+    "37138adf6aa8c22102304eeb0c13480a"
+  ],
+  "pool_ids": [
+    "2612439e6aa8ff88033a6c8a74bd68d0",
+    "37138adf6aa8c22102304eeb0c13480a",
+    "95a7b0886ac6fcf300fc472c6ff9cf9f",
+    "c1dc89f26aa8f97f0318e3550783736e",
+    "d023402f6ac6ff08011926a03b07290f",
+    "d32b92d06aa8fb0601f4c7cf42f8038a",
+    "d32b92d06aa8fc4401f4e01e4fbd9237",
+    "d32b92d06aa8ff4301f50bd257be4030"
+  ],
+  "order": [
+    "c1dc89f26aa8f97f0318e3550783736e",
+    "37138adf6aa8c22102304eeb0c13480a",
+    "d32b92d06aa8ff4301f50bd257be4030",
+    "d32b92d06aa8fb0601f4c7cf42f8038a",
+    "d32b92d06aa8fc4401f4e01e4fbd9237",
+    "2612439e6aa8ff88033a6c8a74bd68d0",
+    "d023402f6ac6ff08011926a03b07290f",
+    "95a7b0886ac6fcf300fc472c6ff9cf9f"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 10,
+      "total": 10
+    },
+    "request_id": "87a77f28-d5e8-4c4c-b84f-e2d55542854a",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "calls": [
+      {
+        "latency_ms": 9778,
+        "request_id": "f8dfca01-e2d1-4667-9a41-3d9729df41bc",
+        "input_tokens": 354,
+        "output_tokens": 456,
+        "list_price_estimate_cny": 0.0021780000000000002,
+        "failure": ""
+      },
+      {
+        "latency_ms": 3650,
+        "request_id": "94a4eb21-0ca4-44ec-8e55-5faba45ed4e5",
+        "input_tokens": 435,
+        "output_tokens": 120,
+        "list_price_estimate_cny": 0.000915,
+        "failure": ""
+      }
+    ]
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "c1dc89f26aa8f97f0318e3550783736e",
+      "37138adf6aa8c22102304eeb0c13480a",
+      "d32b92d06aa8ff4301f50bd257be4030",
+      "d32b92d06aa8fb0601f4c7cf42f8038a",
+      "d32b92d06aa8fc4401f4e01e4fbd9237",
+      "2612439e6aa8ff88033a6c8a74bd68d0",
+      "d023402f6ac6ff08011926a03b07290f",
+      "95a7b0886ac6fcf300fc472c6ff9cf9f"
+    ],
+    "call_count": 1,
+    "request_id": "ti_vjycck7gd2bavsboto",
+    "input_tokens": 698,
+    "output_tokens": 0,
+    "list_price_cny": null,
+    "http_status": 200
+  },
+  "metrics": {
+    "recall_at_15": 1,
+    "precision_returned": 0.375,
+    "ndcg_at_15": 0.6240028228839981,
+    "hit_at_1": 0,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

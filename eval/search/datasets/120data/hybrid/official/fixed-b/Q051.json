@@ -1,0 +1,167 @@
+{
+  "complete": true,
+  "layer": "fixed-keyword-rag",
+  "query_id": "Q051",
+  "query": "手簿软件怎么更新？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "candidate_ids": [
+    "2612439e6aa91474033da2c867ee8bb2",
+    "37138adf6aa904690235adc568efbd12",
+    "650815a96aa951c20001cd165090c2cf",
+    "d023402f6ac6fc190118d5a6548f6881",
+    "d32b92d06aa9016b01f5256220895aa6",
+    "d32b92d06aa901b501f5297c434b9ca8"
+  ],
+  "input_sha256": "87b4b48a5a23a72efff58b6ba4725efd65fc800d70e741b66ef3701036eef65d",
+  "historical_dual_lane_rrf": {
+    "kind": "historical-dual-lane-rrf",
+    "not_group_a": true,
+    "order": [
+      "d023402f6ac6fc190118d5a6548f6881",
+      "37138adf6aa904690235adc568efbd12",
+      "2612439e6aa91474033da2c867ee8bb2",
+      "d32b92d06aa901b501f5297c434b9ca8",
+      "d32b92d06aa9016b01f5256220895aa6",
+      "650815a96aa951c20001cd165090c2cf"
+    ],
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 6,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.6666666666666666,
+        "precision": 1,
+        "ndcg": 0.7767471075223498,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.6666666666666666,
+        "precision": 1,
+        "ndcg": 0.7767471075223498,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": null,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "2612439e6aa91474033da2c867ee8bb2",
+      "37138adf6aa904690235adc568efbd12",
+      "650815a96aa951c20001cd165090c2cf",
+      "d023402f6ac6fc190118d5a6548f6881",
+      "d32b92d06aa9016b01f5256220895aa6",
+      "d32b92d06aa901b501f5297c434b9ca8"
+    ],
+    "candidate_ids": [
+      "2612439e6aa91474033da2c867ee8bb2",
+      "37138adf6aa904690235adc568efbd12",
+      "650815a96aa951c20001cd165090c2cf",
+      "d023402f6ac6fc190118d5a6548f6881",
+      "d32b92d06aa9016b01f5256220895aa6",
+      "d32b92d06aa901b501f5297c434b9ca8"
+    ],
+    "input_sha256": "87b4b48a5a23a72efff58b6ba4725efd65fc800d70e741b66ef3701036eef65d",
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "2612439e6aa91474033da2c867ee8bb2": "DIRECT",
+        "37138adf6aa904690235adc568efbd12": "DIRECT",
+        "650815a96aa951c20001cd165090c2cf": "DIRECT",
+        "d023402f6ac6fc190118d5a6548f6881": "DIRECT",
+        "d32b92d06aa9016b01f5256220895aa6": "DIRECT",
+        "d32b92d06aa901b501f5297c434b9ca8": "DIRECT"
+      },
+      "parsed_ratings": {
+        "2612439e6aa91474033da2c867ee8bb2": "DIRECT",
+        "37138adf6aa904690235adc568efbd12": "DIRECT",
+        "650815a96aa951c20001cd165090c2cf": "DIRECT",
+        "d023402f6ac6fc190118d5a6548f6881": "DIRECT",
+        "d32b92d06aa9016b01f5256220895aa6": "DIRECT",
+        "d32b92d06aa901b501f5297c434b9ca8": "DIRECT"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "2612439e6aa91474033da2c867ee8bb2",
+        "37138adf6aa904690235adc568efbd12",
+        "650815a96aa951c20001cd165090c2cf",
+        "d023402f6ac6fc190118d5a6548f6881",
+        "d32b92d06aa9016b01f5256220895aa6",
+        "d32b92d06aa901b501f5297c434b9ca8"
+      ],
+      "raw_content": "{\"ratings\": {\"2612439e6aa91474033da2c867ee8bb2\": \"DIRECT\", \"37138adf6aa904690235adc568efbd12\": \"DIRECT\", \"650815a96aa951c20001cd165090c2cf\": \"DIRECT\", \"d023402f6ac6fc190118d5a6548f6881\": \"DIRECT\", \"d32b92d06aa9016b01f5256220895aa6\": \"DIRECT\", \"d32b92d06aa901b501f5297c434b9ca8\": \"DIRECT\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"手簿软件怎么更新？\",\"candidates\":[{\"id\":\"2612439e6aa91474033da2c867ee8bb2\",\"title\":\"司南手簿无线升级\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"更新升级\",\"intro\":\"司南手簿无线升级，测量大师联网检测新版本，WiFi 下载安装包直接更新软件，无需数据线，外业现场即可完成手簿程序升级。\"},{\"id\":\"37138adf6aa904690235adc568efbd12\",\"title\":\"司南手簿有线升级\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"升级更新\",\"intro\":\"司南手簿有线升级，USB 连接电脑与手簿，拷贝测量大师安装包到手簿存储，本地安装更新，无需网络，升级稳定可靠。\"},{\"id\":\"650815a96aa951c20001cd165090c2cf\",\"title\":\"千寻手簿无线升级\",\"brand\":\"千寻\",\"model\":\"\",\"tags\":\"\",\"intro\":\"千寻C7手簿支持无线升级。打开右下角测量软件下拉通知栏，连接可用网络后返回主界面，点击左上角“更多功能”图标，选择下方版本说明，查看NEO图标表示有更新，点击当前版本提示升级，确认后等待下载，进度条显示完成后点击“去安装”，确认更新，提示“已安装”即升级完成。\"},{\"id\":\"d023402f6ac6fc190118d5a6548f6881\",\"title\":\"华测手簿无线升级\",\"brand\":\"华测\",\"model\":\"\",\"tags\":\"\",\"intro\":\"华测手簿无线升级，依托 WiFi / 网络在线检测更新，无需数据线。可升级手簿软件，现场一键操作，简化仪器维护，优化设备性能。\"},{\"id\":\"d32b92d06aa9016b01f5256220895aa6\",\"title\":\"南方手簿有线升级\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"升级更新\",\"intro\":\"手簿有线升级\\n南方手簿有线升级，USB 数据线连接电脑与手簿，拷贝安装包至设备，本地完成工程之星或手簿系统更新，无需网络，升级稳定可靠。\"},{\"id\":\"d32b92d06aa901b501f5297c434b9ca8\",\"title\":\"南方手簿无线升级\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"升级更新\",\"intro\":\"南方手簿无线升级\\n南方手簿无线升级，工程之星联网检测新版本，无线下载安装包，直接更新软件，无需数据线，外业现场即可完成手簿程序升级。\"}]}",
+      "input_sha256": "87b4b48a5a23a72efff58b6ba4725efd65fc800d70e741b66ef3701036eef65d",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 1033,
+      "completion_tokens": 137,
+      "latency_ms": 2680,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.001581,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 6,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.6666666666666666,
+        "precision": 1,
+        "ndcg": 0.7767471075223498,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.6666666666666666,
+        "precision": 1,
+        "ndcg": 0.7767471075223498,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 2680,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q102",
+  "query": "手簿搜不到接收机时，可以用无线方式建立连接吗？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "proposed_ids": [
+      "345cf9926ab7981901c2db921d775eac"
+    ],
+    "accepted_ids": [
+      "345cf9926ab7981901c2db921d775eac"
+    ],
+    "latency_ms": 15549,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 5,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 362,
+        "completion_tokens": 428,
+        "latency_ms": 5151,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户问：\"手簿搜不到接收机时，可以用无线方式建立连接吗？\"\n\n我需要为测量仪器讲解小程序找已上架的讲解视频。用户原句可能不是视频里的写法，我需要把原句改写成更短的词，多次调用 find_videos。\n\n原句分析：\n- 手簿（可能是手簿/手薄/手浦，可能是测量仪器的手持终端）\n- 搜不到（搜索不到/无法搜索/找不到）\n- 接收机（GNSS接收机/RTK接收机）\n- 无线方式建立连接（无线连接/蓝牙连接/WiFi连接）\n\n我需要改写成更短的连续词，然后多次调用 find_videos。\n\n可能的短查询：\n- \"手簿连接\"\n- \"接收机连接\"\n- \"无线连接\"\n- \"手簿搜不到\"\n- \"搜不到接收机\"\n- \"手簿接收机\"\n- \"蓝牙连接\"\n- \"无法搜索接收机\"\n\n让我先做几个独立的查询。由于这些查询之间没有依赖关系，我可以并行调用。\n\n让我先尝试几个：\n1. \"手簿连接\"\n2. \"接收机连接\"\n3. \"无线连接\"\n4. \"搜不到接收机\"\n5. \"手簿接收机\"\n\n这些都是独立的，可以并行。\n\n实际上，我应该考虑更可能出现在视频文案里的词。测量仪器领域：\n- 手簿（handheld controller）\n- 接收机（receiver）\n- 搜星/搜不到\n- 连接（connect）\n- 蓝牙（bluetooth）\n- WiFi\n- 电台\n\n让我先并行查询几个。"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 520,
+        "completion_tokens": 738,
+        "latency_ms": 10398,
+        "response_model": "hy3",
+        "content": "[\"345cf9926ab7981901c2db921d775eac\"]",
+        "reasoning_content": "用户原句：“手簿搜不到接收机时，可以用无线方式建立连接吗？”\n\n我需要找已上架的讲解视频。\n\n我做了以下调用（但后面两次说次数用尽，只执行了前三次？等等，看返回：\n第一次：find_videos(\"手簿连接\") -> 返回了一个视频：id 345cf9926ab7981901c2db921d775eac，标题“千寻仪器主机固件无线升级”，摘要说“主机与手簿连接后...无线模式升级...”\n第二次：find_videos(\"接收机连接\") -> 空\n第三次：find_videos(\"无线连接\") -> 空\n第四次：find_videos(\"搜不到接收机\") -> budget_exhausted，没执行\n第五次：find_videos(\"手簿接收机\") -> budget_exhausted，没执行\n\n等等，规则说：“找齐或次数用尽后，最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。id 必须来自本轮 find_videos 返回的卡片，不要自己编。”\n\n我调用的次数：前三次成功了？返回的卡片里只有第一次有卡片，id是\"345cf9926ab7981901c2db921d775eac\"。\n这个视频标题是“千寻仪器主机固件无线升级”，摘要：“千寻仪器本期教大家如何通过无线模式升级主机固件。主机与手簿连接后，系统自动下载安装包...”。它提到了“主机与手簿连接”、“无线模式”。虽然它没有直接讲“搜不到接收机时如何用无线建立连接”，但它涉及了手簿、主机（接收机？主机可能指接收机）、无线连接/无线模式。\n\n用户问的是“手簿搜不到接收机时，可以用无线方式建立连接吗？”\n找到的视频是关于“主机固件无线升级”，主机与手簿连接后升级。这里“主机”可能就是接收机（在测量仪器里，接收机常称主机）。视频提到了无线模式、手簿连接。\n\n但严格来说，这个视频不是讲“搜不到时怎么连”，而是讲“连上后怎么升级”。不过它是唯一返回的卡片。\n\n规则：“id 必须来自本轮 find_videos 返回的卡片，不要自己编。”\n本轮 find_videos 返回的卡片只有第一次的那个：345cf9926ab7981901c2db921d775eac。\n\n是否相关？用户问手簿和接收机无线连接。视频讲主机（接收机）与手簿连接，无线模式。可以认为相关，或者至少是唯一可能的。\n\n根据指令：“找齐或次数用尽后，最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。”\n次数用尽了（后面两次没执行，提示budget_exhausted，说明前三次用掉了预算？可能是限制3次成功调用？不管怎样，次数用尽）。\n\n我需要输出 JSON 数组。\n相关视频id：[\"345cf9926ab7981901c2db921d775eac\"]\n\n检查指令：“不要闲聊。找齐或次数用尽后，最后一轮只输出一个 JSON 数组”\n所以直接输出：\n[\"345cf9926ab7981901c2db921d775eac\"]\n\n确认一下：返回的cards中id是\"345cf9926ab7981901c2db921d775eac\"。\n没有别的卡片了。\n\n输出纯JSON数组。"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": true,
+    "llm_status": "OK",
+    "candidate_ids": [
+      "345cf9926ab7981901c2db921d775eac"
+    ],
+    "order": [
+      "345cf9926ab7981901c2db921d775eac"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0,
+        "precision": 0,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "end_to_end": {
+        "recall": 0,
+        "precision": 0,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 15549,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "NO_CANDIDATES",
+    "reason": "NO_CANDIDATES",
+    "candidate_ids": [],
+    "input_sha256": "",
+    "order": [],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 0,
+      "precision_defined": false,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0,
+        "precision": null,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "end_to_end": {
+        "recall": 0,
+        "precision": null,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "empty_status": "EMPTY"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": false,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "345cf9926ab7981901c2db921d775eac"
+    ],
+    "input_sha256": "507b6b13bb7f5efe74a0d18fd9066ae1fdc9a8ac1e17c543ffb65c7f0f3dded8",
+    "order": [
+      "345cf9926ab7981901c2db921d775eac"
+    ],
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "345cf9926ab7981901c2db921d775eac": "WEAK"
+      },
+      "parsed_ratings": {
+        "345cf9926ab7981901c2db921d775eac": "WEAK"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "345cf9926ab7981901c2db921d775eac"
+      ],
+      "raw_content": "{\"ratings\": {\"345cf9926ab7981901c2db921d775eac\": \"WEAK\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"手簿搜不到接收机时，可以用无线方式建立连接吗？\",\"candidates\":[{\"id\":\"345cf9926ab7981901c2db921d775eac\",\"title\":\"千寻仪器主机固件无线升级\",\"brand\":\"千寻\",\"model\":\"\",\"tags\":\"\",\"intro\":\"千寻仪器本期教大家如何通过无线模式升级主机固件。主机与手簿连接后，系统自动下载安装包，下载成功弹窗提示，点击确认。重启主机后，指示灯蓝绿闪烁表示升级中，提示音响起即升级完成。\"}]}",
+      "input_sha256": "507b6b13bb7f5efe74a0d18fd9066ae1fdc9a8ac1e17c543ffb65c7f0f3dded8",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 597,
+      "completion_tokens": 28,
+      "latency_ms": 1967,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.000709,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0,
+        "precision": 0,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "end_to_end": {
+        "recall": 0,
+        "precision": 0,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 15549,
+      "rank_ms": 1967,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q102",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

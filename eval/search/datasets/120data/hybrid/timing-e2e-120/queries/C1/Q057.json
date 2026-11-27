@@ -1,0 +1,113 @@
+{
+  "architecture": "C1",
+  "query_id": "Q057",
+  "query": "CAD图纸怎么放到手簿里？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 13650,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 6,
+      "duration_ms": 6
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 368,
+      "duration_ms": 368
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 368,
+      "end_ms": 369,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 3,
+      "end_ms": 11360,
+      "duration_ms": 11357
+    },
+    {
+      "name": "rerank_v21",
+      "start_ms": 11360,
+      "end_ms": 13650,
+      "duration_ms": 2290
+    },
+    {
+      "name": "assembly",
+      "start_ms": 13650,
+      "end_ms": 13650,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "ff49d0d36acf5194008775f20a2ff555",
+    "70d1f9116af01a7900208ef364a09f2c"
+  ],
+  "llm_ids": [],
+  "pool_ids": [
+    "70d1f9116af01a7900208ef364a09f2c",
+    "ff49d0d36acf5194008775f20a2ff555"
+  ],
+  "order": [
+    "70d1f9116af01a7900208ef364a09f2c",
+    "ff49d0d36acf5194008775f20a2ff555"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 9,
+      "total": 9
+    },
+    "request_id": "69f32dd8-2b2d-4554-99f3-17fb44a22ede",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "OK",
+    "reason": "OK_EMPTY",
+    "ranked_by": "",
+    "calls": [
+      {
+        "latency_ms": 6962,
+        "request_id": "9682bf2b-c289-47ae-9faa-caee1d7a522a",
+        "input_tokens": 355,
+        "output_tokens": 321,
+        "list_price_estimate_cny": 0.001639,
+        "failure": ""
+      },
+      {
+        "latency_ms": 4390,
+        "request_id": "e17612e8-28a0-4f41-9c0c-7578fc98b308",
+        "input_tokens": 273,
+        "output_tokens": 185,
+        "list_price_estimate_cny": 0.001013,
+        "failure": ""
+      }
+    ]
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "70d1f9116af01a7900208ef364a09f2c",
+      "ff49d0d36acf5194008775f20a2ff555"
+    ],
+    "call_count": 1,
+    "request_id": "15e7cc76-3402-4b83-8e11-74b2f87c4829"
+  },
+  "metrics": {
+    "recall_at_15": 0.3333333333333333,
+    "precision_returned": 1,
+    "ndcg_at_15": 0.49352327967774806,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

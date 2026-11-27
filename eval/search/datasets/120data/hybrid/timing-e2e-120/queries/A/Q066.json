@@ -1,0 +1,107 @@
+{
+  "architecture": "A",
+  "query_id": "Q066",
+  "query": "项目怎么分享给同事？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 17269,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 5,
+      "duration_ms": 5
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 359,
+      "duration_ms": 358
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 359,
+      "end_ms": 359,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 3,
+      "end_ms": 17269,
+      "duration_ms": 17266
+    },
+    {
+      "name": "rrf",
+      "start_ms": 17269,
+      "end_ms": 17269,
+      "duration_ms": 0
+    },
+    {
+      "name": "assembly",
+      "start_ms": 17269,
+      "end_ms": 17269,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [],
+  "llm_ids": [
+    "025756256acb44ed0086d1d46ce831be"
+  ],
+  "pool_ids": [
+    "025756256acb44ed0086d1d46ce831be"
+  ],
+  "order": [
+    "025756256acb44ed0086d1d46ce831be"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 7,
+      "total": 7
+    },
+    "request_id": "8c1cb18d-68c5-4a03-9b99-c422c77813a4",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "calls": [
+      {
+        "latency_ms": 3743,
+        "request_id": "8e1364a5-d115-48b7-ba94-ae4db03ef5ed",
+        "input_tokens": 353,
+        "output_tokens": 224,
+        "list_price_estimate_cny": 0.0012490000000000001,
+        "failure": ""
+      },
+      {
+        "latency_ms": 13519,
+        "request_id": "3023c578-3777-40ac-8156-6d010c5b1369",
+        "input_tokens": 383,
+        "output_tokens": 578,
+        "list_price_estimate_cny": 0.002695,
+        "failure": ""
+      }
+    ]
+  },
+  "rerank": {
+    "status": "NOT_USED",
+    "reason": "",
+    "order": [],
+    "call_count": 0,
+    "request_id": null
+  },
+  "metrics": {
+    "recall_at_15": 1,
+    "precision_returned": 1,
+    "ndcg_at_15": 1,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

@@ -1,0 +1,132 @@
+{
+  "complete": true,
+  "layer": "fixed-keyword-rag",
+  "query_id": "Q008",
+  "query": "项目分享",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "candidate_ids": [
+    "025756256acb44ed0086d1d46ce831be"
+  ],
+  "input_sha256": "d1ab035a9a528b0431b8ae96c57147c14bd09b6e44f9c73248087dfafb97883e",
+  "historical_dual_lane_rrf": {
+    "kind": "historical-dual-lane-rrf",
+    "not_group_a": true,
+    "order": [
+      "025756256acb44ed0086d1d46ce831be"
+    ],
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": null,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "025756256acb44ed0086d1d46ce831be"
+    ],
+    "candidate_ids": [
+      "025756256acb44ed0086d1d46ce831be"
+    ],
+    "input_sha256": "d1ab035a9a528b0431b8ae96c57147c14bd09b6e44f9c73248087dfafb97883e",
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "025756256acb44ed0086d1d46ce831be": "DIRECT"
+      },
+      "parsed_ratings": {
+        "025756256acb44ed0086d1d46ce831be": "DIRECT"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "025756256acb44ed0086d1d46ce831be"
+      ],
+      "raw_content": "{\"ratings\": {\"025756256acb44ed0086d1d46ce831be\": \"DIRECT\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"项目分享\",\"candidates\":[{\"id\":\"025756256acb44ed0086d1d46ce831be\",\"title\":\"司南仪器项目分享\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"\",\"intro\":\"司南 RTK 测量大师可云端上传项目，支持云端一键分享给团队成员；也可导出项目文件，通过微信等方式发送，接收方导入即可同步坐标系、点库与放样数据。\"}]}",
+      "input_sha256": "d1ab035a9a528b0431b8ae96c57147c14bd09b6e44f9c73248087dfafb97883e",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 569,
+      "completion_tokens": 27,
+      "latency_ms": 1728,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.000677,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 1728,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  }
+}

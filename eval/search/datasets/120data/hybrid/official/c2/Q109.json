@@ -1,0 +1,124 @@
+{
+  "complete": true,
+  "arm": "C2",
+  "query_id": "Q109",
+  "query": "图上点位与实地位置有偏差，怎么调整底图？",
+  "expected_match": "Yes",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "endpoint": "https://api.siliconflow.cn/v1/rerank",
+  "candidate_ids": [
+    "025756256acc580f00a3e13243cce5c8",
+    "5ff1e8726ac700340109e2d6330baad3"
+  ],
+  "candidate_documents": [
+    "标题：司南仪器CAD底图矫正\n品牌：司南\n型号：\n标签：\n简介：司南导航测量大师底图矫正，选取图纸上至少两个控制点，输入实地真实坐标，自动完成 DWG 底图平移、旋转、缩放，把图纸坐标转为工程施工坐标系，现场直接 CAD 放样。",
+    "标题：司南仪器CAD实景点放样\n品牌：司南\n型号：\n标签：\n简介：司南仪器 CAD 实景点放样，手簿导入 CAD 图纸，结合实景影像直观选点放样。依托 AR 实景指引，实时显示点位偏差，免去坐标录入，提升施工现场放样效率。"
+  ],
+  "metadata_source": "e2e_c1_user_message",
+  "input_sha256": "de3a088af6419d83de9c5ef3d63299388b421c5e4f6ec59cb72999751b352dee",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "request_body": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "query": "图上点位与实地位置有偏差，怎么调整底图？",
+    "documents": [
+      "标题：司南仪器CAD底图矫正\n品牌：司南\n型号：\n标签：\n简介：司南导航测量大师底图矫正，选取图纸上至少两个控制点，输入实地真实坐标，自动完成 DWG 底图平移、旋转、缩放，把图纸坐标转为工程施工坐标系，现场直接 CAD 放样。",
+      "标题：司南仪器CAD实景点放样\n品牌：司南\n型号：\n标签：\n简介：司南仪器 CAD 实景点放样，手簿导入 CAD 图纸，结合实景影像直观选点放样。依托 AR 实景指引，实时显示点位偏差，免去坐标录入，提升施工现场放样效率。"
+    ],
+    "top_n": 2,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a1efa3f61b7a389173e9a46576f540",
+    "results": [
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.5758090019226074
+      },
+      {
+        "index": 1,
+        "document": null,
+        "relevance_score": 0.03643639758229256
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 218,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 218,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "relevance_scores": [
+    {
+      "index": 0,
+      "video_id": "025756256acc580f00a3e13243cce5c8",
+      "relevance_score": 0.5758090019226074
+    },
+    {
+      "index": 1,
+      "video_id": "5ff1e8726ac700340109e2d6330baad3",
+      "relevance_score": 0.03643639758229256
+    }
+  ],
+  "final_order": [
+    "025756256acc580f00a3e13243cce5c8",
+    "5ff1e8726ac700340109e2d6330baad3"
+  ],
+  "request_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "http_status": 200,
+      "latency_ms": 94,
+      "request_id": "ti_6mhas24rqlz4llqix5",
+      "error": ""
+    }
+  ],
+  "request_latency_ms": 94,
+  "input_tokens": 218,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 218,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_6mhas24rqlz4llqix5",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "abort": false,
+  "status": "OK",
+  "failure_reason": "",
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 2,
+    "precision_defined": true,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": 1,
+      "precision": 0.5,
+      "ndcg": 1,
+      "hit_at_1": 1
+    },
+    "end_to_end": {
+      "recall": 1,
+      "precision": 0.5,
+      "ndcg": 1,
+      "hit_at_1": 1
+    },
+    "empty_status": "HAS_RESULTS"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "architecture": "C2",
+  "query_id": "Q012",
+  "query": "DAT文件导入",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 20020,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 7,
+      "duration_ms": 7
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 375,
+      "duration_ms": 375
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 375,
+      "end_ms": 376,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 4,
+      "end_ms": 20020,
+      "duration_ms": 20015
+    },
+    {
+      "name": "bge",
+      "start_ms": 20020,
+      "end_ms": 20020,
+      "duration_ms": 0
+    },
+    {
+      "name": "assembly",
+      "start_ms": 20020,
+      "end_ms": 20020,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [],
+  "llm_ids": [],
+  "pool_ids": [],
+  "order": [],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 4,
+      "total": 4
+    },
+    "request_id": "9c23b0da-07a3-456f-abe7-92d5fc06dbff",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "FAILED",
+    "reason": "TIMEOUT",
+    "ranked_by": "",
+    "calls": [
+      {
+        "latency_ms": 3233,
+        "request_id": "51da0303-dff0-424e-947f-ebd4fd0d77f4",
+        "input_tokens": 350,
+        "output_tokens": 171,
+        "list_price_estimate_cny": 0.001034,
+        "failure": ""
+      },
+      {
+        "latency_ms": 9539,
+        "request_id": "24613c56-078a-4547-a24f-7914964fd85b",
+        "input_tokens": 569,
+        "output_tokens": 419,
+        "list_price_estimate_cny": 0.002245,
+        "failure": ""
+      },
+      {
+        "latency_ms": 7235,
+        "request_id": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "list_price_estimate_cny": null,
+        "failure": "TIMEOUT"
+      }
+    ]
+  },
+  "rerank": {
+    "status": "NO_CANDIDATES",
+    "reason": "NO_CANDIDATES",
+    "order": [],
+    "call_count": 0,
+    "request_id": null,
+    "input_tokens": null,
+    "output_tokens": null,
+    "list_price_cny": null
+  },
+  "metrics": {
+    "recall_at_15": 0,
+    "precision_returned": null,
+    "ndcg_at_15": 0,
+    "hit_at_1": 0,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "timeout"
+}

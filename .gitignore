@@ -10,3 +10,4 @@ analyse-data.json
 miniprogram/data/posters/
 .video-ingest/
 eval/search/datasets/catalog/
+eval/search/datasets/120data/threshold-sweep/query-embeddings.json

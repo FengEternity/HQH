@@ -1,0 +1,84 @@
+{
+  "complete": true,
+  "repetition": 1,
+  "arm": "C2",
+  "query_id": "Q045",
+  "query": "坐标文件怎么导进手簿？",
+  "candidate_ids": [
+    "70d1f9116af01a7900208ef364a09f2c",
+    "ff49d0d36acf527c0087881c001401ef"
+  ],
+  "historical_input_sha256": "918c7b72d9c2586385b96e18f8aa2d3fe7ca24a39adeb013c0eae785956cf602",
+  "schema_sha256": "",
+  "request_body_sha256": "e7edca0770ca4212a393017eb1e89a5f0e515fe4cc2aae7a4388ed0d7304e8d1",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "params": {
+    "top_n": 2,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a207e3affb79f8b0e82a618caab116",
+    "results": [
+      {
+        "index": 1,
+        "document": null,
+        "relevance_score": 0.7425456047058105
+      },
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.3758113384246826
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 193,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 193,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "http_status": 200,
+  "relevance_scores": [
+    {
+      "index": 1,
+      "video_id": "ff49d0d36acf527c0087881c001401ef",
+      "relevance_score": 0.7425456047058105
+    },
+    {
+      "index": 0,
+      "video_id": "70d1f9116af01a7900208ef364a09f2c",
+      "relevance_score": 0.3758113384246826
+    }
+  ],
+  "final_order": [
+    "ff49d0d36acf527c0087881c001401ef",
+    "70d1f9116af01a7900208ef364a09f2c"
+  ],
+  "failure_reason": "",
+  "latency_ms": 92,
+  "input_tokens": 193,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 193,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_ctgas3ml07zigjil8a",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "call_count": 1,
+  "retry_count": 0
+}

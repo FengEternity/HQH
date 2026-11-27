@@ -1,0 +1,256 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q116",
+  "query": "想在现场边采点边画地形草图，有什么功能？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "proposed_ids": [
+      "37138adf6aa8b330022ebcc46e61c492",
+      "650815a96aafa5e500701ad512cf3789"
+    ],
+    "accepted_ids": [
+      "37138adf6aa8b330022ebcc46e61c492",
+      "650815a96aafa5e500701ad512cf3789"
+    ],
+    "latency_ms": 16117,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 4,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 361,
+        "completion_tokens": 347,
+        "latency_ms": 5013,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户想找关于\"现场边采点边画地形草图\"功能的讲解视频。原句可能是\"现场采点画地形草图\"或类似。我需要改写成更短的词多次调用find_videos。\n\n原句：想在现场边采点边画地形草图，有什么功能？\n改写成短词：\n- \"采点\" \n- \"地形草图\"\n- \"现场采点\"\n- \"画地形\"\n- \"草图\"\n\n让我想一下，用户说的是\"现场边采点边画地形草图\"。核心功能可能是：\n- 采点\n- 地形\n- 草图\n- 现场采点\n- 地形草图\n\n我应该并行调用多个查询。find_videos要求整句连续出现在视频文案里。\n\n让我尝试几个短查询：\n- \"采点\"\n- \"地形草图\"\n- \"现场采点\"\n- \"画草图\"\n\n我可以一次性并行调用多个。让我先做一批。\n\n实际上，我应该考虑更可能的组合。测量仪器的功能，可能是\"采点成图\"、\"实时成图\"、\"现场绘图\"等。\n\n让我先并行调用几个基本的短词：\n- \"采点\"\n- \"地形\"\n- \"草图\"\n- \"现场绘图\"\n\n这些是独立的调用，可以放在同一个block"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 779,
+        "completion_tokens": 789,
+        "latency_ms": 11103,
+        "response_model": "hy3",
+        "content": "[\"37138adf6aa8b330022ebcc46e61c492\",\"650815a96aafa5e500701ad512cf3789\"]",
+        "reasoning_content": "用户想找\"在现场边采点边画地形草图\"的讲解视频。\n我改写了几个短词进行查找：\n1. \"采点\" -> 返回了两个视频：\n   - 37138adf6aa8b330022ebcc46e61c492: 中海达rtk点测量 (summary提到\"测量采点完整演示\")\n   - 650815a96aafa5e500701ad512cf3789: 司南新建项目以及参数计算 (summary提到\"现场采点\")\n2. \"地形草图\" -> 空\n3. \"现场采点\" -> 返回了 650815a96aafa5e500701ad512cf3789 (司南新建项目以及参数计算)\n4. \"画草图\" -> 次数用尽，未执行。\n\n用户原意是\"边采点边画地形草图\"，即与采点、草图、地形相关的功能。\n从返回的视频看：\n- 37138adf6aa8b330022ebcc46e61c492: 中海达rtk点测量，提到\"测量采点完整演示，固定解采集，工地测绘基础操作\"。这个和采点有关，但没有明确说画地形草图。\n- 650815a96aafa5e500701ad512cf3789: 司南新建项目以及参数计算，提到\"现场采点，计算参数\"。也是采点相关，没提草图。\n\n但是用户问的是\"有什么功能\"，即可能想看介绍这些功能的视频。返回的视频中，有采点相关的。没有草图相关的。\n由于工具调用次数已达上限（budget_exhausted: true），我不能再调用了。\n最后一轮只输出一个 JSON 数组，元素是我认定相关的视频 id。id 必须来自本轮 find_videos 返回的卡片。\n\n相关视频：\n- 37138adf6aa8b330022ebcc46e61c492 (采点相关)\n- 650815a96aafa5e500701ad512cf3789 (现场采点相关)\n\n这两个都涉及\"采点\"，与用户\"边采点\"部分相关。尽管没有\"画地形草图\"的视频返回，但采点是用户需求的一部分，且这是本轮返回的唯一相关卡片。\n\n我应该输出包含这两个 id 的 JSON 数组。\n[\"37138adf6aa8b330022ebcc46e61c492\",\"650815a96aafa5e500701ad512cf3789\"]\n\n注意：不要闲聊，最后一轮只输出一个 JSON 数组。\n格式：[\"37138adf6aa8b330022ebcc46e61c492\",\"650815a96aafa5e500701ad512cf3789\"]\n\n检查要求：\n\"找齐或次数用尽后，最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。id 必须来自本轮 find_videos 返回的卡片，不要自己编。\"\n\n本轮 find_videos 返回的卡片有：\n第一轮：\n- 37138adf6aa8b330022ebcc46e61c492\n- 650815a96aafa5e500701ad512cf3789\n第二轮：空\n第三轮：650815a96aafa5e500701ad512cf3789\n第四轮：未执行\n\n所以来自本轮返回的 id 就是上面两个。\n它们都和\"采点\"相关，符合\"边采点\"的部分需求。\n\n输出纯 JSON 数组。"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": true,
+    "llm_status": "OK",
+    "candidate_ids": [
+      "37138adf6aa8b330022ebcc46e61c492",
+      "650815a96aafa5e500701ad512cf3789",
+      "f12163ca6ac7120d00f879771953fe9a"
+    ],
+    "order": [
+      "37138adf6aa8b330022ebcc46e61c492",
+      "f12163ca6ac7120d00f879771953fe9a",
+      "650815a96aafa5e500701ad512cf3789"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 3,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 0.3333333333333333,
+        "ndcg": 0.6309297535714575,
+        "hit_at_1": 0
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 0.3333333333333333,
+        "ndcg": 0.6309297535714575,
+        "hit_at_1": 0
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 16117,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "f12163ca6ac7120d00f879771953fe9a"
+    ],
+    "input_sha256": "6dd4379374f9b90070c893b8bd5d63abb23e556df5c7486882bd903275857475",
+    "order": [
+      "f12163ca6ac7120d00f879771953fe9a"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 2304,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": false,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "37138adf6aa8b330022ebcc46e61c492",
+      "650815a96aafa5e500701ad512cf3789",
+      "f12163ca6ac7120d00f879771953fe9a"
+    ],
+    "input_sha256": "133b5685c790b0fb052fb8d0bd8949f3f45c2f712ad5490f4488703d8dacab10",
+    "order": [
+      "f12163ca6ac7120d00f879771953fe9a",
+      "37138adf6aa8b330022ebcc46e61c492",
+      "650815a96aafa5e500701ad512cf3789"
+    ],
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "37138adf6aa8b330022ebcc46e61c492": "PARTIAL",
+        "650815a96aafa5e500701ad512cf3789": "PARTIAL",
+        "f12163ca6ac7120d00f879771953fe9a": "DIRECT"
+      },
+      "parsed_ratings": {
+        "37138adf6aa8b330022ebcc46e61c492": "PARTIAL",
+        "650815a96aafa5e500701ad512cf3789": "PARTIAL",
+        "f12163ca6ac7120d00f879771953fe9a": "DIRECT"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "f12163ca6ac7120d00f879771953fe9a",
+        "37138adf6aa8b330022ebcc46e61c492",
+        "650815a96aafa5e500701ad512cf3789"
+      ],
+      "raw_content": "{\"ratings\": {\"37138adf6aa8b330022ebcc46e61c492\": \"PARTIAL\", \"650815a96aafa5e500701ad512cf3789\": \"PARTIAL\", \"f12163ca6ac7120d00f879771953fe9a\": \"DIRECT\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"想在现场边采点边画地形草图，有什么功能？\",\"candidates\":[{\"id\":\"37138adf6aa8b330022ebcc46e61c492\",\"title\":\"中海达rtk点测量\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"基础测量\",\"intro\":\"中海达仪器通用，中海达 RTK 点测量实操教程！测量采点完整演示，固定解采集，工地测绘基础操作。\"},{\"id\":\"650815a96aafa5e500701ad512cf3789\",\"title\":\"司南新建项目以及参数计算\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"\",\"intro\":\"司南新建项目以及参数计算\\n司南 RTK 万象手簿新建项目与参数计算实操，录入控制点、现场采点，计算参数，工地测绘新手一看就会。\"},{\"id\":\"f12163ca6ac7120d00f879771953fe9a\",\"title\":\"司南仪器CAD绘图\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"\",\"intro\":\"司南测量软件支持现场 CAD 绘图，可直接采集地形点、线、面要素，实时生成图形，同步保存坐标数据，外业现场快速完成草图绘制，提升测绘成图效率。\"}]}",
+      "input_sha256": "133b5685c790b0fb052fb8d0bd8949f3f45c2f712ad5490f4488703d8dacab10",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 742,
+      "completion_tokens": 72,
+      "latency_ms": 2760,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.00103,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 3,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 0.3333333333333333,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 0.3333333333333333,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 16117,
+      "rank_ms": 2760,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q116",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

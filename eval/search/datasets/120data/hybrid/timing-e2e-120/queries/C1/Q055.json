@@ -1,0 +1,122 @@
+{
+  "architecture": "C1",
+  "query_id": "Q055",
+  "query": "云盘里的文件怎么导入手簿？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 16320,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 6,
+      "duration_ms": 5
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 335,
+      "duration_ms": 334
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 335,
+      "end_ms": 335,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 3,
+      "end_ms": 13739,
+      "duration_ms": 13736
+    },
+    {
+      "name": "rerank_v21",
+      "start_ms": 13739,
+      "end_ms": 16320,
+      "duration_ms": 2581
+    },
+    {
+      "name": "assembly",
+      "start_ms": 16320,
+      "end_ms": 16320,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "ff49d0d36acf527c0087881c001401ef",
+    "2612439e6aa8ff88033a6c8a74bd68d0"
+  ],
+  "llm_ids": [
+    "d32b92d06aa8ff4301f50bd257be4030",
+    "ff49d0d36acf5194008775f20a2ff555"
+  ],
+  "pool_ids": [
+    "2612439e6aa8ff88033a6c8a74bd68d0",
+    "d32b92d06aa8ff4301f50bd257be4030",
+    "ff49d0d36acf5194008775f20a2ff555",
+    "ff49d0d36acf527c0087881c001401ef"
+  ],
+  "order": [
+    "d32b92d06aa8ff4301f50bd257be4030",
+    "ff49d0d36acf5194008775f20a2ff555",
+    "ff49d0d36acf527c0087881c001401ef",
+    "2612439e6aa8ff88033a6c8a74bd68d0"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 10,
+      "total": 10
+    },
+    "request_id": "922d054b-b9c5-48cd-911d-01e3c1476bce",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "calls": [
+      {
+        "latency_ms": 7528,
+        "request_id": "3d103373-648d-4aff-89ad-bfd5b3917c48",
+        "input_tokens": 356,
+        "output_tokens": 345,
+        "list_price_estimate_cny": 0.001736,
+        "failure": ""
+      },
+      {
+        "latency_ms": 6202,
+        "request_id": "1654a503-415d-41ef-9095-c333f107de2c",
+        "input_tokens": 989,
+        "output_tokens": 422,
+        "list_price_estimate_cny": 0.002677,
+        "failure": ""
+      }
+    ]
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "d32b92d06aa8ff4301f50bd257be4030",
+      "ff49d0d36acf5194008775f20a2ff555",
+      "ff49d0d36acf527c0087881c001401ef",
+      "2612439e6aa8ff88033a6c8a74bd68d0"
+    ],
+    "call_count": 1,
+    "request_id": "8cd54173-4499-4e9b-a849-30e5a347d6cb"
+  },
+  "metrics": {
+    "recall_at_15": 0.5,
+    "precision_returned": 0.75,
+    "ndcg_at_15": 0.6448244864271548,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

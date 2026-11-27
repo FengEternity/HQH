@@ -1,0 +1,307 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q013",
+  "query": "导入数据",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "proposed_ids": [
+      "345cf9926aa94e9200027f73664d7a9c",
+      "650815a96ab79acf00fd6fb869c5c3c9",
+      "6d00d0e56aa9502b0002bce042f533fd",
+      "70d1f9116af01a7900208ef364a09f2c",
+      "c1dc89f26aa8f97f0318e3550783736e",
+      "d32b92d06aa0d9060178d6ed0ddea39d",
+      "d32b92d06aa8ff4301f50bd257be4030",
+      "d32b92d06aa9034401f5445d7debc6eb"
+    ],
+    "accepted_ids": [
+      "345cf9926aa94e9200027f73664d7a9c",
+      "650815a96ab79acf00fd6fb869c5c3c9",
+      "6d00d0e56aa9502b0002bce042f533fd",
+      "70d1f9116af01a7900208ef364a09f2c",
+      "c1dc89f26aa8f97f0318e3550783736e",
+      "d32b92d06aa0d9060178d6ed0ddea39d",
+      "d32b92d06aa8ff4301f50bd257be4030",
+      "d32b92d06aa9034401f5445d7debc6eb"
+    ],
+    "latency_ms": 7667,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 2,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 349,
+        "completion_tokens": 158,
+        "latency_ms": 2887,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户想要找关于\"导入数据\"的讲解视频。我需要把原句改写成更短的词来查询。\n\n\"导入数据\"本身已经很简短了，可以直接查询。我也可以尝试一些变体，比如\"数据导入\"。\n\n让我先查询\"数据导入\"和\"导入数据\"两个变体。\n\n实际上，根据说明，find_videos只认整句连续出现。原句\"导入数据\"已经很短，但视频文案里可能是\"数据导入\"或\"导入数据\"。我应该尝试不同的改写。\n\n让我同时查询几个可能的写法。"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 2412,
+        "completion_tokens": 502,
+        "latency_ms": 4779,
+        "response_model": "hy3",
+        "content": "[\"345cf9926aa94e9200027f73664d7a9c\",\"650815a96ab79acf00fd6fb869c5c3c9\",\"6d00d0e56aa9502b0002bce042f533fd\",\"70d1f9116af01a7900208ef364a09f2c\",\"c1dc89f26aa8f97f0318e3550783736e\",\"d32b92d06aa0d9060178d6ed0ddea39d\",\"d32b92d06aa8ff4301f50bd257be4030\",\"d32b92d06aa9034401f5445d7debc6eb\"]",
+        "reasoning_content": "All videos returned are about data import. Let me compile the relevant video IDs.\n\nFrom first call (数据导入): \n- 345cf9926aa94e9200027f73664d7a9c 司南云盘数据导入\n- 650815a96ab79acf00fd6fb869c5c3c9 南方云盘数据导入\n- 6d00d0e56aa9502b0002bce042f533fd 千寻仪器数据导入\n- 70d1f9116af01a7900208ef364a09f2c 华测仪器云盘数据导入\n- c1dc89f26aa8f97f0318e3550783736e 中海达数据导入\n- d32b92d06aa0d9060178d6ed0ddea39d 南方数据导入\n- d32b92d06aa8ff4301f50bd257be4030 中海达云盘数据导入\n- d32b92d06aa9034401f5445d7debc6eb 司南RTK数据导入\n\nFrom second call (导入数据):\n- 70d1f9116af01a7900208ef364a09f2c (duplicate)\n- c1dc89f26aa8f97f0318e3550783736e (duplicate)\n- d32b92d06aa9034401f5445d7debc6eb (duplicate)\n\nAll are relevant to \"导入数据\". Let me output all unique IDs."
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": true,
+    "llm_status": "OK",
+    "candidate_ids": [
+      "345cf9926aa94e9200027f73664d7a9c",
+      "650815a96ab79acf00fd6fb869c5c3c9",
+      "6d00d0e56aa9502b0002bce042f533fd",
+      "70d1f9116af01a7900208ef364a09f2c",
+      "c1dc89f26aa8f97f0318e3550783736e",
+      "d32b92d06aa0d9060178d6ed0ddea39d",
+      "d32b92d06aa8ff4301f50bd257be4030",
+      "d32b92d06aa9034401f5445d7debc6eb"
+    ],
+    "order": [
+      "70d1f9116af01a7900208ef364a09f2c",
+      "c1dc89f26aa8f97f0318e3550783736e",
+      "d32b92d06aa9034401f5445d7debc6eb",
+      "345cf9926aa94e9200027f73664d7a9c",
+      "650815a96ab79acf00fd6fb869c5c3c9",
+      "6d00d0e56aa9502b0002bce042f533fd",
+      "d32b92d06aa0d9060178d6ed0ddea39d",
+      "d32b92d06aa8ff4301f50bd257be4030"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 8,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.8,
+        "precision": 1,
+        "ndcg": 0.8701249883466593,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.8,
+        "precision": 1,
+        "ndcg": 0.8701249883466593,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 7667,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "70d1f9116af01a7900208ef364a09f2c",
+      "c1dc89f26aa8f97f0318e3550783736e",
+      "d32b92d06aa9034401f5445d7debc6eb"
+    ],
+    "input_sha256": "385a65cb995ffa19e1e5f304fafb05425ae9620d7be71b8187ad8c9fc87dcba8",
+    "order": [
+      "70d1f9116af01a7900208ef364a09f2c",
+      "c1dc89f26aa8f97f0318e3550783736e",
+      "d32b92d06aa9034401f5445d7debc6eb"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 3,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.3,
+        "precision": 1,
+        "ndcg": 0.46900009332067477,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.3,
+        "precision": 1,
+        "ndcg": 0.46900009332067477,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 2185,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": false,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "345cf9926aa94e9200027f73664d7a9c",
+      "650815a96ab79acf00fd6fb869c5c3c9",
+      "6d00d0e56aa9502b0002bce042f533fd",
+      "70d1f9116af01a7900208ef364a09f2c",
+      "c1dc89f26aa8f97f0318e3550783736e",
+      "d32b92d06aa0d9060178d6ed0ddea39d",
+      "d32b92d06aa8ff4301f50bd257be4030",
+      "d32b92d06aa9034401f5445d7debc6eb"
+    ],
+    "input_sha256": "e591829e7b9e4e1cc0af9e911f04279418fef18cf3e0654c1fc028f5936d3817",
+    "order": [
+      "345cf9926aa94e9200027f73664d7a9c",
+      "650815a96ab79acf00fd6fb869c5c3c9",
+      "6d00d0e56aa9502b0002bce042f533fd",
+      "70d1f9116af01a7900208ef364a09f2c",
+      "c1dc89f26aa8f97f0318e3550783736e",
+      "d32b92d06aa0d9060178d6ed0ddea39d",
+      "d32b92d06aa8ff4301f50bd257be4030",
+      "d32b92d06aa9034401f5445d7debc6eb"
+    ],
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "345cf9926aa94e9200027f73664d7a9c": "DIRECT",
+        "650815a96ab79acf00fd6fb869c5c3c9": "DIRECT",
+        "6d00d0e56aa9502b0002bce042f533fd": "DIRECT",
+        "70d1f9116af01a7900208ef364a09f2c": "DIRECT",
+        "c1dc89f26aa8f97f0318e3550783736e": "DIRECT",
+        "d32b92d06aa0d9060178d6ed0ddea39d": "DIRECT",
+        "d32b92d06aa8ff4301f50bd257be4030": "DIRECT",
+        "d32b92d06aa9034401f5445d7debc6eb": "DIRECT"
+      },
+      "parsed_ratings": {
+        "345cf9926aa94e9200027f73664d7a9c": "DIRECT",
+        "650815a96ab79acf00fd6fb869c5c3c9": "DIRECT",
+        "6d00d0e56aa9502b0002bce042f533fd": "DIRECT",
+        "70d1f9116af01a7900208ef364a09f2c": "DIRECT",
+        "c1dc89f26aa8f97f0318e3550783736e": "DIRECT",
+        "d32b92d06aa0d9060178d6ed0ddea39d": "DIRECT",
+        "d32b92d06aa8ff4301f50bd257be4030": "DIRECT",
+        "d32b92d06aa9034401f5445d7debc6eb": "DIRECT"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "345cf9926aa94e9200027f73664d7a9c",
+        "650815a96ab79acf00fd6fb869c5c3c9",
+        "6d00d0e56aa9502b0002bce042f533fd",
+        "70d1f9116af01a7900208ef364a09f2c",
+        "c1dc89f26aa8f97f0318e3550783736e",
+        "d32b92d06aa0d9060178d6ed0ddea39d",
+        "d32b92d06aa8ff4301f50bd257be4030",
+        "d32b92d06aa9034401f5445d7debc6eb"
+      ],
+      "raw_content": "{\"ratings\": {\"345cf9926aa94e9200027f73664d7a9c\": \"DIRECT\", \"650815a96ab79acf00fd6fb869c5c3c9\": \"DIRECT\", \"6d00d0e56aa9502b0002bce042f533fd\": \"DIRECT\", \"70d1f9116af01a7900208ef364a09f2c\": \"DIRECT\", \"c1dc89f26aa8f97f0318e3550783736e\": \"DIRECT\", \"d32b92d06aa0d9060178d6ed0ddea39d\": \"DIRECT\", \"d32b92d06aa8ff4301f50bd257be4030\": \"DIRECT\", \"d32b92d06aa9034401f5445d7debc6eb\": \"DIRECT\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"导入数据\",\"candidates\":[{\"id\":\"345cf9926aa94e9200027f73664d7a9c\",\"title\":\"司南云盘数据导入\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"数据传输\",\"intro\":\"司南云盘数据导入（码上来），测量大师登录云盘获取坐标文件，匹配数据字段导入点库，支持多种坐标格式，无线加载放样点，方便外业测量作业。\"},{\"id\":\"650815a96ab79acf00fd6fb869c5c3c9\",\"title\":\"南方云盘数据导入\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"\",\"intro\":\"南方云盘支持 DAT、CSV、DXF、DWG等测量文件上传，生成分享码，工程之星手簿可直接下载导入点位图纸，实现测量数据云端内外业流转。\"},{\"id\":\"6d00d0e56aa9502b0002bce042f533fd\",\"title\":\"千寻仪器数据导入\",\"brand\":\"千寻\",\"model\":\"\",\"tags\":\"\",\"intro\":\"本期教大家如何使用千寻仪器的数据导入功能。连接手簿至电脑，打开C7，进入内部存储找到“导入文件夹”，复制数据文件粘贴进去。打开手簿数据界面，点击“导入”，选择文件类型为CSV，路径选择对应数据文件，点击导入，最后在点库中查看导入结果。\"},{\"id\":\"70d1f9116af01a7900208ef364a09f2c\",\"title\":\"华测仪器云盘数据导入\",\"brand\":\"华测\",\"model\":\"\",\"tags\":\"\",\"intro\":\"华测这期讲用云盘导入数据到手簿，以CAD文件为例。微信小程序搜华测云，传文件得分享码；手簿进CAD放样，云服务输码下载，用文件后左滑点全图显示。\"},{\"id\":\"c1dc89f26aa8f97f0318e3550783736e\",\"title\":\"中海达数据导入\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"数据传输\",\"intro\":\"中海达有线数据导入，USB 数据线连接电脑与手簿，开启文件传输，拷贝坐标、图纸文件至设备，Hi‑Survey 匹配模板加载数据，稳定可靠，不受网络限制。\"},{\"id\":\"d32b92d06aa0d9060178d6ed0ddea39d\",\"title\":\"南方数据导入\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"数据传输\",\"intro\":\"南方 RTK 数据导入，工程之星读取 dat/csv 等坐标文件，匹配字段模板加载放样点，支持有线无线导入，快速完成外业点位加载作业。\"},{\"id\":\"d32b92d06aa8ff4301f50bd257be4030\",\"title\":\"中海达云盘数据导入\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"\",\"intro\":\"中海达云盘可通过微信小程序上传文件生成提取码，Hi‑Survey 手簿联网输入提取码无线导入图纸与坐标数据，无需数据线，便捷完成外业数据接收。\"},{\"id\":\"d32b92d06aa9034401f5445d7debc6eb\",\"title\":\"司南RTK数据导入\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"数据传输\",\"intro\":\"司南 RTK 有线数据导入，USB 连接手簿与电脑，拷贝坐标文件到手簿，在测量大师匹配字段导入点位，即可可加载放样数据。\"}]}",
+      "input_sha256": "e591829e7b9e4e1cc0af9e911f04279418fef18cf3e0654c1fc028f5936d3817",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 1214,
+      "completion_tokens": 198,
+      "latency_ms": 3946,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.002006,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 8,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.8,
+        "precision": 1,
+        "ndcg": 0.8701249883466593,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.8,
+        "precision": 1,
+        "ndcg": 0.8701249883466593,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 7667,
+      "rank_ms": 3946,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q013",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

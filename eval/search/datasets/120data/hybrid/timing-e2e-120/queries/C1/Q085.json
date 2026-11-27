@@ -1,0 +1,109 @@
+{
+  "architecture": "C1",
+  "query_id": "Q085",
+  "query": "电脑里有一份点位表，怎样放进手簿用于现场施工？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 21842,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 6,
+      "duration_ms": 6
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 347,
+      "duration_ms": 347
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 347,
+      "end_ms": 348,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 3,
+      "end_ms": 20025,
+      "duration_ms": 20022
+    },
+    {
+      "name": "rerank_v21",
+      "start_ms": 20025,
+      "end_ms": 21842,
+      "duration_ms": 1816
+    },
+    {
+      "name": "assembly",
+      "start_ms": 21842,
+      "end_ms": 21842,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "ff49d0d36acf527c0087881c001401ef"
+  ],
+  "llm_ids": [],
+  "pool_ids": [
+    "ff49d0d36acf527c0087881c001401ef"
+  ],
+  "order": [
+    "ff49d0d36acf527c0087881c001401ef"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 17,
+      "total": 17
+    },
+    "request_id": "60994090-3279-4067-9f50-61b20e5bcfea",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "FAILED",
+    "reason": "TIMEOUT",
+    "ranked_by": "",
+    "calls": [
+      {
+        "latency_ms": 8027,
+        "request_id": "ad2ff677-f2d7-4371-86ac-823a2a762415",
+        "input_tokens": 362,
+        "output_tokens": 400,
+        "list_price_estimate_cny": 0.001962,
+        "failure": ""
+      },
+      {
+        "latency_ms": 11987,
+        "request_id": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "list_price_estimate_cny": null,
+        "failure": "TIMEOUT"
+      }
+    ]
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "ff49d0d36acf527c0087881c001401ef"
+    ],
+    "call_count": 1,
+    "request_id": "7ed86aac-d24a-4c21-a4a4-ca84875de310"
+  },
+  "metrics": {
+    "recall_at_15": 0.125,
+    "precision_returned": 1,
+    "ndcg_at_15": 0.13570473562176447,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "timeout"
+}

@@ -1,0 +1,146 @@
+{
+  "complete": true,
+  "layer": "fixed-keyword-rag",
+  "query_id": "Q097",
+  "query": "电脑上的设计图怎么传到测量手簿里查看？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "candidate_ids": [
+    "70d1f9116af01a7900208ef364a09f2c",
+    "ff49d0d36acf5194008775f20a2ff555",
+    "ff49d0d36acf527c0087881c001401ef"
+  ],
+  "input_sha256": "484435a36573e421dac330dc84a233e4eac26a4b4f74ac35575e726311b990a3",
+  "historical_dual_lane_rrf": {
+    "kind": "historical-dual-lane-rrf",
+    "not_group_a": true,
+    "order": [
+      "70d1f9116af01a7900208ef364a09f2c",
+      "ff49d0d36acf5194008775f20a2ff555",
+      "ff49d0d36acf527c0087881c001401ef"
+    ],
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 3,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.42857142857142855,
+        "precision": 1,
+        "ndcg": 0.5857421563596757,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.42857142857142855,
+        "precision": 1,
+        "ndcg": 0.5857421563596757,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": null,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "70d1f9116af01a7900208ef364a09f2c",
+      "ff49d0d36acf5194008775f20a2ff555",
+      "ff49d0d36acf527c0087881c001401ef"
+    ],
+    "candidate_ids": [
+      "70d1f9116af01a7900208ef364a09f2c",
+      "ff49d0d36acf5194008775f20a2ff555",
+      "ff49d0d36acf527c0087881c001401ef"
+    ],
+    "input_sha256": "484435a36573e421dac330dc84a233e4eac26a4b4f74ac35575e726311b990a3",
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "70d1f9116af01a7900208ef364a09f2c": "DIRECT",
+        "ff49d0d36acf5194008775f20a2ff555": "DIRECT",
+        "ff49d0d36acf527c0087881c001401ef": "PARTIAL"
+      },
+      "parsed_ratings": {
+        "70d1f9116af01a7900208ef364a09f2c": "DIRECT",
+        "ff49d0d36acf5194008775f20a2ff555": "DIRECT",
+        "ff49d0d36acf527c0087881c001401ef": "PARTIAL"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "70d1f9116af01a7900208ef364a09f2c",
+        "ff49d0d36acf5194008775f20a2ff555",
+        "ff49d0d36acf527c0087881c001401ef"
+      ],
+      "raw_content": "{\"ratings\": {\"70d1f9116af01a7900208ef364a09f2c\": \"DIRECT\", \"ff49d0d36acf5194008775f20a2ff555\": \"DIRECT\", \"ff49d0d36acf527c0087881c001401ef\": \"PARTIAL\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"电脑上的设计图怎么传到测量手簿里查看？\",\"candidates\":[{\"id\":\"70d1f9116af01a7900208ef364a09f2c\",\"title\":\"华测仪器云盘数据导入\",\"brand\":\"华测\",\"model\":\"\",\"tags\":\"\",\"intro\":\"华测这期讲用云盘导入数据到手簿，以CAD文件为例。微信小程序搜华测云，传文件得分享码；手簿进CAD放样，云服务输码下载，用文件后左滑点全图显示。\"},{\"id\":\"ff49d0d36acf5194008775f20a2ff555\",\"title\":\"千寻仪器CAD文件通过无线云盘导入至手簿\",\"brand\":\"千寻\",\"model\":\"\",\"tags\":\"\",\"intro\":\"千寻测呗 APP 支持 CAD 图纸云端存储，上传 DWG 图纸至云盘，手簿联网直接调取云盘文件导入 CAD 底图，无需数据线，用于现场图纸放样作业。\"},{\"id\":\"ff49d0d36acf527c0087881c001401ef\",\"title\":\"千寻仪器云盘数据导入至手簿\",\"brand\":\"千寻\",\"model\":\"\",\"tags\":\"\",\"intro\":\"千寻测呗 APP 数据云盘，上传坐标点位文件存至云端，手簿联网调取云盘数据导入工程，免数据线传输点位，加载放样点库开展野外测量作业。\"}]}",
+      "input_sha256": "484435a36573e421dac330dc84a233e4eac26a4b4f74ac35575e726311b990a3",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 786,
+      "completion_tokens": 76,
+      "latency_ms": 2987,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.00109,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 3,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.42857142857142855,
+        "precision": 1,
+        "ndcg": 0.5857421563596757,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.42857142857142855,
+        "precision": 1,
+        "ndcg": 0.5857421563596757,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 2987,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "architecture": "C2",
+  "query_id": "Q071",
+  "query": "按距离自动测点怎么设置？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 13090,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 7,
+      "duration_ms": 7
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 396,
+      "duration_ms": 396
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 396,
+      "end_ms": 396,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 4,
+      "end_ms": 12643,
+      "duration_ms": 12639
+    },
+    {
+      "name": "bge",
+      "start_ms": 12643,
+      "end_ms": 13090,
+      "duration_ms": 447
+    },
+    {
+      "name": "assembly",
+      "start_ms": 13090,
+      "end_ms": 13090,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "d023402f6ac70b1e011ab6ac599bc59e"
+  ],
+  "llm_ids": [],
+  "pool_ids": [
+    "d023402f6ac70b1e011ab6ac599bc59e"
+  ],
+  "order": [
+    "d023402f6ac70b1e011ab6ac599bc59e"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 9,
+      "total": 9
+    },
+    "request_id": "8ca6bf1c-20ec-4dec-ba53-7bd4123598c8",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "OK",
+    "reason": "OK_EMPTY",
+    "ranked_by": "",
+    "calls": [
+      {
+        "latency_ms": 4347,
+        "request_id": "229a9a13-9562-4e35-a528-e351c1e85bd0",
+        "input_tokens": 355,
+        "output_tokens": 320,
+        "list_price_estimate_cny": 0.0016350000000000002,
+        "failure": ""
+      },
+      {
+        "latency_ms": 8285,
+        "request_id": "39d6148c-451d-4323-8712-11747c2315eb",
+        "input_tokens": 274,
+        "output_tokens": 419,
+        "list_price_estimate_cny": 0.00195,
+        "failure": ""
+      }
+    ]
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "d023402f6ac70b1e011ab6ac599bc59e"
+    ],
+    "call_count": 1,
+    "request_id": "ti_zvskn9gp9dcd1jru35",
+    "input_tokens": 86,
+    "output_tokens": 0,
+    "list_price_cny": null,
+    "http_status": 200
+  },
+  "metrics": {
+    "recall_at_15": 1,
+    "precision_returned": 1,
+    "ndcg_at_15": 1,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

@@ -1,0 +1,113 @@
+{
+  "architecture": "C2",
+  "query_id": "Q065",
+  "query": "怎么用NFC连接仪器？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 20553,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 7,
+      "duration_ms": 7
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 352,
+      "duration_ms": 352
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 352,
+      "end_ms": 352,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 4,
+      "end_ms": 20021,
+      "duration_ms": 20017
+    },
+    {
+      "name": "bge",
+      "start_ms": 20021,
+      "end_ms": 20553,
+      "duration_ms": 531
+    },
+    {
+      "name": "assembly",
+      "start_ms": 20553,
+      "end_ms": 20553,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "95a7b0886ac6fe2600fc648c06278644"
+  ],
+  "llm_ids": [],
+  "pool_ids": [
+    "95a7b0886ac6fe2600fc648c06278644"
+  ],
+  "order": [
+    "95a7b0886ac6fe2600fc648c06278644"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 8,
+      "total": 8
+    },
+    "request_id": "93b44647-a709-4ca4-8d06-7fccb1877fa1",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "FAILED",
+    "reason": "TIMEOUT",
+    "ranked_by": "",
+    "calls": [
+      {
+        "latency_ms": 6888,
+        "request_id": "bbb884e1-7519-4254-83b0-5e26e48a7b7f",
+        "input_tokens": 354,
+        "output_tokens": 287,
+        "list_price_estimate_cny": 0.0015019999999999999,
+        "failure": ""
+      },
+      {
+        "latency_ms": 13122,
+        "request_id": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "list_price_estimate_cny": null,
+        "failure": "TIMEOUT"
+      }
+    ]
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "95a7b0886ac6fe2600fc648c06278644"
+    ],
+    "call_count": 1,
+    "request_id": "ti_a5t7ou8qpokee9polh",
+    "input_tokens": 91,
+    "output_tokens": 0,
+    "list_price_cny": null,
+    "http_status": 200
+  },
+  "metrics": {
+    "recall_at_15": 1,
+    "precision_returned": 1,
+    "ndcg_at_15": 1,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "timeout"
+}

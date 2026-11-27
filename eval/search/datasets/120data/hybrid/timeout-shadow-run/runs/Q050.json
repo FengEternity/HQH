@@ -1,0 +1,87 @@
+{
+  "query_id": "Q050",
+  "expected_match": "Yes",
+  "role": "window",
+  "reason": "TIMEOUT",
+  "bucket": "timeout_with_cards",
+  "judgeable": true,
+  "triggered": true,
+  "calls": [
+    {
+      "query": "中海达数据导出",
+      "executed": true,
+      "video_ids": [
+        "37138adf6aa8c22102304eeb0c13480a"
+      ]
+    },
+    {
+      "query": "数据传到电脑",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "中海达导出",
+      "executed": true,
+      "video_ids": [
+        "c1dc89f26aa8f97f0318e3550783736e",
+        "d32b92d06aa8fb0601f4c7cf42f8038a"
+      ]
+    },
+    {
+      "query": "中海达传输",
+      "executed": false,
+      "video_ids": []
+    }
+  ],
+  "fallback_ids": [
+    "37138adf6aa8c22102304eeb0c13480a",
+    "c1dc89f26aa8f97f0318e3550783736e",
+    "d32b92d06aa8fb0601f4c7cf42f8038a"
+  ],
+  "control_top15": [
+    "c1dc89f26aa8f97f0318e3550783736e",
+    "2612439e6aa8ff88033a6c8a74bd68d0",
+    "37138adf6aa8c22102304eeb0c13480a",
+    "d32b92d06aa8ff4301f50bd257be4030",
+    "95a7b0886ac6fcf300fc472c6ff9cf9f",
+    "d32b92d06aa8fb0601f4c7cf42f8038a",
+    "d023402f6ac6ff08011926a03b07290f",
+    "d32b92d06aa8fc4401f4e01e4fbd9237"
+  ],
+  "shadow_top15": [
+    "c1dc89f26aa8f97f0318e3550783736e",
+    "37138adf6aa8c22102304eeb0c13480a",
+    "d32b92d06aa8fb0601f4c7cf42f8038a",
+    "2612439e6aa8ff88033a6c8a74bd68d0",
+    "d32b92d06aa8ff4301f50bd257be4030",
+    "95a7b0886ac6fcf300fc472c6ff9cf9f",
+    "d023402f6ac6ff08011926a03b07290f",
+    "d32b92d06aa8fc4401f4e01e4fbd9237"
+  ],
+  "control": {
+    "returned": 8,
+    "relevant": 3,
+    "unlabeled": 5,
+    "recall": 1,
+    "precision": 0.375,
+    "hit10": 1,
+    "first_relevant_rank": 2
+  },
+  "shadow": {
+    "returned": 8,
+    "relevant": 3,
+    "unlabeled": 5,
+    "recall": 1,
+    "precision": 0.375,
+    "hit10": 1,
+    "first_relevant_rank": 2
+  },
+  "diff": {
+    "added_relevant": [],
+    "added_unlabeled": [],
+    "displaced_relevant": []
+  },
+  "first_changed": false,
+  "empty_to_nonempty": false,
+  "model_calls_added_by_shadow": 0
+}

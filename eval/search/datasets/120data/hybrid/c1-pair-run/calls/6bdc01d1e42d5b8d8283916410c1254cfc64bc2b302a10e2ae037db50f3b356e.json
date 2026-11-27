@@ -1,0 +1,38 @@
+{
+  "status": "OK",
+  "reason": "",
+  "ratings": {
+    "025756256acf69e500d9cb32387b2054": "DIRECT",
+    "2612439e6aa8ff88033a6c8a74bd68d0": "DIRECT",
+    "345cf9926aa94de70002728e68f8fe51": "DIRECT",
+    "345cf9926aa94e9200027f73664d7a9c": "PARTIAL",
+    "650815a96ab79acf00fd6fb869c5c3c9": "PARTIAL",
+    "6d00d0e56aa9502b0002bce042f533fd": "PARTIAL",
+    "70d1f9116af01a7900208ef364a09f2c": "PARTIAL",
+    "c31d1f8a6aa95075000202be452f753f": "PARTIAL",
+    "c31d1f8a6ab79a740113a0d344abde55": "DIRECT",
+    "d32b92d06aa8ff4301f50bd257be4030": "PARTIAL",
+    "ff49d0d36acf5194008775f20a2ff555": "PARTIAL",
+    "ff49d0d36acf527c0087881c001401ef": "PARTIAL"
+  },
+  "order": [
+    "025756256acf69e500d9cb32387b2054",
+    "2612439e6aa8ff88033a6c8a74bd68d0",
+    "345cf9926aa94de70002728e68f8fe51",
+    "c31d1f8a6ab79a740113a0d344abde55",
+    "345cf9926aa94e9200027f73664d7a9c",
+    "650815a96ab79acf00fd6fb869c5c3c9",
+    "6d00d0e56aa9502b0002bce042f533fd",
+    "70d1f9116af01a7900208ef364a09f2c",
+    "c31d1f8a6aa95075000202be452f753f",
+    "d32b92d06aa8ff4301f50bd257be4030",
+    "ff49d0d36acf5194008775f20a2ff555",
+    "ff49d0d36acf527c0087881c001401ef"
+  ],
+  "ratings_available": true,
+  "input_sha256": "6bdc01d1e42d5b8d8283916410c1254cfc64bc2b302a10e2ae037db50f3b356e",
+  "request_id": "e2faef6a-00df-4587-a3c0-503f4eacd891",
+  "prompt_tokens": 1591,
+  "completion_tokens": 292,
+  "reused": false
+}

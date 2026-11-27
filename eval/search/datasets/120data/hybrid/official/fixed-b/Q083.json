@@ -1,0 +1,146 @@
+{
+  "complete": true,
+  "layer": "fixed-keyword-rag",
+  "query_id": "Q083",
+  "query": "已知几个控制点，怎样让测量结果套到施工坐标上？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "candidate_ids": [
+    "025756256acc580f00a3e13243cce5c8",
+    "2612439e6aa0d9a3027de8f25cc39db4",
+    "37138adf6aa148aa01b7e6f0296e7f92"
+  ],
+  "input_sha256": "a331c8872ecb2af219b9688a8ea7dee7eaf05f9d133fa886054db1399dc71c53",
+  "historical_dual_lane_rrf": {
+    "kind": "historical-dual-lane-rrf",
+    "not_group_a": true,
+    "order": [
+      "025756256acc580f00a3e13243cce5c8",
+      "37138adf6aa148aa01b7e6f0296e7f92",
+      "2612439e6aa0d9a3027de8f25cc39db4"
+    ],
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 3,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.2,
+        "precision": 0.3333333333333333,
+        "ndcg": 0.1571355027258874,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.2,
+        "precision": 0.3333333333333333,
+        "ndcg": 0.1571355027258874,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": null,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "025756256acc580f00a3e13243cce5c8",
+      "2612439e6aa0d9a3027de8f25cc39db4",
+      "37138adf6aa148aa01b7e6f0296e7f92"
+    ],
+    "candidate_ids": [
+      "025756256acc580f00a3e13243cce5c8",
+      "2612439e6aa0d9a3027de8f25cc39db4",
+      "37138adf6aa148aa01b7e6f0296e7f92"
+    ],
+    "input_sha256": "a331c8872ecb2af219b9688a8ea7dee7eaf05f9d133fa886054db1399dc71c53",
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "025756256acc580f00a3e13243cce5c8": "DIRECT",
+        "2612439e6aa0d9a3027de8f25cc39db4": "PARTIAL",
+        "37138adf6aa148aa01b7e6f0296e7f92": "PARTIAL"
+      },
+      "parsed_ratings": {
+        "025756256acc580f00a3e13243cce5c8": "DIRECT",
+        "2612439e6aa0d9a3027de8f25cc39db4": "PARTIAL",
+        "37138adf6aa148aa01b7e6f0296e7f92": "PARTIAL"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "025756256acc580f00a3e13243cce5c8",
+        "2612439e6aa0d9a3027de8f25cc39db4",
+        "37138adf6aa148aa01b7e6f0296e7f92"
+      ],
+      "raw_content": "{\"ratings\": {\"025756256acc580f00a3e13243cce5c8\": \"DIRECT\", \"2612439e6aa0d9a3027de8f25cc39db4\": \"PARTIAL\", \"37138adf6aa148aa01b7e6f0296e7f92\": \"PARTIAL\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"已知几个控制点，怎样让测量结果套到施工坐标上？\",\"candidates\":[{\"id\":\"025756256acc580f00a3e13243cce5c8\",\"title\":\"司南仪器CAD底图矫正\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"\",\"intro\":\"司南导航测量大师底图矫正，选取图纸上至少两个控制点，输入实地真实坐标，自动完成 DWG 底图平移、旋转、缩放，把图纸坐标转为工程施工坐标系，现场直接 CAD 放样。\"},{\"id\":\"2612439e6aa0d9a3027de8f25cc39db4\",\"title\":\"司南点测量\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"基础测量\",\"intro\":\"司南 RTK 点测量，测量大师配置好坐标参数，实地采集点位并录入属性信息，实时保存坐标成果，完成地形地物外业数据采集。\"},{\"id\":\"37138adf6aa148aa01b7e6f0296e7f92\",\"title\":\"南方点测量\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"\",\"intro\":\"南方 RTK 点测量，工程之星设置好坐标系统，采集点位并录入属性，实时记录坐标保存成果，用于地形、地物点外业数据采集。\"}]}",
+      "input_sha256": "a331c8872ecb2af219b9688a8ea7dee7eaf05f9d133fa886054db1399dc71c53",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 752,
+      "completion_tokens": 80,
+      "latency_ms": 2863,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.001072,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 3,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.2,
+        "precision": 0.3333333333333333,
+        "ndcg": 0.1571355027258874,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.2,
+        "precision": 0.3333333333333333,
+        "ndcg": 0.1571355027258874,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 2863,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  }
+}

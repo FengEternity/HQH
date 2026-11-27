@@ -1,0 +1,236 @@
+{
+  "C1": [
+    {
+      "query_id": "Q019",
+      "status": "OK",
+      "order_same": true,
+      "top1_same": true,
+      "top_window_overlap": 1,
+      "level_changes": [],
+      "anomalies": {
+        "status": "OK",
+        "reason": "",
+        "missing": [],
+        "extra": [],
+        "illegal": []
+      }
+    },
+    {
+      "query_id": "Q009",
+      "status": "OK",
+      "order_same": true,
+      "top1_same": true,
+      "top_window_overlap": 1,
+      "level_changes": [],
+      "anomalies": {
+        "status": "OK",
+        "reason": "",
+        "missing": [],
+        "extra": [],
+        "illegal": []
+      }
+    },
+    {
+      "query_id": "Q058",
+      "status": "OK",
+      "order_same": false,
+      "top1_same": true,
+      "top_window_overlap": 1,
+      "level_changes": [
+        {
+          "video_id": "345cf9926ab49eb4013909814d532a20",
+          "from": "PARTIAL",
+          "to": "HIGH"
+        },
+        {
+          "video_id": "650815a96aafc78300737791465cb258",
+          "from": "PARTIAL",
+          "to": "HIGH"
+        },
+        {
+          "video_id": "7656f58f6accdbf70021023577434562",
+          "from": "PARTIAL",
+          "to": "HIGH"
+        },
+        {
+          "video_id": "95a7b0886ac8c17d012944450298f83f",
+          "from": "PARTIAL",
+          "to": "HIGH"
+        },
+        {
+          "video_id": "f12163ca6ac7012700f720907041fafb",
+          "from": "HIGH",
+          "to": "DIRECT"
+        }
+      ],
+      "anomalies": {
+        "status": "OK",
+        "reason": "",
+        "missing": [],
+        "extra": [],
+        "illegal": []
+      }
+    },
+    {
+      "query_id": "Q013",
+      "status": "OK",
+      "order_same": true,
+      "top1_same": true,
+      "top_window_overlap": 1,
+      "level_changes": [],
+      "anomalies": {
+        "status": "OK",
+        "reason": "",
+        "missing": [],
+        "extra": [],
+        "illegal": []
+      }
+    },
+    {
+      "query_id": "Q086",
+      "status": "OK",
+      "order_same": false,
+      "top1_same": false,
+      "top_window_overlap": 1,
+      "level_changes": [
+        {
+          "video_id": "2612439e6aa0d9a3027de8f25cc39db4",
+          "from": "DIRECT",
+          "to": "HIGH"
+        }
+      ],
+      "anomalies": {
+        "status": "OK",
+        "reason": "",
+        "missing": [],
+        "extra": [],
+        "illegal": []
+      }
+    },
+    {
+      "query_id": "Q081",
+      "status": "OK",
+      "order_same": true,
+      "top1_same": true,
+      "top_window_overlap": 1,
+      "level_changes": [],
+      "anomalies": {
+        "status": "OK",
+        "reason": "",
+        "missing": [],
+        "extra": [],
+        "illegal": []
+      }
+    },
+    {
+      "query_id": "Q045",
+      "status": "OK",
+      "order_same": true,
+      "top1_same": true,
+      "top_window_overlap": 1,
+      "level_changes": [
+        {
+          "video_id": "ff49d0d36acf527c0087881c001401ef",
+          "from": "DIRECT",
+          "to": "HIGH"
+        }
+      ],
+      "anomalies": {
+        "status": "OK",
+        "reason": "",
+        "missing": [],
+        "extra": [],
+        "illegal": []
+      }
+    },
+    {
+      "query_id": "Q022",
+      "status": "OK",
+      "order_same": true,
+      "top1_same": true,
+      "top_window_overlap": 1,
+      "level_changes": [],
+      "anomalies": {
+        "status": "OK",
+        "reason": "",
+        "missing": [],
+        "extra": [],
+        "illegal": []
+      }
+    }
+  ],
+  "C2": [
+    {
+      "query_id": "Q019",
+      "status": "OK",
+      "order_same": false,
+      "top1_same": true,
+      "top_window_overlap": 1,
+      "mean_abs_score_drift": 0.0014103835944653206,
+      "max_abs_score_drift": 0.006113886833190918
+    },
+    {
+      "query_id": "Q009",
+      "status": "OK",
+      "order_same": true,
+      "top1_same": true,
+      "top_window_overlap": 1,
+      "mean_abs_score_drift": 0.001478134019469673,
+      "max_abs_score_drift": 0.003668159246444702
+    },
+    {
+      "query_id": "Q058",
+      "status": "OK",
+      "order_same": true,
+      "top1_same": true,
+      "top_window_overlap": 1,
+      "mean_abs_score_drift": 0.0011067532002925872,
+      "max_abs_score_drift": 0.003792881965637207
+    },
+    {
+      "query_id": "Q013",
+      "status": "OK",
+      "order_same": true,
+      "top1_same": true,
+      "top_window_overlap": 1,
+      "mean_abs_score_drift": 0.0015927329659461975,
+      "max_abs_score_drift": 0.005309402942657471
+    },
+    {
+      "query_id": "Q086",
+      "status": "OK",
+      "order_same": true,
+      "top1_same": true,
+      "top_window_overlap": 1,
+      "mean_abs_score_drift": 0,
+      "max_abs_score_drift": 0
+    },
+    {
+      "query_id": "Q081",
+      "status": "OK",
+      "order_same": true,
+      "top1_same": true,
+      "top_window_overlap": 1,
+      "mean_abs_score_drift": 0.00007674493826925755,
+      "max_abs_score_drift": 0.0003069797530770302
+    },
+    {
+      "query_id": "Q045",
+      "status": "OK",
+      "order_same": true,
+      "top1_same": true,
+      "top_window_overlap": 1,
+      "mean_abs_score_drift": 0.00333288311958313,
+      "max_abs_score_drift": 0.005928456783294678
+    },
+    {
+      "query_id": "Q022",
+      "status": "OK",
+      "order_same": true,
+      "top1_same": true,
+      "top_window_overlap": 1,
+      "mean_abs_score_drift": 0,
+      "max_abs_score_drift": 0
+    }
+  ]
+}

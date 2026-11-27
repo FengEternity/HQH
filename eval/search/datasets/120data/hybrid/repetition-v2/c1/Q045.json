@@ -1,0 +1,46 @@
+{
+  "complete": true,
+  "repetition": 1,
+  "arm": "C1",
+  "query_id": "Q045",
+  "query": "坐标文件怎么导进手簿？",
+  "candidate_ids": [
+    "70d1f9116af01a7900208ef364a09f2c",
+    "ff49d0d36acf527c0087881c001401ef"
+  ],
+  "historical_input_sha256": "492573be114505fae4d3349d3c46b34b22ec54e3cafc959e6c38ae0ef4000307",
+  "schema_sha256": "e3f66c0d65a11017017dd5df6d81a61fed7c1f3e8b3aad5ec2abf1d08d6a3bf9",
+  "request_body_sha256": "c2755049067eb6626245cdef1bb73198ac606f62f80347786d10f2d52ddde5da",
+  "model_id": "hy3",
+  "params": {
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": "json_schema"
+  },
+  "raw_response": "{\"ratings\": {\"70d1f9116af01a7900208ef364a09f2c\": \"PARTIAL\", \"ff49d0d36acf527c0087881c001401ef\": \"HIGH\"}}",
+  "ratings": {
+    "70d1f9116af01a7900208ef364a09f2c": "PARTIAL",
+    "ff49d0d36acf527c0087881c001401ef": "HIGH"
+  },
+  "format_anomalies": {
+    "status": "OK",
+    "reason": "",
+    "missing": [],
+    "extra": [],
+    "illegal": []
+  },
+  "final_order": [
+    "ff49d0d36acf527c0087881c001401ef",
+    "70d1f9116af01a7900208ef364a09f2c"
+  ],
+  "latency_ms": 2282,
+  "prompt_tokens": 683,
+  "completion_tokens": 54,
+  "request_id": "",
+  "list_price_estimate_cny": 0.0008990000000000001,
+  "cost_is_bill": false,
+  "call_count": 1,
+  "retry_count": 0
+}

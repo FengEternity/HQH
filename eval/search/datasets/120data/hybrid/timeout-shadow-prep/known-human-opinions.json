@@ -1,0 +1,36 @@
+{
+  "v16_unchanged": true,
+  "local_opinion_file_blank": true,
+  "pairs": [
+    {
+      "query_id": "Q002",
+      "video_id": "37138adf6aa900e00235378612b8a0e1",
+      "title": "南方面测量",
+      "judgment": "不相关"
+    },
+    {
+      "query_id": "Q013",
+      "video_id": "025756256ac9de0f0000fb366d2a10bf",
+      "title": "南方RTK点放样",
+      "judgment": "不相关"
+    },
+    {
+      "query_id": "Q051",
+      "video_id": "5ff1e8726ac704a2010a438a43fa1155",
+      "title": "中海达仪器一键固定设置",
+      "judgment": "不相关"
+    },
+    {
+      "query_id": "Q100",
+      "video_id": "025756256aca38fc001b486954fdf2ef",
+      "title": "司南仪器如何注册",
+      "judgment": "不相关"
+    },
+    {
+      "query_id": "Q100",
+      "video_id": "2612439e6aa90205033aa34c4b823fe4",
+      "title": "南方主机有线升级",
+      "judgment": "不相关"
+    }
+  ]
+}

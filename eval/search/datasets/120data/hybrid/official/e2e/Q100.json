@@ -1,0 +1,236 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q100",
+  "query": "移动站连不上网络差分，服务账号信息要怎么配置？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "proposed_ids": [
+      "650815a96aa94f6f00016a0609338028"
+    ],
+    "accepted_ids": [
+      "650815a96aa94f6f00016a0609338028"
+    ],
+    "latency_ms": 12554,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 4,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 361,
+        "completion_tokens": 416,
+        "latency_ms": 5220,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户问的是：\"移动站连不上网络差分，服务账号信息要怎么配置？\"\n\n我需要把这个原句改写成更短的词，多次调用 find_videos。\n\n原句包含几个概念：\n- 移动站\n- 连不上网络差分 / 网络差分\n- 服务账号信息配置 / 账号配置 / 账号设置\n\n按照规则，要把原句改写成更短的词，整句连续出现才查得到。比如「怎么设置账号」收成「账号设置」。\n\n所以可能的改写：\n- \"网络差分\" \n- \"账号配置\" 或 \"账号设置\"\n- \"移动站\"\n- \"差分账号\"\n- \"服务账号\"\n\n让我想想，用户的核心需求是：移动站连不上网络差分，要配置服务账号信息。\n\n可以拆分成几个查询：\n1. \"移动站\" - 找移动站相关视频\n2. \"网络差分\" - 找网络差分相关视频\n3. \"账号配置\" - 找账号配置相关视频\n4. \"账号设置\" - 找账号设置相关视频\n\n这些查询之间没有依赖关系，可以并行调用。\n\n让我先用几个短查询同时搜索。\n\n实际上，我需要思考什么查询最有可能命中。视频文案里可能连续出现什么词。\n\n\"移动站连不上网络差分\" -> 可能文案有\"移动站\"、\"网络差分\"\n\"服务账号信息要怎么配置\" -> 可能文案有\"账号配置\"、\"账号设置\"、\"服务账号\"\n\n让我同时发起几个查询：\n- \"移动站\"\n- \"网络差分\"\n- \"账号配置\"\n- \"账号设置\"\n\n这些都是独立的，可以并行。"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 971,
+        "completion_tokens": 854,
+        "latency_ms": 7334,
+        "response_model": "hy3",
+        "content": "[\"650815a96aa94f6f00016a0609338028\"]",
+        "reasoning_content": "用户原句：“移动站连不上网络差分，服务账号信息要怎么配置？”\n\n我需要找已上架的讲解视频。\n之前的调用：\n1. find_videos(\"移动站\") -> 返回了4个视频：\n   - 025756256aca38fc001b486954fdf2ef: 司南仪器如何注册\n   - 2612439e6aa90205033aa34c4b823fe4: 南方主机有线升级\n   - 5ff1e8726ac704a2010a438a43fa1155: 中海达仪器一键固定设置\n   - 650815a96aa94f6f00016a0609338028: 南方仪器cors账号设置 (summary提到在工程之星配置CORS账号，填入IP、端口、账号密码，选取源节点，保存模板并连接，获取差分信号实现单移动站厘米级外业测量。这个和“移动站”、“网络差分（cors账号/差分）”、“服务账号信息配置（账号设置）”相关)\n2. find_videos(\"网络差分\") -> 空\n3. find_videos(\"账号配置\") -> 空\n4. find_videos(\"账号设置\") -> 次数耗尽，没执行。\n\n根据指令：“找齐或次数用尽后，最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。id 必须来自本轮 find_videos 返回的卡片，不要自己编。”\n\n本轮 find_videos 返回的卡片（指上面那次批量调用返回的？还是所有调用的卡片？指令说“来自本轮 find_videos 返回的卡片”，通常就是指本轮对话中工具返回的cards。上面一轮调用里，前三个执行了，第四个没执行。返回的cards有：\n- 025756256aca38fc001b486954fdf2ef\n- 2612439e6aa90205033aa34c4b823fe4\n- 5ff1e8726ac704a2010a438a43fa1155\n- 650815a96aa94f6f00016a0609338028\n\n分析相关性：\n用户问：移动站连不上网络差分，服务账号信息要怎么配置？\n相关视频应该是讲解移动站、网络差分、账号设置/配置的。\n- 025756256aca38fc001b486954fdf2ef: 司南仪器如何注册 -> 注册，不是账号配置网络差分，不太相关。\n- 2612439e6aa90205033aa34c4b823fe4: 南方主机有线升级 -> 升级，不相关。\n- 5ff1e8726ac704a2010a438a43fa1155: 中海达仪器一键固定设置 -> 配置基准、差分等参数，但没提账号信息配置。可能部分相关（差分），但用户强调“服务账号信息要怎么配置”。\n- 650815a96aa94f6f00016a0609338028: 南方仪器cors账号设置 -> 标题就是cors账号设置，summary明确说“配置 CORS 账号，填入 IP、端口、账号密码...获取差分信号实现单移动站厘米级外业测量”。这直接对应“移动站”、“网络差分(cors/差分)”、“服务账号信息配置”。非常相关。\n\n那我认定相关的视频id就是：650815a96aa94f6f00016a0609338028\n如果严谨点，5ff1e8726ac704a2010a438a43fa1155 提到了“差分等参数”，但没提账号。用户核心痛点是“连不上网络差分，服务账号信息要怎么配置”，所以账号设置是关键。6508那个完全命中。\n\n指令：“最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。”\n所以输出：[\"650815a96aa94f6f00016a0609338028\"]\n\n不需要其他文字。"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": true,
+    "llm_status": "OK",
+    "candidate_ids": [
+      "650815a96aa94f6f00016a0609338028"
+    ],
+    "order": [
+      "650815a96aa94f6f00016a0609338028"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.3333333333333333,
+        "precision": 1,
+        "ndcg": 0.6735439182299785,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.3333333333333333,
+        "precision": 1,
+        "ndcg": 0.6735439182299785,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 12554,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "NO_CANDIDATES",
+    "reason": "NO_CANDIDATES",
+    "candidate_ids": [],
+    "input_sha256": "",
+    "order": [],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 0,
+      "precision_defined": false,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0,
+        "precision": null,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "end_to_end": {
+        "recall": 0,
+        "precision": null,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "empty_status": "EMPTY"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": false,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "650815a96aa94f6f00016a0609338028"
+    ],
+    "input_sha256": "e6f7a0b40fe9ada3c73d7d77f9460ab881f9244755adf32041ca13569cec0bd4",
+    "order": [
+      "650815a96aa94f6f00016a0609338028"
+    ],
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "650815a96aa94f6f00016a0609338028": "DIRECT"
+      },
+      "parsed_ratings": {
+        "650815a96aa94f6f00016a0609338028": "DIRECT"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "650815a96aa94f6f00016a0609338028"
+      ],
+      "raw_content": "{\"ratings\": {\"650815a96aa94f6f00016a0609338028\": \"DIRECT\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"移动站连不上网络差分，服务账号信息要怎么配置？\",\"candidates\":[{\"id\":\"650815a96aa94f6f00016a0609338028\",\"title\":\"南方仪器cors账号设置\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"cors账号\",\"intro\":\"南方 RTK 在工程之星配置 CORS 账号，填入 IP、端口、账号密码，选取源节点，保存模板并连接，获取差分信号实现单移动站厘米级外业测量。\"}]}",
+      "input_sha256": "e6f7a0b40fe9ada3c73d7d77f9460ab881f9244755adf32041ca13569cec0bd4",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 583,
+      "completion_tokens": 27,
+      "latency_ms": 1989,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.000691,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.3333333333333333,
+        "precision": 1,
+        "ndcg": 0.6735439182299785,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.3333333333333333,
+        "precision": 1,
+        "ndcg": 0.6735439182299785,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 12554,
+      "rank_ms": 1989,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q100",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}
