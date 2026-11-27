@@ -197,12 +197,11 @@ Page({
       }
       return agent({ action: 'videoSearch', query, runId })
         .then((agentResult) => {
-          if (!agentResult || !Array.isArray(agentResult.items)) {
+          if (!agentResult || agentResult.ok === false || !Array.isArray(agentResult.items)) {
             throw new Error('agent_unavailable');
           }
           return { agentResult };
-        })
-        .catch(() => search({ scene: 'video', query, mode: 'ai' }).then((ai) => ({ ai })));
+        });
     };
     return callWithVisitorRetry(request)
       .then(({ ai, agentResult }) => {

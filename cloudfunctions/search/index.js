@@ -12,7 +12,7 @@ const { attemptEmbed, markStaleForRewrite, shouldCommit, outcomeKind } = require
 const { embedChunkText } = require('./lib/embedClient');
 const { createTask, driveIndexTask, taskView } = require('./lib/indexTask');
 const { auditChunks, scorePublishedVideos } = require('./lib/vectorRank');
-const { COSINE_THRESHOLD, EMBEDDING_MODEL, INDEX_BATCH_SIZE, MAX_INPUT_CHARS, VECTOR_CAP } = require('./lib/searchConfig');
+const { COSINE_THRESHOLD, EMBEDDING_MODEL, INDEX_BATCH_SIZE, MAX_INPUT_CHARS, SCHEME1_COSINE_THRESHOLD, SCHEME1_VECTOR_LIMIT, VECTOR_CAP } = require('./lib/searchConfig');
 const { resolveQueryEmbedding } = require('./lib/queryEmbeddingCache');
 const { loadAllPages } = require('./lib/pagedRead');
 const { findVideos } = require('./lib/findVideos');
@@ -230,7 +230,9 @@ async function handleQuery(event) {
   }
   const [loaded, synonyms] = await Promise.all([loadPublishedVideos(), loadSynonyms()]);
   const videos = loaded.videos;
-  const vectorOn = typeof COSINE_THRESHOLD === 'number' && Number.isFinite(COSINE_THRESHOLD);
+  const scheme1 = event && event.profile === 'scheme1';
+  const threshold = scheme1 ? SCHEME1_COSINE_THRESHOLD : COSINE_THRESHOLD;
+  const vectorOn = typeof threshold === 'number' && Number.isFinite(threshold);
   const publishedCount = videos.filter((video) => video && video.status === 'published').length;
   let embedError = false;
   let queryEmbedding;
@@ -270,7 +272,9 @@ async function handleQuery(event) {
     queryEmbedding,
     embedError,
     libraryTruncated: loaded.truncated,
-    threshold: COSINE_THRESHOLD,
+    threshold,
+    vectorLimit: scheme1 ? SCHEME1_VECTOR_LIMIT : undefined,
+    profile: scheme1 ? 'scheme1' : '',
   });
   if (!result.ok || !result.items || !result.items.length) {
     return result;

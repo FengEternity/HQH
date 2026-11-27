@@ -23,6 +23,67 @@ const VIDEO_SEARCH_TOOL = {
   },
 };
 
+function messageText(message) {
+  const content = message && message.content;
+  if (typeof content === 'string') return content;
+  if (!Array.isArray(content)) return '';
+  return content.map((part) => (typeof part === 'string' ? part : String((part && part.text) || ''))).join('');
+}
+
+function parseJsonValue(text) {
+  const raw = String(text || '').trim();
+  const objectAt = raw.indexOf('{');
+  const arrayAt = raw.indexOf('[');
+  if (objectAt < 0 && arrayAt < 0) return null;
+  const objectFirst = objectAt >= 0 && (arrayAt < 0 || objectAt < arrayAt);
+  const start = objectFirst ? objectAt : arrayAt;
+  const end = objectFirst ? raw.lastIndexOf('}') : raw.lastIndexOf(']');
+  if (end <= start) return null;
+  try {
+    return JSON.parse(raw.slice(start, end + 1));
+  } catch (error) {
+    return null;
+  }
+}
+
+function parseHy3ToolMarkup(content) {
+  const text = String(content || '');
+  if (!text.includes('<tool_call')) return [];
+  const calls = [];
+  const pattern = /<tool_call:[^>]*>([\s\S]*?)<\/tool_call:[^>]*>/g;
+  let match;
+  while ((match = pattern.exec(text))) {
+    const block = match[1];
+    const name = String(block.split(/<tool_sep:[^>]*>/)[0] || '').replace(/<[^>]+>/g, '').trim();
+    const keyMatch = /<arg_key:[^>]*>([\s\S]*?)<\/arg_key:[^>]*>/.exec(block);
+    const valueMatch = /<arg_value:[^>]*>([\s\S]*?)<\/arg_value:[^>]*>/.exec(block);
+    const argKey = keyMatch ? keyMatch[1].trim() : '';
+    const argValue = valueMatch ? valueMatch[1].trim() : '';
+    if (!name || !argKey || !argValue) continue;
+    calls.push({
+      id: `markup-${calls.length + 1}`,
+      type: 'function',
+      function: { name, arguments: JSON.stringify({ [argKey]: argValue }) },
+    });
+  }
+  return calls;
+}
+
+function confirmFinalList(text, cardById) {
+  const parsed = parseJsonValue(text);
+  if (!Array.isArray(parsed)) {
+    return { confirmed: false, acceptedIds: [], reason: 'FINAL_FORMAT' };
+  }
+  const ids = parsed.map((value) => String(value || '').trim());
+  if (!ids.length) {
+    return { confirmed: true, acceptedIds: [], reason: 'OK_EMPTY' };
+  }
+  if (ids.some((id) => !id || !(cardById || {})[id])) {
+    return { confirmed: false, acceptedIds: [], reason: 'INVALID_IDS' };
+  }
+  return { confirmed: true, acceptedIds: ids, reason: 'OK_NONEMPTY' };
+}
+
 function parseProposedIds(text) {
   const raw = String(text || '').trim();
   if (!raw) {
@@ -112,6 +173,7 @@ async function runVideoSearchLoop({ chat, model, query, findVideos, now, budgetM
   const deadline = startedAt + budgetMs;
   const calls = [];
   const cardById = {};
+  let nudged = false;
   const messages = [
     { role: 'system', content: VIDEO_SEARCH_SYSTEM },
     { role: 'user', content: query },
@@ -121,15 +183,18 @@ async function runVideoSearchLoop({ chat, model, query, findVideos, now, budgetM
       await onStep(step);
     }
   };
-  const fail = (error) => {
-    const proposedIds = Object.keys(cardById);
-    if (proposedIds.length) {
-      return { ok: true, proposedIds, cardById, calls };
-    }
-    return { ok: false, error, proposedIds: [], cardById, calls };
-  };
+  const fail = (error) => ({
+    ok: false,
+    error,
+    proposedIds: [],
+    confirmed: false,
+    acceptedIds: [],
+    reason: error,
+    cardById,
+    calls,
+  });
   await report({ key: 'understand', label: '理解这句话', state: 'running' });
-  for (let turn = 0; turn < maxCalls + 3; turn += 1) {
+  for (let turn = 0; turn < maxCalls + 4; turn += 1) {
     const remaining = deadline - now();
     if (remaining <= 0) {
       return fail('TIMEOUT');
@@ -153,47 +218,81 @@ async function runVideoSearchLoop({ chat, model, query, findVideos, now, budgetM
     }
     await report({ key: 'understand', label: '理解这句话', state: 'done' });
     const message = reply && reply.message;
-    const toolCalls = (message && Array.isArray(message.tool_calls) && message.tool_calls) || [];
-    if (!toolCalls.length) {
-      const proposedIds = parseProposedIds(message && message.content);
+    const content = messageText(message);
+    const structured = message && Array.isArray(message.tool_calls) ? message.tool_calls : [];
+    const markup = structured.length ? [] : parseHy3ToolMarkup(content);
+    const executable = structured.length ? structured : markup;
+    if (executable.length) {
+      if (executable.some((call) => !call || !call.id)) return fail('TOOL_ERROR');
+      messages.push({
+        role: 'assistant',
+        content: structured.length ? content : '',
+        tool_calls: executable,
+      });
+    } else if (content.includes('<tool_call')) {
+      if (!nudged) {
+        nudged = true;
+        messages.push({
+          role: 'user',
+          content: '工具调用已经结束。不要再调用工具。只输出一个 JSON 数组，元素是本次卡片中的视频 id。',
+        });
+        continue;
+      }
+      return fail('TOOL_ERROR');
+    } else {
+      const confirmation = confirmFinalList(content, cardById);
       await report({
         key: 'pick',
         label: '挑选相关讲解',
         state: 'done',
-        detail: proposedIds.length ? `${proposedIds.length} 条` : '',
+        detail: confirmation.acceptedIds.length ? `${confirmation.acceptedIds.length} 条` : '',
       });
+      if (!confirmation.confirmed) return fail(confirmation.reason);
       return {
         ok: true,
-        proposedIds,
+        proposedIds: confirmation.acceptedIds,
+        confirmed: true,
+        acceptedIds: confirmation.acceptedIds,
+        reason: confirmation.reason,
         cardById,
         calls,
       };
     }
-    messages.push({ role: 'assistant', content: (message && message.content) || '', tool_calls: toolCalls });
-    for (const call of toolCalls) {
+    for (const call of executable) {
+      if (calls.length >= maxCalls) {
+        messages.push({
+          role: 'tool',
+          tool_call_id: call && call.id,
+          content: JSON.stringify({
+            budget_exhausted: true,
+            executed: false,
+            cards: [],
+            message: '工具调用次数已达上限，这次调用没有执行。',
+          }),
+        });
+        continue;
+      }
       let cards = [];
-      if (calls.length < maxCalls) {
-        const toolQuery = toolCallQuery(call);
-        if (toolQuery) {
-          calls.push(toolQuery);
-          await report({ key: `find:${toolQuery}`, label: `查找「${toolQuery}」`, state: 'running' });
-          try {
-            cards = (await findVideos(toolQuery)) || [];
-          } catch (error) {
-            cards = [];
-          }
-          for (const card of cards) {
-            if (card && card.id) {
-              cardById[String(card.id)] = card;
-            }
-          }
-          await report({
-            key: `find:${toolQuery}`,
-            label: `查找「${toolQuery}」`,
-            state: 'done',
-            detail: cards.length ? `找到 ${cards.length} 条` : '没有对上名称',
-          });
+      const toolQuery = toolCallQuery(call);
+      if (toolQuery) {
+        calls.push(toolQuery);
+        await report({ key: `find:${toolQuery}`, label: `查找「${toolQuery}」`, state: 'running' });
+        try {
+          cards = (await findVideos(toolQuery)) || [];
+        } catch (error) {
+          cards = [];
         }
+        for (const card of cards) {
+          if (card && card.id) {
+            cardById[String(card.id)] = card;
+          }
+        }
+        await report({
+          key: `find:${toolQuery}`,
+          label: `查找「${toolQuery}」`,
+          state: 'done',
+          detail: cards.length ? `找到 ${cards.length} 条` : '没有对上名称',
+        });
       }
       messages.push({
         role: 'tool',
@@ -209,6 +308,7 @@ module.exports = {
   VIDEO_SEARCH_SYSTEM,
   VIDEO_SEARCH_TOOL,
   mergeThreeLaneItems,
+  confirmFinalList,
   parseProposedIds,
   runVideoSearchLoop,
 };

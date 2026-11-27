@@ -57,7 +57,7 @@ async function attachResultPosters(result, getTempFileURL) {
   if (!result) {
     return result;
   }
-  const keys = ['items', 'keywordItems', 'semanticOnlyItems'].filter((key) => Array.isArray(result[key]));
+  const keys = ['items', 'keywordItems', 'semanticOnlyItems', 'keywordLane', 'vectorLane'].filter((key) => Array.isArray(result[key]));
   const flat = [];
   const spans = [];
   for (const key of keys) {

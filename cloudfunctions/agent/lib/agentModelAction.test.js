@@ -72,7 +72,7 @@ describe('agent model actions', () => {
     assert.equal(source.includes('handleAgentModelAction'), true);
     assert.equal(source.includes('writeVideoIntro'), true);
     assert.equal(source.includes('/ai/probe'), false);
-    assert.equal(source.includes("loadPlaceModelName(db, 'video_doc', runtimeEnv())"), true);
+    assert.equal(source.includes("loadPlaceModelName(db(), 'video_doc', runtimeEnv())"), true);
   });
 
   it('lets enabled staff read and save a place without storing secrets or the caller id', async () => {
