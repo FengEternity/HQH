@@ -4,7 +4,7 @@ const crypto = require('crypto');
 const cloud = require('wx-server-sdk');
 const { buildSearchBlob, searchPublished } = require('./lib/catalogSearch');
 const { contentHash } = require('./lib/videoContentHash');
-const { requestSearchIndex } = require('./lib/requestSearchIndex');
+const { callSearchIndex } = require('./lib/requestSearchIndex');
 const { loadAllPages } = require('./lib/pagedRead');
 const { issueTicket } = require('./lib/ticket');
 const { requireCatalogAccess } = require('./lib/adminAccess');
@@ -45,7 +45,11 @@ const videoIngestActions = createVideoIngestActions({
 });
 
 function refreshSearchIndex(data) {
-  return requestSearchIndex((payload) => cloud.callFunction(payload), data);
+  return callSearchIndex(
+    (payload) => cloud.callFunction(payload),
+    data,
+    process.env.ADMIN_PIN,
+  );
 }
 
 const TICKET_TTL_MS = 12 * 60 * 60 * 1000;
