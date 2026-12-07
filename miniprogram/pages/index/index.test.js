@@ -288,11 +288,12 @@ describe('explainer search', () => {
     assert.equal(page.data.searched, false);
   });
 
-  it('shows the semantic notice and filters the same result by brand', async () => {
-    const calls = [];
-    const page = loadPage(async () => ({ ok: true, brands: [], videos: [] }), async (data) => {
-      calls.push(data);
-      return {
+  it('shows the semantic notice and filters the agent list by brand', async () => {
+    const searchCalls = [];
+    const page = loadPage(
+      async () => ({ ok: true, brands: [], videos: [] }),
+      async (data) => { searchCalls.push(data); return { ok: true, items: [] }; },
+      async () => ({
         ok: true,
         scene: 'video',
         notice: 'semantic_unavailable',
@@ -300,31 +301,25 @@ describe('explainer search', () => {
           { id: 'v1', title: '甲', brandId: 'b1', brandName: '中海达', modelName: '', tags: [] },
           { id: 'v2', title: '乙', brandId: 'b2', brandName: '华测', modelName: '', tags: [] },
         ],
-      };
-    });
-    page.setData({ query: '对中' });
-
-    page.setData({ queryMode: 'ai' });
+      }),
+    );
+    page.setData({ query: '对中', queryMode: 'ai' });
     await page.onSearchConfirm();
     page.onBrandTap({ currentTarget: { dataset: { id: 'b2' } } });
 
-    assert.equal(calls.length, 1);
-    assert.equal(calls[0].mode, 'ai');
+    assert.deepEqual(searchCalls, []);
     assert.equal(page.data.aiLabel, 'AI 搜索结果');
     assert.equal(page.data.noticeText, '按描述来找暂时不可用，以下是按名称找到的');
-    assert.deepEqual(page.data.keywordResults.map((item) => item.id), ['v2']);
+    assert.deepEqual(page.data.results.map((item) => item.id), ['v2']);
   });
 
   it('keeps an empty semantic failure distinct from no results', async () => {
-    const page = loadPage(async () => ({ ok: true, brands: [], videos: [] }), async () => ({
-      ok: true,
-      scene: 'video',
-      notice: 'semantic_unavailable',
-      items: [],
-    }));
-    page.setData({ query: '怎么算' });
-
-    page.setData({ queryMode: 'ai' });
+    const page = loadPage(
+      async () => ({ ok: true, brands: [], videos: [] }),
+      async () => ({ ok: true, items: [{ id: 'should-not-show' }] }),
+      async () => ({ ok: true, scene: 'video', notice: 'semantic_unavailable', items: [] }),
+    );
+    page.setData({ query: '怎么算', queryMode: 'ai' });
     await page.onSearchConfirm();
 
     assert.equal(page.data.searched, true);
@@ -424,7 +419,8 @@ describe('explainer search', () => {
     assert.deepEqual(page.data.searchSteps, []);
   });
 
-  it('falls back to the two lane search when the agent call fails', async () => {
+  it('does not paint the old AI merge when the agent call fails', async () => {
+    global.wx = { showToast() {} };
     const agentCalls = [];
     const searchCalls = [];
     const page = loadPage(
@@ -436,7 +432,7 @@ describe('explainer search', () => {
           scene: 'video',
           items: [{ id: 'kw', title: '参数计算', brandId: 'b1', brandName: '南方', modelName: '', tags: [] }],
           keywordItems: [{ id: 'kw', title: '参数计算', brandId: 'b1', brandName: '南方', modelName: '', tags: [] }],
-          semanticOnlyItems: [],
+          semanticOnlyItems: [{ id: 'old', title: '旧排序', brandId: 'b1', brandName: '南方', modelName: '', tags: [] }],
         };
       },
       async (data) => {
@@ -451,28 +447,32 @@ describe('explainer search', () => {
     const videoCalls = agentCalls.filter((item) => item.action === 'videoSearch');
     assert.equal(videoCalls.length, 1);
     assert.equal(videoCalls[0].query, '怎么计算');
-    assert.deepEqual(searchCalls, [{ scene: 'video', mode: 'ai', query: '怎么计算' }]);
+    assert.deepEqual(searchCalls, []);
     assert.equal(page.data.agentMerged, false);
-    assert.deepEqual(page.data.keywordResults.map((item) => item.id), ['kw']);
+    assert.deepEqual(page.data.results, []);
   });
 
-  it('keeps vector-only hits above the keyword results on the fallback path', async () => {
-    const page = loadPage(async () => ({ ok: true, brands: [], videos: [] }), async () => ({
-      ok: true,
-      scene: 'video',
-      items: [
-        { id: 'kw', title: '参数计算', brandId: 'b1', brandName: '南方', modelName: '', tags: [] },
-        { id: 'ai', title: '坐标换算', brandId: 'b2', brandName: '华测', modelName: '', tags: [] },
-      ],
-      keywordItems: [{ id: 'kw', title: '参数计算', brandId: 'b1', brandName: '南方', modelName: '', tags: [] }],
-      semanticOnlyItems: [{ id: 'ai', title: '坐标换算', brandId: 'b2', brandName: '华测', modelName: '', tags: [] }],
-    }));
+  it('shows the agent list and does not replace it with the old two-lane order', async () => {
+    const searchCalls = [];
+    const page = loadPage(
+      async () => ({ ok: true, brands: [], videos: [] }),
+      async (data) => {
+        searchCalls.push(data);
+        return { ok: true, items: [{ id: 'old', title: '旧排序', brandId: 'b1', brandName: '南方', modelName: '', tags: [] }] };
+      },
+      async () => ({
+        ok: true,
+        scene: 'video',
+        items: [{ id: 'c1', title: '方案一', brandId: 'b1', brandName: '南方', modelName: '', tags: [] }],
+      }),
+    );
     page.setData({ query: '怎么计算', queryMode: 'ai' });
 
     await page.onSearchConfirm();
 
-    assert.deepEqual(page.data.results.map((item) => item.id), ['ai']);
-    assert.deepEqual(page.data.keywordResults.map((item) => item.id), ['kw']);
+    assert.deepEqual(searchCalls, []);
+    assert.equal(page.data.agentMerged, true);
+    assert.deepEqual(page.data.results.map((item) => item.id), ['c1']);
   });
 
   it('restores the catalog when the query is cleared', () => {

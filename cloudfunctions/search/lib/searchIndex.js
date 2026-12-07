@@ -31,6 +31,13 @@ function toVideoItem(video) {
   };
 }
 
+function toLaneItem(video, rank) {
+  return Object.assign(toVideoItem(video), {
+    intro: video.intro || '',
+    rank,
+  });
+}
+
 function resolveSearchMode(mode) {
   return mode === 'ai' ? 'ai' : 'keyword';
 }
@@ -83,6 +90,7 @@ function runSearch(input) {
         chunks: input.chunks || [],
         queryEmbedding,
         threshold,
+        limit: input && input.vectorLimit,
         model: (input && input.embeddingModel) || EMBEDDING_MODEL,
       });
       indexed = ranked.indexed;
@@ -111,6 +119,10 @@ function runSearch(input) {
   };
   if (notice) {
     result.notice = notice;
+  }
+  if (input && input.profile === 'scheme1') {
+    result.keywordLane = keywordHits.map((video, index) => toLaneItem(video, index + 1));
+    result.vectorLane = usableVectorHits.map((hit, index) => toLaneItem(hit.video, index + 1));
   }
   return result;
 }

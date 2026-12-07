@@ -253,7 +253,7 @@ function createTokenHubClient(options = {}) {
       const { model, messages } = input;
       if (!model || !Array.isArray(messages)) throw failure('BAD_INPUT');
       const payload = { model, messages, stream: false };
-      for (const key of ['tools', 'tool_choice', 'temperature', 'max_tokens', 'thinking', 'reasoning_effort']) {
+      for (const key of ['tools', 'tool_choice', 'temperature', 'max_tokens', 'thinking', 'reasoning_effort', 'response_format']) {
         if (input[key] !== undefined) payload[key] = input[key];
       }
       const body = await post(withKey(chatStatus(env), env.TCB_API_KEY), '/chat/completions', payload, input, body => {

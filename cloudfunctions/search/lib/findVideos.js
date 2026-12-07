@@ -12,6 +12,7 @@ function toCard(video) {
     brandId: video.brandId || '',
     modelName: video.modelName || '',
     tags: Array.isArray(video.tags) ? video.tags : [],
+    intro: video.intro || '',
     summary: video.intro || video.searchAbstract || '',
     coverFileId: video.coverFileId || '',
   };

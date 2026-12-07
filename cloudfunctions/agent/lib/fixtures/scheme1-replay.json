@@ -1,0 +1,27 @@
+{
+  "query": "样例查询",
+  "keywordLane": [
+    { "id": "v-keyword", "title": "样例甲", "brandName": "示例", "modelName": "", "tags": ["样例"], "intro": "关键词简介" },
+    { "id": "v-shared", "title": "样例乙", "brandName": "示例", "modelName": "", "tags": [], "intro": "两路都有" }
+  ],
+  "vectorLane": [
+    { "id": "v-shared", "title": "样例乙", "brandName": "示例", "modelName": "", "tags": [], "intro": "两路都有" },
+    { "id": "v-vector", "title": "样例丙", "brandName": "示例", "modelName": "", "tags": [], "intro": "向量简介" }
+  ],
+  "acceptedIds": ["v-llm"],
+  "confirmed": true,
+  "llmCard": { "id": "v-llm", "title": "样例丁", "brandName": "示例", "modelName": "", "tags": [], "intro": "召回简介" },
+  "expectedCandidateIds": ["v-keyword", "v-llm", "v-shared", "v-vector"],
+  "ratings": {
+    "v-keyword": "PARTIAL",
+    "v-llm": "DIRECT",
+    "v-shared": "HIGH",
+    "v-vector": "UNRELATED"
+  },
+  "expectedOrder": ["v-llm", "v-shared", "v-keyword", "v-vector"],
+  "historyWithoutRatings": {
+    "candidateIds": ["v-keyword", "v-llm", "v-shared"],
+    "reusedOrder": ["v-llm", "v-keyword", "v-shared"],
+    "ratingsAvailable": false
+  }
+}
