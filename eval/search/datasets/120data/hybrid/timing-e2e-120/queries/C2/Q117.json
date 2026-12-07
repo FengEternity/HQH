@@ -1,0 +1,112 @@
+{
+  "architecture": "C2",
+  "query_id": "Q117",
+  "query": "没有棱镜，怎么测目标距离？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 18878,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 8,
+      "duration_ms": 8
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 414,
+      "duration_ms": 414
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 414,
+      "end_ms": 414,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 4,
+      "end_ms": 18878,
+      "duration_ms": 18873
+    },
+    {
+      "name": "bge",
+      "start_ms": 18878,
+      "end_ms": 18878,
+      "duration_ms": 0
+    },
+    {
+      "name": "assembly",
+      "start_ms": 18878,
+      "end_ms": 18878,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [],
+  "llm_ids": [],
+  "pool_ids": [],
+  "order": [],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 10,
+      "total": 10
+    },
+    "request_id": "872b51cb-3cb9-4d04-96c0-ad7178d40f49",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "OK",
+    "reason": "OK_EMPTY",
+    "ranked_by": "",
+    "calls": [
+      {
+        "latency_ms": 7449,
+        "request_id": "68f80153-3307-4cc5-a3b5-a0ad35d0d67d",
+        "input_tokens": 356,
+        "output_tokens": 342,
+        "list_price_estimate_cny": 0.001724,
+        "failure": ""
+      },
+      {
+        "latency_ms": 7414,
+        "request_id": "b78090ac-2f84-43f2-a997-e4481dd66934",
+        "input_tokens": 225,
+        "output_tokens": 264,
+        "list_price_estimate_cny": 0.001281,
+        "failure": ""
+      },
+      {
+        "latency_ms": 3999,
+        "request_id": "547d069a-5bb3-4cf4-9e27-e77883d0e0af",
+        "input_tokens": 249,
+        "output_tokens": 169,
+        "list_price_estimate_cny": 0.0009249999999999999,
+        "failure": ""
+      }
+    ]
+  },
+  "rerank": {
+    "status": "NO_CANDIDATES",
+    "reason": "NO_CANDIDATES",
+    "order": [],
+    "call_count": 0,
+    "request_id": null,
+    "input_tokens": null,
+    "output_tokens": null,
+    "list_price_cny": null
+  },
+  "metrics": {
+    "recall_at_15": null,
+    "precision_returned": null,
+    "ndcg_at_15": null,
+    "hit_at_1": 0,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "empty"
+}

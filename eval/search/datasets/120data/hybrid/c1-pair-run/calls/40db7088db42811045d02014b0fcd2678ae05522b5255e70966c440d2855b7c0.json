@@ -1,0 +1,24 @@
+{
+  "status": "OK",
+  "reason": "",
+  "ratings": {
+    "2612439e6aa0d5df027dabba60e15ed6": "DIRECT",
+    "2f65da756aec4e0c00bd5af3460accd4": "DIRECT",
+    "345cf9926ab49eb4013909814d532a20": "UNRELATED",
+    "650815a96aafa5e500701ad512cf3789": "DIRECT",
+    "ff49d0d36acdd6c5006156bd2b258871": "DIRECT"
+  },
+  "order": [
+    "2612439e6aa0d5df027dabba60e15ed6",
+    "2f65da756aec4e0c00bd5af3460accd4",
+    "650815a96aafa5e500701ad512cf3789",
+    "ff49d0d36acdd6c5006156bd2b258871",
+    "345cf9926ab49eb4013909814d532a20"
+  ],
+  "ratings_available": true,
+  "input_sha256": "40db7088db42811045d02014b0fcd2678ae05522b5255e70966c440d2855b7c0",
+  "request_id": "a460caad-d0e3-4707-8bc1-a3110c2e7a12",
+  "prompt_tokens": 968,
+  "completion_tokens": 120,
+  "reused": false
+}

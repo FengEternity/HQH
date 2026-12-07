@@ -1,0 +1,208 @@
+{
+  "complete": true,
+  "arm": "C2",
+  "query_id": "Q013",
+  "query": "导入数据",
+  "expected_match": "Yes",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "endpoint": "https://api.siliconflow.cn/v1/rerank",
+  "candidate_ids": [
+    "345cf9926aa94e9200027f73664d7a9c",
+    "650815a96ab79acf00fd6fb869c5c3c9",
+    "6d00d0e56aa9502b0002bce042f533fd",
+    "70d1f9116af01a7900208ef364a09f2c",
+    "c1dc89f26aa8f97f0318e3550783736e",
+    "d32b92d06aa0d9060178d6ed0ddea39d",
+    "d32b92d06aa8ff4301f50bd257be4030",
+    "d32b92d06aa9034401f5445d7debc6eb"
+  ],
+  "candidate_documents": [
+    "标题：司南云盘数据导入\n品牌：司南\n型号：\n标签：数据传输\n简介：司南云盘数据导入（码上来），测量大师登录云盘获取坐标文件，匹配数据字段导入点库，支持多种坐标格式，无线加载放样点，方便外业测量作业。",
+    "标题：南方云盘数据导入\n品牌：南方\n型号：\n标签：\n简介：南方云盘支持 DAT、CSV、DXF、DWG等测量文件上传，生成分享码，工程之星手簿可直接下载导入点位图纸，实现测量数据云端内外业流转。",
+    "标题：千寻仪器数据导入\n品牌：千寻\n型号：\n标签：\n简介：本期教大家如何使用千寻仪器的数据导入功能。连接手簿至电脑，打开C7，进入内部存储找到“导入文件夹”，复制数据文件粘贴进去。打开手簿数据界面，点击“导入”，选择文件类型为CSV，路径选择对应数据文件，点击导入，最后在点库中查看导入结果。",
+    "标题：华测仪器云盘数据导入\n品牌：华测\n型号：\n标签：\n简介：华测这期讲用云盘导入数据到手簿，以CAD文件为例。微信小程序搜华测云，传文件得分享码；手簿进CAD放样，云服务输码下载，用文件后左滑点全图显示。",
+    "标题：中海达数据导入\n品牌：中海达\n型号：\n标签：数据传输\n简介：中海达有线数据导入，USB 数据线连接电脑与手簿，开启文件传输，拷贝坐标、图纸文件至设备，Hi‑Survey 匹配模板加载数据，稳定可靠，不受网络限制。",
+    "标题：南方数据导入\n品牌：南方\n型号：\n标签：数据传输\n简介：南方 RTK 数据导入，工程之星读取 dat/csv 等坐标文件，匹配字段模板加载放样点，支持有线无线导入，快速完成外业点位加载作业。",
+    "标题：中海达云盘数据导入\n品牌：中海达\n型号：\n标签：\n简介：中海达云盘可通过微信小程序上传文件生成提取码，Hi‑Survey 手簿联网输入提取码无线导入图纸与坐标数据，无需数据线，便捷完成外业数据接收。",
+    "标题：司南RTK数据导入\n品牌：司南\n型号：\n标签：数据传输\n简介：司南 RTK 有线数据导入，USB 连接手簿与电脑，拷贝坐标文件到手簿，在测量大师匹配字段导入点位，即可可加载放样数据。"
+  ],
+  "metadata_source": "e2e_c1_user_message",
+  "input_sha256": "6ad4746066bc049c9251002cbfe64817d46de6e146f3124fe6ceafbea68e4d47",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "request_body": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "query": "导入数据",
+    "documents": [
+      "标题：司南云盘数据导入\n品牌：司南\n型号：\n标签：数据传输\n简介：司南云盘数据导入（码上来），测量大师登录云盘获取坐标文件，匹配数据字段导入点库，支持多种坐标格式，无线加载放样点，方便外业测量作业。",
+      "标题：南方云盘数据导入\n品牌：南方\n型号：\n标签：\n简介：南方云盘支持 DAT、CSV、DXF、DWG等测量文件上传，生成分享码，工程之星手簿可直接下载导入点位图纸，实现测量数据云端内外业流转。",
+      "标题：千寻仪器数据导入\n品牌：千寻\n型号：\n标签：\n简介：本期教大家如何使用千寻仪器的数据导入功能。连接手簿至电脑，打开C7，进入内部存储找到“导入文件夹”，复制数据文件粘贴进去。打开手簿数据界面，点击“导入”，选择文件类型为CSV，路径选择对应数据文件，点击导入，最后在点库中查看导入结果。",
+      "标题：华测仪器云盘数据导入\n品牌：华测\n型号：\n标签：\n简介：华测这期讲用云盘导入数据到手簿，以CAD文件为例。微信小程序搜华测云，传文件得分享码；手簿进CAD放样，云服务输码下载，用文件后左滑点全图显示。",
+      "标题：中海达数据导入\n品牌：中海达\n型号：\n标签：数据传输\n简介：中海达有线数据导入，USB 数据线连接电脑与手簿，开启文件传输，拷贝坐标、图纸文件至设备，Hi‑Survey 匹配模板加载数据，稳定可靠，不受网络限制。",
+      "标题：南方数据导入\n品牌：南方\n型号：\n标签：数据传输\n简介：南方 RTK 数据导入，工程之星读取 dat/csv 等坐标文件，匹配字段模板加载放样点，支持有线无线导入，快速完成外业点位加载作业。",
+      "标题：中海达云盘数据导入\n品牌：中海达\n型号：\n标签：\n简介：中海达云盘可通过微信小程序上传文件生成提取码，Hi‑Survey 手簿联网输入提取码无线导入图纸与坐标数据，无需数据线，便捷完成外业数据接收。",
+      "标题：司南RTK数据导入\n品牌：司南\n型号：\n标签：数据传输\n简介：司南 RTK 有线数据导入，USB 连接手簿与电脑，拷贝坐标文件到手簿，在测量大师匹配字段导入点位，即可可加载放样数据。"
+    ],
+    "top_n": 8,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a1efa3cead7eaaa3238fa1416172ab",
+    "results": [
+      {
+        "index": 4,
+        "document": null,
+        "relevance_score": 0.8305498361587524
+      },
+      {
+        "index": 5,
+        "document": null,
+        "relevance_score": 0.8124877214431763
+      },
+      {
+        "index": 1,
+        "document": null,
+        "relevance_score": 0.7303411364555359
+      },
+      {
+        "index": 7,
+        "document": null,
+        "relevance_score": 0.7021299004554749
+      },
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.6970042586326599
+      },
+      {
+        "index": 3,
+        "document": null,
+        "relevance_score": 0.6408461332321167
+      },
+      {
+        "index": 6,
+        "document": null,
+        "relevance_score": 0.6383286714553833
+      },
+      {
+        "index": 2,
+        "document": null,
+        "relevance_score": 0.5260646343231201
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 706,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 706,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "relevance_scores": [
+    {
+      "index": 4,
+      "video_id": "c1dc89f26aa8f97f0318e3550783736e",
+      "relevance_score": 0.8305498361587524
+    },
+    {
+      "index": 5,
+      "video_id": "d32b92d06aa0d9060178d6ed0ddea39d",
+      "relevance_score": 0.8124877214431763
+    },
+    {
+      "index": 1,
+      "video_id": "650815a96ab79acf00fd6fb869c5c3c9",
+      "relevance_score": 0.7303411364555359
+    },
+    {
+      "index": 7,
+      "video_id": "d32b92d06aa9034401f5445d7debc6eb",
+      "relevance_score": 0.7021299004554749
+    },
+    {
+      "index": 0,
+      "video_id": "345cf9926aa94e9200027f73664d7a9c",
+      "relevance_score": 0.6970042586326599
+    },
+    {
+      "index": 3,
+      "video_id": "70d1f9116af01a7900208ef364a09f2c",
+      "relevance_score": 0.6408461332321167
+    },
+    {
+      "index": 6,
+      "video_id": "d32b92d06aa8ff4301f50bd257be4030",
+      "relevance_score": 0.6383286714553833
+    },
+    {
+      "index": 2,
+      "video_id": "6d00d0e56aa9502b0002bce042f533fd",
+      "relevance_score": 0.5260646343231201
+    }
+  ],
+  "final_order": [
+    "c1dc89f26aa8f97f0318e3550783736e",
+    "d32b92d06aa0d9060178d6ed0ddea39d",
+    "650815a96ab79acf00fd6fb869c5c3c9",
+    "d32b92d06aa9034401f5445d7debc6eb",
+    "345cf9926aa94e9200027f73664d7a9c",
+    "70d1f9116af01a7900208ef364a09f2c",
+    "d32b92d06aa8ff4301f50bd257be4030",
+    "6d00d0e56aa9502b0002bce042f533fd"
+  ],
+  "request_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "http_status": 200,
+      "latency_ms": 146,
+      "request_id": "ti_lchpxq3hm7w0tbt6rr",
+      "error": ""
+    }
+  ],
+  "request_latency_ms": 146,
+  "input_tokens": 706,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 706,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_lchpxq3hm7w0tbt6rr",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "abort": false,
+  "status": "OK",
+  "failure_reason": "",
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 8,
+    "precision_defined": true,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": 0.8,
+      "precision": 1,
+      "ndcg": 0.8701249883466593,
+      "hit_at_1": 1
+    },
+    "end_to_end": {
+      "recall": 0.8,
+      "precision": 1,
+      "ndcg": 0.8701249883466593,
+      "hit_at_1": 1
+    },
+    "empty_status": "HAS_RESULTS"
+  }
+}

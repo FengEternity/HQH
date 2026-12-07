@@ -1,0 +1,208 @@
+{
+  "complete": true,
+  "arm": "C2",
+  "query_id": "Q030",
+  "query": "手簿有线升级",
+  "expected_match": "Yes",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "endpoint": "https://api.siliconflow.cn/v1/rerank",
+  "candidate_ids": [
+    "2612439e6aa91474033da2c867ee8bb2",
+    "37138adf6aa904690235adc568efbd12",
+    "650815a96aa951c20001cd165090c2cf",
+    "6d00d0e56aa951f90002e94a6c663627",
+    "d023402f6ac6fc190118d5a6548f6881",
+    "d32b92d06aa8fb0601f4c7cf42f8038a",
+    "d32b92d06aa9016b01f5256220895aa6",
+    "d32b92d06aa901b501f5297c434b9ca8"
+  ],
+  "candidate_documents": [
+    "标题：司南手簿无线升级\n品牌：司南\n型号：\n标签：更新升级\n简介：司南手簿无线升级，测量大师联网检测新版本，WiFi 下载安装包直接更新软件，无需数据线，外业现场即可完成手簿程序升级。",
+    "标题：司南手簿有线升级\n品牌：司南\n型号：\n标签：升级更新\n简介：司南手簿有线升级，USB 连接电脑与手簿，拷贝测量大师安装包到手簿存储，本地安装更新，无需网络，升级稳定可靠。",
+    "标题：千寻手簿无线升级\n品牌：千寻\n型号：\n标签：\n简介：千寻C7手簿支持无线升级。打开右下角测量软件下拉通知栏，连接可用网络后返回主界面，点击左上角“更多功能”图标，选择下方版本说明，查看NEO图标表示有更新，点击当前版本提示升级，确认后等待下载，进度条显示完成后点击“去安装”，确认更新，提示“已安装”即升级完成。",
+    "标题：千寻手簿有线升级\n品牌：千寻\n型号：\n标签：升级更新\n简介：千寻C7手簿支持有线升级。通过USB数据线连接手簿与电脑，打开手簿内部存储，复制升级安装包至对应目录，导入后在主界面滑动找到安装包并点击安装，等待更新完成即代表升级成功。",
+    "标题：华测手簿无线升级\n品牌：华测\n型号：\n标签：\n简介：华测手簿无线升级，依托 WiFi / 网络在线检测更新，无需数据线。可升级手簿软件，现场一键操作，简化仪器维护，优化设备性能。",
+    "标题：中海达手簿有线升级\n品牌：中海达\n型号：\n标签：升级更新\n简介：中海达手簿有线升级，USB 线连接电脑，官网下载安装包拷贝至手簿，本地执行安装，完成手簿系统与 Hi‑Survey 软件更新。",
+    "标题：南方手簿有线升级\n品牌：南方\n型号：\n标签：升级更新\n简介：手簿有线升级\n南方手簿有线升级，USB 数据线连接电脑与手簿，拷贝安装包至设备，本地完成工程之星或手簿系统更新，无需网络，升级稳定可靠。",
+    "标题：南方手簿无线升级\n品牌：南方\n型号：\n标签：升级更新\n简介：南方手簿无线升级\n南方手簿无线升级，工程之星联网检测新版本，无线下载安装包，直接更新软件，无需数据线，外业现场即可完成手簿程序升级。"
+  ],
+  "metadata_source": "fixed_b_same_pool_user_message",
+  "input_sha256": "b813c4455fd9dbacb6ddd66e5a2046177cef6f71f92a4dd65d780de1eda08cd5",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "request_body": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "query": "手簿有线升级",
+    "documents": [
+      "标题：司南手簿无线升级\n品牌：司南\n型号：\n标签：更新升级\n简介：司南手簿无线升级，测量大师联网检测新版本，WiFi 下载安装包直接更新软件，无需数据线，外业现场即可完成手簿程序升级。",
+      "标题：司南手簿有线升级\n品牌：司南\n型号：\n标签：升级更新\n简介：司南手簿有线升级，USB 连接电脑与手簿，拷贝测量大师安装包到手簿存储，本地安装更新，无需网络，升级稳定可靠。",
+      "标题：千寻手簿无线升级\n品牌：千寻\n型号：\n标签：\n简介：千寻C7手簿支持无线升级。打开右下角测量软件下拉通知栏，连接可用网络后返回主界面，点击左上角“更多功能”图标，选择下方版本说明，查看NEO图标表示有更新，点击当前版本提示升级，确认后等待下载，进度条显示完成后点击“去安装”，确认更新，提示“已安装”即升级完成。",
+      "标题：千寻手簿有线升级\n品牌：千寻\n型号：\n标签：升级更新\n简介：千寻C7手簿支持有线升级。通过USB数据线连接手簿与电脑，打开手簿内部存储，复制升级安装包至对应目录，导入后在主界面滑动找到安装包并点击安装，等待更新完成即代表升级成功。",
+      "标题：华测手簿无线升级\n品牌：华测\n型号：\n标签：\n简介：华测手簿无线升级，依托 WiFi / 网络在线检测更新，无需数据线。可升级手簿软件，现场一键操作，简化仪器维护，优化设备性能。",
+      "标题：中海达手簿有线升级\n品牌：中海达\n型号：\n标签：升级更新\n简介：中海达手簿有线升级，USB 线连接电脑，官网下载安装包拷贝至手簿，本地执行安装，完成手簿系统与 Hi‑Survey 软件更新。",
+      "标题：南方手簿有线升级\n品牌：南方\n型号：\n标签：升级更新\n简介：手簿有线升级\n南方手簿有线升级，USB 数据线连接电脑与手簿，拷贝安装包至设备，本地完成工程之星或手簿系统更新，无需网络，升级稳定可靠。",
+      "标题：南方手簿无线升级\n品牌：南方\n型号：\n标签：升级更新\n简介：南方手簿无线升级\n南方手簿无线升级，工程之星联网检测新版本，无线下载安装包，直接更新软件，无需数据线，外业现场即可完成手簿程序升级。"
+    ],
+    "top_n": 8,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a1efa3d9427160adad5224f93d4e68",
+    "results": [
+      {
+        "index": 1,
+        "document": null,
+        "relevance_score": 0.9976327419281006
+      },
+      {
+        "index": 6,
+        "document": null,
+        "relevance_score": 0.997490406036377
+      },
+      {
+        "index": 5,
+        "document": null,
+        "relevance_score": 0.9952215552330017
+      },
+      {
+        "index": 3,
+        "document": null,
+        "relevance_score": 0.9944254159927368
+      },
+      {
+        "index": 4,
+        "document": null,
+        "relevance_score": 0.9750571846961975
+      },
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.953477680683136
+      },
+      {
+        "index": 7,
+        "document": null,
+        "relevance_score": 0.9517890214920044
+      },
+      {
+        "index": 2,
+        "document": null,
+        "relevance_score": 0.889617383480072
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 683,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 683,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "relevance_scores": [
+    {
+      "index": 1,
+      "video_id": "37138adf6aa904690235adc568efbd12",
+      "relevance_score": 0.9976327419281006
+    },
+    {
+      "index": 6,
+      "video_id": "d32b92d06aa9016b01f5256220895aa6",
+      "relevance_score": 0.997490406036377
+    },
+    {
+      "index": 5,
+      "video_id": "d32b92d06aa8fb0601f4c7cf42f8038a",
+      "relevance_score": 0.9952215552330017
+    },
+    {
+      "index": 3,
+      "video_id": "6d00d0e56aa951f90002e94a6c663627",
+      "relevance_score": 0.9944254159927368
+    },
+    {
+      "index": 4,
+      "video_id": "d023402f6ac6fc190118d5a6548f6881",
+      "relevance_score": 0.9750571846961975
+    },
+    {
+      "index": 0,
+      "video_id": "2612439e6aa91474033da2c867ee8bb2",
+      "relevance_score": 0.953477680683136
+    },
+    {
+      "index": 7,
+      "video_id": "d32b92d06aa901b501f5297c434b9ca8",
+      "relevance_score": 0.9517890214920044
+    },
+    {
+      "index": 2,
+      "video_id": "650815a96aa951c20001cd165090c2cf",
+      "relevance_score": 0.889617383480072
+    }
+  ],
+  "final_order": [
+    "37138adf6aa904690235adc568efbd12",
+    "d32b92d06aa9016b01f5256220895aa6",
+    "d32b92d06aa8fb0601f4c7cf42f8038a",
+    "6d00d0e56aa951f90002e94a6c663627",
+    "d023402f6ac6fc190118d5a6548f6881",
+    "2612439e6aa91474033da2c867ee8bb2",
+    "d32b92d06aa901b501f5297c434b9ca8",
+    "650815a96aa951c20001cd165090c2cf"
+  ],
+  "request_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "http_status": 200,
+      "latency_ms": 151,
+      "request_id": "ti_xszlswp6l1moz8nmr8",
+      "error": ""
+    }
+  ],
+  "request_latency_ms": 151,
+  "input_tokens": 683,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 683,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_xszlswp6l1moz8nmr8",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "abort": false,
+  "status": "OK",
+  "failure_reason": "",
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 8,
+    "precision_defined": true,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": 1,
+      "precision": 0.5,
+      "ndcg": 1,
+      "hit_at_1": 1
+    },
+    "end_to_end": {
+      "recall": 1,
+      "precision": 0.5,
+      "ndcg": 1,
+      "hit_at_1": 1
+    },
+    "empty_status": "HAS_RESULTS"
+  }
+}

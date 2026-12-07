@@ -1,0 +1,16 @@
+{
+  "status": "OK",
+  "reason": "",
+  "ratings": {
+    "ff49d0d36acf527c0087881c001401ef": "UNRELATED"
+  },
+  "order": [
+    "ff49d0d36acf527c0087881c001401ef"
+  ],
+  "ratings_available": true,
+  "input_sha256": "14418fd42b3943694fd8748a3b6a9da786bec63745822b7d6ec9cd137cd1280b",
+  "request_id": "760a7d62-8b1c-4056-bae1-8b2219e78760",
+  "prompt_tokens": 584,
+  "completion_tokens": 30,
+  "reused": false
+}

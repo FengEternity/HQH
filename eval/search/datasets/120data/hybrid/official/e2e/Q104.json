@@ -1,0 +1,204 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q104",
+  "query": "单基站架设位置变了，怎样用已知点修正坐标？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_EMPTY",
+    "ranked_by": "",
+    "proposed_ids": [],
+    "accepted_ids": [],
+    "latency_ms": 12196,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 6,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 359,
+        "completion_tokens": 420,
+        "latency_ms": 5649,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户问：\"单基站架设位置变了，怎样用已知点修正坐标？\"\n\n我需要把这个原句改写成更短的查询词，多次调用 find_videos。\n\n原句：单基站架设位置变了，怎样用已知点修正坐标？\n\n可以拆分成几个短查询：\n- 单基站\n- 架设位置\n- 已知点\n- 修正坐标\n- 坐标修正\n- 基站位置\n- 基站架设\n\n根据提示：\"把「怎么设置账号」收成「账号设置」才查得到\"，意思是把句子收缩成连续的短语。\n\n让我思考怎么拆分：\n- \"单基站架设\" - 单基站架设\n- \"架设位置\" - 架设位置\n- \"已知点\" - 已知点\n- \"修正坐标\" - 修正坐标\n- \"坐标修正\" - 坐标修正\n\n我应该把这些短查询并行调用，因为它们之间没有依赖关系。\n\n让我设计查询：\n1. \"单基站架设\"\n2. \"架设位置\"\n3. \"已知点修正\"\n4. \"修正坐标\"\n5. \"坐标修正\"\n6. \"基站位置\"\n\n实际上，我应该尽量覆盖可能的短语。让我用这些并行查询。\n\n不过提示说\"把原句改写成更短的词，多次调用 find_videos\"。我应该先并行调用几个，看看返回什么。\n\n让我并行调用：\n- \"单基站\"\n- \"架设位置\"\n- \"已知点\"\n- \"修正坐标\"\n- \"坐标修正\"\n- \"基站架设\"\n\n这些都是独立的，可以并行"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 378,
+        "completion_tokens": 474,
+        "latency_ms": 6547,
+        "response_model": "hy3",
+        "content": "[]",
+        "reasoning_content": "用户要求找已上架的讲解视频。原句：“单基站架设位置变了，怎样用已知点修正坐标？”\n\n规则：\n- 把原句改写成更短的词，多次调用 find_videos。\n- find_videos 只认整句连续出现（其实意思是，把“怎么设置账号”收成“账号设置”才查得到，说明需要把短语压缩成可能作为视频标题或连续出现的词）。\n- 不要闲聊。\n- 找齐或次数用尽后，最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。\n- id 必须来自本轮 find_videos 返回的卡片，不要自己编。\n\n本轮调用情况：\n我调用了：\n1. find_videos(\"单基站\") -> cards: []\n2. find_videos(\"基站架设\") -> cards: []\n3. find_videos(\"架设位置\") -> cards: []\n4. find_videos(\"已知点\") -> budget_exhausted (次数上限，假设上限是3次或前面已经用了几次？等等，用户说“多次调用”，系统返回budget_exhausted在第四次和第五、六次。说明预算是3次？我发了6个调用，但前3个执行了返回空，后3个没执行。或者并行调用算多次？是的，并行发了6个，但系统限制可能只能执行3个？或者原本预算就是3次？)\n\n从返回看：\n调用1: {\"cards\":[]}\n调用2: {\"cards\":[]}\n调用3: {\"cards\":[]}\n调用4: budget_exhausted\n调用5: budget_exhausted\n调用6: budget_exhausted\n\n说明预算用完了（前3次执行了，后3次没执行）。\n所有执行的调用返回的 cards 都是空数组。\n因此，没有任何视频 id 被返回。\n\n最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。id 必须来自本轮 find_videos 返回的卡片。\n既然返回的卡片都是空的，那么相关的视频 id 集合就是空数组。\n\n所以最后输出应该是：\n[]\n并且不要闲聊，只输出这个 JSON 数组。\n\n确认：最后一轮只输出一个 JSON 数组。\n因此输出：\n[]"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": false,
+    "llm_status": "OK_EMPTY",
+    "candidate_ids": [
+      "025756256acc580f00a3e13243cce5c8",
+      "d023402f6ac70595011a0f0c5114290c"
+    ],
+    "order": [
+      "d023402f6ac70595011a0f0c5114290c",
+      "025756256acc580f00a3e13243cce5c8"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 2,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 12196,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "025756256acc580f00a3e13243cce5c8",
+      "d023402f6ac70595011a0f0c5114290c"
+    ],
+    "input_sha256": "e5ebd364d74f4cec09b458321ceed4dc8a989aa2cea147a65e768ad6f827093b",
+    "order": [
+      "d023402f6ac70595011a0f0c5114290c",
+      "025756256acc580f00a3e13243cce5c8"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 2,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 2175,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "025756256acc580f00a3e13243cce5c8",
+      "d023402f6ac70595011a0f0c5114290c"
+    ],
+    "input_sha256": "e5ebd364d74f4cec09b458321ceed4dc8a989aa2cea147a65e768ad6f827093b",
+    "order": [
+      "d023402f6ac70595011a0f0c5114290c",
+      "025756256acc580f00a3e13243cce5c8"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 2,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 12196,
+      "rank_ms": 2175,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q104",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

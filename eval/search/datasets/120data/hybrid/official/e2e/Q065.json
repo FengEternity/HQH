@@ -1,0 +1,202 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q065",
+  "query": "怎么用NFC连接仪器？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "proposed_ids": [
+      "95a7b0886ac6fe2600fc648c06278644"
+    ],
+    "accepted_ids": [
+      "95a7b0886ac6fe2600fc648c06278644"
+    ],
+    "latency_ms": 6575,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 3,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 354,
+        "completion_tokens": 257,
+        "latency_ms": 4000,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户问\"怎么用NFC连接仪器？\"我需要找相关的讲解视频。\n\n根据规则：\n- 用户原句可能不是视频里的写法\n- 把原句改写成更短的词，多次调用 find_videos\n- find_videos 只认整句连续出现：把「怎么设置账号」收成「账号设置」才查得到\n\n所以\"怎么用NFC连接仪器？\"应该改写成\"NFC连接\"或\"NFC连接仪器\"。\n\n我应该尝试几个不同的短查询：\n- \"NFC连接\"\n- \"NFC连接仪器\"\n- \"仪器NFC\"\n\n让我先试着用几个不同的短查询来搜索。这些调用之间没有依赖关系，可以并行调用。\n\n让我想想最好的改写方式：\n- \"NFC连接\" - 这是最短的\n- \"NFC连接仪器\" - 更具体\n- \"仪器NFC\" - 反向\n\n我可以并行调用这几个"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 567,
+        "completion_tokens": 51,
+        "latency_ms": 2574,
+        "response_model": "hy3",
+        "content": "[\"95a7b0886ac6fe2600fc648c06278644\"]",
+        "reasoning_content": "找到相关视频 id: 95a7b0886ac6fe2600fc648c06278644\n只输出 JSON 数组。"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": true,
+    "llm_status": "OK",
+    "candidate_ids": [
+      "95a7b0886ac6fe2600fc648c06278644"
+    ],
+    "order": [
+      "95a7b0886ac6fe2600fc648c06278644"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 6575,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "95a7b0886ac6fe2600fc648c06278644"
+    ],
+    "input_sha256": "92c4147b05c06a080c134f8ac113c1d467c99213603f72ef1361e181bf064b74",
+    "order": [
+      "95a7b0886ac6fe2600fc648c06278644"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 2062,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "95a7b0886ac6fe2600fc648c06278644"
+    ],
+    "input_sha256": "92c4147b05c06a080c134f8ac113c1d467c99213603f72ef1361e181bf064b74",
+    "order": [
+      "95a7b0886ac6fe2600fc648c06278644"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 6575,
+      "rank_ms": 2062,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q065",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

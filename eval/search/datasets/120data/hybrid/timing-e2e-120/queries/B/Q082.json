@@ -1,0 +1,86 @@
+{
+  "architecture": "B",
+  "query_id": "Q082",
+  "query": "图纸上的坐标和仪器测出来的不一致怎么办？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 1973,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 1,
+      "duration_ms": 1
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 277,
+      "duration_ms": 277
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 277,
+      "end_ms": 277,
+      "duration_ms": 0
+    },
+    {
+      "name": "rerank_v21",
+      "start_ms": 277,
+      "end_ms": 1973,
+      "duration_ms": 1696
+    },
+    {
+      "name": "assembly",
+      "start_ms": 1973,
+      "end_ms": 1973,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "025756256acc580f00a3e13243cce5c8"
+  ],
+  "llm_ids": [],
+  "pool_ids": [
+    "025756256acc580f00a3e13243cce5c8"
+  ],
+  "order": [
+    "025756256acc580f00a3e13243cce5c8"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 12,
+      "total": 12
+    },
+    "request_id": "fcdde305-de2e-4ccb-9439-96175d1d29dc",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "NOT_USED",
+    "reason": "",
+    "ranked_by": "",
+    "calls": []
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "025756256acc580f00a3e13243cce5c8"
+    ],
+    "call_count": 1,
+    "request_id": "e266ac03-7489-4a5f-bb76-f5caf81f1c4c"
+  },
+  "metrics": {
+    "recall_at_15": 0.16666666666666666,
+    "precision_returned": 1,
+    "ndcg_at_15": 0.5030904516575293,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

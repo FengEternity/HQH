@@ -1,0 +1,121 @@
+{
+  "architecture": "C1",
+  "query_id": "Q086",
+  "query": "想把现场测到的点按名称和属性记录下来怎么做？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 14059,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 3,
+      "duration_ms": 3
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 362,
+      "duration_ms": 362
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 362,
+      "end_ms": 363,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 2,
+      "end_ms": 11463,
+      "duration_ms": 11461
+    },
+    {
+      "name": "rerank_v21",
+      "start_ms": 11463,
+      "end_ms": 14059,
+      "duration_ms": 2595
+    },
+    {
+      "name": "assembly",
+      "start_ms": 14059,
+      "end_ms": 14059,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "c31d1f8a6aa950b8000206cb0e113175",
+    "2612439e6aa0d9a3027de8f25cc39db4",
+    "ff49d0d36acf527c0087881c001401ef",
+    "025756256acf69e500d9cb32387b2054"
+  ],
+  "llm_ids": [],
+  "pool_ids": [
+    "025756256acf69e500d9cb32387b2054",
+    "2612439e6aa0d9a3027de8f25cc39db4",
+    "c31d1f8a6aa950b8000206cb0e113175",
+    "ff49d0d36acf527c0087881c001401ef"
+  ],
+  "order": [
+    "2612439e6aa0d9a3027de8f25cc39db4",
+    "c31d1f8a6aa950b8000206cb0e113175",
+    "025756256acf69e500d9cb32387b2054",
+    "ff49d0d36acf527c0087881c001401ef"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 16,
+      "total": 16
+    },
+    "request_id": "b62be37d-a067-4015-b78e-606244ef7603",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "OK",
+    "reason": "OK_EMPTY",
+    "ranked_by": "",
+    "calls": [
+      {
+        "latency_ms": 6546,
+        "request_id": "07a4c788-d598-44bd-b554-fedb2de9c364",
+        "input_tokens": 358,
+        "output_tokens": 474,
+        "list_price_estimate_cny": 0.002254,
+        "failure": ""
+      },
+      {
+        "latency_ms": 4911,
+        "request_id": "f0401a87-c251-4d03-a482-86a45b7930c6",
+        "input_tokens": 274,
+        "output_tokens": 243,
+        "list_price_estimate_cny": 0.001246,
+        "failure": ""
+      }
+    ]
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "2612439e6aa0d9a3027de8f25cc39db4",
+      "c31d1f8a6aa950b8000206cb0e113175",
+      "025756256acf69e500d9cb32387b2054",
+      "ff49d0d36acf527c0087881c001401ef"
+    ],
+    "call_count": 1,
+    "request_id": "c7e733b0-a208-4c1d-b721-847a1049f811"
+  },
+  "metrics": {
+    "recall_at_15": 0.5,
+    "precision_returned": 0.5,
+    "ndcg_at_15": 0.6366824387328317,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

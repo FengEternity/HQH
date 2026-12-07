@@ -1,0 +1,109 @@
+{
+  "query_id": "Q051",
+  "group": "有答案",
+  "status": "FAILED",
+  "reason": "TIMEOUT",
+  "ranked_by": "",
+  "turns": [
+    {
+      "turn": 1,
+      "latency_ms": 4190,
+      "remaining_ms": 20000,
+      "outcome": "OK"
+    },
+    {
+      "turn": 2,
+      "latency_ms": 3451,
+      "remaining_ms": 15809,
+      "outcome": "OK"
+    },
+    {
+      "turn": 3,
+      "latency_ms": 12365,
+      "remaining_ms": 12357,
+      "outcome": "TIMEOUT"
+    }
+  ],
+  "tool_queries": [
+    {
+      "query": "软件更新",
+      "executed": true,
+      "video_ids": [
+        "d32b92d06aa8fb0601f4c7cf42f8038a"
+      ]
+    },
+    {
+      "query": "手簿更新",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "手簿软件",
+      "executed": true,
+      "video_ids": [
+        "5ff1e8726ac704a2010a438a43fa1155",
+        "d023402f6ac6fc190118d5a6548f6881"
+      ]
+    },
+    {
+      "query": "有线升级",
+      "executed": false,
+      "video_ids": []
+    },
+    {
+      "query": "系统更新",
+      "executed": false,
+      "video_ids": []
+    }
+  ],
+  "accepted_ids": [],
+  "fallback_ids": [
+    "d32b92d06aa8fb0601f4c7cf42f8038a",
+    "5ff1e8726ac704a2010a438a43fa1155",
+    "d023402f6ac6fc190118d5a6548f6881"
+  ],
+  "control_top15": [
+    "d023402f6ac6fc190118d5a6548f6881",
+    "37138adf6aa904690235adc568efbd12",
+    "2612439e6aa91474033da2c867ee8bb2",
+    "d32b92d06aa901b501f5297c434b9ca8",
+    "d32b92d06aa9016b01f5256220895aa6",
+    "650815a96aa951c20001cd165090c2cf",
+    "d32b92d06aa8fb0601f4c7cf42f8038a",
+    "c1dc89f26aa8fa980318fffa611f12a2",
+    "6d00d0e56aa951f90002e94a6c663627"
+  ],
+  "experiment_top15": [
+    "d023402f6ac6fc190118d5a6548f6881",
+    "d32b92d06aa8fb0601f4c7cf42f8038a",
+    "37138adf6aa904690235adc568efbd12",
+    "5ff1e8726ac704a2010a438a43fa1155",
+    "2612439e6aa91474033da2c867ee8bb2",
+    "d32b92d06aa901b501f5297c434b9ca8",
+    "d32b92d06aa9016b01f5256220895aa6",
+    "650815a96aa951c20001cd165090c2cf",
+    "c1dc89f26aa8fa980318fffa611f12a2",
+    "6d00d0e56aa951f90002e94a6c663627"
+  ],
+  "card_count": 3,
+  "usage": {
+    "input_tokens": 946,
+    "output_tokens": 422,
+    "priced_calls": 2,
+    "unpriced_calls": 1,
+    "list_price_cny": 0.002634,
+    "list_price_complete": false
+  },
+  "judged": {
+    "gained_relevant": [],
+    "displaced_relevant": [],
+    "new_unlabeled": [
+      "5ff1e8726ac704a2010a438a43fa1155"
+    ],
+    "added_videos": [
+      "5ff1e8726ac704a2010a438a43fa1155"
+    ],
+    "first_changed": false,
+    "empty_to_nonempty": false
+  }
+}

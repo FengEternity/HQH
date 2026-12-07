@@ -1,0 +1,79 @@
+{
+  "query_id": "Q065",
+  "expected_match": "Yes",
+  "role": "window",
+  "reason": "TIMEOUT",
+  "bucket": "timeout_with_cards",
+  "judgeable": true,
+  "triggered": true,
+  "calls": [
+    {
+      "query": "NFC连接",
+      "executed": true,
+      "video_ids": [
+        "95a7b0886ac6fe2600fc648c06278644"
+      ]
+    },
+    {
+      "query": "NFC配对",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "仪器连接",
+      "executed": true,
+      "video_ids": [
+        "2612439e6aa0d9a3027de8f25cc39db4",
+        "2f65da756aec4e0c00bd5af3460accd4",
+        "345cf9926ab499a601386c5d0996556d",
+        "37138adf6aa148aa01b7e6f0296e7f92",
+        "37138adf6aa8b330022ebcc46e61c492",
+        "37138adf6aa900e00235378612b8a0e1",
+        "37138adf6aa90299023589e72b18c17b",
+        "5ff1e8726ac700340109e2d6330baad3"
+      ]
+    }
+  ],
+  "fallback_ids": [
+    "95a7b0886ac6fe2600fc648c06278644",
+    "2612439e6aa0d9a3027de8f25cc39db4",
+    "2f65da756aec4e0c00bd5af3460accd4"
+  ],
+  "control_top15": [
+    "95a7b0886ac6fe2600fc648c06278644"
+  ],
+  "shadow_top15": [
+    "95a7b0886ac6fe2600fc648c06278644",
+    "2612439e6aa0d9a3027de8f25cc39db4",
+    "2f65da756aec4e0c00bd5af3460accd4"
+  ],
+  "control": {
+    "returned": 1,
+    "relevant": 1,
+    "unlabeled": 0,
+    "recall": 1,
+    "precision": 1,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "shadow": {
+    "returned": 3,
+    "relevant": 1,
+    "unlabeled": 2,
+    "recall": 1,
+    "precision": 0.3333333333333333,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "diff": {
+    "added_relevant": [],
+    "added_unlabeled": [
+      "2612439e6aa0d9a3027de8f25cc39db4",
+      "2f65da756aec4e0c00bd5af3460accd4"
+    ],
+    "displaced_relevant": []
+  },
+  "first_changed": false,
+  "empty_to_nonempty": false,
+  "model_calls_added_by_shadow": 0
+}

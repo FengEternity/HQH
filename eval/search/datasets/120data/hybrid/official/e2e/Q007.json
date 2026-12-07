@@ -1,0 +1,202 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q007",
+  "query": "基站平移",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "proposed_ids": [
+      "d023402f6ac70595011a0f0c5114290c"
+    ],
+    "accepted_ids": [
+      "d023402f6ac70595011a0f0c5114290c"
+    ],
+    "latency_ms": 7857,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 4,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 349,
+        "completion_tokens": 190,
+        "latency_ms": 3632,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户原句可能是\"基站平移\"，我需要找已上架的讲解视频。用户原句可能不是视频里的写法，可以改写成更短的词，多次调用 find_videos。\n\n\"基站平移\" 已经是简短的词了。但是视频里可能是不同的写法，比如\"站点平移\"、\"基站迁移\"、\"位置平移\"等。\n\n让我先尝试几个短查询：\n- \"基站平移\"\n- \"基站迁移\"\n- \"站点平移\"\n- \"位置平移\"\n\n由于这些查询之间没有依赖关系，我可以一次性并行调用多个。\n\n让我并行调用 find_videos。"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 428,
+        "completion_tokens": 308,
+        "latency_ms": 4225,
+        "response_model": "hy3",
+        "content": "[\"d023402f6ac70595011a0f0c5114290c\"]",
+        "reasoning_content": "我们调用了 find_videos 多次，第一次查询\"基站平移\"得到了1个视频卡片：id为 d023402f6ac70595011a0f0c5114290c，标题\"司南仪器基站平移功能\"。\n第二次\"基站迁移\"空。\n第三次\"站点平移\"空。\n第四次\"位置平移\"因为次数用尽未执行。\n\n用户原句是\"基站平移\"，我们改写了几个短词，但只有\"基站平移\"查到了。可能需要其他相关词？但次数已用尽（budget_exhausted），我们在最后一轮只输出JSON数组，元素相关的视频id。\n\n相关的视频id就是 d023402f6ac70595011a0f0c5114290c。\n\n注意：不要闲聊。最后一轮只输出一个 JSON 数组。\n\n所以输出：[\"d023402f6ac70595011a0f0c5114290c\"]\n\n确认格式：JSON数组。\n\n是否要包含其他可能的？没有返回其他。所以就这个。\n\n检查规则：\"id 必须来自本轮 find_videos 返回的卡片，不要自己编。\" 本轮指的是这一轮对话中的find_videos调用返回。我们这一轮（同一轮回复里）调用了四次，返回了三个有效响应（第四个未执行）。第一个返回了卡片。所以id来自那里。\n\n输出纯JSON数组。"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": true,
+    "llm_status": "OK",
+    "candidate_ids": [
+      "d023402f6ac70595011a0f0c5114290c"
+    ],
+    "order": [
+      "d023402f6ac70595011a0f0c5114290c"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 7857,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "d023402f6ac70595011a0f0c5114290c"
+    ],
+    "input_sha256": "25b519b7b10894834e0df911232e48c871806e599dab329d9bb4f3bd5b717655",
+    "order": [
+      "d023402f6ac70595011a0f0c5114290c"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 1743,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "d023402f6ac70595011a0f0c5114290c"
+    ],
+    "input_sha256": "25b519b7b10894834e0df911232e48c871806e599dab329d9bb4f3bd5b717655",
+    "order": [
+      "d023402f6ac70595011a0f0c5114290c"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 7857,
+      "rank_ms": 1743,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q007",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

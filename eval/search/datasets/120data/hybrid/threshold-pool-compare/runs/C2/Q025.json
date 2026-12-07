@@ -1,0 +1,50 @@
+{
+  "complete": true,
+  "arm": "C2",
+  "query_id": "Q025",
+  "plan": "new",
+  "status": "OK",
+  "reason": "",
+  "order": [
+    "7656f58f6accdbf70021023577434562",
+    "650815a96aafc78300737791465cb258",
+    "345cf9926ab495c20137a840277ddf80",
+    "345cf9926ab49eb4013909814d532a20",
+    "5ff1e8726ac700340109e2d6330baad3",
+    "d32b92d06aa9003801f5167547131844",
+    "7656f58f6aca2b750003dcff266a28e0",
+    "95a7b0886ac8c17d012944450298f83f",
+    "345cf9926ab499a601386c5d0996556d",
+    "025756256ac9de0f0000fb366d2a10bf",
+    "7656f58f6acdaa4e0028e8fa5b6018d3",
+    "650815a96ab798ef00fd62ef044df5ff",
+    "f12163ca6ac7012700f720907041fafb",
+    "7656f58f6ac9e03a0000d559784db0f3",
+    "ff49d0d36acf5194008775f20a2ff555"
+  ],
+  "call_count": 1,
+  "input_tokens": 1362,
+  "output_tokens": 0,
+  "abort": false,
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 15,
+    "precision_defined": true,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": 1,
+      "precision": 0.5333333333333333,
+      "ndcg": 1,
+      "hit_at_1": 1
+    },
+    "end_to_end": {
+      "recall": 1,
+      "precision": 0.5333333333333333,
+      "ndcg": 1,
+      "hit_at_1": 1
+    },
+    "empty_status": "HAS_RESULTS"
+  }
+}

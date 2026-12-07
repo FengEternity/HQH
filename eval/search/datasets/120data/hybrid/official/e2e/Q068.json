@@ -1,0 +1,186 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q068",
+  "query": "测量点和已知点怎么匹配？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_EMPTY",
+    "ranked_by": "",
+    "proposed_ids": [],
+    "accepted_ids": [],
+    "latency_ms": 9359,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 6,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 353,
+        "completion_tokens": 441,
+        "latency_ms": 4821,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户问的是\"测量点和已知点怎么匹配？\"，我需要为测量仪器讲解小程序找已上架的讲解视频。\n\n根据指示：\n- 用户原句可能不是视频里的写法\n- 把原句改写成更短的词，多次调用 find_videos\n- find_videos 只认整句连续出现，比如「怎么设置账号」收成「账号设置」才查得到\n\n所以\"测量点和已知点怎么匹配？\"应该改写成更短的词，比如\"测量点匹配\"、\"已知点匹配\"、\"点匹配\"等。\n\n让我先把原句拆解：\n- 测量点\n- 已知点\n- 匹配\n\n可能的短查询：\n- \"测量点匹配\"\n- \"已知点匹配\"\n- \"点匹配\"\n\n或者更细的：\n- \"测量点\"\n- \"已知点\"\n- \"匹配\"\n\n我应该多次调用 find_videos，把这些短查询都试一遍。\n\n这些调用之间没有依赖关系，所以我可以在同一个block里全部调用。\n\n让我想想合适的查询词：\n1. \"测量点匹配\"\n2. \"已知点匹配\"\n3. \"点匹配\"\n4. \"测量点\"\n5. \"已知点\"\n\n我可以一次调用多个。最多8个卡片返回，但我可以多调用几次。\n\n先发起一批查询：\n- \"测量点匹配\"\n- \"已知点匹配\"\n- \"点匹配\"\n\n然后再看"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 372,
+        "completion_tokens": 339,
+        "latency_ms": 4537,
+        "response_model": "hy3",
+        "content": "[]",
+        "reasoning_content": "用户原句：\"测量点和已知点怎么匹配？\"\n我需要改写成更短的词，多次调用 find_videos。\n规则：find_videos 只认整句连续出现：把「怎么设置账号」收成「账号设置」才查得到。\n不要闲聊。找齐或次数用尽后，最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。id 必须来自本轮 find_videos 返回的卡片，不要自己编。\n\n我上一轮调用了：\n1. find_videos(\"测量点匹配\") -> cards: []\n2. find_videos(\"已知点匹配\") -> cards: []\n3. find_videos(\"点匹配\") -> cards: []\n4. find_videos(\"测量点\") -> budget_exhausted, not executed\n5. find_videos(\"已知点\") -> budget_exhausted\n6. find_videos(\"匹配\") -> budget_exhausted\n\n总共次数用尽（看起来限制是3次实际执行？或者是6次总调用？消息说\"工具调用次数已达上限\"，前面的3次执行了，返回空卡片。后面3次没执行）。\n题目说\"找齐或次数用尽后，最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id\"。\n\n由于所有执行的 find_videos 返回的 cards 都是空数组 []，没有返回任何视频 id。\n因此相关的视频 id 集合为空。\n最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。如果没有，就是空数组 []。\n\n注意：不要闲聊。只输出 JSON 数组。\n\n所以输出应该是：\n[]\n"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": false,
+    "llm_status": "OK_EMPTY",
+    "candidate_ids": [],
+    "order": [],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 0,
+      "precision_defined": false,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0,
+        "precision": null,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "end_to_end": {
+        "recall": 0,
+        "precision": null,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "empty_status": "EMPTY"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 9359,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "NO_CANDIDATES",
+    "reason": "NO_CANDIDATES",
+    "candidate_ids": [],
+    "input_sha256": "",
+    "order": [],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 0,
+      "precision_defined": false,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0,
+        "precision": null,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "end_to_end": {
+        "recall": 0,
+        "precision": null,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "empty_status": "EMPTY"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": true,
+    "status": "NO_CANDIDATES",
+    "reason": "NO_CANDIDATES",
+    "candidate_ids": [],
+    "input_sha256": "",
+    "order": [],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 0,
+      "precision_defined": false,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0,
+        "precision": null,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "end_to_end": {
+        "recall": 0,
+        "precision": null,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "empty_status": "EMPTY"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 9359,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q068",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "architecture": "B",
+  "query_id": "Q056",
+  "query": "怎么用云盘把手簿数据导出？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 3577,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 1,
+      "duration_ms": 1
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 346,
+      "duration_ms": 346
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 346,
+      "end_ms": 346,
+      "duration_ms": 0
+    },
+    {
+      "name": "rerank_v21",
+      "start_ms": 346,
+      "end_ms": 3577,
+      "duration_ms": 3230
+    },
+    {
+      "name": "assembly",
+      "start_ms": 3577,
+      "end_ms": 3577,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "2612439e6aa8ff88033a6c8a74bd68d0",
+    "025756256acf69e500d9cb32387b2054",
+    "c31d1f8a6ab79a740113a0d344abde55",
+    "ff49d0d36acf527c0087881c001401ef",
+    "345cf9926aa94de70002728e68f8fe51",
+    "70d1f9116af01a7900208ef364a09f2c",
+    "345cf9926aa94e9200027f73664d7a9c"
+  ],
+  "llm_ids": [],
+  "pool_ids": [
+    "025756256acf69e500d9cb32387b2054",
+    "2612439e6aa8ff88033a6c8a74bd68d0",
+    "345cf9926aa94de70002728e68f8fe51",
+    "345cf9926aa94e9200027f73664d7a9c",
+    "70d1f9116af01a7900208ef364a09f2c",
+    "c31d1f8a6ab79a740113a0d344abde55",
+    "ff49d0d36acf527c0087881c001401ef"
+  ],
+  "order": [
+    "025756256acf69e500d9cb32387b2054",
+    "2612439e6aa8ff88033a6c8a74bd68d0",
+    "345cf9926aa94de70002728e68f8fe51",
+    "c31d1f8a6ab79a740113a0d344abde55",
+    "345cf9926aa94e9200027f73664d7a9c",
+    "70d1f9116af01a7900208ef364a09f2c",
+    "ff49d0d36acf527c0087881c001401ef"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 11,
+      "total": 11
+    },
+    "request_id": "cbab948e-22f7-45c5-a94e-a2d6341ad117",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "NOT_USED",
+    "reason": "",
+    "ranked_by": "",
+    "calls": []
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "025756256acf69e500d9cb32387b2054",
+      "2612439e6aa8ff88033a6c8a74bd68d0",
+      "345cf9926aa94de70002728e68f8fe51",
+      "c31d1f8a6ab79a740113a0d344abde55",
+      "345cf9926aa94e9200027f73664d7a9c",
+      "70d1f9116af01a7900208ef364a09f2c",
+      "ff49d0d36acf527c0087881c001401ef"
+    ],
+    "call_count": 1,
+    "request_id": "1c612776-d9f7-4573-ba5f-9e1fa8611a85"
+  },
+  "metrics": {
+    "recall_at_15": 1,
+    "precision_returned": 0.5714285714285714,
+    "ndcg_at_15": 1,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

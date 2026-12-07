@@ -1,0 +1,186 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q080",
+  "query": "经纬仪怎么测水平角？",
+  "expected_match": "No",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_EMPTY",
+    "ranked_by": "",
+    "proposed_ids": [],
+    "accepted_ids": [],
+    "latency_ms": 10118,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 4,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 354,
+        "completion_tokens": 249,
+        "latency_ms": 3983,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户问\"经纬仪怎么测水平角？\"。我需要把这个原句改写成更短的词，然后调用 find_videos 查找相关视频。\n\n改写思路：\n- \"经纬仪怎么测水平角\" → \"水平角测量\" 或 \"测水平角\" 或 \"经纬仪水平角\"\n\n由于 find_videos 只认整句连续出现，我需要把原句改写成更短的连续词。\n\n可能的改写：\n- \"水平角测量\"\n- \"测水平角\"\n- \"经纬仪水平角\"\n\n我可以并行调用多个查询来增加命中率。让我尝试几个不同的短查询。\n\n让我先尝试：\n1. \"水平角测量\"\n2. \"测水平角\"\n3. \"经纬仪水平角\"\n4. \"水平角\"\n\n这些是独立的调用，可以放在同一个block"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 272,
+        "completion_tokens": 626,
+        "latency_ms": 6135,
+        "response_model": "hy3",
+        "content": "[]",
+        "reasoning_content": "用户要求：找已上架的讲解视频。原句“经纬仪怎么测水平角？”需要改写成更短的词，多次调用find_videos。\nfind_videos只认整句连续出现，比如“怎么设置账号”收成“账号设置”才查得到。\n不要闲聊。找齐或次数用尽后，最后一轮只输出一个JSON数组，元素是相关的视频id。id必须来自本轮find_videos返回的卡片，不要自己编。\n\n我刚才调用了4次find_videos（实际上第4次提示budget_exhausted，也就是次数用尽，前3次返回都是空cards，第4次没执行）。\n第一轮我用了：\n1. \"水平角测量\" -> []\n2. \"测水平角\" -> []\n3. \"经纬仪水平角\" -> []\n4. \"水平角\" -> budget_exhausted，没执行。\n\n等等，用户说“经纬仪怎么测水平角？”，我改写成：\n- \"水平角测量\" (空)\n- \"测水平角\" (空)\n- \"经纬仪水平角\" (空)\n- \"水平角\" (次数用尽，没执行)\n\n但是根据系统返回的提示，我之前已经调用了3次有效，第4次提示budget_exhausted（可能限制就是3次？或者我多写了一次？）。看返回：\n第一次调用：{\"cards\":[]}\n第二次调用：{\"cards\":[]}\n第三次调用：{\"cards\":[]}\n第四次调用：{\"budget_exhausted\":true,\"executed\":false,\"cards\":[],\"message\":\"工具调用次数已达上限，这次调用没有执行。\"}\n\n所以我的调用次数已经用尽（或达上限）。根据指令：“找齐或次数用尽后，最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。id 必须来自本轮 find_videos 返回的卡片，不要自己编。”\n\n由于所有执行的find_videos返回的cards都是空数组，没有任何视频id。所以我应该输出一个空的JSON数组。\n\n但是等等，我是不是应该再尝试其他更短的词？比如“经纬仪”？但次数已经用尽（budget_exhausted）。指令说：“找齐或次数用尽后，最后一轮只输出一个 JSON 数组”。现在次数用尽，我必须最后一轮只输出JSON数组。\n\n那我输出 [] 即可。因为没有任何id来自返回的卡片。\n\n确认：不要闲聊，只输出JSON数组。\n所以最终输出：\n[]\n或者格式为 JSON 数组：\n[]\n对，就是 []。\n\n等等，再检查一下。用户原句“经纬仪怎么测水平角？”\n我改写成：\n- 经纬仪测角？我没用这个。\n- 我用的是“水平角测量”、“测水平角”、“经纬仪水平角”、“水平角”。\n返回都是空。\n\n所以相关视频id为空。输出 []。\n\n注意，最后一轮只输出一个 JSON 数组，不要其他文本。\n所以直接输出：\n[]"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": false,
+    "llm_status": "OK_EMPTY",
+    "candidate_ids": [],
+    "order": [],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 0,
+      "precision_defined": false,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": null,
+        "precision": null,
+        "ndcg": null,
+        "hit_at_1": null
+      },
+      "end_to_end": {
+        "recall": null,
+        "precision": null,
+        "ndcg": null,
+        "hit_at_1": null
+      },
+      "empty_status": "EMPTY"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 10118,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "NO_CANDIDATES",
+    "reason": "NO_CANDIDATES",
+    "candidate_ids": [],
+    "input_sha256": "",
+    "order": [],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 0,
+      "precision_defined": false,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": null,
+        "precision": null,
+        "ndcg": null,
+        "hit_at_1": null
+      },
+      "end_to_end": {
+        "recall": null,
+        "precision": null,
+        "ndcg": null,
+        "hit_at_1": null
+      },
+      "empty_status": "EMPTY"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": true,
+    "status": "NO_CANDIDATES",
+    "reason": "NO_CANDIDATES",
+    "candidate_ids": [],
+    "input_sha256": "",
+    "order": [],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 0,
+      "precision_defined": false,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": null,
+        "precision": null,
+        "ndcg": null,
+        "hit_at_1": null
+      },
+      "end_to_end": {
+        "recall": null,
+        "precision": null,
+        "ndcg": null,
+        "hit_at_1": null
+      },
+      "empty_status": "EMPTY"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 10118,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q080",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

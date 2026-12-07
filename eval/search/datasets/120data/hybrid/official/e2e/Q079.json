@@ -1,0 +1,186 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q079",
+  "query": "无人机怎么生成正射影像？",
+  "expected_match": "No",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_EMPTY",
+    "ranked_by": "",
+    "proposed_ids": [],
+    "accepted_ids": [],
+    "latency_ms": 9308,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 4,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 354,
+        "completion_tokens": 287,
+        "latency_ms": 3814,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户问：\"无人机怎么生成正射影像？\"\n\n我需要为测量仪器讲解小程序找已上架的讲解视频。原句可能不是视频里的写法，我需要把原句改写成更短的词，多次调用 find_videos。\n\n\"无人机怎么生成正射影像\" 可以拆分成几个短查询：\n- \"无人机正射影像\"\n- \"正射影像生成\"\n- \"正射影像\"\n\n让我想想怎么拆分更好。find_videos 只认整句连续出现，把「怎么设置账号」收成「账号设置」才查得到。\n\n所以：\n- \"无人机正射影像\"\n- \"正射影像生成\"\n- \"正射影像\"\n- \"生成正射影像\"\n\n我可以并行调用多个查询。让我先拆分：\n\n1. \"无人机正射影像\"\n2. \"正射影像生成\"\n3. \"正射影像\"\n4. \"生成正射影像\"\n\n这些调用之间没有依赖关系，可以并行调用。\n\n让我开始调用"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 275,
+        "completion_tokens": 594,
+        "latency_ms": 5494,
+        "response_model": "hy3",
+        "content": "[]",
+        "reasoning_content": "用户的问题：“无人机怎么生成正射影像？”\n我需要找已上架的讲解视频。\n根据系统提示：\n- 用户原句可能不是视频里的写法。可以把原句改写成更短的词，多次调用 find_videos。\n- find_videos 只认整句连续出现：把「怎么设置账号」收成「账号设置」才查得到。\n- 不要闲聊。找齐或次数用尽后，最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。id 必须来自本轮 find_videos 返回的卡片，不要自己编。\n\n我刚才调用了4次（实际上前3次执行了，第4次因为预算耗尽没执行，但看输出：前3次都是 `{\"cards\":[]}`，第4次 `budget_exhausted: true` 且 executed: false）。\n等一下，系统说“把原句改写成更短的词，多次调用 find_videos。find_videos 只认整句连续出现”。我之前的调用：\n1. \"无人机正射影像\" -> cards: []\n2. \"正射影像生成\" -> cards: []\n3. \"正射影像\" -> cards: []\n4. \"生成正射影像\" -> budget_exhausted\n\n现在次数用尽了（或者说前三次执行了，第四次没执行，但总共可能限制就是3次或4次？提示说“找齐或次数用尽后，最后一轮只输出一个 JSON 数组”）。\n刚才的返回都是空卡片，没有返回任何视频 id。\n因此，我认定相关的视频 id 集合为空。\n最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。由于没有找到任何 cards，所以数组为空。\n\n等一下，我是不是应该尝试更多不同的短词？比如“无人机”、“影像生成”之类的？但是预算已经用尽了（budget_exhausted: true）。提示说“次数用尽后，最后一轮只输出一个 JSON 数组”。\n我刚才在上一轮已经发起了调用，并且系统返回了结果，其中最后一次说 budget_exhausted。现在轮到我回复了，我必须“最后一轮只输出一个 JSON 数组”。\n由于没有从 cards 里拿到任何 id，数组应该是 `[]`。\n\n让我确认一下规则：\n“找齐或次数用尽后，最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。id 必须来自本轮 find_videos 返回的卡片，不要自己编。”\n\n本轮（实际上上一轮是我调用工具，工具返回了结果，现在是我作为模型生成最终回复）find_videos 返回的卡片都是空的。所以没有 id。\n输出应该是：\n[]\n或者格式上是不是要带点说明？不，“最后一轮只输出一个 JSON 数组”，不要闲聊。\n\n所以直接输出：\n[]"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": false,
+    "llm_status": "OK_EMPTY",
+    "candidate_ids": [],
+    "order": [],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 0,
+      "precision_defined": false,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": null,
+        "precision": null,
+        "ndcg": null,
+        "hit_at_1": null
+      },
+      "end_to_end": {
+        "recall": null,
+        "precision": null,
+        "ndcg": null,
+        "hit_at_1": null
+      },
+      "empty_status": "EMPTY"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 9308,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "NO_CANDIDATES",
+    "reason": "NO_CANDIDATES",
+    "candidate_ids": [],
+    "input_sha256": "",
+    "order": [],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 0,
+      "precision_defined": false,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": null,
+        "precision": null,
+        "ndcg": null,
+        "hit_at_1": null
+      },
+      "end_to_end": {
+        "recall": null,
+        "precision": null,
+        "ndcg": null,
+        "hit_at_1": null
+      },
+      "empty_status": "EMPTY"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": true,
+    "status": "NO_CANDIDATES",
+    "reason": "NO_CANDIDATES",
+    "candidate_ids": [],
+    "input_sha256": "",
+    "order": [],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 0,
+      "precision_defined": false,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": null,
+        "precision": null,
+        "ndcg": null,
+        "hit_at_1": null
+      },
+      "end_to_end": {
+        "recall": null,
+        "precision": null,
+        "ndcg": null,
+        "hit_at_1": null
+      },
+      "empty_status": "EMPTY"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 9308,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q079",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

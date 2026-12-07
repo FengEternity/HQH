@@ -1,0 +1,167 @@
+{
+  "complete": true,
+  "layer": "fixed-keyword-rag",
+  "query_id": "Q063",
+  "query": "中海达怎么用WiFi连主机？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "candidate_ids": [
+    "95a7b0886ac6fcf300fc472c6ff9cf9f",
+    "95a7b0886ac6fe2600fc648c06278644",
+    "c1dc89f26aa8fa980318fffa611f12a2",
+    "c1dc89f26aa8fdd30319553f692b1e89",
+    "d023402f6ac6ff08011926a03b07290f",
+    "d32b92d06aa8fc4401f4e01e4fbd9237"
+  ],
+  "input_sha256": "62f6ec48eeb6a7c18c47c957baab80b77d93a877c929685bfc144bbe4828aee9",
+  "historical_dual_lane_rrf": {
+    "kind": "historical-dual-lane-rrf",
+    "not_group_a": true,
+    "order": [
+      "95a7b0886ac6fcf300fc472c6ff9cf9f",
+      "c1dc89f26aa8fdd30319553f692b1e89",
+      "d32b92d06aa8fc4401f4e01e4fbd9237",
+      "95a7b0886ac6fe2600fc648c06278644",
+      "d023402f6ac6ff08011926a03b07290f",
+      "c1dc89f26aa8fa980318fffa611f12a2"
+    ],
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 6,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 0.5,
+        "ndcg": 0.9584925251677545,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 0.5,
+        "ndcg": 0.9584925251677545,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": null,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "95a7b0886ac6fcf300fc472c6ff9cf9f",
+      "95a7b0886ac6fe2600fc648c06278644",
+      "c1dc89f26aa8fdd30319553f692b1e89",
+      "d023402f6ac6ff08011926a03b07290f",
+      "c1dc89f26aa8fa980318fffa611f12a2",
+      "d32b92d06aa8fc4401f4e01e4fbd9237"
+    ],
+    "candidate_ids": [
+      "95a7b0886ac6fcf300fc472c6ff9cf9f",
+      "95a7b0886ac6fe2600fc648c06278644",
+      "c1dc89f26aa8fa980318fffa611f12a2",
+      "c1dc89f26aa8fdd30319553f692b1e89",
+      "d023402f6ac6ff08011926a03b07290f",
+      "d32b92d06aa8fc4401f4e01e4fbd9237"
+    ],
+    "input_sha256": "62f6ec48eeb6a7c18c47c957baab80b77d93a877c929685bfc144bbe4828aee9",
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "95a7b0886ac6fcf300fc472c6ff9cf9f": "DIRECT",
+        "95a7b0886ac6fe2600fc648c06278644": "PARTIAL",
+        "c1dc89f26aa8fa980318fffa611f12a2": "WEAK",
+        "c1dc89f26aa8fdd30319553f692b1e89": "PARTIAL",
+        "d023402f6ac6ff08011926a03b07290f": "PARTIAL",
+        "d32b92d06aa8fc4401f4e01e4fbd9237": "WEAK"
+      },
+      "parsed_ratings": {
+        "95a7b0886ac6fcf300fc472c6ff9cf9f": "DIRECT",
+        "95a7b0886ac6fe2600fc648c06278644": "PARTIAL",
+        "c1dc89f26aa8fa980318fffa611f12a2": "WEAK",
+        "c1dc89f26aa8fdd30319553f692b1e89": "PARTIAL",
+        "d023402f6ac6ff08011926a03b07290f": "PARTIAL",
+        "d32b92d06aa8fc4401f4e01e4fbd9237": "WEAK"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "95a7b0886ac6fcf300fc472c6ff9cf9f",
+        "95a7b0886ac6fe2600fc648c06278644",
+        "c1dc89f26aa8fdd30319553f692b1e89",
+        "d023402f6ac6ff08011926a03b07290f",
+        "c1dc89f26aa8fa980318fffa611f12a2",
+        "d32b92d06aa8fc4401f4e01e4fbd9237"
+      ],
+      "raw_content": "{\"ratings\": {\"95a7b0886ac6fcf300fc472c6ff9cf9f\": \"DIRECT\", \"95a7b0886ac6fe2600fc648c06278644\": \"PARTIAL\", \"c1dc89f26aa8fa980318fffa611f12a2\": \"WEAK\", \"c1dc89f26aa8fdd30319553f692b1e89\": \"PARTIAL\", \"d023402f6ac6ff08011926a03b07290f\": \"PARTIAL\", \"d32b92d06aa8fc4401f4e01e4fbd9237\": \"WEAK\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"中海达怎么用WiFi连主机？\",\"candidates\":[{\"id\":\"95a7b0886ac6fcf300fc472c6ff9cf9f\",\"title\":\"中海达仪器wifi连接\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"\",\"intro\":\"中海达仪器 WiFi 连接，手簿通过 WiFi 对接 RTK 主机，无线传输数据。快速建立通讯，方便现场测绘作业，提升放样、测点操作便捷性。\"},{\"id\":\"95a7b0886ac6fe2600fc648c06278644\",\"title\":\"中海达仪器NFC连接\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"\",\"intro\":\"中海达仪器 NFC 闪联，手簿贴近 RTK 主机即可触发，自动启动测量软件并完成配对。省去手动搜索设备步骤，现场一键快速连通，简化测绘作业操作。\"},{\"id\":\"c1dc89f26aa8fa980318fffa611f12a2\",\"title\":\"中海达手簿无线升级\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"更新升级\",\"intro\":\"中海达 RTK 手簿无线升级，联网即可在线检测下载 Hi‑Survey 新版本，无需电脑数据线，一键安装立即使用，野外现场便捷更新测绘软件\"},{\"id\":\"c1dc89f26aa8fdd30319553f692b1e89\",\"title\":\"中海达主机无线升级\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"升级更新\",\"intro\":\"中海达 RTK 主机无线固件升级，通过 Hi‑Survey 手簿 WiFi / 蓝牙连接主机，在线检测并更新固件，无需数据线，现场即可完成版本迭代，优化仪器性能。\"},{\"id\":\"d023402f6ac6ff08011926a03b07290f\",\"title\":\"中海达仪器蓝牙连接\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"\",\"intro\":\"中海达仪器蓝牙连接，手簿通过蓝牙与 RTK 主机建立无线通讯，传输测点数据。连接稳定，适配野外测绘，满足放样、采集等常规测量作业需求。\"},{\"id\":\"d32b92d06aa8fc4401f4e01e4fbd9237\",\"title\":\"中海达主机固件有线升级\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"更新升级\",\"intro\":\"中海达主机固件有线升级，USB 数据线直连电脑，将固件包拷贝至主机任意盘，断开连线重启主机，设备自动识别并完成主机固件更新。\"}]}",
+      "input_sha256": "62f6ec48eeb6a7c18c47c957baab80b77d93a877c929685bfc144bbe4828aee9",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 1017,
+      "completion_tokens": 153,
+      "latency_ms": 3304,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.0016289999999999998,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 6,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 0.5,
+        "ndcg": 0.929544338806268,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 0.5,
+        "ndcg": 0.929544338806268,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 3304,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  }
+}

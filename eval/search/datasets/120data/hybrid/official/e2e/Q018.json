@@ -1,0 +1,224 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q018",
+  "query": "云盘文件导出",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "FAILED",
+    "reason": "TIMEOUT",
+    "ranked_by": "",
+    "proposed_ids": [],
+    "accepted_ids": [],
+    "latency_ms": 20005,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 3,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 351,
+        "completion_tokens": 193,
+        "latency_ms": 2652,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户想找关于\"云盘文件导出\"的讲解视频。我需要把原句改写成更短的词，多次调用 find_videos。\n\n\"云盘文件导出\"可以拆分成几个短查询：\n- \"云盘导出\"\n- \"文件导出\"\n- \"云盘文件\"\n\n让我先尝试几个改写。\n\n根据规则，查询会被归一化并做同义词替换，替换后的整句必须连续出现在视频文案里才命中。所以我要把\"云盘文件导出\"收成更短的词。\n\n可能的短查询：\n- \"云盘导出\"\n- \"文件导出\"\n- \"云盘文件\"\n\n让我并行调用这些。"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 3,
+        "prompt_tokens": 734,
+        "completion_tokens": 683,
+        "latency_ms": 7673,
+        "response_model": "hy3",
+        "content": "<tool_calls:6124c78e>\n<tool_call:6124c78e>find_videos</arg_value:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n<arg_value:6124c78e>云盘下载</arg_value:6124c78e>\n</tool_call:6124c78e>\n<tool_call:6124c78e>find_videos</arg_value:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n<arg_value:6124c78e>数据导出</arg_value:6124c78e>\n</tool_call:6124c78e>\n<tool_call:6124c78e>find_videos<tool_sep:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n<arg_value:6124c78e>导出文件</arg_value:6124c78e>\n</tool_call:6124c78e>\n</tool_calls:6124c78e>",
+        "reasoning_content": "用户原句：\"云盘文件导出\"\n我改写了几个查询：\n- \"云盘导出\" -> 空\n- \"文件导出\" -> 返回 37138adf6aa8c22102304eeb0c13480a (中海达仪器数据文件导出)\n- \"云盘文件\" -> 返回 d32b92d06aa8ff4301f50bd257be4030 (中海达云盘数据导入), ff49d0d36acf5194008775f20a2ff555 (千寻仪器CAD文件通过无线云盘导入至手簿)\n\n用户要的是\"云盘文件导出\"。\n现有结果：\n1. \"文件导出\" 找到了 \"中海达仪器数据文件导出\" - 这是讲数据文件导出的，但没明确说云盘导出，只是文件导出。\n2. \"云盘文件\" 找到的是 \"云盘数据导入\" 和 \"云盘导入至手簿\"，都是导入，不是导出。\n\n有没有可能有专门的\"云盘文件导出\"视频？\n我应该再查一下更精确或更短的词，比如：\n- \"云盘\" (可能太多，但试试)\n- \"导出\" (可能太多)\n- \"数据导出\" (刚才文件导出有数据文件导出)\n- \"云盘下载\" (导出可能叫下载)\n- \"文件下载\"\n\n让我们尝试：\n- \"云盘下载\"\n- \"数据导出\"\n- \"导出文件\" (可能和文件导出类似)\n\n但注意 find_videos 只认整句连续出现。\n\"云盘文件导出\" 本身可能就是一个词？我第一次查了\"云盘导出\"空，\"文件导出\"有，\"云盘文件\"有导入。\n\n再查：\n- \"云盘下载\"\n- \"导出数据\" 或 \"数据导出\"\n- \"无线导出\" (因为云盘是无线)\n\n其实用户要的是\"云盘文件导出\"，相关的视频可能是：\n1. 中海达仪器数据文件导出 (id: 37138adf6aa8c22102304eeb0c13480a) - 讲文件导出，可能涉及从仪器导出，不一定云盘。\n2. 那两个云盘的都是导入。\n\n也许没有云盘导出的视频，那相关的就是\"文件导出\"那个？或者再查查。\n\n让我再查：\n- \"云盘下载\"\n- \"数据导出\"\n- \"手簿导出\"\n\n为了找齐，再调用几次。\n查询词：\n\"云盘下载\"\n\"数据导出\"\n\"手簿导出\"\n\n或者 \"导出教程\" \"云盘功能\"\n\n根据规则：把原句改写成更短的词，多次调用 find_videos。\n原句：云盘文件导出\n短词：云盘导出(空), 文件导出(有), 云盘文件(导入), 云盘下载, 数据导出, 导出文件\n\n来查：\n\"云盘下载\"\n\"数据导出\"\n\"导出文件\""
+      },
+      {
+        "status": "FAILED",
+        "reason": "TIMEOUT",
+        "phase": "model_request",
+        "prompt_tokens": "",
+        "completion_tokens": "",
+        "latency_ms": 9679
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": false,
+    "llm_status": "TIMEOUT",
+    "candidate_ids": [
+      "025756256acf69e500d9cb32387b2054",
+      "2612439e6aa8ff88033a6c8a74bd68d0",
+      "345cf9926aa94de70002728e68f8fe51",
+      "c31d1f8a6ab79a740113a0d344abde55"
+    ],
+    "order": [
+      "c31d1f8a6ab79a740113a0d344abde55",
+      "2612439e6aa8ff88033a6c8a74bd68d0",
+      "025756256acf69e500d9cb32387b2054",
+      "345cf9926aa94de70002728e68f8fe51"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 4,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 20005,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "025756256acf69e500d9cb32387b2054",
+      "2612439e6aa8ff88033a6c8a74bd68d0",
+      "345cf9926aa94de70002728e68f8fe51",
+      "c31d1f8a6ab79a740113a0d344abde55"
+    ],
+    "input_sha256": "91d940d2e9d218df0f6c980a82b4cf27e2dacdb3d85d8c0803fa61d957a87d9e",
+    "order": [
+      "025756256acf69e500d9cb32387b2054",
+      "345cf9926aa94de70002728e68f8fe51",
+      "c31d1f8a6ab79a740113a0d344abde55",
+      "2612439e6aa8ff88033a6c8a74bd68d0"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 4,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 3145,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "025756256acf69e500d9cb32387b2054",
+      "2612439e6aa8ff88033a6c8a74bd68d0",
+      "345cf9926aa94de70002728e68f8fe51",
+      "c31d1f8a6ab79a740113a0d344abde55"
+    ],
+    "input_sha256": "91d940d2e9d218df0f6c980a82b4cf27e2dacdb3d85d8c0803fa61d957a87d9e",
+    "order": [
+      "025756256acf69e500d9cb32387b2054",
+      "345cf9926aa94de70002728e68f8fe51",
+      "c31d1f8a6ab79a740113a0d344abde55",
+      "2612439e6aa8ff88033a6c8a74bd68d0"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 4,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 20005,
+      "rank_ms": 3145,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q018",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

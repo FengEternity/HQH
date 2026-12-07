@@ -1,0 +1,113 @@
+{
+  "architecture": "C2",
+  "query_id": "Q110",
+  "query": "坐标显示位数和施工图不一样，怎样补齐前面的带号？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 16273,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 7,
+      "duration_ms": 7
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 333,
+      "duration_ms": 333
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 333,
+      "end_ms": 334,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 4,
+      "end_ms": 15827,
+      "duration_ms": 15823
+    },
+    {
+      "name": "bge",
+      "start_ms": 15827,
+      "end_ms": 16273,
+      "duration_ms": 446
+    },
+    {
+      "name": "assembly",
+      "start_ms": 16273,
+      "end_ms": 16273,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "70d1f9116af11fa9002de54575d90d1d"
+  ],
+  "llm_ids": [],
+  "pool_ids": [
+    "70d1f9116af11fa9002de54575d90d1d"
+  ],
+  "order": [
+    "70d1f9116af11fa9002de54575d90d1d"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 17,
+      "total": 17
+    },
+    "request_id": "059c6040-5715-4254-b588-5dfe11ca604b",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "OK",
+    "reason": "OK_EMPTY",
+    "ranked_by": "",
+    "calls": [
+      {
+        "latency_ms": 5157,
+        "request_id": "eddd6098-ccb2-4a24-b467-f4ca226f986e",
+        "input_tokens": 360,
+        "output_tokens": 225,
+        "list_price_estimate_cny": 0.00126,
+        "failure": ""
+      },
+      {
+        "latency_ms": 10658,
+        "request_id": "394dc5d8-20c9-404d-ae2c-5c689f227fba",
+        "input_tokens": 277,
+        "output_tokens": 628,
+        "list_price_estimate_cny": 0.002789,
+        "failure": ""
+      }
+    ]
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "70d1f9116af11fa9002de54575d90d1d"
+    ],
+    "call_count": 1,
+    "request_id": "ti_o2jk7s6dih6gzlwtqi",
+    "input_tokens": 110,
+    "output_tokens": 0,
+    "list_price_cny": null,
+    "http_status": 200
+  },
+  "metrics": {
+    "recall_at_15": 1,
+    "precision_returned": 1,
+    "ndcg_at_15": 1,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

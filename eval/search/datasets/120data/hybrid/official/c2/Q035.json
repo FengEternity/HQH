@@ -1,0 +1,110 @@
+{
+  "complete": true,
+  "arm": "C2",
+  "query_id": "Q035",
+  "query": "NFC连接",
+  "expected_match": "Yes",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "endpoint": "https://api.siliconflow.cn/v1/rerank",
+  "candidate_ids": [
+    "95a7b0886ac6fe2600fc648c06278644"
+  ],
+  "candidate_documents": [
+    "标题：中海达仪器NFC连接\n品牌：中海达\n型号：\n标签：\n简介：中海达仪器 NFC 闪联，手簿贴近 RTK 主机即可触发，自动启动测量软件并完成配对。省去手动搜索设备步骤，现场一键快速连通，简化测绘作业操作。"
+  ],
+  "metadata_source": "fixed_b_same_pool_user_message",
+  "input_sha256": "99812fb91638912266fb05f62deb4952ce829c54bdd443783f814a5b42d337af",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "request_body": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "query": "NFC连接",
+    "documents": [
+      "标题：中海达仪器NFC连接\n品牌：中海达\n型号：\n标签：\n简介：中海达仪器 NFC 闪联，手簿贴近 RTK 主机即可触发，自动启动测量软件并完成配对。省去手动搜索设备步骤，现场一键快速连通，简化测绘作业操作。"
+    ],
+    "top_n": 1,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a1efa3dbf67756988b905ae4d72df5",
+    "results": [
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.960308313369751
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 85,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 85,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "relevance_scores": [
+    {
+      "index": 0,
+      "video_id": "95a7b0886ac6fe2600fc648c06278644",
+      "relevance_score": 0.960308313369751
+    }
+  ],
+  "final_order": [
+    "95a7b0886ac6fe2600fc648c06278644"
+  ],
+  "request_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "http_status": 200,
+      "latency_ms": 91,
+      "request_id": "ti_skf9s8zb0ji0ug7ot4",
+      "error": ""
+    }
+  ],
+  "request_latency_ms": 91,
+  "input_tokens": 85,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 85,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_skf9s8zb0ji0ug7ot4",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "abort": false,
+  "status": "OK",
+  "failure_reason": "",
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 1,
+    "precision_defined": true,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": 1,
+      "precision": 1,
+      "ndcg": 1,
+      "hit_at_1": 1
+    },
+    "end_to_end": {
+      "recall": 1,
+      "precision": 1,
+      "ndcg": 1,
+      "hit_at_1": 1
+    },
+    "empty_status": "HAS_RESULTS"
+  }
+}

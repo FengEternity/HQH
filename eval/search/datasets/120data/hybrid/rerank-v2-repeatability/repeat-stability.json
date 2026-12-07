@@ -1,0 +1,830 @@
+{
+  "prompt_sha256": "addfd266d14d5852a86a3a8b1b6c0254ae7635a0d80d8555042616153bd52c7b",
+  "queries": [
+    {
+      "query_id": "Q006",
+      "stability": {
+        "runs": 3,
+        "successful_runs": 3,
+        "all_orders_identical": true,
+        "pairwise_count": 3,
+        "pairwise_identical": 3,
+        "full_order_agreement": 1,
+        "identical_run_count": 3,
+        "top1_agreement": 1,
+        "top5_overlap_mean": 1,
+        "top5_overlap_pairs": [
+          1,
+          1,
+          1
+        ],
+        "kendall_tau_b_pairs": [
+          1,
+          1,
+          1
+        ],
+        "kendall_tau_b_mean": 1,
+        "videos": [
+          {
+            "video_id": "2612439e6aa0d5df027dabba60e15ed6",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 1
+              },
+              {
+                "run": 2,
+                "rank": 1
+              },
+              {
+                "run": 3,
+                "rank": 1
+              }
+            ],
+            "best_rank": 1,
+            "worst_rank": 1,
+            "max_shift": 0
+          },
+          {
+            "video_id": "37138adf6aa8c22102304eeb0c13480a",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 2
+              },
+              {
+                "run": 2,
+                "rank": 2
+              },
+              {
+                "run": 3,
+                "rank": 2
+              }
+            ],
+            "best_rank": 2,
+            "worst_rank": 2,
+            "max_shift": 0
+          },
+          {
+            "video_id": "5ff1e8726ac704a2010a438a43fa1155",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 3
+              },
+              {
+                "run": 2,
+                "rank": 3
+              },
+              {
+                "run": 3,
+                "rank": 3
+              }
+            ],
+            "best_rank": 3,
+            "worst_rank": 3,
+            "max_shift": 0
+          },
+          {
+            "video_id": "d32b92d06aa8c17001f1213444b6d8e0",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 4
+              },
+              {
+                "run": 2,
+                "rank": 4
+              },
+              {
+                "run": 3,
+                "rank": 4
+              }
+            ],
+            "best_rank": 4,
+            "worst_rank": 4,
+            "max_shift": 0
+          },
+          {
+            "video_id": "f12163ca6ac7042b00f75df60649eb7e",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 5
+              },
+              {
+                "run": 2,
+                "rank": 5
+              },
+              {
+                "run": 3,
+                "rank": 5
+              }
+            ],
+            "best_rank": 5,
+            "worst_rank": 5,
+            "max_shift": 0
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q019",
+      "stability": {
+        "runs": 3,
+        "successful_runs": 2,
+        "all_orders_identical": false,
+        "pairwise_count": 1,
+        "pairwise_identical": 0,
+        "full_order_agreement": 0,
+        "identical_run_count": 1,
+        "top1_agreement": 1,
+        "top5_overlap_mean": 1,
+        "top5_overlap_pairs": [
+          1
+        ],
+        "kendall_tau_b_pairs": [
+          0.992095
+        ],
+        "kendall_tau_b_mean": 0.992095,
+        "videos": [
+          {
+            "video_id": "2612439e6aa0d9a3027de8f25cc39db4",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 2
+              },
+              {
+                "run": 3,
+                "rank": 3
+              }
+            ],
+            "best_rank": 2,
+            "worst_rank": 3,
+            "max_shift": 1
+          },
+          {
+            "video_id": "37138adf6aa8b330022ebcc46e61c492",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 3
+              },
+              {
+                "run": 3,
+                "rank": 2
+              }
+            ],
+            "best_rank": 2,
+            "worst_rank": 3,
+            "max_shift": 1
+          },
+          {
+            "video_id": "37138adf6aa148aa01b7e6f0296e7f92",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 1
+              },
+              {
+                "run": 3,
+                "rank": 1
+              }
+            ],
+            "best_rank": 1,
+            "worst_rank": 1,
+            "max_shift": 0
+          },
+          {
+            "video_id": "c31d1f8a6aa950b8000206cb0e113175",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 4
+              },
+              {
+                "run": 3,
+                "rank": 4
+              }
+            ],
+            "best_rank": 4,
+            "worst_rank": 4,
+            "max_shift": 0
+          },
+          {
+            "video_id": "025756256ac9de0f0000fb366d2a10bf",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 5
+              },
+              {
+                "run": 3,
+                "rank": 5
+              }
+            ],
+            "best_rank": 5,
+            "worst_rank": 5,
+            "max_shift": 0
+          },
+          {
+            "video_id": "2612439e6aa0d5df027dabba60e15ed6",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 6
+              },
+              {
+                "run": 3,
+                "rank": 6
+              }
+            ],
+            "best_rank": 6,
+            "worst_rank": 6,
+            "max_shift": 0
+          },
+          {
+            "video_id": "2612439e6aa14a4e0288f6ab1749272b",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 7
+              },
+              {
+                "run": 3,
+                "rank": 7
+              }
+            ],
+            "best_rank": 7,
+            "worst_rank": 7,
+            "max_shift": 0
+          },
+          {
+            "video_id": "2f65da756aec4e0c00bd5af3460accd4",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 8
+              },
+              {
+                "run": 3,
+                "rank": 8
+              }
+            ],
+            "best_rank": 8,
+            "worst_rank": 8,
+            "max_shift": 0
+          },
+          {
+            "video_id": "345cf9926aafabaf00b5db7200724293",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 9
+              },
+              {
+                "run": 3,
+                "rank": 9
+              }
+            ],
+            "best_rank": 9,
+            "worst_rank": 9,
+            "max_shift": 0
+          },
+          {
+            "video_id": "345cf9926ab49eb4013909814d532a20",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 10
+              },
+              {
+                "run": 3,
+                "rank": 10
+              }
+            ],
+            "best_rank": 10,
+            "worst_rank": 10,
+            "max_shift": 0
+          },
+          {
+            "video_id": "37138adf6aa900e00235378612b8a0e1",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 11
+              },
+              {
+                "run": 3,
+                "rank": 11
+              }
+            ],
+            "best_rank": 11,
+            "worst_rank": 11,
+            "max_shift": 0
+          },
+          {
+            "video_id": "37138adf6aa90299023589e72b18c17b",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 12
+              },
+              {
+                "run": 3,
+                "rank": 12
+              }
+            ],
+            "best_rank": 12,
+            "worst_rank": 12,
+            "max_shift": 0
+          },
+          {
+            "video_id": "650815a96aafa5e500701ad512cf3789",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 13
+              },
+              {
+                "run": 3,
+                "rank": 13
+              }
+            ],
+            "best_rank": 13,
+            "worst_rank": 13,
+            "max_shift": 0
+          },
+          {
+            "video_id": "650815a96aafc78300737791465cb258",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 14
+              },
+              {
+                "run": 3,
+                "rank": 14
+              }
+            ],
+            "best_rank": 14,
+            "worst_rank": 14,
+            "max_shift": 0
+          },
+          {
+            "video_id": "6d00d0e56aa9511f0002cfd84495d2da",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 15
+              },
+              {
+                "run": 3,
+                "rank": 15
+              }
+            ],
+            "best_rank": 15,
+            "worst_rank": 15,
+            "max_shift": 0
+          },
+          {
+            "video_id": "7656f58f6ac9e03a0000d559784db0f3",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 16
+              },
+              {
+                "run": 3,
+                "rank": 16
+              }
+            ],
+            "best_rank": 16,
+            "worst_rank": 16,
+            "max_shift": 0
+          },
+          {
+            "video_id": "7656f58f6accdbf70021023577434562",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 17
+              },
+              {
+                "run": 3,
+                "rank": 17
+              }
+            ],
+            "best_rank": 17,
+            "worst_rank": 17,
+            "max_shift": 0
+          },
+          {
+            "video_id": "7656f58f6acdaa4e0028e8fa5b6018d3",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 18
+              },
+              {
+                "run": 3,
+                "rank": 18
+              }
+            ],
+            "best_rank": 18,
+            "worst_rank": 18,
+            "max_shift": 0
+          },
+          {
+            "video_id": "95a7b0886ac8c17d012944450298f83f",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 19
+              },
+              {
+                "run": 3,
+                "rank": 19
+              }
+            ],
+            "best_rank": 19,
+            "worst_rank": 19,
+            "max_shift": 0
+          },
+          {
+            "video_id": "c1dc89f26aa902e8031a2446592822fc",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 20
+              },
+              {
+                "run": 3,
+                "rank": 20
+              }
+            ],
+            "best_rank": 20,
+            "worst_rank": 20,
+            "max_shift": 0
+          },
+          {
+            "video_id": "d32b92d06aa8b4d401f036f500b7f489",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 21
+              },
+              {
+                "run": 3,
+                "rank": 21
+              }
+            ],
+            "best_rank": 21,
+            "worst_rank": 21,
+            "max_shift": 0
+          },
+          {
+            "video_id": "d32b92d06aa8c17001f1213444b6d8e0",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 22
+              },
+              {
+                "run": 3,
+                "rank": 22
+              }
+            ],
+            "best_rank": 22,
+            "worst_rank": 22,
+            "max_shift": 0
+          },
+          {
+            "video_id": "ff49d0d36acdd6c5006156bd2b258871",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 23
+              },
+              {
+                "run": 3,
+                "rank": 23
+              }
+            ],
+            "best_rank": 23,
+            "worst_rank": 23,
+            "max_shift": 0
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q059",
+      "stability": {
+        "runs": 3,
+        "successful_runs": 3,
+        "all_orders_identical": false,
+        "pairwise_count": 3,
+        "pairwise_identical": 0,
+        "full_order_agreement": 0,
+        "identical_run_count": 1,
+        "top1_agreement": 1,
+        "top5_overlap_mean": 1,
+        "top5_overlap_pairs": [
+          1,
+          1,
+          1
+        ],
+        "kendall_tau_b_pairs": [
+          0.89011,
+          0.802198,
+          0.868132
+        ],
+        "kendall_tau_b_mean": 0.85348,
+        "videos": [
+          {
+            "video_id": "7656f58f6acdaa4e0028e8fa5b6018d3",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 12
+              },
+              {
+                "run": 2,
+                "rank": 13
+              },
+              {
+                "run": 3,
+                "rank": 7
+              }
+            ],
+            "best_rank": 7,
+            "worst_rank": 13,
+            "max_shift": 6
+          },
+          {
+            "video_id": "d32b92d06aa9003801f5167547131844",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 13
+              },
+              {
+                "run": 2,
+                "rank": 8
+              },
+              {
+                "run": 3,
+                "rank": 9
+              }
+            ],
+            "best_rank": 8,
+            "worst_rank": 13,
+            "max_shift": 5
+          },
+          {
+            "video_id": "025756256ac9de0f0000fb366d2a10bf",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 8
+              },
+              {
+                "run": 2,
+                "rank": 9
+              },
+              {
+                "run": 3,
+                "rank": 10
+              }
+            ],
+            "best_rank": 8,
+            "worst_rank": 10,
+            "max_shift": 2
+          },
+          {
+            "video_id": "345cf9926ab499a601386c5d0996556d",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 9
+              },
+              {
+                "run": 2,
+                "rank": 10
+              },
+              {
+                "run": 3,
+                "rank": 11
+              }
+            ],
+            "best_rank": 9,
+            "worst_rank": 11,
+            "max_shift": 2
+          },
+          {
+            "video_id": "650815a96ab798ef00fd62ef044df5ff",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 10
+              },
+              {
+                "run": 2,
+                "rank": 11
+              },
+              {
+                "run": 3,
+                "rank": 12
+              }
+            ],
+            "best_rank": 10,
+            "worst_rank": 12,
+            "max_shift": 2
+          },
+          {
+            "video_id": "7656f58f6ac9e03a0000d559784db0f3",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 11
+              },
+              {
+                "run": 2,
+                "rank": 12
+              },
+              {
+                "run": 3,
+                "rank": 13
+              }
+            ],
+            "best_rank": 11,
+            "worst_rank": 13,
+            "max_shift": 2
+          },
+          {
+            "video_id": "95a7b0886ac8c17d012944450298f83f",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 7
+              },
+              {
+                "run": 2,
+                "rank": 7
+              },
+              {
+                "run": 3,
+                "rank": 8
+              }
+            ],
+            "best_rank": 7,
+            "worst_rank": 8,
+            "max_shift": 1
+          },
+          {
+            "video_id": "345cf9926ab495c20137a840277ddf80",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 1
+              },
+              {
+                "run": 2,
+                "rank": 1
+              },
+              {
+                "run": 3,
+                "rank": 1
+              }
+            ],
+            "best_rank": 1,
+            "worst_rank": 1,
+            "max_shift": 0
+          },
+          {
+            "video_id": "345cf9926ab49eb4013909814d532a20",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 2
+              },
+              {
+                "run": 2,
+                "rank": 2
+              },
+              {
+                "run": 3,
+                "rank": 2
+              }
+            ],
+            "best_rank": 2,
+            "worst_rank": 2,
+            "max_shift": 0
+          },
+          {
+            "video_id": "5ff1e8726ac700340109e2d6330baad3",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 3
+              },
+              {
+                "run": 2,
+                "rank": 3
+              },
+              {
+                "run": 3,
+                "rank": 3
+              }
+            ],
+            "best_rank": 3,
+            "worst_rank": 3,
+            "max_shift": 0
+          },
+          {
+            "video_id": "650815a96aafc78300737791465cb258",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 4
+              },
+              {
+                "run": 2,
+                "rank": 4
+              },
+              {
+                "run": 3,
+                "rank": 4
+              }
+            ],
+            "best_rank": 4,
+            "worst_rank": 4,
+            "max_shift": 0
+          },
+          {
+            "video_id": "7656f58f6aca2b750003dcff266a28e0",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 5
+              },
+              {
+                "run": 2,
+                "rank": 5
+              },
+              {
+                "run": 3,
+                "rank": 5
+              }
+            ],
+            "best_rank": 5,
+            "worst_rank": 5,
+            "max_shift": 0
+          },
+          {
+            "video_id": "7656f58f6accdbf70021023577434562",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 6
+              },
+              {
+                "run": 2,
+                "rank": 6
+              },
+              {
+                "run": 3,
+                "rank": 6
+              }
+            ],
+            "best_rank": 6,
+            "worst_rank": 6,
+            "max_shift": 0
+          },
+          {
+            "video_id": "f12163ca6ac7012700f720907041fafb",
+            "ranks": [
+              {
+                "run": 1,
+                "rank": 14
+              },
+              {
+                "run": 2,
+                "rank": 14
+              },
+              {
+                "run": 3,
+                "rank": 14
+              }
+            ],
+            "best_rank": 14,
+            "worst_rank": 14,
+            "max_shift": 0
+          }
+        ]
+      }
+    }
+  ]
+}

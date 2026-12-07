@@ -1,0 +1,79 @@
+{
+  "query_id": "Q010",
+  "expected_match": "Yes",
+  "role": "window",
+  "reason": "OK_NONEMPTY",
+  "bucket": "legal_nonempty",
+  "judgeable": true,
+  "triggered": false,
+  "calls": [
+    {
+      "query": "南方数据",
+      "executed": true,
+      "video_ids": [
+        "37138adf6aa0d81601adb32e7c46965d",
+        "d32b92d06aa0d9060178d6ed0ddea39d"
+      ]
+    },
+    {
+      "query": "数据导入",
+      "executed": true,
+      "video_ids": [
+        "345cf9926aa94e9200027f73664d7a9c",
+        "650815a96ab79acf00fd6fb869c5c3c9",
+        "6d00d0e56aa9502b0002bce042f533fd",
+        "70d1f9116af01a7900208ef364a09f2c",
+        "c1dc89f26aa8f97f0318e3550783736e",
+        "d32b92d06aa0d9060178d6ed0ddea39d",
+        "d32b92d06aa8ff4301f50bd257be4030",
+        "d32b92d06aa9034401f5445d7debc6eb"
+      ]
+    },
+    {
+      "query": "南方导入",
+      "executed": true,
+      "video_ids": []
+    }
+  ],
+  "fallback_ids": [],
+  "control_top15": [
+    "d32b92d06aa0d9060178d6ed0ddea39d",
+    "650815a96ab79acf00fd6fb869c5c3c9",
+    "37138adf6aa0d81601adb32e7c46965d",
+    "345cf9926aa94e9200027f73664d7a9c",
+    "c31d1f8a6ab79a740113a0d344abde55"
+  ],
+  "shadow_top15": [
+    "d32b92d06aa0d9060178d6ed0ddea39d",
+    "650815a96ab79acf00fd6fb869c5c3c9",
+    "37138adf6aa0d81601adb32e7c46965d",
+    "345cf9926aa94e9200027f73664d7a9c",
+    "c31d1f8a6ab79a740113a0d344abde55"
+  ],
+  "control": {
+    "returned": 5,
+    "relevant": 2,
+    "unlabeled": 3,
+    "recall": 1,
+    "precision": 0.4,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "shadow": {
+    "returned": 5,
+    "relevant": 2,
+    "unlabeled": 3,
+    "recall": 1,
+    "precision": 0.4,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "diff": {
+    "added_relevant": [],
+    "added_unlabeled": [],
+    "displaced_relevant": []
+  },
+  "first_changed": false,
+  "empty_to_nonempty": false,
+  "model_calls_added_by_shadow": 0
+}

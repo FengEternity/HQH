@@ -1,0 +1,101 @@
+{
+  "architecture": "C1",
+  "query_id": "Q079",
+  "query": "无人机怎么生成正射影像？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 8113,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 5,
+      "duration_ms": 5
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 367,
+      "duration_ms": 367
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 367,
+      "end_ms": 367,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 3,
+      "end_ms": 8113,
+      "duration_ms": 8110
+    },
+    {
+      "name": "rerank_v21",
+      "start_ms": 8113,
+      "end_ms": 8113,
+      "duration_ms": 0
+    },
+    {
+      "name": "assembly",
+      "start_ms": 8113,
+      "end_ms": 8113,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [],
+  "llm_ids": [],
+  "pool_ids": [],
+  "order": [],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 8,
+      "total": 8
+    },
+    "request_id": "8cfea48f-516b-4095-ba86-8c763d7b8e15",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "OK",
+    "reason": "OK_EMPTY",
+    "ranked_by": "",
+    "calls": [
+      {
+        "latency_ms": 4776,
+        "request_id": "c3e11923-a4b9-4ce3-ad25-94bde51b34af",
+        "input_tokens": 354,
+        "output_tokens": 228,
+        "list_price_estimate_cny": 0.001266,
+        "failure": ""
+      },
+      {
+        "latency_ms": 3329,
+        "request_id": "795cd681-6a9e-4026-9ab1-4e930e38c227",
+        "input_tokens": 274,
+        "output_tokens": 193,
+        "list_price_estimate_cny": 0.001046,
+        "failure": ""
+      }
+    ]
+  },
+  "rerank": {
+    "status": "NO_CANDIDATES",
+    "reason": "NO_CANDIDATES",
+    "order": [],
+    "call_count": 0,
+    "request_id": null
+  },
+  "metrics": {
+    "recall_at_15": null,
+    "precision_returned": null,
+    "ndcg_at_15": null,
+    "hit_at_1": 0,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "empty"
+}

@@ -1,0 +1,125 @@
+{
+  "architecture": "C1",
+  "query_id": "Q061",
+  "query": "南方RTK怎么连差分？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 14596,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 6,
+      "duration_ms": 6
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 331,
+      "duration_ms": 331
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 331,
+      "end_ms": 331,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 3,
+      "end_ms": 11904,
+      "duration_ms": 11901
+    },
+    {
+      "name": "rerank_v21",
+      "start_ms": 11904,
+      "end_ms": 14596,
+      "duration_ms": 2691
+    },
+    {
+      "name": "assembly",
+      "start_ms": 14596,
+      "end_ms": 14596,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "ff49d0d36acdd6c5006156bd2b258871",
+    "37138adf6aa148aa01b7e6f0296e7f92",
+    "70d1f9116af11fa9002de54575d90d1d",
+    "025756256ac9de0f0000fb366d2a10bf",
+    "345cf9926ab49eb4013909814d532a20"
+  ],
+  "llm_ids": [],
+  "pool_ids": [
+    "025756256ac9de0f0000fb366d2a10bf",
+    "345cf9926ab49eb4013909814d532a20",
+    "37138adf6aa148aa01b7e6f0296e7f92",
+    "70d1f9116af11fa9002de54575d90d1d",
+    "ff49d0d36acdd6c5006156bd2b258871"
+  ],
+  "order": [
+    "025756256ac9de0f0000fb366d2a10bf",
+    "345cf9926ab49eb4013909814d532a20",
+    "37138adf6aa148aa01b7e6f0296e7f92",
+    "70d1f9116af11fa9002de54575d90d1d",
+    "ff49d0d36acdd6c5006156bd2b258871"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 9,
+      "total": 9
+    },
+    "request_id": "9aa00fab-861c-43ad-ada7-64f2f7ee4c4e",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "OK",
+    "reason": "OK_EMPTY",
+    "ranked_by": "",
+    "calls": [
+      {
+        "latency_ms": 8134,
+        "request_id": "24532652-933b-48c2-84fb-5ae51fafa6bc",
+        "input_tokens": 354,
+        "output_tokens": 351,
+        "list_price_estimate_cny": 0.001758,
+        "failure": ""
+      },
+      {
+        "latency_ms": 3761,
+        "request_id": "910ef35e-813f-4eac-bbbd-8d1566e2ae84",
+        "input_tokens": 269,
+        "output_tokens": 133,
+        "list_price_estimate_cny": 0.0008010000000000001,
+        "failure": ""
+      }
+    ]
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "025756256ac9de0f0000fb366d2a10bf",
+      "345cf9926ab49eb4013909814d532a20",
+      "37138adf6aa148aa01b7e6f0296e7f92",
+      "70d1f9116af11fa9002de54575d90d1d",
+      "ff49d0d36acdd6c5006156bd2b258871"
+    ],
+    "call_count": 1,
+    "request_id": "c6981c3a-1f15-421d-81be-586050d2da3d"
+  },
+  "metrics": {
+    "recall_at_15": 0.6666666666666666,
+    "precision_returned": 0.4,
+    "ndcg_at_15": 0.432992518862129,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

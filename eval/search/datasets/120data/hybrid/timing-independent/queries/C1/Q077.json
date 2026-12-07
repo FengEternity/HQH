@@ -1,0 +1,125 @@
+{
+  "architecture": "C1",
+  "query_id": "Q077",
+  "query": "全站仪怎么进行导线测量？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 11691,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 3,
+      "duration_ms": 3
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 374,
+      "duration_ms": 373
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 374,
+      "end_ms": 374,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 2,
+      "end_ms": 9729,
+      "duration_ms": 9727
+    },
+    {
+      "name": "rerank_v21",
+      "start_ms": 9729,
+      "end_ms": 11691,
+      "duration_ms": 1962
+    },
+    {
+      "name": "assembly",
+      "start_ms": 11691,
+      "end_ms": 11691,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "345cf9926aafabaf00b5db7200724293",
+    "37138adf6aa90299023589e72b18c17b",
+    "2612439e6aa14a4e0288f6ab1749272b"
+  ],
+  "llm_ids": [],
+  "pool_ids": [
+    "2612439e6aa14a4e0288f6ab1749272b",
+    "345cf9926aafabaf00b5db7200724293",
+    "37138adf6aa90299023589e72b18c17b"
+  ],
+  "order": [
+    "2612439e6aa14a4e0288f6ab1749272b",
+    "345cf9926aafabaf00b5db7200724293",
+    "37138adf6aa90299023589e72b18c17b"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 10,
+      "total": 10
+    },
+    "request_id": "ef9f9b16-dc13-4d9f-8d8d-eb408b3c7c12",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "OK",
+    "reason": "OK_EMPTY",
+    "ranked_by": "",
+    "calls": [
+      {
+        "latency_ms": 5187,
+        "request_id": "9120ae97-b2c8-4e59-a66e-fdf52ac4d8e3",
+        "input_tokens": 355,
+        "output_tokens": 250,
+        "list_price_estimate_cny": 0.001355,
+        "failure": ""
+      },
+      {
+        "latency_ms": 2282,
+        "request_id": "4bcee45a-3b8b-4b9b-9ec1-f0e4c5ee7a1d",
+        "input_tokens": 420,
+        "output_tokens": 67,
+        "list_price_estimate_cny": 0.000688,
+        "failure": ""
+      },
+      {
+        "latency_ms": 2252,
+        "request_id": "18932eb5-099c-4b2a-b6b6-f9f9d38af9d8",
+        "input_tokens": 338,
+        "output_tokens": 51,
+        "list_price_estimate_cny": 0.000542,
+        "failure": ""
+      }
+    ]
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "2612439e6aa14a4e0288f6ab1749272b",
+      "345cf9926aafabaf00b5db7200724293",
+      "37138adf6aa90299023589e72b18c17b"
+    ],
+    "call_count": 1,
+    "request_id": "66860afe-70b9-490f-8343-793f620d854c"
+  },
+  "metrics": {
+    "recall_at_15": null,
+    "precision_returned": 0,
+    "ndcg_at_15": null,
+    "hit_at_1": 0,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

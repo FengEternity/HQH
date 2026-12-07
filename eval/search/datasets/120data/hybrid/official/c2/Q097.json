@@ -1,0 +1,166 @@
+{
+  "complete": true,
+  "arm": "C2",
+  "query_id": "Q097",
+  "query": "电脑上的设计图怎么传到测量手簿里查看？",
+  "expected_match": "Yes",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "endpoint": "https://api.siliconflow.cn/v1/rerank",
+  "candidate_ids": [
+    "5ff1e8726ac700340109e2d6330baad3",
+    "70d1f9116af01a7900208ef364a09f2c",
+    "f12163ca6ac7012700f720907041fafb",
+    "ff49d0d36acf5194008775f20a2ff555",
+    "ff49d0d36acf527c0087881c001401ef"
+  ],
+  "candidate_documents": [
+    "标题：司南仪器CAD实景点放样\n品牌：司南\n型号：\n标签：\n简介：司南仪器 CAD 实景点放样，手簿导入 CAD 图纸，结合实景影像直观选点放样。依托 AR 实景指引，实时显示点位偏差，免去坐标录入，提升施工现场放样效率。",
+    "标题：华测仪器云盘数据导入\n品牌：华测\n型号：\n标签：\n简介：华测这期讲用云盘导入数据到手簿，以CAD文件为例。微信小程序搜华测云，传文件得分享码；手簿进CAD放样，云服务输码下载，用文件后左滑点全图显示。",
+    "标题：司南仪器CAD点放样\n品牌：司南\n型号：\n标签：\n简介：司南 CAD 点放样，手簿导入 CAD 图纸，直接拾取图上点位开展放样。实时计算偏差，直观指引移动，无需手动录入坐标，提升外业测量放样效率。",
+    "标题：千寻仪器CAD文件通过无线云盘导入至手簿\n品牌：千寻\n型号：\n标签：\n简介：千寻测呗 APP 支持 CAD 图纸云端存储，上传 DWG 图纸至云盘，手簿联网直接调取云盘文件导入 CAD 底图，无需数据线，用于现场图纸放样作业。",
+    "标题：千寻仪器云盘数据导入至手簿\n品牌：千寻\n型号：\n标签：\n简介：千寻测呗 APP 数据云盘，上传坐标点位文件存至云端，手簿联网调取云盘数据导入工程，免数据线传输点位，加载放样点库开展野外测量作业。"
+  ],
+  "metadata_source": "e2e_c1_user_message",
+  "input_sha256": "17cca88678d4781be925bb32b9632604a5d46433cf7c5a1813090f02cbcfd0d6",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "request_body": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "query": "电脑上的设计图怎么传到测量手簿里查看？",
+    "documents": [
+      "标题：司南仪器CAD实景点放样\n品牌：司南\n型号：\n标签：\n简介：司南仪器 CAD 实景点放样，手簿导入 CAD 图纸，结合实景影像直观选点放样。依托 AR 实景指引，实时显示点位偏差，免去坐标录入，提升施工现场放样效率。",
+      "标题：华测仪器云盘数据导入\n品牌：华测\n型号：\n标签：\n简介：华测这期讲用云盘导入数据到手簿，以CAD文件为例。微信小程序搜华测云，传文件得分享码；手簿进CAD放样，云服务输码下载，用文件后左滑点全图显示。",
+      "标题：司南仪器CAD点放样\n品牌：司南\n型号：\n标签：\n简介：司南 CAD 点放样，手簿导入 CAD 图纸，直接拾取图上点位开展放样。实时计算偏差，直观指引移动，无需手动录入坐标，提升外业测量放样效率。",
+      "标题：千寻仪器CAD文件通过无线云盘导入至手簿\n品牌：千寻\n型号：\n标签：\n简介：千寻测呗 APP 支持 CAD 图纸云端存储，上传 DWG 图纸至云盘，手簿联网直接调取云盘文件导入 CAD 底图，无需数据线，用于现场图纸放样作业。",
+      "标题：千寻仪器云盘数据导入至手簿\n品牌：千寻\n型号：\n标签：\n简介：千寻测呗 APP 数据云盘，上传坐标点位文件存至云端，手簿联网调取云盘数据导入工程，免数据线传输点位，加载放样点库开展野外测量作业。"
+    ],
+    "top_n": 5,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a1efa3f24a7ebd9c814c3d202f4a9a",
+    "results": [
+      {
+        "index": 1,
+        "document": null,
+        "relevance_score": 0.16003023087978363
+      },
+      {
+        "index": 3,
+        "document": null,
+        "relevance_score": 0.13826903700828552
+      },
+      {
+        "index": 4,
+        "document": null,
+        "relevance_score": 0.04026621952652931
+      },
+      {
+        "index": 2,
+        "document": null,
+        "relevance_score": 0.007942456752061844
+      },
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.001666235621087253
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 506,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 506,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "relevance_scores": [
+    {
+      "index": 1,
+      "video_id": "70d1f9116af01a7900208ef364a09f2c",
+      "relevance_score": 0.16003023087978363
+    },
+    {
+      "index": 3,
+      "video_id": "ff49d0d36acf5194008775f20a2ff555",
+      "relevance_score": 0.13826903700828552
+    },
+    {
+      "index": 4,
+      "video_id": "ff49d0d36acf527c0087881c001401ef",
+      "relevance_score": 0.04026621952652931
+    },
+    {
+      "index": 2,
+      "video_id": "f12163ca6ac7012700f720907041fafb",
+      "relevance_score": 0.007942456752061844
+    },
+    {
+      "index": 0,
+      "video_id": "5ff1e8726ac700340109e2d6330baad3",
+      "relevance_score": 0.001666235621087253
+    }
+  ],
+  "final_order": [
+    "70d1f9116af01a7900208ef364a09f2c",
+    "ff49d0d36acf5194008775f20a2ff555",
+    "ff49d0d36acf527c0087881c001401ef",
+    "f12163ca6ac7012700f720907041fafb",
+    "5ff1e8726ac700340109e2d6330baad3"
+  ],
+  "request_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "http_status": 200,
+      "latency_ms": 124,
+      "request_id": "ti_ymie5v9wpl0uww4z48",
+      "error": ""
+    }
+  ],
+  "request_latency_ms": 124,
+  "input_tokens": 506,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 506,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_ymie5v9wpl0uww4z48",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "abort": false,
+  "status": "OK",
+  "failure_reason": "",
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 5,
+    "precision_defined": true,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": 0.42857142857142855,
+      "precision": 0.6,
+      "ndcg": 0.5857421563596757,
+      "hit_at_1": 1
+    },
+    "end_to_end": {
+      "recall": 0.42857142857142855,
+      "precision": 0.6,
+      "ndcg": 0.5857421563596757,
+      "hit_at_1": 1
+    },
+    "empty_status": "HAS_RESULTS"
+  }
+}

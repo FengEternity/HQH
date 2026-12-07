@@ -1,0 +1,240 @@
+{
+  "complete": true,
+  "repetition": 1,
+  "arm": "C2",
+  "query_id": "Q058",
+  "query": "怎么在图纸上选点放样？",
+  "candidate_ids": [
+    "025756256ac9de0f0000fb366d2a10bf",
+    "345cf9926ab495c20137a840277ddf80",
+    "345cf9926ab499a601386c5d0996556d",
+    "345cf9926ab49eb4013909814d532a20",
+    "5ff1e8726ac700340109e2d6330baad3",
+    "650815a96aafc78300737791465cb258",
+    "650815a96ab798ef00fd62ef044df5ff",
+    "7656f58f6ac9e03a0000d559784db0f3",
+    "7656f58f6aca2b750003dcff266a28e0",
+    "7656f58f6accdbf70021023577434562",
+    "7656f58f6acdaa4e0028e8fa5b6018d3",
+    "95a7b0886ac8c17d012944450298f83f",
+    "d32b92d06aa9003801f5167547131844",
+    "f12163ca6ac7012700f720907041fafb",
+    "ff49d0d36acf5194008775f20a2ff555"
+  ],
+  "historical_input_sha256": "e256e4fee2250be3aa9e84279d9bd2c2c94f1c9a2e3a7f09d1a5beff253c0e50",
+  "schema_sha256": "",
+  "request_body_sha256": "cecdc1b0e5e3e1a8b21e9f3cffd2d01d81c0b838ce8b6a2dfc4c2e68a1816864",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "params": {
+    "top_n": 15,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a207e377617a0d96470c3a05003d18",
+    "results": [
+      {
+        "index": 7,
+        "document": null,
+        "relevance_score": 0.8721545338630676
+      },
+      {
+        "index": 2,
+        "document": null,
+        "relevance_score": 0.6943398714065552
+      },
+      {
+        "index": 12,
+        "document": null,
+        "relevance_score": 0.6633880138397217
+      },
+      {
+        "index": 13,
+        "document": null,
+        "relevance_score": 0.638935923576355
+      },
+      {
+        "index": 1,
+        "document": null,
+        "relevance_score": 0.6276236176490784
+      },
+      {
+        "index": 4,
+        "document": null,
+        "relevance_score": 0.48370474576950073
+      },
+      {
+        "index": 6,
+        "document": null,
+        "relevance_score": 0.420490026473999
+      },
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.21877072751522064
+      },
+      {
+        "index": 11,
+        "document": null,
+        "relevance_score": 0.1454644501209259
+      },
+      {
+        "index": 10,
+        "document": null,
+        "relevance_score": 0.1042739674448967
+      },
+      {
+        "index": 9,
+        "document": null,
+        "relevance_score": 0.02192644588649273
+      },
+      {
+        "index": 5,
+        "document": null,
+        "relevance_score": 0.020946087315678596
+      },
+      {
+        "index": 3,
+        "document": null,
+        "relevance_score": 0.01929040253162384
+      },
+      {
+        "index": 8,
+        "document": null,
+        "relevance_score": 0.012255542911589146
+      },
+      {
+        "index": 14,
+        "document": null,
+        "relevance_score": 0.002901072846725583
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 1452,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 1452,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "http_status": 200,
+  "relevance_scores": [
+    {
+      "index": 7,
+      "video_id": "7656f58f6ac9e03a0000d559784db0f3",
+      "relevance_score": 0.8721545338630676
+    },
+    {
+      "index": 2,
+      "video_id": "345cf9926ab499a601386c5d0996556d",
+      "relevance_score": 0.6943398714065552
+    },
+    {
+      "index": 12,
+      "video_id": "d32b92d06aa9003801f5167547131844",
+      "relevance_score": 0.6633880138397217
+    },
+    {
+      "index": 13,
+      "video_id": "f12163ca6ac7012700f720907041fafb",
+      "relevance_score": 0.638935923576355
+    },
+    {
+      "index": 1,
+      "video_id": "345cf9926ab495c20137a840277ddf80",
+      "relevance_score": 0.6276236176490784
+    },
+    {
+      "index": 4,
+      "video_id": "5ff1e8726ac700340109e2d6330baad3",
+      "relevance_score": 0.48370474576950073
+    },
+    {
+      "index": 6,
+      "video_id": "650815a96ab798ef00fd62ef044df5ff",
+      "relevance_score": 0.420490026473999
+    },
+    {
+      "index": 0,
+      "video_id": "025756256ac9de0f0000fb366d2a10bf",
+      "relevance_score": 0.21877072751522064
+    },
+    {
+      "index": 11,
+      "video_id": "95a7b0886ac8c17d012944450298f83f",
+      "relevance_score": 0.1454644501209259
+    },
+    {
+      "index": 10,
+      "video_id": "7656f58f6acdaa4e0028e8fa5b6018d3",
+      "relevance_score": 0.1042739674448967
+    },
+    {
+      "index": 9,
+      "video_id": "7656f58f6accdbf70021023577434562",
+      "relevance_score": 0.02192644588649273
+    },
+    {
+      "index": 5,
+      "video_id": "650815a96aafc78300737791465cb258",
+      "relevance_score": 0.020946087315678596
+    },
+    {
+      "index": 3,
+      "video_id": "345cf9926ab49eb4013909814d532a20",
+      "relevance_score": 0.01929040253162384
+    },
+    {
+      "index": 8,
+      "video_id": "7656f58f6aca2b750003dcff266a28e0",
+      "relevance_score": 0.012255542911589146
+    },
+    {
+      "index": 14,
+      "video_id": "ff49d0d36acf5194008775f20a2ff555",
+      "relevance_score": 0.002901072846725583
+    }
+  ],
+  "final_order": [
+    "7656f58f6ac9e03a0000d559784db0f3",
+    "345cf9926ab499a601386c5d0996556d",
+    "d32b92d06aa9003801f5167547131844",
+    "f12163ca6ac7012700f720907041fafb",
+    "345cf9926ab495c20137a840277ddf80",
+    "5ff1e8726ac700340109e2d6330baad3",
+    "650815a96ab798ef00fd62ef044df5ff",
+    "025756256ac9de0f0000fb366d2a10bf",
+    "95a7b0886ac8c17d012944450298f83f",
+    "7656f58f6acdaa4e0028e8fa5b6018d3",
+    "7656f58f6accdbf70021023577434562",
+    "650815a96aafc78300737791465cb258",
+    "345cf9926ab49eb4013909814d532a20",
+    "7656f58f6aca2b750003dcff266a28e0",
+    "ff49d0d36acf5194008775f20a2ff555"
+  ],
+  "failure_reason": "",
+  "latency_ms": 595,
+  "input_tokens": 1452,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 1452,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_lyembqgm9uxr5nxjsu",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "call_count": 1,
+  "retry_count": 0
+}

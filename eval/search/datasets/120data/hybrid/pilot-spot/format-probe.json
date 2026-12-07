@@ -1,0 +1,51 @@
+{
+  "rows": [
+    {
+      "name": "schema_unique_2",
+      "accepted": false,
+      "http_status": 400,
+      "error_excerpt": "{\"error\":{\"type\":\"invalid_request_error\",\"code\":\"400001\",\"message\":\"The request is invalid: the request was rejected by an internal MaaS component. Please check the request body, required fields, and request format.\",\"message_zh\":\"请求不合法：the request was rejected by an internal MaaS component，请检查请求体、必填字段及请求格式是否正确。\",\"source\":\"client\",\"request_id\":\"d77642ca-1a4f-48a6-b69e-c3c5d604d28d\"}}\n",
+      "latency_ms": 1112,
+      "prompt_tokens": "",
+      "completion_tokens": ""
+    },
+    {
+      "name": "schema_enum_2",
+      "accepted": true,
+      "http_status": 200,
+      "error_excerpt": "",
+      "latency_ms": 1659,
+      "prompt_tokens": 29,
+      "completion_tokens": 16
+    },
+    {
+      "name": "schema_enum_23",
+      "accepted": true,
+      "http_status": 200,
+      "error_excerpt": "",
+      "latency_ms": 1655,
+      "prompt_tokens": 29,
+      "completion_tokens": 32
+    },
+    {
+      "name": "json_object",
+      "accepted": true,
+      "http_status": 200,
+      "error_excerpt": "",
+      "latency_ms": 1570,
+      "prompt_tokens": 24,
+      "completion_tokens": 6
+    },
+    {
+      "name": "parallel_tool_calls_false",
+      "accepted": true,
+      "http_status": 200,
+      "error_excerpt": "",
+      "latency_ms": 1420,
+      "prompt_tokens": 23,
+      "completion_tokens": 2
+    }
+  ],
+  "format": "json_schema",
+  "parallel_sent_in_recall": false
+}

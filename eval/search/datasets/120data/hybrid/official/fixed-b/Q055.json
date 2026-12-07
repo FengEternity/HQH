@@ -1,0 +1,139 @@
+{
+  "complete": true,
+  "layer": "fixed-keyword-rag",
+  "query_id": "Q055",
+  "query": "云盘里的文件怎么导入手簿？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "candidate_ids": [
+    "2612439e6aa8ff88033a6c8a74bd68d0",
+    "ff49d0d36acf527c0087881c001401ef"
+  ],
+  "input_sha256": "24b8386ba60d9af51ddfd26577c1e72d90b9351072b2bfabdeeda7be28972e91",
+  "historical_dual_lane_rrf": {
+    "kind": "historical-dual-lane-rrf",
+    "not_group_a": true,
+    "order": [
+      "ff49d0d36acf527c0087881c001401ef",
+      "2612439e6aa8ff88033a6c8a74bd68d0"
+    ],
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 2,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.16666666666666666,
+        "precision": 0.5,
+        "ndcg": 0.30260241349881345,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.16666666666666666,
+        "precision": 0.5,
+        "ndcg": 0.30260241349881345,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": null,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "ff49d0d36acf527c0087881c001401ef",
+      "2612439e6aa8ff88033a6c8a74bd68d0"
+    ],
+    "candidate_ids": [
+      "2612439e6aa8ff88033a6c8a74bd68d0",
+      "ff49d0d36acf527c0087881c001401ef"
+    ],
+    "input_sha256": "24b8386ba60d9af51ddfd26577c1e72d90b9351072b2bfabdeeda7be28972e91",
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "2612439e6aa8ff88033a6c8a74bd68d0": "PARTIAL",
+        "ff49d0d36acf527c0087881c001401ef": "DIRECT"
+      },
+      "parsed_ratings": {
+        "2612439e6aa8ff88033a6c8a74bd68d0": "PARTIAL",
+        "ff49d0d36acf527c0087881c001401ef": "DIRECT"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "ff49d0d36acf527c0087881c001401ef",
+        "2612439e6aa8ff88033a6c8a74bd68d0"
+      ],
+      "raw_content": "{\"ratings\": {\"2612439e6aa8ff88033a6c8a74bd68d0\": \"PARTIAL\", \"ff49d0d36acf527c0087881c001401ef\": \"DIRECT\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"云盘里的文件怎么导入手簿？\",\"candidates\":[{\"id\":\"2612439e6aa8ff88033a6c8a74bd68d0\",\"title\":\"中海达云盘数据导出\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"\",\"intro\":\"Hi‑Survey 手簿外业成果上传云端生成 4 位分享码，微信小程序获取数据文件，无需数据线，快速把测量数据传回手机。\"},{\"id\":\"ff49d0d36acf527c0087881c001401ef\",\"title\":\"千寻仪器云盘数据导入至手簿\",\"brand\":\"千寻\",\"model\":\"\",\"tags\":\"\",\"intro\":\"千寻测呗 APP 数据云盘，上传坐标点位文件存至云端，手簿联网调取云盘数据导入工程，免数据线传输点位，加载放样点库开展野外测量作业。\"}]}",
+      "input_sha256": "24b8386ba60d9af51ddfd26577c1e72d90b9351072b2bfabdeeda7be28972e91",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 666,
+      "completion_tokens": 54,
+      "latency_ms": 2282,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.000882,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 2,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.16666666666666666,
+        "precision": 0.5,
+        "ndcg": 0.30260241349881345,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.16666666666666666,
+        "precision": 0.5,
+        "ndcg": 0.30260241349881345,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 2282,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "query_id": "Q030",
+  "expected_match": "Yes",
+  "role": "window",
+  "reason": "TIMEOUT",
+  "bucket": "timeout_with_cards",
+  "judgeable": true,
+  "triggered": true,
+  "calls": [
+    {
+      "query": "手簿升级",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "有线升级",
+      "executed": true,
+      "video_ids": [
+        "2612439e6aa90205033aa34c4b823fe4",
+        "37138adf6aa904690235adc568efbd12",
+        "6d00d0e56aa951f90002e94a6c663627",
+        "d32b92d06aa8fb0601f4c7cf42f8038a",
+        "d32b92d06aa8fc4401f4e01e4fbd9237",
+        "d32b92d06aa9016b01f5256220895aa6"
+      ]
+    },
+    {
+      "query": "手簿升级",
+      "executed": true,
+      "video_ids": []
+    }
+  ],
+  "fallback_ids": [
+    "2612439e6aa90205033aa34c4b823fe4",
+    "37138adf6aa904690235adc568efbd12",
+    "6d00d0e56aa951f90002e94a6c663627"
+  ],
+  "control_top15": [
+    "37138adf6aa904690235adc568efbd12",
+    "6d00d0e56aa951f90002e94a6c663627",
+    "d32b92d06aa9016b01f5256220895aa6",
+    "d32b92d06aa8fb0601f4c7cf42f8038a",
+    "d32b92d06aa901b501f5297c434b9ca8",
+    "d023402f6ac6fc190118d5a6548f6881",
+    "2612439e6aa91474033da2c867ee8bb2",
+    "650815a96aa951c20001cd165090c2cf"
+  ],
+  "shadow_top15": [
+    "37138adf6aa904690235adc568efbd12",
+    "6d00d0e56aa951f90002e94a6c663627",
+    "d32b92d06aa9016b01f5256220895aa6",
+    "d32b92d06aa8fb0601f4c7cf42f8038a",
+    "2612439e6aa90205033aa34c4b823fe4",
+    "d32b92d06aa901b501f5297c434b9ca8",
+    "d023402f6ac6fc190118d5a6548f6881",
+    "2612439e6aa91474033da2c867ee8bb2",
+    "650815a96aa951c20001cd165090c2cf"
+  ],
+  "control": {
+    "returned": 8,
+    "relevant": 4,
+    "unlabeled": 4,
+    "recall": 1,
+    "precision": 0.5,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "shadow": {
+    "returned": 9,
+    "relevant": 4,
+    "unlabeled": 5,
+    "recall": 1,
+    "precision": 0.4444444444444444,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "diff": {
+    "added_relevant": [],
+    "added_unlabeled": [
+      "2612439e6aa90205033aa34c4b823fe4"
+    ],
+    "displaced_relevant": []
+  },
+  "first_changed": false,
+  "empty_to_nonempty": false,
+  "model_calls_added_by_shadow": 0
+}

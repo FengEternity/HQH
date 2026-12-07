@@ -1,0 +1,55 @@
+{
+  "query_id": "Q040",
+  "expected_match": "No",
+  "role": "window",
+  "reason": "OK_EMPTY",
+  "bucket": "legal_empty",
+  "judgeable": true,
+  "triggered": false,
+  "calls": [
+    {
+      "query": "水平仪校准",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "激光水平仪",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "激光校准",
+      "executed": true,
+      "video_ids": []
+    }
+  ],
+  "fallback_ids": [],
+  "control_top15": [],
+  "shadow_top15": [],
+  "control": {
+    "returned": 0,
+    "relevant": 0,
+    "unlabeled": 0,
+    "recall": null,
+    "precision": null,
+    "hit10": 0,
+    "first_relevant_rank": null
+  },
+  "shadow": {
+    "returned": 0,
+    "relevant": 0,
+    "unlabeled": 0,
+    "recall": null,
+    "precision": null,
+    "hit10": 0,
+    "first_relevant_rank": null
+  },
+  "diff": {
+    "added_relevant": [],
+    "added_unlabeled": [],
+    "displaced_relevant": []
+  },
+  "first_changed": false,
+  "empty_to_nonempty": false,
+  "model_calls_added_by_shadow": 0
+}

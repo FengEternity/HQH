@@ -1,0 +1,132 @@
+{
+  "complete": true,
+  "repetition": 1,
+  "arm": "C2",
+  "query_id": "Q086",
+  "query": "想把现场测到的点按名称和属性记录下来怎么做？",
+  "candidate_ids": [
+    "025756256acf69e500d9cb32387b2054",
+    "2612439e6aa0d9a3027de8f25cc39db4",
+    "650815a96aafa5e500701ad512cf3789",
+    "c31d1f8a6aa950b8000206cb0e113175",
+    "ff49d0d36acdd6c5006156bd2b258871",
+    "ff49d0d36acf527c0087881c001401ef"
+  ],
+  "historical_input_sha256": "5bd3900484052637588248b4c4ac260d3b90a367badeebc13a5ec9d916a88f7f",
+  "schema_sha256": "",
+  "request_body_sha256": "f48b10597be2bcb4d3b11cf6cd0a3b572aa729a25a1f464fff3a429d1731082b",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "params": {
+    "top_n": 6,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a207e39a6876ed8f69baa53eb0f131",
+    "results": [
+      {
+        "index": 3,
+        "document": null,
+        "relevance_score": 0.6649070382118225
+      },
+      {
+        "index": 1,
+        "document": null,
+        "relevance_score": 0.08226150274276733
+      },
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.06058738753199577
+      },
+      {
+        "index": 4,
+        "document": null,
+        "relevance_score": 0.03128882870078087
+      },
+      {
+        "index": 2,
+        "document": null,
+        "relevance_score": 0.02160477824509144
+      },
+      {
+        "index": 5,
+        "document": null,
+        "relevance_score": 0.009710223414003849
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 561,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 561,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "http_status": 200,
+  "relevance_scores": [
+    {
+      "index": 3,
+      "video_id": "c31d1f8a6aa950b8000206cb0e113175",
+      "relevance_score": 0.6649070382118225
+    },
+    {
+      "index": 1,
+      "video_id": "2612439e6aa0d9a3027de8f25cc39db4",
+      "relevance_score": 0.08226150274276733
+    },
+    {
+      "index": 0,
+      "video_id": "025756256acf69e500d9cb32387b2054",
+      "relevance_score": 0.06058738753199577
+    },
+    {
+      "index": 4,
+      "video_id": "ff49d0d36acdd6c5006156bd2b258871",
+      "relevance_score": 0.03128882870078087
+    },
+    {
+      "index": 2,
+      "video_id": "650815a96aafa5e500701ad512cf3789",
+      "relevance_score": 0.02160477824509144
+    },
+    {
+      "index": 5,
+      "video_id": "ff49d0d36acf527c0087881c001401ef",
+      "relevance_score": 0.009710223414003849
+    }
+  ],
+  "final_order": [
+    "c31d1f8a6aa950b8000206cb0e113175",
+    "2612439e6aa0d9a3027de8f25cc39db4",
+    "025756256acf69e500d9cb32387b2054",
+    "ff49d0d36acdd6c5006156bd2b258871",
+    "650815a96aafa5e500701ad512cf3789",
+    "ff49d0d36acf527c0087881c001401ef"
+  ],
+  "failure_reason": "",
+  "latency_ms": 144,
+  "input_tokens": 561,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 561,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_pw17pf6wpeqltn8mzc",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "call_count": 1,
+  "retry_count": 0
+}

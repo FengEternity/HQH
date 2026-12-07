@@ -1,0 +1,160 @@
+{
+  "complete": true,
+  "layer": "fixed-keyword-rag",
+  "query_id": "Q006",
+  "query": "中海达参数计算",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "candidate_ids": [
+    "2612439e6aa0d5df027dabba60e15ed6",
+    "37138adf6aa8c22102304eeb0c13480a",
+    "5ff1e8726ac704a2010a438a43fa1155",
+    "d32b92d06aa8c17001f1213444b6d8e0",
+    "f12163ca6ac7042b00f75df60649eb7e"
+  ],
+  "input_sha256": "d99f47b10133f79180784b9ff0ddd0f516ad19644de1519a12778cd2787c9c35",
+  "historical_dual_lane_rrf": {
+    "kind": "historical-dual-lane-rrf",
+    "not_group_a": true,
+    "order": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "37138adf6aa8c22102304eeb0c13480a",
+      "f12163ca6ac7042b00f75df60649eb7e",
+      "5ff1e8726ac704a2010a438a43fa1155",
+      "d32b92d06aa8c17001f1213444b6d8e0"
+    ],
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 5,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 0.4,
+        "ndcg": 0.9176601606601069,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 0.4,
+        "ndcg": 0.9176601606601069,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": null,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "5ff1e8726ac704a2010a438a43fa1155",
+      "f12163ca6ac7042b00f75df60649eb7e",
+      "37138adf6aa8c22102304eeb0c13480a",
+      "d32b92d06aa8c17001f1213444b6d8e0"
+    ],
+    "candidate_ids": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "37138adf6aa8c22102304eeb0c13480a",
+      "5ff1e8726ac704a2010a438a43fa1155",
+      "d32b92d06aa8c17001f1213444b6d8e0",
+      "f12163ca6ac7042b00f75df60649eb7e"
+    ],
+    "input_sha256": "d99f47b10133f79180784b9ff0ddd0f516ad19644de1519a12778cd2787c9c35",
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "2612439e6aa0d5df027dabba60e15ed6": "DIRECT",
+        "37138adf6aa8c22102304eeb0c13480a": "WEAK",
+        "5ff1e8726ac704a2010a438a43fa1155": "PARTIAL",
+        "d32b92d06aa8c17001f1213444b6d8e0": "WEAK",
+        "f12163ca6ac7042b00f75df60649eb7e": "PARTIAL"
+      },
+      "parsed_ratings": {
+        "2612439e6aa0d5df027dabba60e15ed6": "DIRECT",
+        "37138adf6aa8c22102304eeb0c13480a": "WEAK",
+        "5ff1e8726ac704a2010a438a43fa1155": "PARTIAL",
+        "d32b92d06aa8c17001f1213444b6d8e0": "WEAK",
+        "f12163ca6ac7042b00f75df60649eb7e": "PARTIAL"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "2612439e6aa0d5df027dabba60e15ed6",
+        "5ff1e8726ac704a2010a438a43fa1155",
+        "f12163ca6ac7042b00f75df60649eb7e",
+        "37138adf6aa8c22102304eeb0c13480a",
+        "d32b92d06aa8c17001f1213444b6d8e0"
+      ],
+      "raw_content": "{\"ratings\": {\"2612439e6aa0d5df027dabba60e15ed6\": \"DIRECT\", \"37138adf6aa8c22102304eeb0c13480a\": \"WEAK\", \"5ff1e8726ac704a2010a438a43fa1155\": \"PARTIAL\", \"d32b92d06aa8c17001f1213444b6d8e0\": \"WEAK\", \"f12163ca6ac7042b00f75df60649eb7e\": \"PARTIAL\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"中海达参数计算\",\"candidates\":[{\"id\":\"2612439e6aa0d5df027dabba60e15ed6\",\"title\":\"中海达rtk新建项目及参数计算\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"新建项目与参数计算\",\"intro\":\"中海达 RTK 在 Hi‑Survey 新建项目，设置椭球与投影参数获取当地中央子午线，采集控制点添加对应点，解算四参数或高程拟合，完成坐标转换，保障外业测量放样精度。\"},{\"id\":\"37138adf6aa8c22102304eeb0c13480a\",\"title\":\"中海达仪器数据文件导出\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"数据传输\",\"intro\":\"中海达 RTK 数据导出实操教学，Hi‑Survey 手簿导出坐标文件，数据转电脑，简单易懂。\"},{\"id\":\"5ff1e8726ac704a2010a438a43fa1155\",\"title\":\"中海达仪器一键固定设置\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"\",\"intro\":\"中海达一键固定设置，在手簿软件配置基准、差分等参数。仪器自动搜索信号并完成解算，快速进入固定作业模式。\"},{\"id\":\"d32b92d06aa8c17001f1213444b6d8e0\",\"title\":\"中海达rtk面测量实操\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"\",\"intro\":\"中海达 RTK 面测量实操教学，Hi‑Survey 手簿采集边界点，自动计算面积周长，工地测绘简单易懂。\"},{\"id\":\"f12163ca6ac7042b00f75df60649eb7e\",\"title\":\"中海达仪器一键固定功能\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"\",\"intro\":\"中海达一键固定功能，可快速完成 RTK 解算，自动获取固定解状态。简化外业操作，缩短等待时间，保障测点与放样作业达到厘米级测量精度。\"}]}",
+      "input_sha256": "d99f47b10133f79180784b9ff0ddd0f516ad19644de1519a12778cd2787c9c35",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 907,
+      "completion_tokens": 129,
+      "latency_ms": 2383,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.001423,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 5,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 0.4,
+        "ndcg": 0.9176601606601069,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 0.4,
+        "ndcg": 0.9176601606601069,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 2383,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  }
+}

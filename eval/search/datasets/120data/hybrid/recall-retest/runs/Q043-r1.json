@@ -1,0 +1,59 @@
+{
+  "query_id": "Q043",
+  "round": 1,
+  "status": "OK",
+  "reason": "OK_EMPTY",
+  "ranked_by": "",
+  "turns": [
+    {
+      "turn": 1,
+      "latency_ms": 6535,
+      "remaining_ms": 20000,
+      "outcome": "OK"
+    },
+    {
+      "turn": 2,
+      "latency_ms": 10833,
+      "remaining_ms": 13464,
+      "outcome": "OK"
+    }
+  ],
+  "tool_queries": [
+    {
+      "query": "四参数求解",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "四参数计算",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "四参数求参",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "四参数校准",
+      "executed": false,
+      "video_ids": []
+    }
+  ],
+  "accepted_ids": [],
+  "top15": [
+    "ff49d0d36acdd6c5006156bd2b258871"
+  ],
+  "targets": [
+    {
+      "video_id": "2612439e6aa0d5df027dabba60e15ed6",
+      "grade": 3,
+      "tool_found": false,
+      "model_selected": false,
+      "in_top15": false
+    }
+  ],
+  "gained_relevant": [],
+  "displaced_relevant": [],
+  "unlabeled": []
+}

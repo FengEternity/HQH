@@ -1,0 +1,32 @@
+{
+  "complete": true,
+  "arm": "C1",
+  "query_id": "Q008",
+  "plan": "reuse",
+  "status": "OK",
+  "order": [
+    "025756256acb44ed0086d1d46ce831be"
+  ],
+  "call_count": 0,
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 1,
+    "precision_defined": true,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": 1,
+      "precision": 1,
+      "ndcg": 1,
+      "hit_at_1": 1
+    },
+    "end_to_end": {
+      "recall": 1,
+      "precision": 1,
+      "ndcg": 1,
+      "hit_at_1": 1
+    },
+    "empty_status": "HAS_RESULTS"
+  }
+}

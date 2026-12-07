@@ -1,0 +1,3097 @@
+{
+  "probe": {
+    "rows": [
+      {
+        "name": "schema_unique_2",
+        "accepted": false,
+        "http_status": 400,
+        "error_excerpt": "{\"error\":{\"type\":\"invalid_request_error\",\"code\":\"400001\",\"message\":\"The request is invalid: the request was rejected by an internal MaaS component. Please check the request body, required fields, and request format.\",\"message_zh\":\"请求不合法：the request was rejected by an internal MaaS component，请检查请求体、必填字段及请求格式是否正确。\",\"source\":\"client\",\"request_id\":\"d77642ca-1a4f-48a6-b69e-c3c5d604d28d\"}}\n",
+        "latency_ms": 1112,
+        "prompt_tokens": "",
+        "completion_tokens": ""
+      },
+      {
+        "name": "schema_enum_2",
+        "accepted": true,
+        "http_status": 200,
+        "error_excerpt": "",
+        "latency_ms": 1659,
+        "prompt_tokens": 29,
+        "completion_tokens": 16
+      },
+      {
+        "name": "schema_enum_23",
+        "accepted": true,
+        "http_status": 200,
+        "error_excerpt": "",
+        "latency_ms": 1655,
+        "prompt_tokens": 29,
+        "completion_tokens": 32
+      },
+      {
+        "name": "json_object",
+        "accepted": true,
+        "http_status": 200,
+        "error_excerpt": "",
+        "latency_ms": 1570,
+        "prompt_tokens": 24,
+        "completion_tokens": 6
+      },
+      {
+        "name": "parallel_tool_calls_false",
+        "accepted": true,
+        "http_status": 200,
+        "error_excerpt": "",
+        "latency_ms": 1420,
+        "prompt_tokens": 23,
+        "completion_tokens": 2
+      }
+    ],
+    "format": "json_schema",
+    "parallel_sent_in_recall": false
+  },
+  "prior": [
+    {
+      "query_id": "Q002",
+      "reason": "",
+      "json_ok": true,
+      "parsed_ids": [
+        "2612439e6aa0d5df027dabba60e15ed6",
+        "2f65da756aec4e0c00bd5af3460accd4",
+        "650815a96aafa5e500701ad512cf3789",
+        "ff49d0d36acdd6c5006156bd2b258871"
+      ],
+      "raw_saved": false,
+      "structured": 2,
+      "markup": 0,
+      "executed": 2,
+      "unanswered_estimate": 0
+    },
+    {
+      "query_id": "Q032",
+      "reason": "",
+      "json_ok": true,
+      "parsed_ids": [
+        "345cf9926ab7981901c2db921d775eac",
+        "c1dc89f26aa8fdd30319553f692b1e89",
+        "d32b92d06aa919bb01f6c6fd55a066f8"
+      ],
+      "raw_saved": false,
+      "structured": 3,
+      "markup": 0,
+      "executed": 3,
+      "unanswered_estimate": 0
+    },
+    {
+      "query_id": "Q019",
+      "reason": "TIMEOUT",
+      "json_ok": false,
+      "parsed_ids": [],
+      "raw_saved": false,
+      "structured": 4,
+      "markup": 0,
+      "executed": 3,
+      "unanswered_estimate": 1
+    },
+    {
+      "query_id": "Q042",
+      "reason": "NO_PROPOSED_IDS",
+      "json_ok": true,
+      "parsed_ids": [],
+      "raw_saved": false,
+      "structured": 4,
+      "markup": 0,
+      "executed": 3,
+      "unanswered_estimate": 1
+    },
+    {
+      "query_id": "Q074",
+      "reason": "NO_PROPOSED_IDS",
+      "json_ok": true,
+      "parsed_ids": [],
+      "raw_saved": false,
+      "structured": 3,
+      "markup": 0,
+      "executed": 3,
+      "unanswered_estimate": 0
+    },
+    {
+      "query_id": "Q059",
+      "reason": "TIMEOUT",
+      "json_ok": false,
+      "parsed_ids": [],
+      "raw_saved": false,
+      "structured": 4,
+      "markup": 0,
+      "executed": 3,
+      "unanswered_estimate": 1
+    },
+    {
+      "query_id": "Q084",
+      "reason": "TIMEOUT",
+      "json_ok": false,
+      "parsed_ids": [],
+      "raw_saved": false,
+      "structured": 4,
+      "markup": 4,
+      "executed": 3,
+      "unanswered_estimate": 5
+    },
+    {
+      "query_id": "Q082",
+      "reason": "",
+      "json_ok": true,
+      "parsed_ids": [
+        "025756256acc580f00a3e13243cce5c8"
+      ],
+      "raw_saved": false,
+      "structured": 4,
+      "markup": 1,
+      "executed": 3,
+      "unanswered_estimate": 2
+    },
+    {
+      "query_id": "Q092",
+      "reason": "TIMEOUT",
+      "json_ok": false,
+      "parsed_ids": [],
+      "raw_saved": false,
+      "structured": 4,
+      "markup": 1,
+      "executed": 3,
+      "unanswered_estimate": 2
+    },
+    {
+      "query_id": "Q037",
+      "reason": "NO_PROPOSED_IDS",
+      "json_ok": true,
+      "parsed_ids": [],
+      "raw_saved": false,
+      "structured": 3,
+      "markup": 0,
+      "executed": 3,
+      "unanswered_estimate": 0
+    },
+    {
+      "query_id": "Q079",
+      "reason": "NO_PROPOSED_IDS",
+      "json_ok": true,
+      "parsed_ids": [],
+      "raw_saved": false,
+      "structured": 4,
+      "markup": 2,
+      "executed": 3,
+      "unanswered_estimate": 3
+    },
+    {
+      "query_id": "Q077",
+      "reason": "NO_PROPOSED_IDS",
+      "json_ok": true,
+      "parsed_ids": [],
+      "raw_saved": false,
+      "structured": 4,
+      "markup": 0,
+      "executed": 3,
+      "unanswered_estimate": 1
+    }
+  ],
+  "compares": [
+    {
+      "query_id": "Q019",
+      "equal": true,
+      "fields": [
+        {
+          "name": "response_model",
+          "equal": true
+        },
+        {
+          "name": "temperature",
+          "equal": true
+        },
+        {
+          "name": "max_tokens",
+          "equal": true
+        },
+        {
+          "name": "thinking",
+          "equal": true
+        },
+        {
+          "name": "constraint",
+          "equal": true
+        },
+        {
+          "name": "system_prompt",
+          "equal": true
+        },
+        {
+          "name": "user_message",
+          "equal": true
+        },
+        {
+          "name": "candidate_ids",
+          "equal": true
+        },
+        {
+          "name": "first_input_sha256",
+          "equal": true
+        }
+      ],
+      "b_gap": {
+        "json_ok": true,
+        "missing": [],
+        "extra": [],
+        "duplicate": []
+      },
+      "c1_gap": {
+        "json_ok": true,
+        "missing": [],
+        "extra": [],
+        "duplicate": []
+      }
+    },
+    {
+      "query_id": "Q059",
+      "equal": true,
+      "fields": [
+        {
+          "name": "response_model",
+          "equal": true
+        },
+        {
+          "name": "temperature",
+          "equal": true
+        },
+        {
+          "name": "max_tokens",
+          "equal": true
+        },
+        {
+          "name": "thinking",
+          "equal": true
+        },
+        {
+          "name": "constraint",
+          "equal": true
+        },
+        {
+          "name": "system_prompt",
+          "equal": true
+        },
+        {
+          "name": "user_message",
+          "equal": true
+        },
+        {
+          "name": "candidate_ids",
+          "equal": true
+        },
+        {
+          "name": "first_input_sha256",
+          "equal": true
+        }
+      ],
+      "b_gap": {
+        "json_ok": true,
+        "missing": [],
+        "extra": [],
+        "duplicate": []
+      },
+      "c1_gap": {
+        "json_ok": true,
+        "missing": [],
+        "extra": [],
+        "duplicate": []
+      }
+    }
+  ],
+  "details": [
+    {
+      "query": {
+        "query_id": "Q019",
+        "query": "RTK点测量",
+        "query_type": "DIRECT",
+        "expected_match": "Yes",
+        "scale": "large",
+        "keyword_count": "1",
+        "rag_count": "23",
+        "pool_b": "23"
+      },
+      "pool_b": 23,
+      "pool_c1": 23,
+      "recall": {
+        "status": "FAILED",
+        "reason": "TIMEOUT",
+        "json_ok": false,
+        "calls": [
+          {
+            "status": "OK",
+            "finish_reason": "tool_calls",
+            "message_keys": [
+              "content",
+              "reasoning_content",
+              "role",
+              "tool_calls"
+            ],
+            "structured_tool_calls": 3,
+            "markup_tool_calls": 0,
+            "prompt_tokens": 351,
+            "completion_tokens": 245,
+            "latency_ms": 3300,
+            "response_model": "hy3",
+            "content": "",
+            "reasoning_content": "用户想要找\"RTK点测量\"的讲解视频。原句是\"RTK点测量\"，这已经比较短了。我可以尝试用这个原句查询，但可能需要改写。\n\n\"RTK点测量\" - 这是测量仪器领域的术语。RTK是实时动态差分技术，点测量是测量单点坐标。\n\n我应该把原句改写成更短的词，多次调用 find_videos。\n\n让我想想可能的改写：\n- \"RTK点测量\" - 直接查\n- \"点测量\" - 更短\n- \"RTK测量\" - \n- \"RTK\" - 太宽泛\n\n用户说\"RTK点测量\"，我可以尝试几个查询：\n1. \"RTK点测量\"\n2. \"点测量\"\n3. \"RTK测量\"\n\n这些查询之间没有依赖关系，可以并行调用。\n\n让我先并行调用这几个查询"
+          },
+          {
+            "status": "FAILED",
+            "reason": "TIMEOUT",
+            "phase": "model_request",
+            "prompt_tokens": "",
+            "completion_tokens": "",
+            "latency_ms": 16700
+          }
+        ],
+        "call_count": 2,
+        "stages": [
+          {
+            "phase": "model_request",
+            "turn": 1,
+            "remaining_ms": 20000,
+            "latency_ms": 3300,
+            "outcome": "OK",
+            "finish_reason": "tool_calls",
+            "structured_tool_calls": 3,
+            "markup_tool_calls": 0
+          },
+          {
+            "phase": "tool_execute",
+            "turn": 1,
+            "tool_call_id": "chatcmpl-tool-9bcf7aff34e4ad89",
+            "query": "RTK点测量",
+            "latency_ms": 0,
+            "outcome": "OK",
+            "returned": 1
+          },
+          {
+            "turn": 1,
+            "executed": true,
+            "reason": "",
+            "phase": "tool_result",
+            "tool_call_id": "chatcmpl-tool-9bcf7aff34e4ad89",
+            "latency_ms": 0
+          },
+          {
+            "phase": "tool_execute",
+            "turn": 1,
+            "tool_call_id": "chatcmpl-tool-b8a28d445a9c49c3",
+            "query": "点测量",
+            "latency_ms": 0,
+            "outcome": "OK",
+            "returned": 8
+          },
+          {
+            "turn": 1,
+            "executed": true,
+            "reason": "",
+            "phase": "tool_result",
+            "tool_call_id": "chatcmpl-tool-b8a28d445a9c49c3",
+            "latency_ms": 0
+          },
+          {
+            "phase": "tool_execute",
+            "turn": 1,
+            "tool_call_id": "chatcmpl-tool-90b72e3c41b81544",
+            "query": "RTK测量",
+            "latency_ms": 0,
+            "outcome": "OK",
+            "returned": 1
+          },
+          {
+            "turn": 1,
+            "executed": true,
+            "reason": "",
+            "phase": "tool_result",
+            "tool_call_id": "chatcmpl-tool-90b72e3c41b81544",
+            "latency_ms": 0
+          },
+          {
+            "phase": "model_request",
+            "turn": 2,
+            "remaining_ms": 16699,
+            "latency_ms": 16700,
+            "outcome": "TIMEOUT"
+          }
+        ],
+        "protocol": {
+          "pairs": [
+            {
+              "tool_call_id": "chatcmpl-tool-9bcf7aff34e4ad89",
+              "answered": true
+            },
+            {
+              "tool_call_id": "chatcmpl-tool-b8a28d445a9c49c3",
+              "answered": true
+            },
+            {
+              "tool_call_id": "chatcmpl-tool-90b72e3c41b81544",
+              "answered": true
+            }
+          ],
+          "unanswered": []
+        },
+        "unanswered": 0,
+        "tool_calls": [
+          {
+            "query": "RTK点测量",
+            "tool_call_id": "chatcmpl-tool-9bcf7aff34e4ad89",
+            "executed": true,
+            "reason": "",
+            "execute_ms": 0,
+            "card_cap": 8,
+            "video_order": "video_id_asc",
+            "returned": 1,
+            "cards": [
+              {
+                "id": "37138adf6aa8b330022ebcc46e61c492",
+                "title": "中海达rtk点测量"
+              }
+            ]
+          },
+          {
+            "query": "点测量",
+            "tool_call_id": "chatcmpl-tool-b8a28d445a9c49c3",
+            "executed": true,
+            "reason": "",
+            "execute_ms": 0,
+            "card_cap": 8,
+            "video_order": "video_id_asc",
+            "returned": 8,
+            "cards": [
+              {
+                "id": "2612439e6aa0d9a3027de8f25cc39db4",
+                "title": "司南点测量"
+              },
+              {
+                "id": "2f65da756aec4e0c00bd5af3460accd4",
+                "title": "华测RTK新建项目和参数计算"
+              },
+              {
+                "id": "37138adf6aa148aa01b7e6f0296e7f92",
+                "title": "南方点测量"
+              },
+              {
+                "id": "37138adf6aa8b330022ebcc46e61c492",
+                "title": "中海达rtk点测量"
+              },
+              {
+                "id": "37138adf6aa90299023589e72b18c17b",
+                "title": "司南线测量"
+              },
+              {
+                "id": "650815a96aafa5e500701ad512cf3789",
+                "title": "司南新建项目以及参数计算"
+              },
+              {
+                "id": "70d1f9116af116e2002d560f2fdb0f70",
+                "title": "南方仪器坡度计算"
+              },
+              {
+                "id": "70d1f9116af11fa9002de54575d90d1d",
+                "title": "南方仪器如何加带号"
+              }
+            ]
+          },
+          {
+            "query": "RTK测量",
+            "tool_call_id": "chatcmpl-tool-90b72e3c41b81544",
+            "executed": true,
+            "reason": "",
+            "execute_ms": 0,
+            "card_cap": 8,
+            "video_order": "video_id_asc",
+            "returned": 1,
+            "cards": [
+              {
+                "id": "650815a96aafa5e500701ad512cf3789",
+                "title": "司南新建项目以及参数计算"
+              }
+            ]
+          }
+        ],
+        "executed": 3,
+        "model_requests": 2,
+        "model_ids": [],
+        "accepted_ids": [],
+        "seen_card_ids": [
+          "37138adf6aa8b330022ebcc46e61c492",
+          "2612439e6aa0d9a3027de8f25cc39db4",
+          "2f65da756aec4e0c00bd5af3460accd4",
+          "37138adf6aa148aa01b7e6f0296e7f92",
+          "37138adf6aa90299023589e72b18c17b",
+          "650815a96aafa5e500701ad512cf3789",
+          "70d1f9116af116e2002d560f2fdb0f70",
+          "70d1f9116af11fa9002de54575d90d1d"
+        ],
+        "new_ids": [],
+        "nudged": false,
+        "final_content": "",
+        "prompt_tokens": "",
+        "completion_tokens": "",
+        "latency_ms": 20002,
+        "timeout_turn": 2
+      },
+      "rerank_b": {
+        "status": "OK",
+        "reason": "",
+        "json_ok": true,
+        "coverage": 1,
+        "order": [
+          "37138adf6aa148aa01b7e6f0296e7f92",
+          "37138adf6aa8b330022ebcc46e61c492",
+          "2612439e6aa0d9a3027de8f25cc39db4",
+          "c31d1f8a6aa950b8000206cb0e113175",
+          "025756256ac9de0f0000fb366d2a10bf",
+          "7656f58f6acdaa4e0028e8fa5b6018d3",
+          "2612439e6aa0d5df027dabba60e15ed6",
+          "2f65da756aec4e0c00bd5af3460accd4",
+          "650815a96aafa5e500701ad512cf3789",
+          "ff49d0d36acdd6c5006156bd2b258871",
+          "345cf9926ab49eb4013909814d532a20",
+          "650815a96aafc78300737791465cb258",
+          "7656f58f6accdbf70021023577434562",
+          "95a7b0886ac8c17d012944450298f83f",
+          "7656f58f6ac9e03a0000d559784db0f3",
+          "345cf9926aafabaf00b5db7200724293",
+          "2612439e6aa14a4e0288f6ab1749272b",
+          "37138adf6aa90299023589e72b18c17b",
+          "d32b92d06aa8b4d401f036f500b7f489",
+          "37138adf6aa900e00235378612b8a0e1",
+          "c1dc89f26aa902e8031a2446592822fc",
+          "6d00d0e56aa9511f0002cfd84495d2da",
+          "d32b92d06aa8c17001f1213444b6d8e0"
+        ],
+        "constraint": "json_schema",
+        "call_count": 1,
+        "calls": [
+          {
+            "status": "OK",
+            "reason": "",
+            "prompt_tokens": 2120,
+            "completion_tokens": 469,
+            "latency_ms": 6264,
+            "response_model": "hy3",
+            "finish_reason": "stop",
+            "constraint": "json_schema",
+            "input_sha256": "3ce3bc63662496394ef5a11e775bd459f0efb87af3657637d82c18b0cb3f7962",
+            "params": {
+              "model": "hy3",
+              "temperature": 0,
+              "max_tokens": null,
+              "thinking": {
+                "type": "disabled"
+              },
+              "response_format": "json_schema"
+            },
+            "content": "{\"order\": [\"37138adf6aa148aa01b7e6f0296e7f92\", \"37138adf6aa8b330022ebcc46e61c492\", \"2612439e6aa0d9a3027de8f25cc39db4\", \"c31d1f8a6aa950b8000206cb0e113175\", \"025756256ac9de0f0000fb366d2a10bf\", \"7656f58f6acdaa4e0028e8fa5b6018d3\", \"2612439e6aa0d5df027dabba60e15ed6\", \"2f65da756aec4e0c00bd5af3460accd4\", \"650815a96aafa5e500701ad512cf3789\", \"ff49d0d36acdd6c5006156bd2b258871\", \"345cf9926ab49eb4013909814d532a20\", \"650815a96aafc78300737791465cb258\", \"7656f58f6accdbf70021023577434562\", \"95a7b0886ac8c17d012944450298f83f\", \"7656f58f6ac9e03a0000d559784db0f3\", \"345cf9926aafabaf00b5db7200724293\", \"2612439e6aa14a4e0288f6ab1749272b\", \"37138adf6aa90299023589e72b18c17b\", \"d32b92d06aa8b4d401f036f500b7f489\", \"37138adf6aa900e00235378612b8a0e1\", \"c1dc89f26aa902e8031a2446592822fc\", \"6d00d0e56aa9511f0002cfd84495d2da\", \"d32b92d06aa8c17001f1213444b6d8e0\"]}"
+          }
+        ],
+        "prompt_tokens": 2120,
+        "completion_tokens": 469,
+        "latency_ms": 6264,
+        "content_excerpt": "{\"order\": [\"37138adf6aa148aa01b7e6f0296e7f92\", \"37138adf6aa8b330022ebcc46e61c492\", \"2612439e6aa0d9a3027de8f25cc39db4\", \"c31d1f8a6aa950b8000206cb0e113175\", \"025756256ac9de0f0000fb366d2a10bf\", \"7656f58f6acdaa4e0028e8fa5b6018d3\", \"2612439e6aa0d5df027dabba60e15ed6\", \"2f65da756aec4e0c00bd5af3460accd4\", \"650815a96aafa5e500701ad512cf3789\", \"ff49d0d36acdd6c5006156bd2b258871\", \"345cf9926ab49eb4013909814d532a20\", \"650815a96aafc78300737791465cb258\", \"7656f58f6accdbf70021023577434562\", \"95a7b0886ac8c17d0129",
+        "raw_content": "{\"order\": [\"37138adf6aa148aa01b7e6f0296e7f92\", \"37138adf6aa8b330022ebcc46e61c492\", \"2612439e6aa0d9a3027de8f25cc39db4\", \"c31d1f8a6aa950b8000206cb0e113175\", \"025756256ac9de0f0000fb366d2a10bf\", \"7656f58f6acdaa4e0028e8fa5b6018d3\", \"2612439e6aa0d5df027dabba60e15ed6\", \"2f65da756aec4e0c00bd5af3460accd4\", \"650815a96aafa5e500701ad512cf3789\", \"ff49d0d36acdd6c5006156bd2b258871\", \"345cf9926ab49eb4013909814d532a20\", \"650815a96aafc78300737791465cb258\", \"7656f58f6accdbf70021023577434562\", \"95a7b0886ac8c17d012944450298f83f\", \"7656f58f6ac9e03a0000d559784db0f3\", \"345cf9926aafabaf00b5db7200724293\", \"2612439e6aa14a4e0288f6ab1749272b\", \"37138adf6aa90299023589e72b18c17b\", \"d32b92d06aa8b4d401f036f500b7f489\", \"37138adf6aa900e00235378612b8a0e1\", \"c1dc89f26aa902e8031a2446592822fc\", \"6d00d0e56aa9511f0002cfd84495d2da\", \"d32b92d06aa8c17001f1213444b6d8e0\"]}",
+        "response_model": "hy3",
+        "candidate_ids": [
+          "025756256ac9de0f0000fb366d2a10bf",
+          "2612439e6aa0d5df027dabba60e15ed6",
+          "2612439e6aa0d9a3027de8f25cc39db4",
+          "2612439e6aa14a4e0288f6ab1749272b",
+          "2f65da756aec4e0c00bd5af3460accd4",
+          "345cf9926aafabaf00b5db7200724293",
+          "345cf9926ab49eb4013909814d532a20",
+          "37138adf6aa148aa01b7e6f0296e7f92",
+          "37138adf6aa8b330022ebcc46e61c492",
+          "37138adf6aa900e00235378612b8a0e1",
+          "37138adf6aa90299023589e72b18c17b",
+          "650815a96aafa5e500701ad512cf3789",
+          "650815a96aafc78300737791465cb258",
+          "6d00d0e56aa9511f0002cfd84495d2da",
+          "7656f58f6ac9e03a0000d559784db0f3",
+          "7656f58f6accdbf70021023577434562",
+          "7656f58f6acdaa4e0028e8fa5b6018d3",
+          "95a7b0886ac8c17d012944450298f83f",
+          "c1dc89f26aa902e8031a2446592822fc",
+          "c31d1f8a6aa950b8000206cb0e113175",
+          "d32b92d06aa8b4d401f036f500b7f489",
+          "d32b92d06aa8c17001f1213444b6d8e0",
+          "ff49d0d36acdd6c5006156bd2b258871"
+        ],
+        "system_prompt": "你是测量仪器讲解视频的重排序器。\n只能使用给定候选，不能新增、删除或改写视频编号。\n按与用户原句的相关程度从高到低排列。\n只输出一个 JSON 对象，形如 {\"order\":[\"视频编号\"]}。\norder 必须包含且只包含给定编号，每个编号出现一次。",
+        "user_message": "{\"query\":\"RTK点测量\",\"candidates\":[{\"id\":\"025756256ac9de0f0000fb366d2a10bf\",\"title\":\"南方RTK点放样\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"\",\"intro\":\"南方 RTK 搭配工程之星软件实现点放样，可手动输入或导入坐标，手簿实时显示方向、距离指引移动，固定解下厘米级定位，适合工地放线、地形点位标定。\"},{\"id\":\"2612439e6aa0d5df027dabba60e15ed6\",\"title\":\"中海达rtk新建项目及参数计算\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"新建项目与参数计算\",\"intro\":\"中海达 RTK 在 Hi‑Survey 新建项目，设置椭球与投影参数获取当地中央子午线，采集控制点添加对应点，解算四参数或高程拟合，完成坐标转换，保障外业测量放样精度。\"},{\"id\":\"2612439e6aa0d9a3027de8f25cc39db4\",\"title\":\"司南点测量\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"基础测量\",\"intro\":\"司南 RTK 点测量，测量大师配置好坐标参数，实地采集点位并录入属性信息，实时保存坐标成果，完成地形地物外业数据采集。\"},{\"id\":\"2612439e6aa14a4e0288f6ab1749272b\",\"title\":\"南方线测量\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"基础测量\",\"intro\":\"南方 RTK 线测量，工程之星选取边界或断面线，沿线采集特征点，自动生成线要素，实时查看里程偏距，高效完成道路、地籍线状测绘作业。\"},{\"id\":\"2f65da756aec4e0c00bd5af3460accd4\",\"title\":\"华测RTK新建项目和参数计算\",\"brand\":\"华测\",\"model\":\"\",\"tags\":\"\",\"intro\":\"华测这期讲RTK新建项目和参数计算。连接仪器达固定解，新建项目并获取中央子午线。输入控制点，点测量复测，点校正匹配已知点与测量点，设高程拟合后应用参数。\"},{\"id\":\"345cf9926aafabaf00b5db7200724293\",\"title\":\"千寻仪器线测量\",\"brand\":\"千寻\",\"model\":\"\",\"tags\":\"\",\"intro\":\"千寻 GNSS 手簿测折线实操，固定解状态采集拐点，自动连线，可测道路、边线、沟渠，现场直接保存线路数据，测绘外业必学。\"},{\"id\":\"345cf9926ab49eb4013909814d532a20\",\"title\":\"司南RTK仪器实景点放样AR点放样\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"\",\"intro\":\"司南 RTK 实景点放样，依托摄像头实现 AR 实景叠加，实景画面直接标注放样点位，结合惯导与卫星定位，直观导航，完成厘米级点位放样作业。\"},{\"id\":\"37138adf6aa148aa01b7e6f0296e7f92\",\"title\":\"南方点测量\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"\",\"intro\":\"南方 RTK 点测量，工程之星设置好坐标系统，采集点位并录入属性，实时记录坐标保存成果，用于地形、地物点外业数据采集。\"},{\"id\":\"37138adf6aa8b330022ebcc46e61c492\",\"title\":\"中海达rtk点测量\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"基础测量\",\"intro\":\"中海达仪器通用，中海达 RTK 点测量实操教程！测量采点完整演示，固定解采集，工地测绘基础操作。\"},{\"id\":\"37138adf6aa900e00235378612b8a0e1\",\"title\":\"南方面测量\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"基础测量\",\"intro\":\"南方 RTK 面测量，工程之星采集地块边界拐点自动构面，实时计算面积周长，保存面要素，高效完成土地确权、堆场等面状测绘作业。\"},{\"id\":\"37138adf6aa90299023589e72b18c17b\",\"title\":\"司南线测量\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"基础测量\",\"intro\":\"司南 RTK 线测量，测量大师沿地物采集特征点生成线要素，实时查看里程与偏距，高效开展道路、管线等地物线状测绘工作。\"},{\"id\":\"650815a96aafa5e500701ad512cf3789\",\"title\":\"司南新建项目以及参数计算\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"\",\"intro\":\"司南新建项目以及参数计算\\n司南 RTK 万象手簿新建项目与参数计算实操，录入控制点、现场采点，计算参数，工地测绘新手一看就会。\"},{\"id\":\"650815a96aafc78300737791465cb258\",\"title\":\"中海达实景点放样\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"\",\"intro\":\"中海达影像 RTK 实景 AR 点放样，Hi-Survey 手簿开启实景，虚拟点位叠加实景画面，直观导航找点，工地施工放样效率更高。\"},{\"id\":\"6d00d0e56aa9511f0002cfd84495d2da\",\"title\":\"千寻仪器面测量\",\"brand\":\"千寻\",\"model\":\"\",\"tags\":\"基础测量\",\"intro\":\"千寻仪器本期讲解RTK面测量操作。连接手簿并调整至固定状态，点击测量栏开启面测量，确保手部感高与实际感高一致，开启倾斜测量并输入实际感高。采集过程中保持右上角固定解状态，测点完成后点击“完成”查看数据，进入面库查看测量面详情。\"},{\"id\":\"7656f58f6ac9e03a0000d559784db0f3\",\"title\":\"南方仪器CAD点放样\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"\",\"intro\":\"南方 RTK 工程之星可导入 DWG/DXF 图纸，在平面图纸上选取目标点位放样，手簿显示坐标、方位与距离，无需提前提取坐标，完成工地点位放线作业。\"},{\"id\":\"7656f58f6accdbf70021023577434562\",\"title\":\"千寻仪器AR实景点放样\",\"brand\":\"千寻\",\"model\":\"\",\"tags\":\"\",\"intro\":\"千寻 AR 实景点放样，依托测呗 APP，将设计点位叠加在实景画面，配合千寻厘米级星地增强定位，屏幕直观指引方向，现场快速找到放样点打桩，降低识图难度。\"},{\"id\":\"7656f58f6acdaa4e0028e8fa5b6018d3\",\"title\":\"千寻rtk测绘仪器点放样\",\"brand\":\"千寻\",\"model\":\"\",\"tags\":\"\",\"intro\":\"千寻仪器点放样，在测呗 APP 导入坐标或 CAD 点位，依托千寻厘米级星地增强服务，直观指引方向距离，支持语音播报，快速抵达点位完成工程施工放样。\"},{\"id\":\"95a7b0886ac8c17d012944450298f83f\",\"title\":\"南方仪器实景点放样\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"\",\"intro\":\"南方 RTK 实景点放样，融合惯导与影像技术，图纸叠加实景画面，箭头指引点位，直观快速完成厘米级点位放样，提升外业作业效率。\"},{\"id\":\"c1dc89f26aa902e8031a2446592822fc\",\"title\":\"司南面测量\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"基础测量\",\"intro\":\"司南 RTK 面测量，测量大师采集地块边界拐点自动构面，实时计算面积周长，保存面要素，完成土地堆场等面状测绘作业。\"},{\"id\":\"c31d1f8a6aa950b8000206cb0e113175\",\"title\":\"千寻仪器点测量\",\"brand\":\"千寻\",\"model\":\"\",\"tags\":\"基础测绘\",\"intro\":\"千寻 RTK 点测量实操讲解，，现场采集地物点，自动记录坐标、点名与属性，外业测绘入门操作。\"},{\"id\":\"d32b92d06aa8b4d401f036f500b7f489\",\"title\":\"中海达rtk线测量实操\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"基础测量\",\"intro\":\"中海达 RTK 线测量教程！边线采集、测量线长实操，测绘外业线要素测量新手教学。\"},{\"id\":\"d32b92d06aa8c17001f1213444b6d8e0\",\"title\":\"中海达rtk面测量实操\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"\",\"intro\":\"中海达 RTK 面测量实操教学，Hi‑Survey 手簿采集边界点，自动计算面积周长，工地测绘简单易懂。\"},{\"id\":\"ff49d0d36acdd6c5006156bd2b258871\",\"title\":\"南方仪器新建项目及参数计算（求转换参数）\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"\",\"intro\":\"南方 RTK 工程之星新建项目，录入椭球与中央子午线，现场采集控制点，输入已知坐标，求解四参数 + 高程拟合，完成大地坐标转施工坐标系，用于测量放样。\"}]}",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "rerank_c1": {
+        "status": "OK",
+        "reason": "",
+        "json_ok": true,
+        "coverage": 1,
+        "order": [
+          "37138adf6aa148aa01b7e6f0296e7f92",
+          "37138adf6aa8b330022ebcc46e61c492",
+          "2612439e6aa0d9a3027de8f25cc39db4",
+          "c31d1f8a6aa950b8000206cb0e113175",
+          "7656f58f6acdaa4e0028e8fa5b6018d3",
+          "025756256ac9de0f0000fb366d2a10bf",
+          "2f65da756aec4e0c00bd5af3460accd4",
+          "650815a96aafa5e500701ad512cf3789",
+          "ff49d0d36acdd6c5006156bd2b258871",
+          "2612439e6aa0d5df027dabba60e15ed6",
+          "345cf9926ab49eb4013909814d532a20",
+          "650815a96aafc78300737791465cb258",
+          "7656f58f6accdbf70021023577434562",
+          "95a7b0886ac8c17d012944450298f83f",
+          "7656f58f6ac9e03a0000d559784db0f3",
+          "345cf9926aafabaf00b5db7200724293",
+          "2612439e6aa14a4e0288f6ab1749272b",
+          "37138adf6aa90299023589e72b18c17b",
+          "d32b92d06aa8b4d401f036f500b7f489",
+          "37138adf6aa900e00235378612b8a0e1",
+          "c1dc89f26aa902e8031a2446592822fc",
+          "6d00d0e56aa9511f0002cfd84495d2da",
+          "d32b92d06aa8c17001f1213444b6d8e0"
+        ],
+        "constraint": "json_schema",
+        "call_count": 1,
+        "calls": [
+          {
+            "status": "OK",
+            "reason": "",
+            "prompt_tokens": 2120,
+            "completion_tokens": 469,
+            "latency_ms": 5930,
+            "response_model": "hy3",
+            "finish_reason": "stop",
+            "constraint": "json_schema",
+            "input_sha256": "3ce3bc63662496394ef5a11e775bd459f0efb87af3657637d82c18b0cb3f7962",
+            "params": {
+              "model": "hy3",
+              "temperature": 0,
+              "max_tokens": null,
+              "thinking": {
+                "type": "disabled"
+              },
+              "response_format": "json_schema"
+            },
+            "content": "{\"order\": [\"37138adf6aa148aa01b7e6f0296e7f92\", \"37138adf6aa8b330022ebcc46e61c492\", \"2612439e6aa0d9a3027de8f25cc39db4\", \"c31d1f8a6aa950b8000206cb0e113175\", \"7656f58f6acdaa4e0028e8fa5b6018d3\", \"025756256ac9de0f0000fb366d2a10bf\", \"2f65da756aec4e0c00bd5af3460accd4\", \"650815a96aafa5e500701ad512cf3789\", \"ff49d0d36acdd6c5006156bd2b258871\", \"2612439e6aa0d5df027dabba60e15ed6\", \"345cf9926ab49eb4013909814d532a20\", \"650815a96aafc78300737791465cb258\", \"7656f58f6accdbf70021023577434562\", \"95a7b0886ac8c17d012944450298f83f\", \"7656f58f6ac9e03a0000d559784db0f3\", \"345cf9926aafabaf00b5db7200724293\", \"2612439e6aa14a4e0288f6ab1749272b\", \"37138adf6aa90299023589e72b18c17b\", \"d32b92d06aa8b4d401f036f500b7f489\", \"37138adf6aa900e00235378612b8a0e1\", \"c1dc89f26aa902e8031a2446592822fc\", \"6d00d0e56aa9511f0002cfd84495d2da\", \"d32b92d06aa8c17001f1213444b6d8e0\"]}"
+          }
+        ],
+        "prompt_tokens": 2120,
+        "completion_tokens": 469,
+        "latency_ms": 5930,
+        "content_excerpt": "{\"order\": [\"37138adf6aa148aa01b7e6f0296e7f92\", \"37138adf6aa8b330022ebcc46e61c492\", \"2612439e6aa0d9a3027de8f25cc39db4\", \"c31d1f8a6aa950b8000206cb0e113175\", \"7656f58f6acdaa4e0028e8fa5b6018d3\", \"025756256ac9de0f0000fb366d2a10bf\", \"2f65da756aec4e0c00bd5af3460accd4\", \"650815a96aafa5e500701ad512cf3789\", \"ff49d0d36acdd6c5006156bd2b258871\", \"2612439e6aa0d5df027dabba60e15ed6\", \"345cf9926ab49eb4013909814d532a20\", \"650815a96aafc78300737791465cb258\", \"7656f58f6accdbf70021023577434562\", \"95a7b0886ac8c17d0129",
+        "raw_content": "{\"order\": [\"37138adf6aa148aa01b7e6f0296e7f92\", \"37138adf6aa8b330022ebcc46e61c492\", \"2612439e6aa0d9a3027de8f25cc39db4\", \"c31d1f8a6aa950b8000206cb0e113175\", \"7656f58f6acdaa4e0028e8fa5b6018d3\", \"025756256ac9de0f0000fb366d2a10bf\", \"2f65da756aec4e0c00bd5af3460accd4\", \"650815a96aafa5e500701ad512cf3789\", \"ff49d0d36acdd6c5006156bd2b258871\", \"2612439e6aa0d5df027dabba60e15ed6\", \"345cf9926ab49eb4013909814d532a20\", \"650815a96aafc78300737791465cb258\", \"7656f58f6accdbf70021023577434562\", \"95a7b0886ac8c17d012944450298f83f\", \"7656f58f6ac9e03a0000d559784db0f3\", \"345cf9926aafabaf00b5db7200724293\", \"2612439e6aa14a4e0288f6ab1749272b\", \"37138adf6aa90299023589e72b18c17b\", \"d32b92d06aa8b4d401f036f500b7f489\", \"37138adf6aa900e00235378612b8a0e1\", \"c1dc89f26aa902e8031a2446592822fc\", \"6d00d0e56aa9511f0002cfd84495d2da\", \"d32b92d06aa8c17001f1213444b6d8e0\"]}",
+        "response_model": "hy3",
+        "candidate_ids": [
+          "025756256ac9de0f0000fb366d2a10bf",
+          "2612439e6aa0d5df027dabba60e15ed6",
+          "2612439e6aa0d9a3027de8f25cc39db4",
+          "2612439e6aa14a4e0288f6ab1749272b",
+          "2f65da756aec4e0c00bd5af3460accd4",
+          "345cf9926aafabaf00b5db7200724293",
+          "345cf9926ab49eb4013909814d532a20",
+          "37138adf6aa148aa01b7e6f0296e7f92",
+          "37138adf6aa8b330022ebcc46e61c492",
+          "37138adf6aa900e00235378612b8a0e1",
+          "37138adf6aa90299023589e72b18c17b",
+          "650815a96aafa5e500701ad512cf3789",
+          "650815a96aafc78300737791465cb258",
+          "6d00d0e56aa9511f0002cfd84495d2da",
+          "7656f58f6ac9e03a0000d559784db0f3",
+          "7656f58f6accdbf70021023577434562",
+          "7656f58f6acdaa4e0028e8fa5b6018d3",
+          "95a7b0886ac8c17d012944450298f83f",
+          "c1dc89f26aa902e8031a2446592822fc",
+          "c31d1f8a6aa950b8000206cb0e113175",
+          "d32b92d06aa8b4d401f036f500b7f489",
+          "d32b92d06aa8c17001f1213444b6d8e0",
+          "ff49d0d36acdd6c5006156bd2b258871"
+        ],
+        "system_prompt": "你是测量仪器讲解视频的重排序器。\n只能使用给定候选，不能新增、删除或改写视频编号。\n按与用户原句的相关程度从高到低排列。\n只输出一个 JSON 对象，形如 {\"order\":[\"视频编号\"]}。\norder 必须包含且只包含给定编号，每个编号出现一次。",
+        "user_message": "{\"query\":\"RTK点测量\",\"candidates\":[{\"id\":\"025756256ac9de0f0000fb366d2a10bf\",\"title\":\"南方RTK点放样\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"\",\"intro\":\"南方 RTK 搭配工程之星软件实现点放样，可手动输入或导入坐标，手簿实时显示方向、距离指引移动，固定解下厘米级定位，适合工地放线、地形点位标定。\"},{\"id\":\"2612439e6aa0d5df027dabba60e15ed6\",\"title\":\"中海达rtk新建项目及参数计算\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"新建项目与参数计算\",\"intro\":\"中海达 RTK 在 Hi‑Survey 新建项目，设置椭球与投影参数获取当地中央子午线，采集控制点添加对应点，解算四参数或高程拟合，完成坐标转换，保障外业测量放样精度。\"},{\"id\":\"2612439e6aa0d9a3027de8f25cc39db4\",\"title\":\"司南点测量\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"基础测量\",\"intro\":\"司南 RTK 点测量，测量大师配置好坐标参数，实地采集点位并录入属性信息，实时保存坐标成果，完成地形地物外业数据采集。\"},{\"id\":\"2612439e6aa14a4e0288f6ab1749272b\",\"title\":\"南方线测量\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"基础测量\",\"intro\":\"南方 RTK 线测量，工程之星选取边界或断面线，沿线采集特征点，自动生成线要素，实时查看里程偏距，高效完成道路、地籍线状测绘作业。\"},{\"id\":\"2f65da756aec4e0c00bd5af3460accd4\",\"title\":\"华测RTK新建项目和参数计算\",\"brand\":\"华测\",\"model\":\"\",\"tags\":\"\",\"intro\":\"华测这期讲RTK新建项目和参数计算。连接仪器达固定解，新建项目并获取中央子午线。输入控制点，点测量复测，点校正匹配已知点与测量点，设高程拟合后应用参数。\"},{\"id\":\"345cf9926aafabaf00b5db7200724293\",\"title\":\"千寻仪器线测量\",\"brand\":\"千寻\",\"model\":\"\",\"tags\":\"\",\"intro\":\"千寻 GNSS 手簿测折线实操，固定解状态采集拐点，自动连线，可测道路、边线、沟渠，现场直接保存线路数据，测绘外业必学。\"},{\"id\":\"345cf9926ab49eb4013909814d532a20\",\"title\":\"司南RTK仪器实景点放样AR点放样\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"\",\"intro\":\"司南 RTK 实景点放样，依托摄像头实现 AR 实景叠加，实景画面直接标注放样点位，结合惯导与卫星定位，直观导航，完成厘米级点位放样作业。\"},{\"id\":\"37138adf6aa148aa01b7e6f0296e7f92\",\"title\":\"南方点测量\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"\",\"intro\":\"南方 RTK 点测量，工程之星设置好坐标系统，采集点位并录入属性，实时记录坐标保存成果，用于地形、地物点外业数据采集。\"},{\"id\":\"37138adf6aa8b330022ebcc46e61c492\",\"title\":\"中海达rtk点测量\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"基础测量\",\"intro\":\"中海达仪器通用，中海达 RTK 点测量实操教程！测量采点完整演示，固定解采集，工地测绘基础操作。\"},{\"id\":\"37138adf6aa900e00235378612b8a0e1\",\"title\":\"南方面测量\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"基础测量\",\"intro\":\"南方 RTK 面测量，工程之星采集地块边界拐点自动构面，实时计算面积周长，保存面要素，高效完成土地确权、堆场等面状测绘作业。\"},{\"id\":\"37138adf6aa90299023589e72b18c17b\",\"title\":\"司南线测量\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"基础测量\",\"intro\":\"司南 RTK 线测量，测量大师沿地物采集特征点生成线要素，实时查看里程与偏距，高效开展道路、管线等地物线状测绘工作。\"},{\"id\":\"650815a96aafa5e500701ad512cf3789\",\"title\":\"司南新建项目以及参数计算\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"\",\"intro\":\"司南新建项目以及参数计算\\n司南 RTK 万象手簿新建项目与参数计算实操，录入控制点、现场采点，计算参数，工地测绘新手一看就会。\"},{\"id\":\"650815a96aafc78300737791465cb258\",\"title\":\"中海达实景点放样\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"\",\"intro\":\"中海达影像 RTK 实景 AR 点放样，Hi-Survey 手簿开启实景，虚拟点位叠加实景画面，直观导航找点，工地施工放样效率更高。\"},{\"id\":\"6d00d0e56aa9511f0002cfd84495d2da\",\"title\":\"千寻仪器面测量\",\"brand\":\"千寻\",\"model\":\"\",\"tags\":\"基础测量\",\"intro\":\"千寻仪器本期讲解RTK面测量操作。连接手簿并调整至固定状态，点击测量栏开启面测量，确保手部感高与实际感高一致，开启倾斜测量并输入实际感高。采集过程中保持右上角固定解状态，测点完成后点击“完成”查看数据，进入面库查看测量面详情。\"},{\"id\":\"7656f58f6ac9e03a0000d559784db0f3\",\"title\":\"南方仪器CAD点放样\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"\",\"intro\":\"南方 RTK 工程之星可导入 DWG/DXF 图纸，在平面图纸上选取目标点位放样，手簿显示坐标、方位与距离，无需提前提取坐标，完成工地点位放线作业。\"},{\"id\":\"7656f58f6accdbf70021023577434562\",\"title\":\"千寻仪器AR实景点放样\",\"brand\":\"千寻\",\"model\":\"\",\"tags\":\"\",\"intro\":\"千寻 AR 实景点放样，依托测呗 APP，将设计点位叠加在实景画面，配合千寻厘米级星地增强定位，屏幕直观指引方向，现场快速找到放样点打桩，降低识图难度。\"},{\"id\":\"7656f58f6acdaa4e0028e8fa5b6018d3\",\"title\":\"千寻rtk测绘仪器点放样\",\"brand\":\"千寻\",\"model\":\"\",\"tags\":\"\",\"intro\":\"千寻仪器点放样，在测呗 APP 导入坐标或 CAD 点位，依托千寻厘米级星地增强服务，直观指引方向距离，支持语音播报，快速抵达点位完成工程施工放样。\"},{\"id\":\"95a7b0886ac8c17d012944450298f83f\",\"title\":\"南方仪器实景点放样\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"\",\"intro\":\"南方 RTK 实景点放样，融合惯导与影像技术，图纸叠加实景画面，箭头指引点位，直观快速完成厘米级点位放样，提升外业作业效率。\"},{\"id\":\"c1dc89f26aa902e8031a2446592822fc\",\"title\":\"司南面测量\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"基础测量\",\"intro\":\"司南 RTK 面测量，测量大师采集地块边界拐点自动构面，实时计算面积周长，保存面要素，完成土地堆场等面状测绘作业。\"},{\"id\":\"c31d1f8a6aa950b8000206cb0e113175\",\"title\":\"千寻仪器点测量\",\"brand\":\"千寻\",\"model\":\"\",\"tags\":\"基础测绘\",\"intro\":\"千寻 RTK 点测量实操讲解，，现场采集地物点，自动记录坐标、点名与属性，外业测绘入门操作。\"},{\"id\":\"d32b92d06aa8b4d401f036f500b7f489\",\"title\":\"中海达rtk线测量实操\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"基础测量\",\"intro\":\"中海达 RTK 线测量教程！边线采集、测量线长实操，测绘外业线要素测量新手教学。\"},{\"id\":\"d32b92d06aa8c17001f1213444b6d8e0\",\"title\":\"中海达rtk面测量实操\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"\",\"intro\":\"中海达 RTK 面测量实操教学，Hi‑Survey 手簿采集边界点，自动计算面积周长，工地测绘简单易懂。\"},{\"id\":\"ff49d0d36acdd6c5006156bd2b258871\",\"title\":\"南方仪器新建项目及参数计算（求转换参数）\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"\",\"intro\":\"南方 RTK 工程之星新建项目，录入椭球与中央子午线，现场采集控制点，输入已知坐标，求解四参数 + 高程拟合，完成大地坐标转施工坐标系，用于测量放样。\"}]}",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        }
+      }
+    },
+    {
+      "query": {
+        "query_id": "Q042",
+        "query": "项目参数在哪里设置？",
+        "query_type": "NATURAL_LANGUAGE",
+        "expected_match": "Yes",
+        "scale": "small",
+        "keyword_count": "0",
+        "rag_count": "0",
+        "pool_b": "0"
+      },
+      "pool_b": 0,
+      "pool_c1": 0,
+      "recall": {
+        "status": "OK",
+        "reason": "OK_EMPTY",
+        "json_ok": true,
+        "calls": [
+          {
+            "status": "OK",
+            "finish_reason": "tool_calls",
+            "message_keys": [
+              "content",
+              "reasoning_content",
+              "role",
+              "tool_calls"
+            ],
+            "structured_tool_calls": 3,
+            "markup_tool_calls": 0,
+            "prompt_tokens": 352,
+            "completion_tokens": 261,
+            "latency_ms": 3815,
+            "response_model": "hy3",
+            "content": "",
+            "reasoning_content": "用户问\"项目参数在哪里设置？\"，我需要改写成更短的词来调用 find_videos。\n\n\"项目参数在哪里设置\" 可以改写成 \"项目参数设置\" 或 \"参数设置\"。\n\n根据提示，把原句改写成更短的词。比如\"怎么设置账号\"收成\"账号设置\"。\n\n所以\"项目参数在哪里设置\"可以收成\"项目参数设置\"或\"参数设置\"。\n\n我应该多次调用 find_videos，用不同的短查询。\n\n让我先试试\"项目参数设置\"和\"参数设置\"。\n\n实际上，我应该思考\"项目参数在哪里设置\"的核心：\n- \"项目参数设置\"\n- \"参数设置\"\n- \"项目设置\"\n\n让我用多个短查询并行调用。\n\n根据指示，可以把原句改写成更短的词，多次调用 find_videos。独立的调用可以放在同一个block里。\n\n让我尝试：\n1. \"项目参数设置\"\n2. \"参数设置\"\n3. \"项目设置\"\n\n我先并行调用这几个"
+          },
+          {
+            "status": "OK",
+            "finish_reason": "stop",
+            "message_keys": [
+              "content",
+              "reasoning_content",
+              "role"
+            ],
+            "structured_tool_calls": 0,
+            "markup_tool_calls": 0,
+            "prompt_tokens": 214,
+            "completion_tokens": 126,
+            "latency_ms": 2329,
+            "response_model": "hy3",
+            "content": "[]",
+            "reasoning_content": "用户问“项目参数在哪里设置？”，我改写成更短的词进行了三次查找：\n1. 项目参数设置 -> 空\n2. 参数设置 -> 空\n3. 项目设置 -> 空\n\n没有找到任何视频。根据指令：“找齐或次数用尽后，最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。id 必须来自本轮 find_videos 返回的卡片，不要自己编。”\n\n既然返回的卡片都是空的，那么相关的视频 id 列表就是空数组。\n\n最后一轮只输出一个 JSON 数组。\n所以是 []"
+          }
+        ],
+        "call_count": 2,
+        "stages": [
+          {
+            "phase": "model_request",
+            "turn": 1,
+            "remaining_ms": 20000,
+            "latency_ms": 3815,
+            "outcome": "OK",
+            "finish_reason": "tool_calls",
+            "structured_tool_calls": 3,
+            "markup_tool_calls": 0
+          },
+          {
+            "phase": "tool_execute",
+            "turn": 1,
+            "tool_call_id": "chatcmpl-tool-a9de3e4d7dddd605",
+            "query": "项目参数设置",
+            "latency_ms": 0,
+            "outcome": "OK",
+            "returned": 0
+          },
+          {
+            "turn": 1,
+            "executed": true,
+            "reason": "",
+            "phase": "tool_result",
+            "tool_call_id": "chatcmpl-tool-a9de3e4d7dddd605",
+            "latency_ms": 0
+          },
+          {
+            "phase": "tool_execute",
+            "turn": 1,
+            "tool_call_id": "chatcmpl-tool-9558676a223cf65b",
+            "query": "参数设置",
+            "latency_ms": 0,
+            "outcome": "OK",
+            "returned": 0
+          },
+          {
+            "turn": 1,
+            "executed": true,
+            "reason": "",
+            "phase": "tool_result",
+            "tool_call_id": "chatcmpl-tool-9558676a223cf65b",
+            "latency_ms": 0
+          },
+          {
+            "phase": "tool_execute",
+            "turn": 1,
+            "tool_call_id": "chatcmpl-tool-ba00b6baecf4494b",
+            "query": "项目设置",
+            "latency_ms": 0,
+            "outcome": "OK",
+            "returned": 0
+          },
+          {
+            "turn": 1,
+            "executed": true,
+            "reason": "",
+            "phase": "tool_result",
+            "tool_call_id": "chatcmpl-tool-ba00b6baecf4494b",
+            "latency_ms": 0
+          },
+          {
+            "phase": "model_request",
+            "turn": 2,
+            "remaining_ms": 16185,
+            "latency_ms": 2329,
+            "outcome": "OK",
+            "finish_reason": "stop",
+            "structured_tool_calls": 0,
+            "markup_tool_calls": 0
+          }
+        ],
+        "protocol": {
+          "pairs": [
+            {
+              "tool_call_id": "chatcmpl-tool-a9de3e4d7dddd605",
+              "answered": true
+            },
+            {
+              "tool_call_id": "chatcmpl-tool-9558676a223cf65b",
+              "answered": true
+            },
+            {
+              "tool_call_id": "chatcmpl-tool-ba00b6baecf4494b",
+              "answered": true
+            }
+          ],
+          "unanswered": []
+        },
+        "unanswered": 0,
+        "tool_calls": [
+          {
+            "query": "项目参数设置",
+            "tool_call_id": "chatcmpl-tool-a9de3e4d7dddd605",
+            "executed": true,
+            "reason": "",
+            "execute_ms": 0,
+            "card_cap": 8,
+            "video_order": "video_id_asc",
+            "returned": 0,
+            "cards": []
+          },
+          {
+            "query": "参数设置",
+            "tool_call_id": "chatcmpl-tool-9558676a223cf65b",
+            "executed": true,
+            "reason": "",
+            "execute_ms": 0,
+            "card_cap": 8,
+            "video_order": "video_id_asc",
+            "returned": 0,
+            "cards": []
+          },
+          {
+            "query": "项目设置",
+            "tool_call_id": "chatcmpl-tool-ba00b6baecf4494b",
+            "executed": true,
+            "reason": "",
+            "execute_ms": 0,
+            "card_cap": 8,
+            "video_order": "video_id_asc",
+            "returned": 0,
+            "cards": []
+          }
+        ],
+        "executed": 3,
+        "model_requests": 2,
+        "model_ids": [],
+        "accepted_ids": [],
+        "seen_card_ids": [],
+        "new_ids": [],
+        "nudged": false,
+        "final_content": "[]",
+        "prompt_tokens": 566,
+        "completion_tokens": 387,
+        "latency_ms": 6145,
+        "timeout_turn": ""
+      },
+      "rerank_b": {
+        "status": "SKIPPED",
+        "reason": "SKIPPED",
+        "json_ok": false,
+        "coverage": "",
+        "order": [],
+        "call_count": 0,
+        "calls": [],
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "latency_ms": 0,
+        "response_model": "",
+        "content_excerpt": "",
+        "raw_content": "",
+        "candidate_ids": []
+      },
+      "rerank_c1": {
+        "status": "SKIPPED",
+        "reason": "SKIPPED",
+        "json_ok": false,
+        "coverage": "",
+        "order": [],
+        "call_count": 0,
+        "calls": [],
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "latency_ms": 0,
+        "response_model": "",
+        "content_excerpt": "",
+        "raw_content": "",
+        "candidate_ids": []
+      }
+    },
+    {
+      "query": {
+        "query_id": "Q074",
+        "query": "图纸底图怎么校正？",
+        "query_type": "NATURAL_LANGUAGE",
+        "expected_match": "Yes",
+        "scale": "median",
+        "keyword_count": "0",
+        "rag_count": "1",
+        "pool_b": "1"
+      },
+      "pool_b": 1,
+      "pool_c1": 1,
+      "recall": {
+        "status": "OK",
+        "reason": "OK_EMPTY",
+        "json_ok": true,
+        "calls": [
+          {
+            "status": "OK",
+            "finish_reason": "tool_calls",
+            "message_keys": [
+              "content",
+              "reasoning_content",
+              "role",
+              "tool_calls"
+            ],
+            "structured_tool_calls": 3,
+            "markup_tool_calls": 0,
+            "prompt_tokens": 353,
+            "completion_tokens": 245,
+            "latency_ms": 3449,
+            "response_model": "hy3",
+            "content": "",
+            "reasoning_content": "用户问：\"图纸底图怎么校正？\"\n\n我需要把原句改写成更短的词，多次调用 find_videos。find_videos 只认整句连续出现，把「怎么设置账号」收成「账号设置」才查得到。\n\n原句：\"图纸底图怎么校正？\"\n改写短查询：可以是「底图校正」或「图纸校正」或「底图校准」。\n\n让我尝试几个查询：\n1. \"底图校正\"\n2. \"图纸校正\"\n3. \"底图校准\"\n4. \"图纸校准\"\n\n这些查询之间可能有重叠，但我应该尝试不同的改写来覆盖更多可能。\n\n让我先调用几个不同的查询。由于它们之间没有依赖关系，我可以在同一个block里调用多个。\n\n实际上，我应该考虑不同的改写方式：\n- \"底图校正\"\n- \"底图校准\"\n- \"图纸校正\"\n\n让我并行调用这些"
+          },
+          {
+            "status": "OK",
+            "finish_reason": "stop",
+            "message_keys": [
+              "content",
+              "reasoning_content",
+              "role"
+            ],
+            "structured_tool_calls": 0,
+            "markup_tool_calls": 1,
+            "prompt_tokens": 216,
+            "completion_tokens": 252,
+            "latency_ms": 3953,
+            "response_model": "hy3",
+            "content": "<tool_calls:6124c78e>\n<tool_call:6124c78e>find_videos<tool_sep:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n<arg_value:6124c78e>图纸底图</arg_value:6124c78e>\n</tool_call:6124c78e>\n<tool_call:6124c78e>find_videos</arg_value:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n<arg_key:6124c78e>校正底图</arg_value:6124c78e>\n</tool_call:6124c78e>\n<tool_call:6124c78e>find_videos</arg_value:6124c78e>\n<arg_key:6124c78e>query</arg_value:6124c78e>\n<arg_key:6124c78e>地图校正</arg_value:6124c78e>\n</tool_call:6124c78e>\n<tool_call:6124c78e>find_videos</arg_value:6124c78e>\n<arg_key:6124c78e>query</arg_value:6124c78e>\n<arg_key:6124c78e>影像校正</arg_value:6124c78e>\n</tool_call:6124c78e>\n</tool_calls:6124c78e>",
+            "reasoning_content": "用户问“图纸底图怎么校正？”，我改写了几个短词去查询，但都返回空。\n\n我需要尝试更多相关的短词。\n可能的改写：\n- 图纸底图\n- 图纸纠正\n- 底图纠正\n- 图像校正\n- 图纸对齐\n- 底图对齐\n- 测绘校正\n- 图纸变形\n\n让我再试几组。\n指令说：不要闲聊。找齐或次数用尽后，最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。id 必须来自本轮 find_videos 返回的卡片，不要自己编。\n\n目前三次调用都返回空，我可以再调用几次找找。\n比如：\n- 图纸底图\n- 校正底图\n- 地图校正\n- 影像校正\n\n试一下。"
+          },
+          {
+            "status": "OK",
+            "finish_reason": "stop",
+            "message_keys": [
+              "content",
+              "reasoning_content",
+              "role"
+            ],
+            "structured_tool_calls": 0,
+            "markup_tool_calls": 0,
+            "prompt_tokens": 280,
+            "completion_tokens": 64,
+            "latency_ms": 2146,
+            "response_model": "hy3",
+            "content": "[]",
+            "reasoning_content": "次数用尽，最后一轮只输出一个 JSON 数组，元素是我认定相关的视频 id。\n这一轮 find_videos 返回的卡片都是空的（cards: []），没有返回任何视频 id。\n所以相关的视频 id 数组为空。\n\n最后一轮只输出 JSON 数组。\n[]"
+          }
+        ],
+        "call_count": 3,
+        "stages": [
+          {
+            "phase": "model_request",
+            "turn": 1,
+            "remaining_ms": 20000,
+            "latency_ms": 3449,
+            "outcome": "OK",
+            "finish_reason": "tool_calls",
+            "structured_tool_calls": 3,
+            "markup_tool_calls": 0
+          },
+          {
+            "phase": "tool_execute",
+            "turn": 1,
+            "tool_call_id": "chatcmpl-tool-ba440839fc9f1485",
+            "query": "底图校正",
+            "latency_ms": 0,
+            "outcome": "OK",
+            "returned": 0
+          },
+          {
+            "turn": 1,
+            "executed": true,
+            "reason": "",
+            "phase": "tool_result",
+            "tool_call_id": "chatcmpl-tool-ba440839fc9f1485",
+            "latency_ms": 0
+          },
+          {
+            "phase": "tool_execute",
+            "turn": 1,
+            "tool_call_id": "chatcmpl-tool-9b3139c27164f1ac",
+            "query": "图纸校正",
+            "latency_ms": 0,
+            "outcome": "OK",
+            "returned": 0
+          },
+          {
+            "turn": 1,
+            "executed": true,
+            "reason": "",
+            "phase": "tool_result",
+            "tool_call_id": "chatcmpl-tool-9b3139c27164f1ac",
+            "latency_ms": 0
+          },
+          {
+            "phase": "tool_execute",
+            "turn": 1,
+            "tool_call_id": "chatcmpl-tool-93a638e9eea7603f",
+            "query": "底图校准",
+            "latency_ms": 0,
+            "outcome": "OK",
+            "returned": 0
+          },
+          {
+            "turn": 1,
+            "executed": true,
+            "reason": "",
+            "phase": "tool_result",
+            "tool_call_id": "chatcmpl-tool-93a638e9eea7603f",
+            "latency_ms": 0
+          },
+          {
+            "phase": "model_request",
+            "turn": 2,
+            "remaining_ms": 16550,
+            "latency_ms": 3953,
+            "outcome": "OK",
+            "finish_reason": "stop",
+            "structured_tool_calls": 0,
+            "markup_tool_calls": 1
+          },
+          {
+            "turn": 2,
+            "executed": false,
+            "reason": "BUDGET_EXHAUSTED",
+            "phase": "tool_result",
+            "tool_call_id": "markup-1",
+            "latency_ms": 0
+          },
+          {
+            "phase": "model_request",
+            "turn": 3,
+            "remaining_ms": 12596,
+            "latency_ms": 2146,
+            "outcome": "OK",
+            "finish_reason": "stop",
+            "structured_tool_calls": 0,
+            "markup_tool_calls": 0
+          }
+        ],
+        "protocol": {
+          "pairs": [
+            {
+              "tool_call_id": "chatcmpl-tool-ba440839fc9f1485",
+              "answered": true
+            },
+            {
+              "tool_call_id": "chatcmpl-tool-9b3139c27164f1ac",
+              "answered": true
+            },
+            {
+              "tool_call_id": "chatcmpl-tool-93a638e9eea7603f",
+              "answered": true
+            },
+            {
+              "tool_call_id": "markup-1",
+              "answered": true
+            }
+          ],
+          "unanswered": []
+        },
+        "unanswered": 0,
+        "tool_calls": [
+          {
+            "query": "底图校正",
+            "tool_call_id": "chatcmpl-tool-ba440839fc9f1485",
+            "executed": true,
+            "reason": "",
+            "execute_ms": 0,
+            "card_cap": 8,
+            "video_order": "video_id_asc",
+            "returned": 0,
+            "cards": []
+          },
+          {
+            "query": "图纸校正",
+            "tool_call_id": "chatcmpl-tool-9b3139c27164f1ac",
+            "executed": true,
+            "reason": "",
+            "execute_ms": 0,
+            "card_cap": 8,
+            "video_order": "video_id_asc",
+            "returned": 0,
+            "cards": []
+          },
+          {
+            "query": "底图校准",
+            "tool_call_id": "chatcmpl-tool-93a638e9eea7603f",
+            "executed": true,
+            "reason": "",
+            "execute_ms": 0,
+            "card_cap": 8,
+            "video_order": "video_id_asc",
+            "returned": 0,
+            "cards": []
+          },
+          {
+            "query": "图纸底图",
+            "tool_call_id": "markup-1",
+            "executed": false,
+            "reason": "BUDGET_EXHAUSTED",
+            "execute_ms": 0,
+            "returned": 0,
+            "cards": []
+          }
+        ],
+        "executed": 3,
+        "model_requests": 3,
+        "model_ids": [],
+        "accepted_ids": [],
+        "seen_card_ids": [],
+        "new_ids": [],
+        "nudged": false,
+        "final_content": "[]",
+        "prompt_tokens": 849,
+        "completion_tokens": 561,
+        "latency_ms": 9551,
+        "timeout_turn": ""
+      },
+      "rerank_b": {
+        "status": "SKIPPED",
+        "reason": "SKIPPED",
+        "json_ok": false,
+        "coverage": "",
+        "order": [],
+        "call_count": 0,
+        "calls": [],
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "latency_ms": 0,
+        "response_model": "",
+        "content_excerpt": "",
+        "raw_content": "",
+        "candidate_ids": []
+      },
+      "rerank_c1": {
+        "status": "SKIPPED",
+        "reason": "SKIPPED",
+        "json_ok": false,
+        "coverage": "",
+        "order": [],
+        "call_count": 0,
+        "calls": [],
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "latency_ms": 0,
+        "response_model": "",
+        "content_excerpt": "",
+        "raw_content": "",
+        "candidate_ids": []
+      }
+    },
+    {
+      "query": {
+        "query_id": "Q059",
+        "query": "怎么用实景画面找放样点？",
+        "query_type": "NATURAL_LANGUAGE",
+        "expected_match": "Yes",
+        "scale": "large",
+        "keyword_count": "0",
+        "rag_count": "14",
+        "pool_b": "14"
+      },
+      "pool_b": 14,
+      "pool_c1": 14,
+      "recall": {
+        "status": "FAILED",
+        "reason": "TIMEOUT",
+        "json_ok": false,
+        "calls": [
+          {
+            "status": "OK",
+            "finish_reason": "tool_calls",
+            "message_keys": [
+              "content",
+              "reasoning_content",
+              "role",
+              "tool_calls"
+            ],
+            "structured_tool_calls": 4,
+            "markup_tool_calls": 0,
+            "prompt_tokens": 356,
+            "completion_tokens": 291,
+            "latency_ms": 3681,
+            "response_model": "hy3",
+            "content": "",
+            "reasoning_content": "用户问：\"怎么用实景画面找放样点？\"\n\n我需要把这个句子改写成更短的词语，多次调用 find_videos。\n\n原句：\"怎么用实景画面找放样点？\"\n\n可以拆分成几个短查询：\n- \"实景画面\" \n- \"放样点\"\n- \"实景放样\"\n- \"找放样点\"\n\n让我想想合适的短词。根据规则，要把\"怎么设置账号\"收成\"账号设置\"才查得到。所以应该把动词名词化，变成名词短语。\n\n\"怎么用实景画面找放样点\" → 可以拆分为：\n- \"实景画面\"\n- \"放样点\"\n- \"实景放样\"\n- \"找放样点\"\n- \"实景找点\"\n\n我应该多次调用 find_videos，这些调用之间没有依赖关系，所以可以放在同一个block里。\n\n让我尝试：\n1. \"实景画面\"\n2. \"放样点\"\n3. \"实景放样\"\n4. \"找放样点\"\n\n这些都是独立的查询，可以并行调用。"
+          },
+          {
+            "status": "FAILED",
+            "reason": "TIMEOUT",
+            "phase": "model_request",
+            "prompt_tokens": "",
+            "completion_tokens": "",
+            "latency_ms": 16320
+          }
+        ],
+        "call_count": 2,
+        "stages": [
+          {
+            "phase": "model_request",
+            "turn": 1,
+            "remaining_ms": 20000,
+            "latency_ms": 3681,
+            "outcome": "OK",
+            "finish_reason": "tool_calls",
+            "structured_tool_calls": 4,
+            "markup_tool_calls": 0
+          },
+          {
+            "phase": "tool_execute",
+            "turn": 1,
+            "tool_call_id": "chatcmpl-tool-b8ce68ca056057c1",
+            "query": "实景画面",
+            "latency_ms": 0,
+            "outcome": "OK",
+            "returned": 4
+          },
+          {
+            "turn": 1,
+            "executed": true,
+            "reason": "",
+            "phase": "tool_result",
+            "tool_call_id": "chatcmpl-tool-b8ce68ca056057c1",
+            "latency_ms": 0
+          },
+          {
+            "phase": "tool_execute",
+            "turn": 1,
+            "tool_call_id": "chatcmpl-tool-a19b5ad522e04428",
+            "query": "放样点",
+            "latency_ms": 0,
+            "outcome": "OK",
+            "returned": 8
+          },
+          {
+            "turn": 1,
+            "executed": true,
+            "reason": "",
+            "phase": "tool_result",
+            "tool_call_id": "chatcmpl-tool-a19b5ad522e04428",
+            "latency_ms": 0
+          },
+          {
+            "phase": "tool_execute",
+            "turn": 1,
+            "tool_call_id": "chatcmpl-tool-a24783c5e6e2e21c",
+            "query": "实景放样",
+            "latency_ms": 0,
+            "outcome": "OK",
+            "returned": 5
+          },
+          {
+            "turn": 1,
+            "executed": true,
+            "reason": "",
+            "phase": "tool_result",
+            "tool_call_id": "chatcmpl-tool-a24783c5e6e2e21c",
+            "latency_ms": 0
+          },
+          {
+            "turn": 1,
+            "executed": false,
+            "reason": "BUDGET_EXHAUSTED",
+            "phase": "tool_result",
+            "tool_call_id": "chatcmpl-tool-8727f5bef5605e48",
+            "latency_ms": 0
+          },
+          {
+            "phase": "model_request",
+            "turn": 2,
+            "remaining_ms": 16320,
+            "latency_ms": 16320,
+            "outcome": "TIMEOUT"
+          }
+        ],
+        "protocol": {
+          "pairs": [
+            {
+              "tool_call_id": "chatcmpl-tool-b8ce68ca056057c1",
+              "answered": true
+            },
+            {
+              "tool_call_id": "chatcmpl-tool-a19b5ad522e04428",
+              "answered": true
+            },
+            {
+              "tool_call_id": "chatcmpl-tool-a24783c5e6e2e21c",
+              "answered": true
+            },
+            {
+              "tool_call_id": "chatcmpl-tool-8727f5bef5605e48",
+              "answered": true
+            }
+          ],
+          "unanswered": []
+        },
+        "unanswered": 0,
+        "tool_calls": [
+          {
+            "query": "实景画面",
+            "tool_call_id": "chatcmpl-tool-b8ce68ca056057c1",
+            "executed": true,
+            "reason": "",
+            "execute_ms": 0,
+            "card_cap": 8,
+            "video_order": "video_id_asc",
+            "returned": 4,
+            "cards": [
+              {
+                "id": "345cf9926ab49eb4013909814d532a20",
+                "title": "司南RTK仪器实景点放样AR点放样"
+              },
+              {
+                "id": "650815a96aafc78300737791465cb258",
+                "title": "中海达实景点放样"
+              },
+              {
+                "id": "7656f58f6accdbf70021023577434562",
+                "title": "千寻仪器AR实景点放样"
+              },
+              {
+                "id": "95a7b0886ac8c17d012944450298f83f",
+                "title": "南方仪器实景点放样"
+              }
+            ]
+          },
+          {
+            "query": "放样点",
+            "tool_call_id": "chatcmpl-tool-a19b5ad522e04428",
+            "executed": true,
+            "reason": "",
+            "execute_ms": 0,
+            "card_cap": 8,
+            "video_order": "video_id_asc",
+            "returned": 8,
+            "cards": [
+              {
+                "id": "025756256ac9de0f0000fb366d2a10bf",
+                "title": "南方RTK点放样"
+              },
+              {
+                "id": "345cf9926aa94e9200027f73664d7a9c",
+                "title": "司南云盘数据导入"
+              },
+              {
+                "id": "345cf9926ab495c20137a840277ddf80",
+                "title": "中海达 CAD 点AR点放样  实景点放样"
+              },
+              {
+                "id": "345cf9926ab499a601386c5d0996556d",
+                "title": "中海达RTK仪器CAD点放样"
+              },
+              {
+                "id": "345cf9926ab49eb4013909814d532a20",
+                "title": "司南RTK仪器实景点放样AR点放样"
+              },
+              {
+                "id": "5ff1e8726ac700340109e2d6330baad3",
+                "title": "司南仪器CAD实景点放样"
+              },
+              {
+                "id": "650815a96aafc78300737791465cb258",
+                "title": "中海达实景点放样"
+              },
+              {
+                "id": "650815a96ab798ef00fd62ef044df5ff",
+                "title": "司南点放样"
+              }
+            ]
+          },
+          {
+            "query": "实景放样",
+            "tool_call_id": "chatcmpl-tool-a24783c5e6e2e21c",
+            "executed": true,
+            "reason": "",
+            "execute_ms": 0,
+            "card_cap": 8,
+            "video_order": "video_id_asc",
+            "returned": 5,
+            "cards": [
+              {
+                "id": "025756256aca38fc001b486954fdf2ef",
+                "title": "司南仪器如何注册"
+              },
+              {
+                "id": "650815a96aafc78300737791465cb258",
+                "title": "中海达实景点放样"
+              },
+              {
+                "id": "7656f58f6aca2b750003dcff266a28e0",
+                "title": "南方仪器CAD实景点放样"
+              },
+              {
+                "id": "7656f58f6accdbf70021023577434562",
+                "title": "千寻仪器AR实景点放样"
+              },
+              {
+                "id": "d32b92d06aa9003801f5167547131844",
+                "title": "中海达CAD点AR放样"
+              }
+            ]
+          },
+          {
+            "query": "找放样点",
+            "tool_call_id": "chatcmpl-tool-8727f5bef5605e48",
+            "executed": false,
+            "reason": "BUDGET_EXHAUSTED",
+            "execute_ms": 0,
+            "returned": 0,
+            "cards": []
+          }
+        ],
+        "executed": 3,
+        "model_requests": 2,
+        "model_ids": [],
+        "accepted_ids": [],
+        "seen_card_ids": [
+          "345cf9926ab49eb4013909814d532a20",
+          "650815a96aafc78300737791465cb258",
+          "7656f58f6accdbf70021023577434562",
+          "95a7b0886ac8c17d012944450298f83f",
+          "025756256ac9de0f0000fb366d2a10bf",
+          "345cf9926aa94e9200027f73664d7a9c",
+          "345cf9926ab495c20137a840277ddf80",
+          "345cf9926ab499a601386c5d0996556d",
+          "5ff1e8726ac700340109e2d6330baad3",
+          "650815a96ab798ef00fd62ef044df5ff",
+          "025756256aca38fc001b486954fdf2ef",
+          "7656f58f6aca2b750003dcff266a28e0",
+          "d32b92d06aa9003801f5167547131844"
+        ],
+        "new_ids": [],
+        "nudged": false,
+        "final_content": "",
+        "prompt_tokens": "",
+        "completion_tokens": "",
+        "latency_ms": 20002,
+        "timeout_turn": 2
+      },
+      "rerank_b": {
+        "status": "OK",
+        "reason": "",
+        "json_ok": true,
+        "coverage": 1,
+        "order": [
+          "650815a96aafc78300737791465cb258",
+          "345cf9926ab495c20137a840277ddf80",
+          "345cf9926ab49eb4013909814d532a20",
+          "5ff1e8726ac700340109e2d6330baad3",
+          "7656f58f6ac9e03a0000d559784db0f3",
+          "7656f58f6aca2b750003dcff266a28e0",
+          "95a7b0886ac8c17d012944450298f83f",
+          "7656f58f6accdbf70021023577434562",
+          "d32b92d06aa9003801f5167547131844",
+          "025756256ac9de0f0000fb366d2a10bf",
+          "345cf9926ab499a601386c5d0996556d",
+          "650815a96ab798ef00fd62ef044df5ff",
+          "7656f58f6acdaa4e0028e8fa5b6018d3",
+          "f12163ca6ac7012700f720907041fafb"
+        ],
+        "constraint": "json_schema",
+        "call_count": 1,
+        "calls": [
+          {
+            "status": "OK",
+            "reason": "",
+            "prompt_tokens": 1368,
+            "completion_tokens": 268,
+            "latency_ms": 3876,
+            "response_model": "hy3",
+            "finish_reason": "stop",
+            "constraint": "json_schema",
+            "input_sha256": "fe3d6a6eec9b6f171401013d6f2ea9ac67675505fb237f76c24b04d99bab71ac",
+            "params": {
+              "model": "hy3",
+              "temperature": 0,
+              "max_tokens": null,
+              "thinking": {
+                "type": "disabled"
+              },
+              "response_format": "json_schema"
+            },
+            "content": "{\"order\": [\"650815a96aafc78300737791465cb258\", \"345cf9926ab495c20137a840277ddf80\", \"345cf9926ab49eb4013909814d532a20\", \"5ff1e8726ac700340109e2d6330baad3\", \"7656f58f6ac9e03a0000d559784db0f3\", \"7656f58f6aca2b750003dcff266a28e0\", \"95a7b0886ac8c17d012944450298f83f\", \"7656f58f6accdbf70021023577434562\", \"d32b92d06aa9003801f5167547131844\", \"025756256ac9de0f0000fb366d2a10bf\", \"345cf9926ab499a601386c5d0996556d\", \"650815a96ab798ef00fd62ef044df5ff\", \"7656f58f6acdaa4e0028e8fa5b6018d3\", \"f12163ca6ac7012700f720907041fafb\"]}"
+          }
+        ],
+        "prompt_tokens": 1368,
+        "completion_tokens": 268,
+        "latency_ms": 3876,
+        "content_excerpt": "{\"order\": [\"650815a96aafc78300737791465cb258\", \"345cf9926ab495c20137a840277ddf80\", \"345cf9926ab49eb4013909814d532a20\", \"5ff1e8726ac700340109e2d6330baad3\", \"7656f58f6ac9e03a0000d559784db0f3\", \"7656f58f6aca2b750003dcff266a28e0\", \"95a7b0886ac8c17d012944450298f83f\", \"7656f58f6accdbf70021023577434562\", \"d32b92d06aa9003801f5167547131844\", \"025756256ac9de0f0000fb366d2a10bf\", \"345cf9926ab499a601386c5d0996556d\", \"650815a96ab798ef00fd62ef044df5ff\", \"7656f58f6acdaa4e0028e8fa5b6018d3\", \"f12163ca6ac7012700f7",
+        "raw_content": "{\"order\": [\"650815a96aafc78300737791465cb258\", \"345cf9926ab495c20137a840277ddf80\", \"345cf9926ab49eb4013909814d532a20\", \"5ff1e8726ac700340109e2d6330baad3\", \"7656f58f6ac9e03a0000d559784db0f3\", \"7656f58f6aca2b750003dcff266a28e0\", \"95a7b0886ac8c17d012944450298f83f\", \"7656f58f6accdbf70021023577434562\", \"d32b92d06aa9003801f5167547131844\", \"025756256ac9de0f0000fb366d2a10bf\", \"345cf9926ab499a601386c5d0996556d\", \"650815a96ab798ef00fd62ef044df5ff\", \"7656f58f6acdaa4e0028e8fa5b6018d3\", \"f12163ca6ac7012700f720907041fafb\"]}",
+        "response_model": "hy3",
+        "candidate_ids": [
+          "025756256ac9de0f0000fb366d2a10bf",
+          "345cf9926ab495c20137a840277ddf80",
+          "345cf9926ab499a601386c5d0996556d",
+          "345cf9926ab49eb4013909814d532a20",
+          "5ff1e8726ac700340109e2d6330baad3",
+          "650815a96aafc78300737791465cb258",
+          "650815a96ab798ef00fd62ef044df5ff",
+          "7656f58f6ac9e03a0000d559784db0f3",
+          "7656f58f6aca2b750003dcff266a28e0",
+          "7656f58f6accdbf70021023577434562",
+          "7656f58f6acdaa4e0028e8fa5b6018d3",
+          "95a7b0886ac8c17d012944450298f83f",
+          "d32b92d06aa9003801f5167547131844",
+          "f12163ca6ac7012700f720907041fafb"
+        ],
+        "system_prompt": "你是测量仪器讲解视频的重排序器。\n只能使用给定候选，不能新增、删除或改写视频编号。\n按与用户原句的相关程度从高到低排列。\n只输出一个 JSON 对象，形如 {\"order\":[\"视频编号\"]}。\norder 必须包含且只包含给定编号，每个编号出现一次。",
+        "user_message": "{\"query\":\"怎么用实景画面找放样点？\",\"candidates\":[{\"id\":\"025756256ac9de0f0000fb366d2a10bf\",\"title\":\"南方RTK点放样\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"\",\"intro\":\"南方 RTK 搭配工程之星软件实现点放样，可手动输入或导入坐标，手簿实时显示方向、距离指引移动，固定解下厘米级定位，适合工地放线、地形点位标定。\"},{\"id\":\"345cf9926ab495c20137a840277ddf80\",\"title\":\"中海达 CAD 点AR点放样  实景点放样\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"\",\"intro\":\"中海达 CAD 点 AR 放样，Hi‑Survey 导入 CAD 图纸选取点位，AR 实景叠加设计点位，手簿实景可视化指引找点，直观高效完成现场放样作业。\"},{\"id\":\"345cf9926ab499a601386c5d0996556d\",\"title\":\"中海达RTK仪器CAD点放样\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"\",\"intro\":\"采用 Hi‑Survey 软件 CAD 矢量放样，无需实景摄像头与 AR 影像。可导入 DWG/DXF 图纸，图选点位，以导航箭头指引放样，满足工程点位施工放样需求。\"},{\"id\":\"345cf9926ab49eb4013909814d532a20\",\"title\":\"司南RTK仪器实景点放样AR点放样\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"\",\"intro\":\"司南 RTK 实景点放样，依托摄像头实现 AR 实景叠加，实景画面直接标注放样点位，结合惯导与卫星定位，直观导航，完成厘米级点位放样作业。\"},{\"id\":\"5ff1e8726ac700340109e2d6330baad3\",\"title\":\"司南仪器CAD实景点放样\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"\",\"intro\":\"司南仪器 CAD 实景点放样，手簿导入 CAD 图纸，结合实景影像直观选点放样。依托 AR 实景指引，实时显示点位偏差，免去坐标录入，提升施工现场放样效率。\"},{\"id\":\"650815a96aafc78300737791465cb258\",\"title\":\"中海达实景点放样\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"\",\"intro\":\"中海达影像 RTK 实景 AR 点放样，Hi-Survey 手簿开启实景，虚拟点位叠加实景画面，直观导航找点，工地施工放样效率更高。\"},{\"id\":\"650815a96ab798ef00fd62ef044df5ff\",\"title\":\"司南点放样\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"\",\"intro\":\"司南点放样司南 RTK 点放样，可导入设计坐标，手簿实时指引方向距离，将图纸点位实地标定。支持单人作业，厘米级精度，适配土建、管线等各类工程放样。\"},{\"id\":\"7656f58f6ac9e03a0000d559784db0f3\",\"title\":\"南方仪器CAD点放样\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"\",\"intro\":\"南方 RTK 工程之星可导入 DWG/DXF 图纸，在平面图纸上选取目标点位放样，手簿显示坐标、方位与距离，无需提前提取坐标，完成工地点位放线作业。\"},{\"id\":\"7656f58f6aca2b750003dcff266a28e0\",\"title\":\"南方仪器CAD实景点放样\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"\",\"intro\":\"南方测绘 CAD 实景放样，采用摄像 RTK 融合惯导 + 视觉，工程之星加载 CAD 图纸，AR 叠加实景影像，可视化指引现场厘米级放样。\"},{\"id\":\"7656f58f6accdbf70021023577434562\",\"title\":\"千寻仪器AR实景点放样\",\"brand\":\"千寻\",\"model\":\"\",\"tags\":\"\",\"intro\":\"千寻 AR 实景点放样，依托测呗 APP，将设计点位叠加在实景画面，配合千寻厘米级星地增强定位，屏幕直观指引方向，现场快速找到放样点打桩，降低识图难度。\"},{\"id\":\"7656f58f6acdaa4e0028e8fa5b6018d3\",\"title\":\"千寻rtk测绘仪器点放样\",\"brand\":\"千寻\",\"model\":\"\",\"tags\":\"\",\"intro\":\"千寻仪器点放样，在测呗 APP 导入坐标或 CAD 点位，依托千寻厘米级星地增强服务，直观指引方向距离，支持语音播报，快速抵达点位完成工程施工放样。\"},{\"id\":\"95a7b0886ac8c17d012944450298f83f\",\"title\":\"南方仪器实景点放样\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"\",\"intro\":\"南方 RTK 实景点放样，融合惯导与影像技术，图纸叠加实景画面，箭头指引点位，直观快速完成厘米级点位放样，提升外业作业效率。\"},{\"id\":\"d32b92d06aa9003801f5167547131844\",\"title\":\"中海达CAD点AR放样\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"进阶教学\",\"intro\":\"中海达 CAD 点 AR 放样，Hi‑Survey 导入 CAD 图纸选取点位，AR 实景叠加设计点位，手簿实景可视化指引找点，直观高效完成现场放样作业。\"},{\"id\":\"f12163ca6ac7012700f720907041fafb\",\"title\":\"司南仪器CAD点放样\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"\",\"intro\":\"司南 CAD 点放样，手簿导入 CAD 图纸，直接拾取图上点位开展放样。实时计算偏差，直观指引移动，无需手动录入坐标，提升外业测量放样效率。\"}]}",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "rerank_c1": {
+        "status": "OK",
+        "reason": "",
+        "json_ok": true,
+        "coverage": 1,
+        "order": [
+          "650815a96aafc78300737791465cb258",
+          "345cf9926ab495c20137a840277ddf80",
+          "345cf9926ab49eb4013909814d532a20",
+          "5ff1e8726ac700340109e2d6330baad3",
+          "7656f58f6aca2b750003dcff266a28e0",
+          "7656f58f6accdbf70021023577434562",
+          "95a7b0886ac8c17d012944450298f83f",
+          "7656f58f6ac9e03a0000d559784db0f3",
+          "d32b92d06aa9003801f5167547131844",
+          "025756256ac9de0f0000fb366d2a10bf",
+          "650815a96ab798ef00fd62ef044df5ff",
+          "345cf9926ab499a601386c5d0996556d",
+          "7656f58f6acdaa4e0028e8fa5b6018d3",
+          "f12163ca6ac7012700f720907041fafb"
+        ],
+        "constraint": "json_schema",
+        "call_count": 1,
+        "calls": [
+          {
+            "status": "OK",
+            "reason": "",
+            "prompt_tokens": 1368,
+            "completion_tokens": 268,
+            "latency_ms": 3945,
+            "response_model": "hy3",
+            "finish_reason": "stop",
+            "constraint": "json_schema",
+            "input_sha256": "fe3d6a6eec9b6f171401013d6f2ea9ac67675505fb237f76c24b04d99bab71ac",
+            "params": {
+              "model": "hy3",
+              "temperature": 0,
+              "max_tokens": null,
+              "thinking": {
+                "type": "disabled"
+              },
+              "response_format": "json_schema"
+            },
+            "content": "{\"order\": [\"650815a96aafc78300737791465cb258\", \"345cf9926ab495c20137a840277ddf80\", \"345cf9926ab49eb4013909814d532a20\", \"5ff1e8726ac700340109e2d6330baad3\", \"7656f58f6aca2b750003dcff266a28e0\", \"7656f58f6accdbf70021023577434562\", \"95a7b0886ac8c17d012944450298f83f\", \"7656f58f6ac9e03a0000d559784db0f3\", \"d32b92d06aa9003801f5167547131844\", \"025756256ac9de0f0000fb366d2a10bf\", \"650815a96ab798ef00fd62ef044df5ff\", \"345cf9926ab499a601386c5d0996556d\", \"7656f58f6acdaa4e0028e8fa5b6018d3\", \"f12163ca6ac7012700f720907041fafb\"]}"
+          }
+        ],
+        "prompt_tokens": 1368,
+        "completion_tokens": 268,
+        "latency_ms": 3945,
+        "content_excerpt": "{\"order\": [\"650815a96aafc78300737791465cb258\", \"345cf9926ab495c20137a840277ddf80\", \"345cf9926ab49eb4013909814d532a20\", \"5ff1e8726ac700340109e2d6330baad3\", \"7656f58f6aca2b750003dcff266a28e0\", \"7656f58f6accdbf70021023577434562\", \"95a7b0886ac8c17d012944450298f83f\", \"7656f58f6ac9e03a0000d559784db0f3\", \"d32b92d06aa9003801f5167547131844\", \"025756256ac9de0f0000fb366d2a10bf\", \"650815a96ab798ef00fd62ef044df5ff\", \"345cf9926ab499a601386c5d0996556d\", \"7656f58f6acdaa4e0028e8fa5b6018d3\", \"f12163ca6ac7012700f7",
+        "raw_content": "{\"order\": [\"650815a96aafc78300737791465cb258\", \"345cf9926ab495c20137a840277ddf80\", \"345cf9926ab49eb4013909814d532a20\", \"5ff1e8726ac700340109e2d6330baad3\", \"7656f58f6aca2b750003dcff266a28e0\", \"7656f58f6accdbf70021023577434562\", \"95a7b0886ac8c17d012944450298f83f\", \"7656f58f6ac9e03a0000d559784db0f3\", \"d32b92d06aa9003801f5167547131844\", \"025756256ac9de0f0000fb366d2a10bf\", \"650815a96ab798ef00fd62ef044df5ff\", \"345cf9926ab499a601386c5d0996556d\", \"7656f58f6acdaa4e0028e8fa5b6018d3\", \"f12163ca6ac7012700f720907041fafb\"]}",
+        "response_model": "hy3",
+        "candidate_ids": [
+          "025756256ac9de0f0000fb366d2a10bf",
+          "345cf9926ab495c20137a840277ddf80",
+          "345cf9926ab499a601386c5d0996556d",
+          "345cf9926ab49eb4013909814d532a20",
+          "5ff1e8726ac700340109e2d6330baad3",
+          "650815a96aafc78300737791465cb258",
+          "650815a96ab798ef00fd62ef044df5ff",
+          "7656f58f6ac9e03a0000d559784db0f3",
+          "7656f58f6aca2b750003dcff266a28e0",
+          "7656f58f6accdbf70021023577434562",
+          "7656f58f6acdaa4e0028e8fa5b6018d3",
+          "95a7b0886ac8c17d012944450298f83f",
+          "d32b92d06aa9003801f5167547131844",
+          "f12163ca6ac7012700f720907041fafb"
+        ],
+        "system_prompt": "你是测量仪器讲解视频的重排序器。\n只能使用给定候选，不能新增、删除或改写视频编号。\n按与用户原句的相关程度从高到低排列。\n只输出一个 JSON 对象，形如 {\"order\":[\"视频编号\"]}。\norder 必须包含且只包含给定编号，每个编号出现一次。",
+        "user_message": "{\"query\":\"怎么用实景画面找放样点？\",\"candidates\":[{\"id\":\"025756256ac9de0f0000fb366d2a10bf\",\"title\":\"南方RTK点放样\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"\",\"intro\":\"南方 RTK 搭配工程之星软件实现点放样，可手动输入或导入坐标，手簿实时显示方向、距离指引移动，固定解下厘米级定位，适合工地放线、地形点位标定。\"},{\"id\":\"345cf9926ab495c20137a840277ddf80\",\"title\":\"中海达 CAD 点AR点放样  实景点放样\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"\",\"intro\":\"中海达 CAD 点 AR 放样，Hi‑Survey 导入 CAD 图纸选取点位，AR 实景叠加设计点位，手簿实景可视化指引找点，直观高效完成现场放样作业。\"},{\"id\":\"345cf9926ab499a601386c5d0996556d\",\"title\":\"中海达RTK仪器CAD点放样\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"\",\"intro\":\"采用 Hi‑Survey 软件 CAD 矢量放样，无需实景摄像头与 AR 影像。可导入 DWG/DXF 图纸，图选点位，以导航箭头指引放样，满足工程点位施工放样需求。\"},{\"id\":\"345cf9926ab49eb4013909814d532a20\",\"title\":\"司南RTK仪器实景点放样AR点放样\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"\",\"intro\":\"司南 RTK 实景点放样，依托摄像头实现 AR 实景叠加，实景画面直接标注放样点位，结合惯导与卫星定位，直观导航，完成厘米级点位放样作业。\"},{\"id\":\"5ff1e8726ac700340109e2d6330baad3\",\"title\":\"司南仪器CAD实景点放样\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"\",\"intro\":\"司南仪器 CAD 实景点放样，手簿导入 CAD 图纸，结合实景影像直观选点放样。依托 AR 实景指引，实时显示点位偏差，免去坐标录入，提升施工现场放样效率。\"},{\"id\":\"650815a96aafc78300737791465cb258\",\"title\":\"中海达实景点放样\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"\",\"intro\":\"中海达影像 RTK 实景 AR 点放样，Hi-Survey 手簿开启实景，虚拟点位叠加实景画面，直观导航找点，工地施工放样效率更高。\"},{\"id\":\"650815a96ab798ef00fd62ef044df5ff\",\"title\":\"司南点放样\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"\",\"intro\":\"司南点放样司南 RTK 点放样，可导入设计坐标，手簿实时指引方向距离，将图纸点位实地标定。支持单人作业，厘米级精度，适配土建、管线等各类工程放样。\"},{\"id\":\"7656f58f6ac9e03a0000d559784db0f3\",\"title\":\"南方仪器CAD点放样\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"\",\"intro\":\"南方 RTK 工程之星可导入 DWG/DXF 图纸，在平面图纸上选取目标点位放样，手簿显示坐标、方位与距离，无需提前提取坐标，完成工地点位放线作业。\"},{\"id\":\"7656f58f6aca2b750003dcff266a28e0\",\"title\":\"南方仪器CAD实景点放样\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"\",\"intro\":\"南方测绘 CAD 实景放样，采用摄像 RTK 融合惯导 + 视觉，工程之星加载 CAD 图纸，AR 叠加实景影像，可视化指引现场厘米级放样。\"},{\"id\":\"7656f58f6accdbf70021023577434562\",\"title\":\"千寻仪器AR实景点放样\",\"brand\":\"千寻\",\"model\":\"\",\"tags\":\"\",\"intro\":\"千寻 AR 实景点放样，依托测呗 APP，将设计点位叠加在实景画面，配合千寻厘米级星地增强定位，屏幕直观指引方向，现场快速找到放样点打桩，降低识图难度。\"},{\"id\":\"7656f58f6acdaa4e0028e8fa5b6018d3\",\"title\":\"千寻rtk测绘仪器点放样\",\"brand\":\"千寻\",\"model\":\"\",\"tags\":\"\",\"intro\":\"千寻仪器点放样，在测呗 APP 导入坐标或 CAD 点位，依托千寻厘米级星地增强服务，直观指引方向距离，支持语音播报，快速抵达点位完成工程施工放样。\"},{\"id\":\"95a7b0886ac8c17d012944450298f83f\",\"title\":\"南方仪器实景点放样\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"\",\"intro\":\"南方 RTK 实景点放样，融合惯导与影像技术，图纸叠加实景画面，箭头指引点位，直观快速完成厘米级点位放样，提升外业作业效率。\"},{\"id\":\"d32b92d06aa9003801f5167547131844\",\"title\":\"中海达CAD点AR放样\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"进阶教学\",\"intro\":\"中海达 CAD 点 AR 放样，Hi‑Survey 导入 CAD 图纸选取点位，AR 实景叠加设计点位，手簿实景可视化指引找点，直观高效完成现场放样作业。\"},{\"id\":\"f12163ca6ac7012700f720907041fafb\",\"title\":\"司南仪器CAD点放样\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"\",\"intro\":\"司南 CAD 点放样，手簿导入 CAD 图纸，直接拾取图上点位开展放样。实时计算偏差，直观指引移动，无需手动录入坐标，提升外业测量放样效率。\"}]}",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        }
+      }
+    },
+    {
+      "query": {
+        "query_id": "Q084",
+        "query": "外业采集的点位如何交给内业做图？",
+        "query_type": "SEMANTIC_REWRITE",
+        "expected_match": "Yes",
+        "scale": "small",
+        "keyword_count": "0",
+        "rag_count": "0",
+        "pool_b": "0"
+      },
+      "pool_b": 0,
+      "pool_c1": 0,
+      "recall": {
+        "status": "OK",
+        "reason": "OK_EMPTY",
+        "json_ok": true,
+        "calls": [
+          {
+            "status": "OK",
+            "finish_reason": "tool_calls",
+            "message_keys": [
+              "content",
+              "reasoning_content",
+              "role",
+              "tool_calls"
+            ],
+            "structured_tool_calls": 4,
+            "markup_tool_calls": 0,
+            "prompt_tokens": 359,
+            "completion_tokens": 460,
+            "latency_ms": 12682,
+            "response_model": "hy3",
+            "content": "",
+            "reasoning_content": "用户问：外业采集的点位如何交给内业做图？\n\n这是一个测量仪器讲解小程序的问题。用户原句可能不是视频里的写法，我需要把原句改写成更短的词，多次调用 find_videos。\n\n原句：\"外业采集的点位如何交给内业做图\"\n\n可以拆分成更短的查询词：\n- 外业采集\n- 点位\n- 内业\n- 做图\n- 外业点位\n- 内业做图\n- 点位移交\n- 数据导出\n\n根据规则：find_videos 只认整句连续出现，把「怎么设置账号」收成「账号设置」才查得到。\n\n所以我应该把原句改写成短词，比如：\n- \"外业采集\"\n- \"点位\"\n- \"内业做图\"\n- \"点位移交\"\n- \"数据导出\"\n\n我可以并行调用多个 find_videos 查询，因为这些查询之间没有依赖关系。\n\n让我想想合理的短查询：\n1. \"外业采集\"\n2. \"内业做图\"\n3. \"点位移交\"\n4. \"采集点位\"\n5. \"数据导出\"\n\n或者更聚焦于用户的意图：外业采集的点位交给内业做图，可能的视频文案：\n- \"外业采集\"\n- \"内业成图\"\n- \"点位导入\"\n- \"数据移交\"\n\n我先并行调用几个查询。\n\n让我先调用这些独立的查询：\n- 外业采集\n- 内业做图\n- 点位移交\n- 数据导出\n- 导入成图\n\n我可以一次最多8个卡片，但查询可以多次。先并行调用多个 find_videos。\n\n我会先并行调用：\n1. \"外业采集\"\n2. \"内业做图\"\n3. \"点位移交\"\n4. \"数据导出\"\n\n然后根据结果决定后续"
+          },
+          {
+            "status": "OK",
+            "finish_reason": "stop",
+            "message_keys": [
+              "content",
+              "reasoning_content",
+              "role"
+            ],
+            "structured_tool_calls": 0,
+            "markup_tool_calls": 0,
+            "prompt_tokens": 277,
+            "completion_tokens": 366,
+            "latency_ms": 4214,
+            "response_model": "hy3",
+            "content": "[]",
+            "reasoning_content": "用户原句：“外业采集的点位如何交给内业做图？”\n我需要改写成更短的词，多次调用 find_videos。\n第一轮我调用了：\n1. 外业采集 -> []\n2. 内业做图 -> []\n3. 点位移交 -> []\n4. 数据导出 -> budget_exhausted (次数用尽，4次？可能限制是3次？或者我前面用了3次，第4次说达上限。看返回：\"budget_exhausted\":true,\"executed\":false，说明次数用尽。前面3次执行了，返回空。)\n\n等一下，规则说：“找齐或次数用尽后，最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。id 必须来自本轮 find_videos 返回的卡片，不要自己编。”\n\n本轮 find_videos 返回的卡片全是空的（cards: []），没有返回任何视频 id。\n所以相关的视频 id 集合是空的。\n最后一轮只输出一个 JSON 数组，元素是认定相关的视频 id。既然没有卡片返回，数组应为空数组 `[]`。\n\n检查一下：\n第一轮调用：\n- find_videos(\"外业采集\") -> {\"cards\":[]}\n- find_videos(\"内业做图\") -> {\"cards\":[]}\n- find_videos(\"点位移交\") -> {\"cards\":[]}\n- find_videos(\"数据导出\") -> budget_exhausted, executed:false\n\n次数用尽（可能是3次上限，第4次没执行）。\n返回的卡片都是空，没有 id。\n所以最后输出应该是 `[]`。\n\n不需要闲聊，只输出 JSON 数组。\n\n确认格式：最后一轮只输出一个 JSON 数组。\n所以直接输出：\n[]"
+          }
+        ],
+        "call_count": 2,
+        "stages": [
+          {
+            "phase": "model_request",
+            "turn": 1,
+            "remaining_ms": 20000,
+            "latency_ms": 12682,
+            "outcome": "OK",
+            "finish_reason": "tool_calls",
+            "structured_tool_calls": 4,
+            "markup_tool_calls": 0
+          },
+          {
+            "phase": "tool_execute",
+            "turn": 1,
+            "tool_call_id": "chatcmpl-tool-85f6484f40146976",
+            "query": "外业采集",
+            "latency_ms": 0,
+            "outcome": "OK",
+            "returned": 0
+          },
+          {
+            "turn": 1,
+            "executed": true,
+            "reason": "",
+            "phase": "tool_result",
+            "tool_call_id": "chatcmpl-tool-85f6484f40146976",
+            "latency_ms": 0
+          },
+          {
+            "phase": "tool_execute",
+            "turn": 1,
+            "tool_call_id": "chatcmpl-tool-85026d0eea8b2deb",
+            "query": "内业做图",
+            "latency_ms": 0,
+            "outcome": "OK",
+            "returned": 0
+          },
+          {
+            "turn": 1,
+            "executed": true,
+            "reason": "",
+            "phase": "tool_result",
+            "tool_call_id": "chatcmpl-tool-85026d0eea8b2deb",
+            "latency_ms": 0
+          },
+          {
+            "phase": "tool_execute",
+            "turn": 1,
+            "tool_call_id": "chatcmpl-tool-b4301d31324def21",
+            "query": "点位移交",
+            "latency_ms": 0,
+            "outcome": "OK",
+            "returned": 0
+          },
+          {
+            "turn": 1,
+            "executed": true,
+            "reason": "",
+            "phase": "tool_result",
+            "tool_call_id": "chatcmpl-tool-b4301d31324def21",
+            "latency_ms": 0
+          },
+          {
+            "turn": 1,
+            "executed": false,
+            "reason": "BUDGET_EXHAUSTED",
+            "phase": "tool_result",
+            "tool_call_id": "chatcmpl-tool-8cf8cd3f8eb73bb8",
+            "latency_ms": 0
+          },
+          {
+            "phase": "model_request",
+            "turn": 2,
+            "remaining_ms": 7317,
+            "latency_ms": 4214,
+            "outcome": "OK",
+            "finish_reason": "stop",
+            "structured_tool_calls": 0,
+            "markup_tool_calls": 0
+          }
+        ],
+        "protocol": {
+          "pairs": [
+            {
+              "tool_call_id": "chatcmpl-tool-85f6484f40146976",
+              "answered": true
+            },
+            {
+              "tool_call_id": "chatcmpl-tool-85026d0eea8b2deb",
+              "answered": true
+            },
+            {
+              "tool_call_id": "chatcmpl-tool-b4301d31324def21",
+              "answered": true
+            },
+            {
+              "tool_call_id": "chatcmpl-tool-8cf8cd3f8eb73bb8",
+              "answered": true
+            }
+          ],
+          "unanswered": []
+        },
+        "unanswered": 0,
+        "tool_calls": [
+          {
+            "query": "外业采集",
+            "tool_call_id": "chatcmpl-tool-85f6484f40146976",
+            "executed": true,
+            "reason": "",
+            "execute_ms": 0,
+            "card_cap": 8,
+            "video_order": "video_id_asc",
+            "returned": 0,
+            "cards": []
+          },
+          {
+            "query": "内业做图",
+            "tool_call_id": "chatcmpl-tool-85026d0eea8b2deb",
+            "executed": true,
+            "reason": "",
+            "execute_ms": 0,
+            "card_cap": 8,
+            "video_order": "video_id_asc",
+            "returned": 0,
+            "cards": []
+          },
+          {
+            "query": "点位移交",
+            "tool_call_id": "chatcmpl-tool-b4301d31324def21",
+            "executed": true,
+            "reason": "",
+            "execute_ms": 0,
+            "card_cap": 8,
+            "video_order": "video_id_asc",
+            "returned": 0,
+            "cards": []
+          },
+          {
+            "query": "数据导出",
+            "tool_call_id": "chatcmpl-tool-8cf8cd3f8eb73bb8",
+            "executed": false,
+            "reason": "BUDGET_EXHAUSTED",
+            "execute_ms": 0,
+            "returned": 0,
+            "cards": []
+          }
+        ],
+        "executed": 3,
+        "model_requests": 2,
+        "model_ids": [],
+        "accepted_ids": [],
+        "seen_card_ids": [],
+        "new_ids": [],
+        "nudged": false,
+        "final_content": "[]",
+        "prompt_tokens": 636,
+        "completion_tokens": 826,
+        "latency_ms": 16896,
+        "timeout_turn": ""
+      },
+      "rerank_b": {
+        "status": "SKIPPED",
+        "reason": "SKIPPED",
+        "json_ok": false,
+        "coverage": "",
+        "order": [],
+        "call_count": 0,
+        "calls": [],
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "latency_ms": 0,
+        "response_model": "",
+        "content_excerpt": "",
+        "raw_content": "",
+        "candidate_ids": []
+      },
+      "rerank_c1": {
+        "status": "SKIPPED",
+        "reason": "SKIPPED",
+        "json_ok": false,
+        "coverage": "",
+        "order": [],
+        "call_count": 0,
+        "calls": [],
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "latency_ms": 0,
+        "response_model": "",
+        "content_excerpt": "",
+        "raw_content": "",
+        "candidate_ids": []
+      }
+    },
+    {
+      "query": {
+        "query_id": "Q092",
+        "query": "野外没有电脑，能不能直接更新测量软件？",
+        "query_type": "SEMANTIC_REWRITE",
+        "expected_match": "Yes",
+        "scale": "large",
+        "keyword_count": "0",
+        "rag_count": "5",
+        "pool_b": "5"
+      },
+      "pool_b": 5,
+      "pool_c1": 6,
+      "recall": {
+        "status": "OK",
+        "reason": "OK_NONEMPTY",
+        "json_ok": true,
+        "calls": [
+          {
+            "status": "OK",
+            "finish_reason": "tool_calls",
+            "message_keys": [
+              "content",
+              "reasoning_content",
+              "role",
+              "tool_calls"
+            ],
+            "structured_tool_calls": 4,
+            "markup_tool_calls": 0,
+            "prompt_tokens": 357,
+            "completion_tokens": 295,
+            "latency_ms": 4193,
+            "response_model": "hy3",
+            "content": "",
+            "reasoning_content": "用户问：\"野外没有电脑，能不能直接更新测量软件？\"\n\n我需要把这个原句改写成更短的词，多次调用 find_videos。\n\n原句：野外没有电脑，能不能直接更新测量软件？\n\n关键概念：\n- 野外（无电脑）\n- 更新测量软件\n- 直接更新\n\n可以改写成：\n- \"软件更新\"\n- \"测量软件\"\n- \"野外更新\"\n- \"离线更新\"\n\n让我想想，用户问的是能不能直接更新测量软件（不用电脑）。\n\n改写成短查询：\n- \"软件更新\"\n- \"测量软件更新\"\n- \"野外更新\"\n- \"离线更新\"\n\nfind_videos 只认整句连续出现。把「怎么设置账号」收成「账号设置」才查得到。\n\n所以\"更新测量软件\" -> \"测量软件更新\" 或者 \"软件更新\"。\n\n让我尝试几个查询：\n1. \"测量软件更新\"\n2. \"软件更新\"\n3. \"野外更新\"\n4. \"离线更新\"\n\n这些之间没有依赖关系，可以并行调用。\n\n让我先调用这些"
+          },
+          {
+            "status": "OK",
+            "finish_reason": "stop",
+            "message_keys": [
+              "content",
+              "reasoning_content",
+              "role"
+            ],
+            "structured_tool_calls": 0,
+            "markup_tool_calls": 0,
+            "prompt_tokens": 449,
+            "completion_tokens": 848,
+            "latency_ms": 8157,
+            "response_model": "hy3",
+            "content": "[\"d32b92d06aa8fb0601f4c7cf42f8038a\"]",
+            "reasoning_content": "用户要求找已上架的讲解视频，关于“野外没有电脑，能不能直接更新测量软件？”。\n\n我进行了改写：\n1. \"测量软件更新\" -> 空\n2. \"软件更新\" -> 返回了 \"中海达手簿有线升级\" (id: d32b92d06aa8fb0601f4c7cf42f8038a)，摘要说需要USB连接电脑，官网下载安装包拷贝至手簿，本地执行安装，完成更新。这个视频讲的是“有线升级”，需要电脑。\n3. \"野外更新\" -> 空\n4. \"离线更新\" -> 次数用尽，未执行。\n\n用户原问题是“野外没有电脑，能不能直接更新测量软件？”。视频“中海达手簿有线升级”明确提到了需要电脑（USB线连接电脑，官网下载安装包拷贝至手簿）。这其实是回答了“不能没有电脑”或者至少展示了需要电脑的方法。但用户问的是“能不能直接更新（没有电脑）”，这个视频是关于有电脑的更新方式。但既然这是唯一找到的与“软件更新”相关的视频，而且涉及测量软件（Hi-Survey）更新，它可能相关，或者至少是目前找到的唯一候选。\n\n但是，我们需要仔细看：find_videos 只认整句连续出现，把原句改写成更短的词。我改写了。\n返回的卡片中只有 d32b92d06aa8fb0601f4c7cf42f8038a 是相关的（软件更新/测量软件更新）。虽然它讲的是用电脑更新，但用户问的是“没有电脑能不能直接更新”，这个视频可能作为对比或说明需要电脑，或者它并不解答“没有电脑”的问题。但根据指令：“找齐或次数用尽后，最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。id 必须来自本轮 find_videos 返回的卡片，不要自己编。”\n\n我认定相关的视频 id：由于只返回了这一个关于软件更新的视频，而且用户的问题是关于测量软件更新的，这个视频涉及“测量软件更新”（Hi-Survey软件更新），所以应该包含它。尽管它说的是用电脑，但它是唯一与“测量软件更新”主题相关的。或者，严格来说，用户问的是“野外没有电脑直接更新”，这个视频是“有线升级（需电脑）”，可能不直接回答“没有电脑”，但它是同主题（软件更新）下找到的唯一视频。指令说“为你认定相关的视频 id”，在有限的结果中，这是唯一的更新类视频。\n\n等等，指令说：“不要闲聊。找齐或次数用尽后，最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。id 必须来自本轮 find_videos 返回的卡片，不要自己编。”\n\n所以我应该输出：[\"d32b92d06aa8fb0601f4c7cf42f8038a\"]\n\n但再思考：用户问“野外没有电脑，能不能直接更新测量软件？”视频是“中海达手簿有线升级”需要电脑。这视频其实说明不能没有电脑，或者至少展示了有电脑的做法。算相关吗？在讲解小程序里，如果用户问这个，把这个视频推给他，告诉他“你看，这个是需要电脑的”，或者这个视频可能是系列之一，目前只找到这个。由于次数用尽，只能从这个卡片里选。唯一卡片就是它。\n\n所以 JSON 数组：[\"d32b92d06aa8fb0601f4c7cf42f8038a\"]\n\n确认格式：只输出一个 JSON 数组，不要闲聊。\n所以回复内容仅为：\n[\"d32b92d06aa8fb0601f4c7cf42f8038a\"]\n\n再检查：有没有其他可能？前面调用了4次（实际执行了3次，第4次没执行）。卡片来自第2次调用。只有那一个卡片。\n所以最终输出就是这个数组。"
+          }
+        ],
+        "call_count": 2,
+        "stages": [
+          {
+            "phase": "model_request",
+            "turn": 1,
+            "remaining_ms": 20000,
+            "latency_ms": 4193,
+            "outcome": "OK",
+            "finish_reason": "tool_calls",
+            "structured_tool_calls": 4,
+            "markup_tool_calls": 0
+          },
+          {
+            "phase": "tool_execute",
+            "turn": 1,
+            "tool_call_id": "chatcmpl-tool-96fbe79df00b5814",
+            "query": "测量软件更新",
+            "latency_ms": 0,
+            "outcome": "OK",
+            "returned": 0
+          },
+          {
+            "turn": 1,
+            "executed": true,
+            "reason": "",
+            "phase": "tool_result",
+            "tool_call_id": "chatcmpl-tool-96fbe79df00b5814",
+            "latency_ms": 0
+          },
+          {
+            "phase": "tool_execute",
+            "turn": 1,
+            "tool_call_id": "chatcmpl-tool-b236dba066348d28",
+            "query": "软件更新",
+            "latency_ms": 0,
+            "outcome": "OK",
+            "returned": 1
+          },
+          {
+            "turn": 1,
+            "executed": true,
+            "reason": "",
+            "phase": "tool_result",
+            "tool_call_id": "chatcmpl-tool-b236dba066348d28",
+            "latency_ms": 0
+          },
+          {
+            "phase": "tool_execute",
+            "turn": 1,
+            "tool_call_id": "chatcmpl-tool-ac4b9e3b096814a5",
+            "query": "野外更新",
+            "latency_ms": 0,
+            "outcome": "OK",
+            "returned": 0
+          },
+          {
+            "turn": 1,
+            "executed": true,
+            "reason": "",
+            "phase": "tool_result",
+            "tool_call_id": "chatcmpl-tool-ac4b9e3b096814a5",
+            "latency_ms": 0
+          },
+          {
+            "turn": 1,
+            "executed": false,
+            "reason": "BUDGET_EXHAUSTED",
+            "phase": "tool_result",
+            "tool_call_id": "chatcmpl-tool-9f9e77990701e009",
+            "latency_ms": 0
+          },
+          {
+            "phase": "model_request",
+            "turn": 2,
+            "remaining_ms": 15806,
+            "latency_ms": 8157,
+            "outcome": "OK",
+            "finish_reason": "stop",
+            "structured_tool_calls": 0,
+            "markup_tool_calls": 0
+          }
+        ],
+        "protocol": {
+          "pairs": [
+            {
+              "tool_call_id": "chatcmpl-tool-96fbe79df00b5814",
+              "answered": true
+            },
+            {
+              "tool_call_id": "chatcmpl-tool-b236dba066348d28",
+              "answered": true
+            },
+            {
+              "tool_call_id": "chatcmpl-tool-ac4b9e3b096814a5",
+              "answered": true
+            },
+            {
+              "tool_call_id": "chatcmpl-tool-9f9e77990701e009",
+              "answered": true
+            }
+          ],
+          "unanswered": []
+        },
+        "unanswered": 0,
+        "tool_calls": [
+          {
+            "query": "测量软件更新",
+            "tool_call_id": "chatcmpl-tool-96fbe79df00b5814",
+            "executed": true,
+            "reason": "",
+            "execute_ms": 0,
+            "card_cap": 8,
+            "video_order": "video_id_asc",
+            "returned": 0,
+            "cards": []
+          },
+          {
+            "query": "软件更新",
+            "tool_call_id": "chatcmpl-tool-b236dba066348d28",
+            "executed": true,
+            "reason": "",
+            "execute_ms": 0,
+            "card_cap": 8,
+            "video_order": "video_id_asc",
+            "returned": 1,
+            "cards": [
+              {
+                "id": "d32b92d06aa8fb0601f4c7cf42f8038a",
+                "title": "中海达手簿有线升级"
+              }
+            ]
+          },
+          {
+            "query": "野外更新",
+            "tool_call_id": "chatcmpl-tool-ac4b9e3b096814a5",
+            "executed": true,
+            "reason": "",
+            "execute_ms": 0,
+            "card_cap": 8,
+            "video_order": "video_id_asc",
+            "returned": 0,
+            "cards": []
+          },
+          {
+            "query": "离线更新",
+            "tool_call_id": "chatcmpl-tool-9f9e77990701e009",
+            "executed": false,
+            "reason": "BUDGET_EXHAUSTED",
+            "execute_ms": 0,
+            "returned": 0,
+            "cards": []
+          }
+        ],
+        "executed": 3,
+        "model_requests": 2,
+        "model_ids": [
+          "d32b92d06aa8fb0601f4c7cf42f8038a"
+        ],
+        "accepted_ids": [
+          "d32b92d06aa8fb0601f4c7cf42f8038a"
+        ],
+        "seen_card_ids": [
+          "d32b92d06aa8fb0601f4c7cf42f8038a"
+        ],
+        "new_ids": [
+          "d32b92d06aa8fb0601f4c7cf42f8038a"
+        ],
+        "nudged": false,
+        "final_content": "[\"d32b92d06aa8fb0601f4c7cf42f8038a\"]",
+        "prompt_tokens": 806,
+        "completion_tokens": 1143,
+        "latency_ms": 12351,
+        "timeout_turn": ""
+      },
+      "rerank_b": {
+        "status": "SKIPPED",
+        "reason": "SKIPPED",
+        "json_ok": false,
+        "coverage": "",
+        "order": [],
+        "call_count": 0,
+        "calls": [],
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "latency_ms": 0,
+        "response_model": "",
+        "content_excerpt": "",
+        "raw_content": "",
+        "candidate_ids": []
+      },
+      "rerank_c1": {
+        "status": "SKIPPED",
+        "reason": "SKIPPED",
+        "json_ok": false,
+        "coverage": "",
+        "order": [],
+        "call_count": 0,
+        "calls": [],
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "latency_ms": 0,
+        "response_model": "",
+        "content_excerpt": "",
+        "raw_content": "",
+        "candidate_ids": []
+      }
+    },
+    {
+      "query": {
+        "query_id": "Q037",
+        "query": "全站仪后方交会",
+        "query_type": "DIRECT",
+        "expected_match": "No",
+        "scale": "small",
+        "keyword_count": "0",
+        "rag_count": "0",
+        "pool_b": "0"
+      },
+      "pool_b": 0,
+      "pool_c1": 0,
+      "recall": {
+        "status": "FAILED",
+        "reason": "TIMEOUT",
+        "json_ok": false,
+        "calls": [
+          {
+            "status": "OK",
+            "finish_reason": "tool_calls",
+            "message_keys": [
+              "content",
+              "reasoning_content",
+              "role",
+              "tool_calls"
+            ],
+            "structured_tool_calls": 3,
+            "markup_tool_calls": 0,
+            "prompt_tokens": 352,
+            "completion_tokens": 696,
+            "latency_ms": 8750,
+            "response_model": "hy3",
+            "content": "",
+            "reasoning_content": "用户想要找关于「全站仪后方交会」的讲解视频。原句是「全站仪后方交会」，这已经是一个比较短的查询了。我可以直接用这个查询来搜索。\n\n不过为了更全面，我可以尝试不同的改写方式。比如「后方交会」、「全站仪 后方交会」、「后方交会测量」等。\n\n让我先直接用「全站仪后方交会」搜索，然后再尝试其他变体。\n\n实际上，根据指令，我应该把原句改写成更短的词，多次调用 find_videos。原句「全站仪后方交会」已经比较短了。我可以拆成「后方交会」和「全站仪」来搜索，或者直接用「后方交会」。\n\n让我先调用几次不同变体：\n1. 「后方交会」\n2. 「全站仪后方交会」\n\n这些是独立的调用，可以放在同一个块里。\n\n不过等等，指令说 find_videos 只认整句连续出现。比如「怎么设置账号」收成「账号设置」。所以「全站仪后方交会」本身可能就是一个连续的词。但「后方交会」更短，可能更容易命中。\n\n让我先试几个。我先同时调用：\n- find_videos(\"后方交会\")\n- find_videos(\"全站仪后方交会\")\n\n这两个没有依赖关系，可以一起调用。\n\n但等等，我应该思考一下改写策略。原句是「全站仪后方交会」，这是一种测量方法。视频里可能写的是「后方交会」或者「全站仪 后方交会」或者「后方交会法」。\n\n让我先搜「后方交会」和「全站仪后方交会」。\n\n实际上，为了效率，我应该多尝试几个变体。但每次最多8张卡片。\n\n我先调用：\n1. find_videos(\"后方交会\")\n2. find_videos(\"全站仪后方交会\")\n3. find_videos(\"后方交会测量\")\n\n这些可以同时调用。\n\n不过我担心太多调用浪费次数。让我先从最相关的开始。\n\n让我做第一批调用。我会用「后方交会」和「全站仪后方交会」和「后方交会法」。\n\n实际上，我应该精简。先看返回结果再决定。让我先并行调用几个。\n\n我决定第一批：\n- find_videos(\"后方交会\")\n- find_videos(\"全站仪后方交会\")\n\n然后根据结果再补充。\n\n但是指令说\"多次调用 find_videos\"并且\"把原句改写成更短的词\"。所以「后方交会」比「全站仪后方交会」更短。\n\n让我开始。我会并行调用几个相关查询。\n\n第一批：\n1. find_videos(\"后方交会\")\n2. find_videos(\"全站仪后方交会\")\n3. find_videos(\"交会测量\")\n\n这3个独立，可以一起调用。\n\n嗯，但我不想浪费。让我先试「后方交会」和「全站仪后方交会」这两个最直接相关的。看结果再说。\n\n实际上让我多放几个以提高命中率：\n- \"后方交会\"\n- \"全站仪后方交会\"\n- \"后方交会法\"\n\n好，开始。"
+          },
+          {
+            "status": "FAILED",
+            "reason": "TIMEOUT",
+            "phase": "model_request",
+            "prompt_tokens": "",
+            "completion_tokens": "",
+            "latency_ms": 11254
+          }
+        ],
+        "call_count": 2,
+        "stages": [
+          {
+            "phase": "model_request",
+            "turn": 1,
+            "remaining_ms": 20000,
+            "latency_ms": 8750,
+            "outcome": "OK",
+            "finish_reason": "tool_calls",
+            "structured_tool_calls": 3,
+            "markup_tool_calls": 0
+          },
+          {
+            "phase": "tool_execute",
+            "turn": 1,
+            "tool_call_id": "chatcmpl-tool-9cf471516d9ab8c5",
+            "query": "后方交会",
+            "latency_ms": 0,
+            "outcome": "OK",
+            "returned": 0
+          },
+          {
+            "turn": 1,
+            "executed": true,
+            "reason": "",
+            "phase": "tool_result",
+            "tool_call_id": "chatcmpl-tool-9cf471516d9ab8c5",
+            "latency_ms": 0
+          },
+          {
+            "phase": "tool_execute",
+            "turn": 1,
+            "tool_call_id": "chatcmpl-tool-9f203487bf4982b2",
+            "query": "全站仪后方交会",
+            "latency_ms": 0,
+            "outcome": "OK",
+            "returned": 0
+          },
+          {
+            "turn": 1,
+            "executed": true,
+            "reason": "",
+            "phase": "tool_result",
+            "tool_call_id": "chatcmpl-tool-9f203487bf4982b2",
+            "latency_ms": 0
+          },
+          {
+            "phase": "tool_execute",
+            "turn": 1,
+            "tool_call_id": "chatcmpl-tool-a2a3bed9a486feb4",
+            "query": "后方交会法",
+            "latency_ms": 0,
+            "outcome": "OK",
+            "returned": 0
+          },
+          {
+            "turn": 1,
+            "executed": true,
+            "reason": "",
+            "phase": "tool_result",
+            "tool_call_id": "chatcmpl-tool-a2a3bed9a486feb4",
+            "latency_ms": 0
+          },
+          {
+            "phase": "model_request",
+            "turn": 2,
+            "remaining_ms": 11253,
+            "latency_ms": 11254,
+            "outcome": "TIMEOUT"
+          }
+        ],
+        "protocol": {
+          "pairs": [
+            {
+              "tool_call_id": "chatcmpl-tool-9cf471516d9ab8c5",
+              "answered": true
+            },
+            {
+              "tool_call_id": "chatcmpl-tool-9f203487bf4982b2",
+              "answered": true
+            },
+            {
+              "tool_call_id": "chatcmpl-tool-a2a3bed9a486feb4",
+              "answered": true
+            }
+          ],
+          "unanswered": []
+        },
+        "unanswered": 0,
+        "tool_calls": [
+          {
+            "query": "后方交会",
+            "tool_call_id": "chatcmpl-tool-9cf471516d9ab8c5",
+            "executed": true,
+            "reason": "",
+            "execute_ms": 0,
+            "card_cap": 8,
+            "video_order": "video_id_asc",
+            "returned": 0,
+            "cards": []
+          },
+          {
+            "query": "全站仪后方交会",
+            "tool_call_id": "chatcmpl-tool-9f203487bf4982b2",
+            "executed": true,
+            "reason": "",
+            "execute_ms": 0,
+            "card_cap": 8,
+            "video_order": "video_id_asc",
+            "returned": 0,
+            "cards": []
+          },
+          {
+            "query": "后方交会法",
+            "tool_call_id": "chatcmpl-tool-a2a3bed9a486feb4",
+            "executed": true,
+            "reason": "",
+            "execute_ms": 0,
+            "card_cap": 8,
+            "video_order": "video_id_asc",
+            "returned": 0,
+            "cards": []
+          }
+        ],
+        "executed": 3,
+        "model_requests": 2,
+        "model_ids": [],
+        "accepted_ids": [],
+        "seen_card_ids": [],
+        "new_ids": [],
+        "nudged": false,
+        "final_content": "",
+        "prompt_tokens": "",
+        "completion_tokens": "",
+        "latency_ms": 20004,
+        "timeout_turn": 2
+      },
+      "rerank_b": {
+        "status": "SKIPPED",
+        "reason": "SKIPPED",
+        "json_ok": false,
+        "coverage": "",
+        "order": [],
+        "call_count": 0,
+        "calls": [],
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "latency_ms": 0,
+        "response_model": "",
+        "content_excerpt": "",
+        "raw_content": "",
+        "candidate_ids": []
+      },
+      "rerank_c1": {
+        "status": "SKIPPED",
+        "reason": "SKIPPED",
+        "json_ok": false,
+        "coverage": "",
+        "order": [],
+        "call_count": 0,
+        "calls": [],
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "latency_ms": 0,
+        "response_model": "",
+        "content_excerpt": "",
+        "raw_content": "",
+        "candidate_ids": []
+      }
+    },
+    {
+      "query": {
+        "query_id": "Q079",
+        "query": "无人机怎么生成正射影像？",
+        "query_type": "NATURAL_LANGUAGE",
+        "expected_match": "No",
+        "scale": "median",
+        "keyword_count": "0",
+        "rag_count": "0",
+        "pool_b": "0"
+      },
+      "pool_b": 0,
+      "pool_c1": 0,
+      "recall": {
+        "status": "OK",
+        "reason": "OK_EMPTY",
+        "json_ok": true,
+        "calls": [
+          {
+            "status": "OK",
+            "finish_reason": "tool_calls",
+            "message_keys": [
+              "content",
+              "reasoning_content",
+              "role",
+              "tool_calls"
+            ],
+            "structured_tool_calls": 3,
+            "markup_tool_calls": 0,
+            "prompt_tokens": 354,
+            "completion_tokens": 247,
+            "latency_ms": 2929,
+            "response_model": "hy3",
+            "content": "",
+            "reasoning_content": "用户问：无人机怎么生成正射影像？\n\n我需要为测量仪器讲解小程序找已上架的讲解视频。用户原句可能不是视频里的写法，我应该把原句改写成更短的词，多次调用 find_videos。\n\n无人机怎么生成正射影像 -> 可以拆分成：\n- 无人机 正射影像\n- 正射影像 生成\n- 无人机 影像\n\n让我改写。原句「怎么生成账号」收成「账号设置」的例子。所以这里「无人机怎么生成正射影像」可以收成「正射影像生成」或「无人机正射影像」。\n\n我应该多次调用 find_videos，把查询改短。\n\n让我做几个独立的查询：\n1. 正射影像生成\n2. 无人机正射影像\n3. 正射影像\n\n这些是独立的，可以一起调用。\n\n让我先调用这些"
+          },
+          {
+            "status": "OK",
+            "finish_reason": "stop",
+            "message_keys": [
+              "content",
+              "reasoning_content",
+              "role"
+            ],
+            "structured_tool_calls": 0,
+            "markup_tool_calls": 4,
+            "prompt_tokens": 220,
+            "completion_tokens": 445,
+            "latency_ms": 5751,
+            "response_model": "hy3",
+            "content": "<tool_calls:6124c78e>\n<tool_call:6124c78e>find_videos</arg_value:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n<arg_value:6124c78e>无人机建图</arg_value:6124c78e>\n</tool_call:6124c78e>\n<tool_call:6124c78e>find_videos</arg_value:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n<arg_value:6124c78e>航测</arg_value:6124c78e>\n</tool_call:6124c78e>\n<tool_call:6124c78e>find_videos<tool_sep:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n<arg_value:6124c78e>正射</arg_value:6124c78e>\n</tool_call:6124c78e>\n<tool_call:6124c78e>find_videos</arg_value:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n<arg_value:6124c78e>二维建图</arg_value:6124c78e>\n</tool_call:6124c78e>\n</tool_calls:6124c78e>",
+            "reasoning_content": "用户问：“无人机怎么生成正射影像？”\n我需要找已上架的讲解视频。\n原句可能不是视频里的写法。把原句改写成更短的词，多次调用 find_videos。\nfind_videos 只认整句连续出现：把「怎么设置账号」收成「账号设置」才查得到。\n\n我之前用了：\n- \"正射影像生成\" -> []\n- \"无人机正射影像\" -> []\n- \"正射影像\" -> []\n\n都没有结果。也许需要更短的词，或者换个角度。\n“无人机” “生成” “正射” “影像” 拆开试试？\n或者 “正射” “影像” 分开？但 find_videos 只认整句连续出现，也就是查询词本身必须作为连续字符串在视频标题/描述里出现。我之前查了“正射影像”都没结果，说明可能视频里不叫“正射影像”？或者叫“正射图”、“DOM”、“航测”、“建图”？\n无人机生成正射影像，通常也叫“航测建模”、“二维建图”、“正射建模”、“地图生成”等。\n\n再试：\n- “无人机建图”\n- “正射”\n- “航测”\n- “二维地图”\n- “影像”\n\n试试更泛的词：\n“无人机” \n“建图”\n“航测”\n\n根据规则：把原句改写成更短的词，多次调用 find_videos。\n不要闲聊。找齐或次数用尽后，最后一轮只输出一个 JSON 数组。\n\n目前已调用3次，没有限制次数，但可以再试几次。\n试：\n1. \"无人机建图\"\n2. \"航测\"\n3. \"正射\"\n4. \"二维建图\"\n\n让我并行调用几个。"
+          },
+          {
+            "status": "OK",
+            "finish_reason": "stop",
+            "message_keys": [
+              "content",
+              "reasoning_content",
+              "role"
+            ],
+            "structured_tool_calls": 0,
+            "markup_tool_calls": 0,
+            "prompt_tokens": 461,
+            "completion_tokens": 302,
+            "latency_ms": 3775,
+            "response_model": "hy3",
+            "content": "[]",
+            "reasoning_content": "用户要求为测量仪器讲解小程序找已上架的讲解视频。原句是“无人机怎么生成正射影像？”。\n\n规则：\n- 原句可能不是视频里的写法，可以改写成更短的词，多次调用 find_videos。\n- find_videos 只认整句连续出现：把「怎么设置账号」收成「账号设置」才查得到。\n- 不要闲聊。找齐或次数用尽后，最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。\n- id 必须来自本轮 find_videos 返回的卡片，不要自己编。\n\n我之前调用的结果：\n第一轮：\n- find_videos(\"正射影像生成\") -> cards: []\n- find_videos(\"无人机正射影像\") -> cards: []\n- find_videos(\"正射影像\") -> cards: []\n\n第二轮（次数用尽，没有执行）：\n- 无人机建图 (budget_exhausted)\n- 航测 (budget_exhausted)\n- 正射 (budget_exhausted)\n- 二维建图 (budget_exhausted)\n\n所有执行的 find_videos 调用都返回了空的 cards: []。\n也就是说，没有任何视频 id 被返回。\n因此，我认定的相关视频 id 列表应该是空数组。\n\n最后一轮只输出一个 JSON 数组。\n由于所有返回的 cards 都是空的，相关的视频 id 集合为空。\n\n输出：[]"
+          }
+        ],
+        "call_count": 3,
+        "stages": [
+          {
+            "phase": "model_request",
+            "turn": 1,
+            "remaining_ms": 20000,
+            "latency_ms": 2929,
+            "outcome": "OK",
+            "finish_reason": "tool_calls",
+            "structured_tool_calls": 3,
+            "markup_tool_calls": 0
+          },
+          {
+            "phase": "tool_execute",
+            "turn": 1,
+            "tool_call_id": "chatcmpl-tool-b1ad4bac78043a1f",
+            "query": "正射影像生成",
+            "latency_ms": 0,
+            "outcome": "OK",
+            "returned": 0
+          },
+          {
+            "turn": 1,
+            "executed": true,
+            "reason": "",
+            "phase": "tool_result",
+            "tool_call_id": "chatcmpl-tool-b1ad4bac78043a1f",
+            "latency_ms": 0
+          },
+          {
+            "phase": "tool_execute",
+            "turn": 1,
+            "tool_call_id": "chatcmpl-tool-85db7b4b6ab8dfac",
+            "query": "无人机正射影像",
+            "latency_ms": 0,
+            "outcome": "OK",
+            "returned": 0
+          },
+          {
+            "turn": 1,
+            "executed": true,
+            "reason": "",
+            "phase": "tool_result",
+            "tool_call_id": "chatcmpl-tool-85db7b4b6ab8dfac",
+            "latency_ms": 0
+          },
+          {
+            "phase": "tool_execute",
+            "turn": 1,
+            "tool_call_id": "chatcmpl-tool-825ec52d8b644499",
+            "query": "正射影像",
+            "latency_ms": 0,
+            "outcome": "OK",
+            "returned": 0
+          },
+          {
+            "turn": 1,
+            "executed": true,
+            "reason": "",
+            "phase": "tool_result",
+            "tool_call_id": "chatcmpl-tool-825ec52d8b644499",
+            "latency_ms": 0
+          },
+          {
+            "phase": "model_request",
+            "turn": 2,
+            "remaining_ms": 17070,
+            "latency_ms": 5751,
+            "outcome": "OK",
+            "finish_reason": "stop",
+            "structured_tool_calls": 0,
+            "markup_tool_calls": 4
+          },
+          {
+            "turn": 2,
+            "executed": false,
+            "reason": "BUDGET_EXHAUSTED",
+            "phase": "tool_result",
+            "tool_call_id": "markup-1",
+            "latency_ms": 0
+          },
+          {
+            "turn": 2,
+            "executed": false,
+            "reason": "BUDGET_EXHAUSTED",
+            "phase": "tool_result",
+            "tool_call_id": "markup-2",
+            "latency_ms": 0
+          },
+          {
+            "turn": 2,
+            "executed": false,
+            "reason": "BUDGET_EXHAUSTED",
+            "phase": "tool_result",
+            "tool_call_id": "markup-3",
+            "latency_ms": 0
+          },
+          {
+            "turn": 2,
+            "executed": false,
+            "reason": "BUDGET_EXHAUSTED",
+            "phase": "tool_result",
+            "tool_call_id": "markup-4",
+            "latency_ms": 0
+          },
+          {
+            "phase": "model_request",
+            "turn": 3,
+            "remaining_ms": 11318,
+            "latency_ms": 3775,
+            "outcome": "OK",
+            "finish_reason": "stop",
+            "structured_tool_calls": 0,
+            "markup_tool_calls": 0
+          }
+        ],
+        "protocol": {
+          "pairs": [
+            {
+              "tool_call_id": "chatcmpl-tool-b1ad4bac78043a1f",
+              "answered": true
+            },
+            {
+              "tool_call_id": "chatcmpl-tool-85db7b4b6ab8dfac",
+              "answered": true
+            },
+            {
+              "tool_call_id": "chatcmpl-tool-825ec52d8b644499",
+              "answered": true
+            },
+            {
+              "tool_call_id": "markup-1",
+              "answered": true
+            },
+            {
+              "tool_call_id": "markup-2",
+              "answered": true
+            },
+            {
+              "tool_call_id": "markup-3",
+              "answered": true
+            },
+            {
+              "tool_call_id": "markup-4",
+              "answered": true
+            }
+          ],
+          "unanswered": []
+        },
+        "unanswered": 0,
+        "tool_calls": [
+          {
+            "query": "正射影像生成",
+            "tool_call_id": "chatcmpl-tool-b1ad4bac78043a1f",
+            "executed": true,
+            "reason": "",
+            "execute_ms": 0,
+            "card_cap": 8,
+            "video_order": "video_id_asc",
+            "returned": 0,
+            "cards": []
+          },
+          {
+            "query": "无人机正射影像",
+            "tool_call_id": "chatcmpl-tool-85db7b4b6ab8dfac",
+            "executed": true,
+            "reason": "",
+            "execute_ms": 0,
+            "card_cap": 8,
+            "video_order": "video_id_asc",
+            "returned": 0,
+            "cards": []
+          },
+          {
+            "query": "正射影像",
+            "tool_call_id": "chatcmpl-tool-825ec52d8b644499",
+            "executed": true,
+            "reason": "",
+            "execute_ms": 0,
+            "card_cap": 8,
+            "video_order": "video_id_asc",
+            "returned": 0,
+            "cards": []
+          },
+          {
+            "query": "无人机建图",
+            "tool_call_id": "markup-1",
+            "executed": false,
+            "reason": "BUDGET_EXHAUSTED",
+            "execute_ms": 0,
+            "returned": 0,
+            "cards": []
+          },
+          {
+            "query": "航测",
+            "tool_call_id": "markup-2",
+            "executed": false,
+            "reason": "BUDGET_EXHAUSTED",
+            "execute_ms": 0,
+            "returned": 0,
+            "cards": []
+          },
+          {
+            "query": "正射",
+            "tool_call_id": "markup-3",
+            "executed": false,
+            "reason": "BUDGET_EXHAUSTED",
+            "execute_ms": 0,
+            "returned": 0,
+            "cards": []
+          },
+          {
+            "query": "二维建图",
+            "tool_call_id": "markup-4",
+            "executed": false,
+            "reason": "BUDGET_EXHAUSTED",
+            "execute_ms": 0,
+            "returned": 0,
+            "cards": []
+          }
+        ],
+        "executed": 3,
+        "model_requests": 3,
+        "model_ids": [],
+        "accepted_ids": [],
+        "seen_card_ids": [],
+        "new_ids": [],
+        "nudged": false,
+        "final_content": "[]",
+        "prompt_tokens": 1035,
+        "completion_tokens": 994,
+        "latency_ms": 12457,
+        "timeout_turn": ""
+      },
+      "rerank_b": {
+        "status": "SKIPPED",
+        "reason": "SKIPPED",
+        "json_ok": false,
+        "coverage": "",
+        "order": [],
+        "call_count": 0,
+        "calls": [],
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "latency_ms": 0,
+        "response_model": "",
+        "content_excerpt": "",
+        "raw_content": "",
+        "candidate_ids": []
+      },
+      "rerank_c1": {
+        "status": "SKIPPED",
+        "reason": "SKIPPED",
+        "json_ok": false,
+        "coverage": "",
+        "order": [],
+        "call_count": 0,
+        "calls": [],
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "latency_ms": 0,
+        "response_model": "",
+        "content_excerpt": "",
+        "raw_content": "",
+        "candidate_ids": []
+      }
+    },
+    {
+      "query": {
+        "query_id": "Q077",
+        "query": "全站仪怎么进行导线测量？",
+        "query_type": "NATURAL_LANGUAGE",
+        "expected_match": "No",
+        "scale": "large",
+        "keyword_count": "0",
+        "rag_count": "3",
+        "pool_b": "3"
+      },
+      "pool_b": 3,
+      "pool_c1": 3,
+      "recall": {
+        "status": "OK",
+        "reason": "OK_EMPTY",
+        "json_ok": true,
+        "calls": [
+          {
+            "status": "OK",
+            "finish_reason": "tool_calls",
+            "message_keys": [
+              "content",
+              "reasoning_content",
+              "role",
+              "tool_calls"
+            ],
+            "structured_tool_calls": 3,
+            "markup_tool_calls": 0,
+            "prompt_tokens": 355,
+            "completion_tokens": 240,
+            "latency_ms": 3420,
+            "response_model": "hy3",
+            "content": "",
+            "reasoning_content": "用户问：全站仪怎么进行导线测量？\n\n我需要把原句改写成更短的词，多次调用 find_videos 来找已上架的讲解视频。\n\n原句：全站仪怎么进行导线测量？\n\n可以拆分成：\n- 全站仪 导线测量\n- 导线测量\n- 全站仪 导线\n\n根据提示：把「怎么设置账号」收成「账号设置」才查得到。查询会被归一化并做同义词替换，替换后的整句必须连续出现在视频文案里才命中。\n\n所以我应该把\"怎么进行导线测量\"收成\"导线测量\"，全站仪保留。\n\n让我先做几个查询：\n- 全站仪 导线测量\n- 导线测量\n- 全站仪 导线\n\n这些是相互独立的，可以并行调用。\n\n让我开始"
+          },
+          {
+            "status": "OK",
+            "finish_reason": "stop",
+            "message_keys": [
+              "content",
+              "reasoning_content",
+              "role"
+            ],
+            "structured_tool_calls": 0,
+            "markup_tool_calls": 5,
+            "prompt_tokens": 223,
+            "completion_tokens": 894,
+            "latency_ms": 9021,
+            "response_model": "hy3",
+            "content": "<tool_calls:6124c78e>\n<tool_call:6124c78e>find_videos</arg_value:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n<arg_value:6124c78e>全站仪导线测量</arg_value:6124c78e>\n</tool_call:6124c78e>\n<tool_call:6124c78e>find_videos</arg_value:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n<arg_value:6124c78e>全站仪使用</arg_value:6124c78e>\n</tool_call:6124c78e>\n<tool_call:6124c78e>find_videos<tool_sep:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n<arg_value:6124c78e>全站仪教学</arg_value:6124c78e>\n</tool_call:6124c78e>\n<tool_call:6124c78e>find_videos<tool_sep:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n<arg_value:6124c78e>工程测量</arg_value:6124c78e>\n</tool_call:6124c78e>\n<tool_call:6124c78e>find_videos</arg_value:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n<arg_value:6124c78e>测量教程</arg_value:6124c78e>\n</tool_call:6124c78e>\n</tool_calls:6124c78e>",
+            "reasoning_content": "用户问“全站仪怎么进行导线测量？”我改写了几个短词去查，都没有返回任何卡片。\n现在我需要继续尝试不同的短词组合，或者尝试更细分的词。\n原句：全站仪怎么进行导线测量\n改写：\n- 全站仪 测量\n- 全站仪 设置\n- 全站仪 操作\n- 导线 测量 方法\n- 全站仪 教程\n- 测量 仪器 导线\n\n让我再试几个：\n- 全站仪\n- 测量 教程\n- 仪器 导线\n- 放样 导线 （导线测量有时和放样有关，但可能不是）\n- 全站仪 使用\n\n根据要求：“把原句改写成更短的词，多次调用 find_videos... 找齐或次数用尽后，最后一轮只输出一个 JSON 数组”\n我已经调用了3次，没有结果。我可以再试几次不同的词。\n\n试：\n1. 全站仪\n2. 测量仪器\n3. 导线\n\n再试：\n- 全站仪 使用\n- 全站仪 教程\n- 导线 测量 视频 (不行，必须整句连续出现，而且最好短词，但find_videos认整句连续出现，意思是查询词作为整体去匹配视频标题/内容？说明里说“只认整句连续出现：把「怎么设置账号」收成「账号设置」才查得到。”意思是视频里可能是“账号设置”，所以查“账号设置”能查到，查“怎么设置账号”查不到。所以我需要猜视频里用的词。)\n\n视频可能用的词：\n“全站仪导线测量” -> 试过“全站仪 导线测量”（有空格？函数调用是query参数，可能空格算分隔还是连续？说明说“整句连续出现”，可能query里不要空格？或者空格就是连续字符串的一部分？一般视频标题可能是“全站仪导线测量教学”，所以我查“全站仪导线测量”可能比加空格好？但之前我查的是“全站仪 导线测量”带空格。让我去掉空格试试。但说明里例子是「账号设置」没收空格。我之前用了空格，可能不对。\n\n改写：\n- 全站仪导线测量\n- 全站仪使用教程\n- 导线测量方法\n- 全站仪操作\n- 全站仪测量\n\n我再调用几次，不用空格：\n1. query: \"全站仪导线测量\"\n2. query: \"全站仪测量\"\n3. query: \"导线测量方法\" (之前查了\"导线测量\"带空格，没结果，查\"导线测量\"无空格？其实之前写的\"导线测量\"无空格？看上面：query\":\"导线测量\" 是无空格的，返回[]。那再试别的)\n4. query: \"全站仪教程\"\n5. query: \"测量仪器\"\n\n让我批量调用：\n- 全站仪导线测量\n- 全站仪使用\n- 全站仪教学\n- 导线测量技术\n- 工程测量\n\n由于要多次调用，我一次多调几个。\n已经用了3次，再加5次，共8次。如果还没有，就输出空数组[]。\n\n调用：\n1. find_videos \"全站仪导线测量\"\n2. find_videos \"全站仪使用\"\n3. find_videos \"全站仪教学\"\n4. find_videos \"工程测量\"\n5. find_videos \"测量教程\"\n\n等等，说明说“找齐或次数用尽后，最后一轮只输出一个 JSON 数组”。我现在还没用尽，可以再调。\n为了高效，我并行调用几个无空格的短词。"
+          },
+          {
+            "status": "OK",
+            "finish_reason": "stop",
+            "message_keys": [
+              "content",
+              "reasoning_content",
+              "role"
+            ],
+            "structured_tool_calls": 0,
+            "markup_tool_calls": 0,
+            "prompt_tokens": 525,
+            "completion_tokens": 455,
+            "latency_ms": 5456,
+            "response_model": "hy3",
+            "content": "[]",
+            "reasoning_content": "用户要求为测量仪器讲解小程序找已上架的讲解视频。用户原句是“全站仪怎么进行导线测量？”。需要改写短词多次调用 find_videos。\n\n前一轮我调用了三次：\n1. find_videos \"全站仪 导线测量\" -> []\n2. find_videos \"导线测量\" -> []\n3. find_videos \"全站仪 导线\" -> []\n\n然后我尝试再调用多次，但系统提示 budget_exhausted（工具调用次数已达上限），并且这些调用没有执行，返回了 executed:false。\n\n等等，看前面的对话：\n第一轮（用户）：全站仪怎么进行导线测量？\n我：调用了三个 find_videos（全站仪 导线测量，导线测量，全站仪 导线），都返回了空 cards。\n第二轮（我）：又尝试调用五个 find_videos，但全返回 budget_exhausted，executed:false，cards:[]。\n\n规则说：“找齐或次数用尽后，最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。id 必须来自本轮 find_videos 返回的卡片，不要自己编。”\n\n现在，所有的 find_videos 调用返回的 cards 都是空数组（第一轮是空，第二轮因为次数用尽没执行也是空消息但没返回实际cards，只是说没执行）。\n\n所以，没有任何视频 id 被返回。相关的视频 id 集合为空。\n\n最后一轮只输出一个 JSON 数组，元素是我认定相关的视频 id。既然没有返回任何卡片，id 必须来自返回的卡片，不能自己编，所以应该是空数组 []。\n\n确认一下：第一轮调用了3次，可能上限就是3次？然后我第二轮想调用5次，但提示已达上限。所以总共有效调用是3次，都返回空。那么没有找到任何视频。\n\n最后输出：[] \n\n但是注意指令：“最后一轮只输出一个 JSON 数组”。不要闲聊。\n\n所以我应该直接输出 []。\n\n等等，检查一下第一轮返回：\n{\"cards\":[]}\n{\"cards\":[]}\n{\"cards\":[]}\n\n没有任何 id。所以相关视频 id 为空。\n\n输出：\n[]"
+          }
+        ],
+        "call_count": 3,
+        "stages": [
+          {
+            "phase": "model_request",
+            "turn": 1,
+            "remaining_ms": 20000,
+            "latency_ms": 3420,
+            "outcome": "OK",
+            "finish_reason": "tool_calls",
+            "structured_tool_calls": 3,
+            "markup_tool_calls": 0
+          },
+          {
+            "phase": "tool_execute",
+            "turn": 1,
+            "tool_call_id": "chatcmpl-tool-a0513fab828efb05",
+            "query": "全站仪 导线测量",
+            "latency_ms": 0,
+            "outcome": "OK",
+            "returned": 0
+          },
+          {
+            "turn": 1,
+            "executed": true,
+            "reason": "",
+            "phase": "tool_result",
+            "tool_call_id": "chatcmpl-tool-a0513fab828efb05",
+            "latency_ms": 0
+          },
+          {
+            "phase": "tool_execute",
+            "turn": 1,
+            "tool_call_id": "chatcmpl-tool-bbe16e2c43f8d78f",
+            "query": "导线测量",
+            "latency_ms": 0,
+            "outcome": "OK",
+            "returned": 0
+          },
+          {
+            "turn": 1,
+            "executed": true,
+            "reason": "",
+            "phase": "tool_result",
+            "tool_call_id": "chatcmpl-tool-bbe16e2c43f8d78f",
+            "latency_ms": 0
+          },
+          {
+            "phase": "tool_execute",
+            "turn": 1,
+            "tool_call_id": "chatcmpl-tool-874c8f5a18127970",
+            "query": "全站仪 导线",
+            "latency_ms": 0,
+            "outcome": "OK",
+            "returned": 0
+          },
+          {
+            "turn": 1,
+            "executed": true,
+            "reason": "",
+            "phase": "tool_result",
+            "tool_call_id": "chatcmpl-tool-874c8f5a18127970",
+            "latency_ms": 0
+          },
+          {
+            "phase": "model_request",
+            "turn": 2,
+            "remaining_ms": 16579,
+            "latency_ms": 9021,
+            "outcome": "OK",
+            "finish_reason": "stop",
+            "structured_tool_calls": 0,
+            "markup_tool_calls": 5
+          },
+          {
+            "turn": 2,
+            "executed": false,
+            "reason": "BUDGET_EXHAUSTED",
+            "phase": "tool_result",
+            "tool_call_id": "markup-1",
+            "latency_ms": 0
+          },
+          {
+            "turn": 2,
+            "executed": false,
+            "reason": "BUDGET_EXHAUSTED",
+            "phase": "tool_result",
+            "tool_call_id": "markup-2",
+            "latency_ms": 0
+          },
+          {
+            "turn": 2,
+            "executed": false,
+            "reason": "BUDGET_EXHAUSTED",
+            "phase": "tool_result",
+            "tool_call_id": "markup-3",
+            "latency_ms": 0
+          },
+          {
+            "turn": 2,
+            "executed": false,
+            "reason": "BUDGET_EXHAUSTED",
+            "phase": "tool_result",
+            "tool_call_id": "markup-4",
+            "latency_ms": 0
+          },
+          {
+            "turn": 2,
+            "executed": false,
+            "reason": "BUDGET_EXHAUSTED",
+            "phase": "tool_result",
+            "tool_call_id": "markup-5",
+            "latency_ms": 0
+          },
+          {
+            "phase": "model_request",
+            "turn": 3,
+            "remaining_ms": 7558,
+            "latency_ms": 5456,
+            "outcome": "OK",
+            "finish_reason": "stop",
+            "structured_tool_calls": 0,
+            "markup_tool_calls": 0
+          }
+        ],
+        "protocol": {
+          "pairs": [
+            {
+              "tool_call_id": "chatcmpl-tool-a0513fab828efb05",
+              "answered": true
+            },
+            {
+              "tool_call_id": "chatcmpl-tool-bbe16e2c43f8d78f",
+              "answered": true
+            },
+            {
+              "tool_call_id": "chatcmpl-tool-874c8f5a18127970",
+              "answered": true
+            },
+            {
+              "tool_call_id": "markup-1",
+              "answered": true
+            },
+            {
+              "tool_call_id": "markup-2",
+              "answered": true
+            },
+            {
+              "tool_call_id": "markup-3",
+              "answered": true
+            },
+            {
+              "tool_call_id": "markup-4",
+              "answered": true
+            },
+            {
+              "tool_call_id": "markup-5",
+              "answered": true
+            }
+          ],
+          "unanswered": []
+        },
+        "unanswered": 0,
+        "tool_calls": [
+          {
+            "query": "全站仪 导线测量",
+            "tool_call_id": "chatcmpl-tool-a0513fab828efb05",
+            "executed": true,
+            "reason": "",
+            "execute_ms": 0,
+            "card_cap": 8,
+            "video_order": "video_id_asc",
+            "returned": 0,
+            "cards": []
+          },
+          {
+            "query": "导线测量",
+            "tool_call_id": "chatcmpl-tool-bbe16e2c43f8d78f",
+            "executed": true,
+            "reason": "",
+            "execute_ms": 0,
+            "card_cap": 8,
+            "video_order": "video_id_asc",
+            "returned": 0,
+            "cards": []
+          },
+          {
+            "query": "全站仪 导线",
+            "tool_call_id": "chatcmpl-tool-874c8f5a18127970",
+            "executed": true,
+            "reason": "",
+            "execute_ms": 0,
+            "card_cap": 8,
+            "video_order": "video_id_asc",
+            "returned": 0,
+            "cards": []
+          },
+          {
+            "query": "全站仪导线测量",
+            "tool_call_id": "markup-1",
+            "executed": false,
+            "reason": "BUDGET_EXHAUSTED",
+            "execute_ms": 0,
+            "returned": 0,
+            "cards": []
+          },
+          {
+            "query": "全站仪使用",
+            "tool_call_id": "markup-2",
+            "executed": false,
+            "reason": "BUDGET_EXHAUSTED",
+            "execute_ms": 0,
+            "returned": 0,
+            "cards": []
+          },
+          {
+            "query": "全站仪教学",
+            "tool_call_id": "markup-3",
+            "executed": false,
+            "reason": "BUDGET_EXHAUSTED",
+            "execute_ms": 0,
+            "returned": 0,
+            "cards": []
+          },
+          {
+            "query": "工程测量",
+            "tool_call_id": "markup-4",
+            "executed": false,
+            "reason": "BUDGET_EXHAUSTED",
+            "execute_ms": 0,
+            "returned": 0,
+            "cards": []
+          },
+          {
+            "query": "测量教程",
+            "tool_call_id": "markup-5",
+            "executed": false,
+            "reason": "BUDGET_EXHAUSTED",
+            "execute_ms": 0,
+            "returned": 0,
+            "cards": []
+          }
+        ],
+        "executed": 3,
+        "model_requests": 3,
+        "model_ids": [],
+        "accepted_ids": [],
+        "seen_card_ids": [],
+        "new_ids": [],
+        "nudged": false,
+        "final_content": "[]",
+        "prompt_tokens": 1103,
+        "completion_tokens": 1589,
+        "latency_ms": 17899,
+        "timeout_turn": ""
+      },
+      "rerank_b": {
+        "status": "SKIPPED",
+        "reason": "SKIPPED",
+        "json_ok": false,
+        "coverage": "",
+        "order": [],
+        "call_count": 0,
+        "calls": [],
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "latency_ms": 0,
+        "response_model": "",
+        "content_excerpt": "",
+        "raw_content": "",
+        "candidate_ids": []
+      },
+      "rerank_c1": {
+        "status": "SKIPPED",
+        "reason": "SKIPPED",
+        "json_ok": false,
+        "coverage": "",
+        "order": [],
+        "call_count": 0,
+        "calls": [],
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "latency_ms": 0,
+        "response_model": "",
+        "content_excerpt": "",
+        "raw_content": "",
+        "candidate_ids": []
+      }
+    }
+  ]
+}

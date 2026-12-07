@@ -1,0 +1,226 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q020",
+  "query": "线测量",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "proposed_ids": [
+      "2612439e6aa14a4e0288f6ab1749272b",
+      "345cf9926aafabaf00b5db7200724293",
+      "37138adf6aa90299023589e72b18c17b",
+      "d32b92d06aa8b4d401f036f500b7f489"
+    ],
+    "accepted_ids": [
+      "2612439e6aa14a4e0288f6ab1749272b",
+      "345cf9926aafabaf00b5db7200724293",
+      "37138adf6aa90299023589e72b18c17b",
+      "d32b92d06aa8b4d401f036f500b7f489"
+    ],
+    "latency_ms": 7929,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 2,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 349,
+        "completion_tokens": 226,
+        "latency_ms": 3578,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户想找关于\"线测量\"的讲解视频。我需要把\"线测量\"改写成更短的词，多次调用 find_videos。\n\n\"线测量\"本身已经比较短了。但可能用户原句是\"怎么进行线测量\"之类的。我可以先尝试\"线测量\"这个查询。\n\n让我直接搜索\"线测量\"。但为了找到更多相关视频，我可能需要尝试不同的改写方式。\n\n比如：\n- \"线测量\"\n- \"测量线\"\n- \"线径测量\"\n- \"线宽测量\"\n\n不过\"线测量\"可能太宽泛。让我先搜索\"线测量\"。\n\n实际上，我应该根据仪器类型来推测。线测量可能指的是某种测量仪器上的\"线测量\"功能。\n\n让我先尝试几个查询：\n- \"线测量\"\n- \"测量线\"\n\n这些都是独立的调用，没有依赖关系，可以并行。\n\n让我先调用\"线测量"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 1254,
+        "completion_tokens": 358,
+        "latency_ms": 4350,
+        "response_model": "hy3",
+        "content": "[\"2612439e6aa14a4e0288f6ab1749272b\",\"345cf9926aafabaf00b5db7200724293\",\"37138adf6aa90299023589e72b18c17b\",\"d32b92d06aa8b4d401f036f500b7f489\"]",
+        "reasoning_content": "用户原句\"线测量\"，我查找了\"线测量\"和\"测量线\"。\n\n\"线测量\"返回了：\n- 2612439e6aa14a4e0288f6ab1749272b 南方线测量\n- 345cf9926aafabaf00b5db7200724293 千寻仪器线测量\n- 37138adf6aa90299023589e72b18c17b 司南线测量\n- d32b92d06aa8b4d401f036f500b7f489 中海达rtk线测量实操\n\n\"测量线\"返回了：\n- d32b92d06aa8b4d401f036f500b7f489 中海达rtk线测量实操（重复）\n\n相关视频就是这4个。已经查得足够。\n\n最后输出JSON数组，元素是相关的视频id。\n\nid:\n- 2612439e6aa14a4e0288f6ab1749272b\n- 345cf9926aafabaf00b5db7200724293\n- 37138adf6aa90299023589e72b18c17b\n- d32b92d06aa8b4d401f036f500b7f489"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": true,
+    "llm_status": "OK",
+    "candidate_ids": [
+      "2612439e6aa14a4e0288f6ab1749272b",
+      "345cf9926aafabaf00b5db7200724293",
+      "37138adf6aa90299023589e72b18c17b",
+      "d32b92d06aa8b4d401f036f500b7f489"
+    ],
+    "order": [
+      "345cf9926aafabaf00b5db7200724293",
+      "2612439e6aa14a4e0288f6ab1749272b",
+      "37138adf6aa90299023589e72b18c17b",
+      "d32b92d06aa8b4d401f036f500b7f489"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 4,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 7929,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "2612439e6aa14a4e0288f6ab1749272b",
+      "345cf9926aafabaf00b5db7200724293",
+      "37138adf6aa90299023589e72b18c17b",
+      "d32b92d06aa8b4d401f036f500b7f489"
+    ],
+    "input_sha256": "de0c8dc2a108895fca450f6476824af81f4244c2c116233891b97080eae5e242",
+    "order": [
+      "2612439e6aa14a4e0288f6ab1749272b",
+      "345cf9926aafabaf00b5db7200724293",
+      "37138adf6aa90299023589e72b18c17b",
+      "d32b92d06aa8b4d401f036f500b7f489"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 4,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 3414,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "2612439e6aa14a4e0288f6ab1749272b",
+      "345cf9926aafabaf00b5db7200724293",
+      "37138adf6aa90299023589e72b18c17b",
+      "d32b92d06aa8b4d401f036f500b7f489"
+    ],
+    "input_sha256": "de0c8dc2a108895fca450f6476824af81f4244c2c116233891b97080eae5e242",
+    "order": [
+      "2612439e6aa14a4e0288f6ab1749272b",
+      "345cf9926aafabaf00b5db7200724293",
+      "37138adf6aa90299023589e72b18c17b",
+      "d32b92d06aa8b4d401f036f500b7f489"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 4,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 7929,
+      "rank_ms": 3414,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q020",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

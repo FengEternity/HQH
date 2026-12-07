@@ -1,0 +1,80 @@
+{
+  "query_id": "Q114",
+  "expected_match": "Yes",
+  "role": "window",
+  "reason": "TIMEOUT",
+  "bucket": "timeout_with_cards",
+  "judgeable": true,
+  "triggered": true,
+  "calls": [
+    {
+      "query": "接收机固定",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "固定状态",
+      "executed": true,
+      "video_ids": [
+        "2f65da756aec4e0c00bd5af3460accd4",
+        "345cf9926ab499a601386c5d0996556d",
+        "37138adf6aa90299023589e72b18c17b",
+        "6d00d0e56aa9511f0002cfd84495d2da",
+        "70d1f9116af116e2002d560f2fdb0f70",
+        "d32b92d06aa8c17001f1213444b6d8e0"
+      ]
+    },
+    {
+      "query": "确认固定",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "固定解",
+      "executed": false,
+      "video_ids": []
+    }
+  ],
+  "fallback_ids": [
+    "2f65da756aec4e0c00bd5af3460accd4",
+    "345cf9926ab499a601386c5d0996556d",
+    "37138adf6aa90299023589e72b18c17b"
+  ],
+  "control_top15": [],
+  "shadow_top15": [
+    "2f65da756aec4e0c00bd5af3460accd4",
+    "345cf9926ab499a601386c5d0996556d",
+    "37138adf6aa90299023589e72b18c17b"
+  ],
+  "control": {
+    "returned": 0,
+    "relevant": 0,
+    "unlabeled": 0,
+    "recall": 0,
+    "precision": null,
+    "hit10": 0,
+    "first_relevant_rank": null
+  },
+  "shadow": {
+    "returned": 3,
+    "relevant": 1,
+    "unlabeled": 2,
+    "recall": 0.06666666666666667,
+    "precision": 0.3333333333333333,
+    "hit10": 1,
+    "first_relevant_rank": 3
+  },
+  "diff": {
+    "added_relevant": [
+      "37138adf6aa90299023589e72b18c17b"
+    ],
+    "added_unlabeled": [
+      "2f65da756aec4e0c00bd5af3460accd4",
+      "345cf9926ab499a601386c5d0996556d"
+    ],
+    "displaced_relevant": []
+  },
+  "first_changed": true,
+  "empty_to_nonempty": true,
+  "model_calls_added_by_shadow": 0
+}

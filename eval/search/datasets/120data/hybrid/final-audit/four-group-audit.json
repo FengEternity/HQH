@@ -1,0 +1,318 @@
+{
+  "files": 120,
+  "missing": [],
+  "c2_status": {
+    "OK": 95,
+    "NO_CANDIDATES": 25
+  },
+  "c2_problems": [],
+  "same_pool_yes": 108,
+  "pool_recall": {
+    "three_lane": 0.66595,
+    "dual_lane": 0.549493
+  },
+  "metrics": {
+    "A": {
+      "recall": 0.66595,
+      "precision": 0.786511,
+      "precision_defined": 93,
+      "ndcg": 0.676359,
+      "hit_at_1": 0.75,
+      "hit_count": 81,
+      "valid_return": 93,
+      "valid_return_rate": 0.861111,
+      "yes": 108
+    },
+    "B": {
+      "recall": 0.547178,
+      "precision": 0.803499,
+      "precision_defined": 79,
+      "ndcg": 0.575354,
+      "hit_at_1": 0.703704,
+      "hit_count": 76,
+      "valid_return": 79,
+      "valid_return_rate": 0.731481,
+      "yes": 108
+    },
+    "C1": {
+      "recall": 0.663635,
+      "precision": 0.785794,
+      "precision_defined": 93,
+      "ndcg": 0.690617,
+      "hit_at_1": 0.796296,
+      "hit_count": 86,
+      "valid_return": 93,
+      "valid_return_rate": 0.861111,
+      "yes": 108
+    },
+    "C2": {
+      "recall": 0.66595,
+      "precision": 0.786511,
+      "precision_defined": 93,
+      "ndcg": 0.682473,
+      "hit_at_1": 0.777778,
+      "hit_count": 84,
+      "valid_return": 93,
+      "valid_return_rate": 0.861111,
+      "yes": 108
+    },
+    "historical": {
+      "recall": 0.549493,
+      "precision": 0.804343,
+      "precision_defined": 79,
+      "ndcg": 0.567722,
+      "hit_at_1": 0.675926,
+      "hit_count": 73,
+      "valid_return": 79,
+      "valid_return_rate": 0.731481,
+      "yes": 108
+    },
+    "baseline_v2": {
+      "recall": 0.47241,
+      "precision": 0.78633,
+      "precision_defined": 70,
+      "ndcg": 0.488555,
+      "hit_at_1": 0.592593,
+      "hit_count": 64,
+      "valid_return": 70,
+      "valid_return_rate": 0.648148,
+      "yes": 108
+    }
+  },
+  "no_match": {
+    "baseline_v2": {
+      "queries": 12,
+      "correct_empty": 11,
+      "correct_empty_rate": 0.9166666666666666,
+      "false_recall_queries": 1,
+      "false_recall_query_rate": 0.08333333333333333,
+      "false_recall_total": 3,
+      "error_queries": 0
+    },
+    "historical": {
+      "queries": 12,
+      "correct_empty": 11,
+      "correct_empty_rate": 0.9166666666666666,
+      "false_recall_queries": 1,
+      "false_recall_query_rate": 0.08333333333333333,
+      "false_recall_total": 3,
+      "error_queries": 0
+    },
+    "A": {
+      "queries": 12,
+      "correct_empty": 10,
+      "correct_empty_rate": 0.8333333333333334,
+      "false_recall_queries": 2,
+      "false_recall_query_rate": 0.16666666666666666,
+      "false_recall_total": 5,
+      "error_queries": 0
+    },
+    "B": {
+      "queries": 12,
+      "correct_empty": 11,
+      "correct_empty_rate": 0.9166666666666666,
+      "false_recall_queries": 1,
+      "false_recall_query_rate": 0.08333333333333333,
+      "false_recall_total": 3,
+      "error_queries": 0
+    },
+    "C1": {
+      "queries": 12,
+      "correct_empty": 10,
+      "correct_empty_rate": 0.8333333333333334,
+      "false_recall_queries": 2,
+      "false_recall_query_rate": 0.16666666666666666,
+      "false_recall_total": 5,
+      "error_queries": 0
+    },
+    "C2": {
+      "queries": 12,
+      "correct_empty": 10,
+      "correct_empty_rate": 0.8333333333333334,
+      "false_recall_queries": 2,
+      "false_recall_query_rate": 0.16666666666666666,
+      "false_recall_total": 5,
+      "error_queries": 0
+    }
+  },
+  "compare": {
+    "c1_minus_a": {
+      "recall": {
+        "left_wins": 0,
+        "ties": 107,
+        "right_wins": 1,
+        "bootstrap": {
+          "compared": 108,
+          "mean_difference": -0.002315,
+          "ci95_low": -0.006944,
+          "ci95_high": 0,
+          "draws": 10000,
+          "seed": 20261118
+        }
+      },
+      "ndcg": {
+        "left_wins": 13,
+        "ties": 92,
+        "right_wins": 3,
+        "bootstrap": {
+          "compared": 108,
+          "mean_difference": 0.014258,
+          "ci95_low": 0.004222,
+          "ci95_high": 0.026636,
+          "draws": 10000,
+          "seed": 20261118
+        }
+      },
+      "hit": {
+        "left_wins": 5,
+        "ties": 103,
+        "right_wins": 0,
+        "bootstrap": {
+          "compared": 108,
+          "mean_difference": 0.046296,
+          "ci95_low": 0.009259,
+          "ci95_high": 0.092593,
+          "draws": 10000,
+          "seed": 20261118
+        }
+      }
+    },
+    "c2_minus_c1": {
+      "recall": {
+        "left_wins": 1,
+        "ties": 107,
+        "right_wins": 0,
+        "bootstrap": {
+          "compared": 108,
+          "mean_difference": 0.002315,
+          "ci95_low": 0,
+          "ci95_high": 0.006944,
+          "draws": 10000,
+          "seed": 20261118
+        }
+      },
+      "ndcg": {
+        "left_wins": 5,
+        "ties": 91,
+        "right_wins": 12,
+        "bootstrap": {
+          "compared": 108,
+          "mean_difference": -0.008144,
+          "ci95_low": -0.018654,
+          "ci95_high": -0.000258,
+          "draws": 10000,
+          "seed": 20261118
+        }
+      },
+      "hit": {
+        "left_wins": 1,
+        "ties": 104,
+        "right_wins": 3,
+        "bootstrap": {
+          "compared": 108,
+          "mean_difference": -0.018519,
+          "ci95_low": -0.055556,
+          "ci95_high": 0.018519,
+          "draws": 10000,
+          "seed": 20261118
+        }
+      },
+      "precision": {
+        "left_wins": 1,
+        "ties": 92,
+        "right_wins": 0,
+        "bootstrap": {
+          "compared": 93,
+          "mean_difference": 0.000717,
+          "ci95_low": 0,
+          "ci95_high": 0.002151,
+          "draws": 10000,
+          "seed": 20261118
+        }
+      }
+    },
+    "c2_minus_a": {
+      "recall": {
+        "left_wins": 0,
+        "ties": 108,
+        "right_wins": 0,
+        "bootstrap": {
+          "compared": 108,
+          "mean_difference": 0,
+          "ci95_low": 0,
+          "ci95_high": 0,
+          "draws": 10000,
+          "seed": 20261118
+        }
+      },
+      "ndcg": {
+        "left_wins": 12,
+        "ties": 88,
+        "right_wins": 8,
+        "bootstrap": {
+          "compared": 108,
+          "mean_difference": 0.006114,
+          "ci95_low": -0.004871,
+          "ci95_high": 0.017734,
+          "draws": 10000,
+          "seed": 20261118
+        }
+      },
+      "hit": {
+        "left_wins": 4,
+        "ties": 103,
+        "right_wins": 1,
+        "bootstrap": {
+          "compared": 108,
+          "mean_difference": 0.027778,
+          "ci95_low": -0.009259,
+          "ci95_high": 0.074074,
+          "draws": 10000,
+          "seed": 20261118
+        }
+      }
+    }
+  },
+  "q009": {
+    "pool_recall": 1,
+    "recall": {
+      "A": 1,
+      "C1": 0.75,
+      "C2": 1
+    }
+  },
+  "c2_usage": {
+    "requests": 95,
+    "input_tokens": 33992,
+    "output_tokens": 0,
+    "billed_input_tokens": 33992,
+    "billed_output_tokens": 0,
+    "search_units": 0,
+    "missing_trace": 0,
+    "duplicate_traces": [],
+    "list_price_cny": null,
+    "price_note": "BAAI/bge-reranker-v2-m3 与 Pro/BAAI/bge-reranker-v2-m3 不是同一个模型 ID。价格页把未加 Pro 的 ID 标为免费，但没有给出可结算的单价，因此不记 0 元，也不套用 Pro 的 ¥0.07。"
+  },
+  "latency_ms": {
+    "recall_p95": 20011,
+    "b_rank_request_p95": 4461,
+    "c1_new_rank_p95": 4148,
+    "c1_independent_p95": 22911,
+    "c2_bge_request_p95": 253,
+    "c2_bge_requests": 95,
+    "full_system_p95": null
+  },
+  "cost_cny": {
+    "recall_known": 0.552068,
+    "recall_missing_traces": 16,
+    "recall_complete": false,
+    "b_rank_known": 0.099433,
+    "b_rank_calls": 80,
+    "c1_independent_rank_known": 0.118455,
+    "c1_new_rank_known": 0.033915,
+    "c1_new_rank_calls": 29,
+    "c1_independent_rank_calls": 95,
+    "c2_yuan": null
+  },
+  "snapshot_videos": 78
+}

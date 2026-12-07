@@ -1,0 +1,27 @@
+{
+  "label": "find_videos 关键词对照没有清楚净收益",
+  "model_calls": 0,
+  "embedding_calls": 0,
+  "reranker_calls": 0,
+  "cloud_writes": 0,
+  "official_recall": "0.665950",
+  "official_precision": "0.786511",
+  "videos_read": 78,
+  "replay": {
+    "executed": 84,
+    "nonempty": 23,
+    "nonempty_matched": 23,
+    "zero": 61,
+    "zero_matched": 61,
+    "mismatches": []
+  },
+  "version_label": "当前核验文本上的配对回放",
+  "yes_queries_with_dual_miss_gain": 1,
+  "dual_miss_pairs": 2,
+  "lost_relevant_pairs": 1,
+  "no_match_zero_to_cards": 0,
+  "positive_net_queries": 1,
+  "alternative_ran": true,
+  "rescored_from_saved_cards": true,
+  "judgment": "双路遗漏相关视频的新增没有同时出现在多条不同查询上，建议停止这一改法。"
+}

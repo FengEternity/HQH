@@ -1,0 +1,58 @@
+{
+  "source": "16 个原始请求文件的 final_order 对照正式结果重算。原始请求文件未修改。",
+  "rank_delta": "重复名次减原始名次",
+  "C1": {
+    "videos": 81,
+    "rank_changed_videos": 15,
+    "queries_with_rank_change": ["Q058", "Q086"],
+    "queries_with_level_change": ["Q058", "Q086", "Q045"],
+    "level_change_queries": "3/8",
+    "pre_registered_gate": "8 条里超过 2 条出现任一评分变化，或任一调用未通过完整性校验，则停止扩大验证，并且不修改 Prompt。",
+    "gate_result": "未通过。完整性校验 8/8 通过，评分等级变化 3/8，超过最多 2 条。验收标准未改，Prompt 未改。",
+    "per_query_rank_changes": {
+      "Q019": 0,
+      "Q009": 0,
+      "Q058": 13,
+      "Q013": 0,
+      "Q086": 2,
+      "Q081": 0,
+      "Q045": 0,
+      "Q022": 0
+    }
+  },
+  "C2": {
+    "videos": 81,
+    "rank_changed_videos": 4,
+    "mean_abs_score_drift": 0.0012502923311757637,
+    "max_abs_score_drift": 0.006113886833190918,
+    "per_query_rank_changes": {
+      "Q019": 4,
+      "Q009": 0,
+      "Q058": 0,
+      "Q013": 0,
+      "Q086": 0,
+      "Q081": 0,
+      "Q045": 0,
+      "Q022": 0
+    }
+  },
+  "relevance_window": "NDCG@15、Recall@15、Precision@Returned、Hit@1。增益 2^等级-1，折扣 log2(名次+1)，等级低于 2 的增益为 0。",
+  "Q058_C1": {
+    "ndcg_at_15_original": 0.9900226939,
+    "ndcg_at_15_repeat": 0.9596129681,
+    "recall_at_15": 1,
+    "precision_returned": 0.6666666667,
+    "hit_at_1": 1
+  },
+  "Q086_C1": {
+    "top_swap_changes_relevance_metrics": false,
+    "recall_at_15": 0.5,
+    "precision_returned": 0.3333333333,
+    "ndcg_at_15": 0.6366824387,
+    "hit_at_1": 1
+  },
+  "Q045_C1": {
+    "level_changed": true,
+    "order_changed": false
+  }
+}

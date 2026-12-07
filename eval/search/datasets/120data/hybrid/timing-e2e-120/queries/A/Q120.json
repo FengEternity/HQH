@@ -1,0 +1,101 @@
+{
+  "architecture": "A",
+  "query_id": "Q120",
+  "query": "三维扫描的数据，怎么做成模型？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 10367,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 4,
+      "duration_ms": 4
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 385,
+      "duration_ms": 385
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 385,
+      "end_ms": 385,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 2,
+      "end_ms": 10367,
+      "duration_ms": 10365
+    },
+    {
+      "name": "rrf",
+      "start_ms": 10367,
+      "end_ms": 10367,
+      "duration_ms": 0
+    },
+    {
+      "name": "assembly",
+      "start_ms": 10367,
+      "end_ms": 10367,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [],
+  "llm_ids": [],
+  "pool_ids": [],
+  "order": [],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 9,
+      "total": 9
+    },
+    "request_id": "20416ec0-af1e-42bf-8f53-080328b73298",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "OK",
+    "reason": "OK_EMPTY",
+    "ranked_by": "",
+    "calls": [
+      {
+        "latency_ms": 5818,
+        "request_id": "8926f83d-418f-4000-82c7-ca69cfd6932e",
+        "input_tokens": 355,
+        "output_tokens": 392,
+        "list_price_estimate_cny": 0.001923,
+        "failure": ""
+      },
+      {
+        "latency_ms": 4542,
+        "request_id": "91749f69-1d6b-42bc-84a0-eda38808756c",
+        "input_tokens": 376,
+        "output_tokens": 325,
+        "list_price_estimate_cny": 0.001676,
+        "failure": ""
+      }
+    ]
+  },
+  "rerank": {
+    "status": "NOT_USED",
+    "reason": "",
+    "order": [],
+    "call_count": 0,
+    "request_id": null
+  },
+  "metrics": {
+    "recall_at_15": null,
+    "precision_returned": null,
+    "ndcg_at_15": null,
+    "hit_at_1": 0,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "empty"
+}

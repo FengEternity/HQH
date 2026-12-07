@@ -1,0 +1,50 @@
+{
+  "complete": true,
+  "arm": "C2",
+  "query_id": "Q078",
+  "query": "数字水准仪怎么测高差？",
+  "expected_match": "No",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "endpoint": "https://api.siliconflow.cn/v1/rerank",
+  "candidate_ids": [],
+  "candidate_documents": [],
+  "metadata_source": "empty_pool",
+  "input_sha256": "",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "request_body": null,
+  "raw_response": null,
+  "relevance_scores": [],
+  "final_order": [],
+  "request_count": 0,
+  "attempts": [],
+  "request_latency_ms": 0,
+  "input_tokens": null,
+  "output_tokens": null,
+  "billed_units": null,
+  "request_id": "",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "status": "NO_CANDIDATES",
+  "failure_reason": "",
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 0,
+    "precision_defined": false,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": null,
+      "precision": null,
+      "ndcg": null,
+      "hit_at_1": null
+    },
+    "end_to_end": {
+      "recall": null,
+      "precision": null,
+      "ndcg": null,
+      "hit_at_1": null
+    },
+    "empty_status": "EMPTY"
+  }
+}

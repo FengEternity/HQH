@@ -1,0 +1,104 @@
+{
+  "architecture": "C2",
+  "query_id": "Q102",
+  "query": "手簿搜不到接收机时，可以用无线方式建立连接吗？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 20024,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 7,
+      "duration_ms": 7
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 379,
+      "duration_ms": 379
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 379,
+      "end_ms": 379,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 4,
+      "end_ms": 20024,
+      "duration_ms": 20020
+    },
+    {
+      "name": "bge",
+      "start_ms": 20024,
+      "end_ms": 20024,
+      "duration_ms": 0
+    },
+    {
+      "name": "assembly",
+      "start_ms": 20024,
+      "end_ms": 20024,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [],
+  "llm_ids": [],
+  "pool_ids": [],
+  "order": [],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 16,
+      "total": 16
+    },
+    "request_id": "2d6b4877-79c2-4767-9dfa-0661fac03f75",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "FAILED",
+    "reason": "TIMEOUT",
+    "ranked_by": "",
+    "calls": [
+      {
+        "latency_ms": 8817,
+        "request_id": "e248af5a-71c1-4608-a0cd-e126f15d99b4",
+        "input_tokens": 362,
+        "output_tokens": 430,
+        "list_price_estimate_cny": 0.002082,
+        "failure": ""
+      },
+      {
+        "latency_ms": 11196,
+        "request_id": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "list_price_estimate_cny": null,
+        "failure": "TIMEOUT"
+      }
+    ]
+  },
+  "rerank": {
+    "status": "NO_CANDIDATES",
+    "reason": "NO_CANDIDATES",
+    "order": [],
+    "call_count": 0,
+    "request_id": null,
+    "input_tokens": null,
+    "output_tokens": null,
+    "list_price_cny": null
+  },
+  "metrics": {
+    "recall_at_15": 0,
+    "precision_returned": null,
+    "ndcg_at_15": 0,
+    "hit_at_1": 0,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "timeout"
+}

@@ -1,0 +1,132 @@
+{
+  "complete": true,
+  "layer": "fixed-keyword-rag",
+  "query_id": "Q085",
+  "query": "电脑里有一份点位表，怎样放进手簿用于现场施工？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "candidate_ids": [
+    "ff49d0d36acf527c0087881c001401ef"
+  ],
+  "input_sha256": "09bc89f515c8cd6384fcf039fc902cb588700b6772f56e96f88f7823db179345",
+  "historical_dual_lane_rrf": {
+    "kind": "historical-dual-lane-rrf",
+    "not_group_a": true,
+    "order": [
+      "ff49d0d36acf527c0087881c001401ef"
+    ],
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.125,
+        "precision": 1,
+        "ndcg": 0.13570473562176447,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.125,
+        "precision": 1,
+        "ndcg": 0.13570473562176447,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": null,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "ff49d0d36acf527c0087881c001401ef"
+    ],
+    "candidate_ids": [
+      "ff49d0d36acf527c0087881c001401ef"
+    ],
+    "input_sha256": "09bc89f515c8cd6384fcf039fc902cb588700b6772f56e96f88f7823db179345",
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "ff49d0d36acf527c0087881c001401ef": "HIGH"
+      },
+      "parsed_ratings": {
+        "ff49d0d36acf527c0087881c001401ef": "HIGH"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "ff49d0d36acf527c0087881c001401ef"
+      ],
+      "raw_content": "{\"ratings\": {\"ff49d0d36acf527c0087881c001401ef\": \"HIGH\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"电脑里有一份点位表，怎样放进手簿用于现场施工？\",\"candidates\":[{\"id\":\"ff49d0d36acf527c0087881c001401ef\",\"title\":\"千寻仪器云盘数据导入至手簿\",\"brand\":\"千寻\",\"model\":\"\",\"tags\":\"\",\"intro\":\"千寻测呗 APP 数据云盘，上传坐标点位文件存至云端，手簿联网调取云盘数据导入工程，免数据线传输点位，加载放样点库开展野外测量作业。\"}]}",
+      "input_sha256": "09bc89f515c8cd6384fcf039fc902cb588700b6772f56e96f88f7823db179345",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 589,
+      "completion_tokens": 29,
+      "latency_ms": 1690,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.000705,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.125,
+        "precision": 1,
+        "ndcg": 0.13570473562176447,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.125,
+        "precision": 1,
+        "ndcg": 0.13570473562176447,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 1690,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  }
+}

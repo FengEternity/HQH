@@ -1,0 +1,18 @@
+{
+  "status": "OK",
+  "reason": "",
+  "ratings": {
+    "7656f58f6aca2b750003dcff266a28e0": "DIRECT",
+    "7656f58f6accdbf70021023577434562": "DIRECT"
+  },
+  "order": [
+    "7656f58f6aca2b750003dcff266a28e0",
+    "7656f58f6accdbf70021023577434562"
+  ],
+  "ratings_available": true,
+  "input_sha256": "0e3039c9bae5b5702103d8cb73924e1fb0a7871e36775edb88177ec71621484a",
+  "request_id": "705de827-11a8-4c9d-b17e-75c7bf4a7aea",
+  "prompt_tokens": 678,
+  "completion_tokens": 49,
+  "reused": false
+}

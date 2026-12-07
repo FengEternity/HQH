@@ -1,0 +1,109 @@
+{
+  "architecture": "C1",
+  "query_id": "Q044",
+  "query": "测量成果怎么导出来？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 21647,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 6,
+      "duration_ms": 6
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 337,
+      "duration_ms": 337
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 337,
+      "end_ms": 337,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 3,
+      "end_ms": 20013,
+      "duration_ms": 20010
+    },
+    {
+      "name": "rerank_v21",
+      "start_ms": 20013,
+      "end_ms": 21647,
+      "duration_ms": 1633
+    },
+    {
+      "name": "assembly",
+      "start_ms": 21647,
+      "end_ms": 21647,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "025756256acf69e500d9cb32387b2054"
+  ],
+  "llm_ids": [],
+  "pool_ids": [
+    "025756256acf69e500d9cb32387b2054"
+  ],
+  "order": [
+    "025756256acf69e500d9cb32387b2054"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 7,
+      "total": 7
+    },
+    "request_id": "a28a1f78-4e52-4a8f-a7ff-3a797470bd65",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "FAILED",
+    "reason": "TIMEOUT",
+    "ranked_by": "",
+    "calls": [
+      {
+        "latency_ms": 5677,
+        "request_id": "ac4b7953-5e40-4a87-8da3-c358727115bd",
+        "input_tokens": 353,
+        "output_tokens": 227,
+        "list_price_estimate_cny": 0.001261,
+        "failure": ""
+      },
+      {
+        "latency_ms": 14327,
+        "request_id": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "list_price_estimate_cny": null,
+        "failure": "TIMEOUT"
+      }
+    ]
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "025756256acf69e500d9cb32387b2054"
+    ],
+    "call_count": 1,
+    "request_id": "0a25ea41-e203-4ba1-9e43-e008fdba9ce9"
+  },
+  "metrics": {
+    "recall_at_15": 0.125,
+    "precision_returned": 1,
+    "ndcg_at_15": 0.2529427027676571,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "timeout"
+}

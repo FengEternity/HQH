@@ -1,0 +1,109 @@
+{
+  "architecture": "C1",
+  "query_id": "Q108",
+  "query": "图纸整体有偏移和旋转，怎样按现场控制点纠正？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 9340,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 6,
+      "duration_ms": 6
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 352,
+      "duration_ms": 352
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 352,
+      "end_ms": 352,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 3,
+      "end_ms": 7596,
+      "duration_ms": 7592
+    },
+    {
+      "name": "rerank_v21",
+      "start_ms": 7596,
+      "end_ms": 9340,
+      "duration_ms": 1743
+    },
+    {
+      "name": "assembly",
+      "start_ms": 9340,
+      "end_ms": 9340,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "025756256acc580f00a3e13243cce5c8"
+  ],
+  "llm_ids": [],
+  "pool_ids": [
+    "025756256acc580f00a3e13243cce5c8"
+  ],
+  "order": [
+    "025756256acc580f00a3e13243cce5c8"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 16,
+      "total": 16
+    },
+    "request_id": "6c34650c-e414-439c-ab12-27d6933b4759",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "OK",
+    "reason": "OK_EMPTY",
+    "ranked_by": "",
+    "calls": [
+      {
+        "latency_ms": 4968,
+        "request_id": "8139626a-76dc-486f-8512-d71ed8d119f2",
+        "input_tokens": 361,
+        "output_tokens": 340,
+        "list_price_estimate_cny": 0.001721,
+        "failure": ""
+      },
+      {
+        "latency_ms": 2617,
+        "request_id": "ed54bd76-4840-43fc-a360-6f7987ebaa9f",
+        "input_tokens": 330,
+        "output_tokens": 53,
+        "list_price_estimate_cny": 0.000542,
+        "failure": ""
+      }
+    ]
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "025756256acc580f00a3e13243cce5c8"
+    ],
+    "call_count": 1,
+    "request_id": "e70c31f1-e42b-4d1c-b068-3e30454efa7d"
+  },
+  "metrics": {
+    "recall_at_15": 1,
+    "precision_returned": 1,
+    "ndcg_at_15": 1,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

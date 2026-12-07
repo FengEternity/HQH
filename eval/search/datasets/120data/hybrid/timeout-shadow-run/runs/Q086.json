@@ -1,0 +1,70 @@
+{
+  "query_id": "Q086",
+  "expected_match": "Yes",
+  "role": "window",
+  "reason": "OK_EMPTY",
+  "bucket": "legal_empty",
+  "judgeable": true,
+  "triggered": false,
+  "calls": [
+    {
+      "query": "测点记录",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "测点管理",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "现场测点",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "点属性",
+      "executed": false,
+      "video_ids": []
+    }
+  ],
+  "fallback_ids": [],
+  "control_top15": [
+    "c31d1f8a6aa950b8000206cb0e113175",
+    "2612439e6aa0d9a3027de8f25cc39db4",
+    "ff49d0d36acf527c0087881c001401ef",
+    "025756256acf69e500d9cb32387b2054"
+  ],
+  "shadow_top15": [
+    "c31d1f8a6aa950b8000206cb0e113175",
+    "2612439e6aa0d9a3027de8f25cc39db4",
+    "ff49d0d36acf527c0087881c001401ef",
+    "025756256acf69e500d9cb32387b2054"
+  ],
+  "control": {
+    "returned": 4,
+    "relevant": 2,
+    "unlabeled": 2,
+    "recall": 0.5,
+    "precision": 0.5,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "shadow": {
+    "returned": 4,
+    "relevant": 2,
+    "unlabeled": 2,
+    "recall": 0.5,
+    "precision": 0.5,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "diff": {
+    "added_relevant": [],
+    "added_unlabeled": [],
+    "displaced_relevant": []
+  },
+  "first_changed": false,
+  "empty_to_nonempty": false,
+  "model_calls_added_by_shadow": 0
+}

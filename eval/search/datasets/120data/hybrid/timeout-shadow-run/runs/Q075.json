@@ -1,0 +1,90 @@
+{
+  "query_id": "Q075",
+  "expected_match": "Yes",
+  "role": "window",
+  "reason": "TIMEOUT",
+  "bucket": "timeout_with_cards",
+  "judgeable": true,
+  "triggered": true,
+  "calls": [
+    {
+      "query": "坐标转换",
+      "executed": true,
+      "video_ids": [
+        "2612439e6aa0d5df027dabba60e15ed6",
+        "650815a96aafa5e500701ad512cf3789"
+      ]
+    },
+    {
+      "query": "施工坐标",
+      "executed": true,
+      "video_ids": [
+        "025756256acc580f00a3e13243cce5c8",
+        "ff49d0d36acdd6c5006156bd2b258871"
+      ]
+    },
+    {
+      "query": "参数计算",
+      "executed": true,
+      "video_ids": [
+        "2612439e6aa0d5df027dabba60e15ed6",
+        "2f65da756aec4e0c00bd5af3460accd4",
+        "37138adf6aa900e00235378612b8a0e1",
+        "650815a96aafa5e500701ad512cf3789",
+        "d32b92d06aa8c17001f1213444b6d8e0",
+        "ff49d0d36acdd6c5006156bd2b258871"
+      ]
+    },
+    {
+      "query": "施工坐标系",
+      "executed": false,
+      "video_ids": []
+    },
+    {
+      "query": "转换参数",
+      "executed": false,
+      "video_ids": []
+    }
+  ],
+  "fallback_ids": [
+    "2612439e6aa0d5df027dabba60e15ed6",
+    "025756256acc580f00a3e13243cce5c8",
+    "650815a96aafa5e500701ad512cf3789"
+  ],
+  "control_top15": [],
+  "shadow_top15": [
+    "2612439e6aa0d5df027dabba60e15ed6",
+    "025756256acc580f00a3e13243cce5c8",
+    "650815a96aafa5e500701ad512cf3789"
+  ],
+  "control": {
+    "returned": 0,
+    "relevant": 0,
+    "unlabeled": 0,
+    "recall": 0,
+    "precision": null,
+    "hit10": 0,
+    "first_relevant_rank": null
+  },
+  "shadow": {
+    "returned": 3,
+    "relevant": 3,
+    "unlabeled": 0,
+    "recall": 0.42857142857142855,
+    "precision": 1,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "diff": {
+    "added_relevant": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "025756256acc580f00a3e13243cce5c8",
+      "650815a96aafa5e500701ad512cf3789"
+    ],
+    "added_unlabeled": [],
+    "displaced_relevant": []
+  },
+  "first_changed": true,
+  "empty_to_nonempty": true,
+  "model_calls_added_by_shadow": 0
+}

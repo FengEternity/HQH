@@ -1,0 +1,107 @@
+{
+  "architecture": "A",
+  "query_id": "Q096",
+  "query": "外业项目怎么备份到云端，回办公室再下载？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 7472,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 5,
+      "duration_ms": 5
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 330,
+      "duration_ms": 330
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 330,
+      "end_ms": 331,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 3,
+      "end_ms": 7472,
+      "duration_ms": 7469
+    },
+    {
+      "name": "rrf",
+      "start_ms": 7472,
+      "end_ms": 7472,
+      "duration_ms": 0
+    },
+    {
+      "name": "assembly",
+      "start_ms": 7472,
+      "end_ms": 7472,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "c31d1f8a6ab79a740113a0d344abde55"
+  ],
+  "llm_ids": [],
+  "pool_ids": [
+    "c31d1f8a6ab79a740113a0d344abde55"
+  ],
+  "order": [
+    "c31d1f8a6ab79a740113a0d344abde55"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 14,
+      "total": 14
+    },
+    "request_id": "ab509940-1b00-4313-986d-c09411d6d398",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "OK",
+    "reason": "OK_EMPTY",
+    "ranked_by": "",
+    "calls": [
+      {
+        "latency_ms": 4704,
+        "request_id": "933f5da3-a7c9-4576-946c-ca4a5f5c150b",
+        "input_tokens": 360,
+        "output_tokens": 227,
+        "list_price_estimate_cny": 0.001268,
+        "failure": ""
+      },
+      {
+        "latency_ms": 2761,
+        "request_id": "4b4571ef-e4d5-460b-8adb-181f13f7632b",
+        "input_tokens": 275,
+        "output_tokens": 71,
+        "list_price_estimate_cny": 0.000559,
+        "failure": ""
+      }
+    ]
+  },
+  "rerank": {
+    "status": "NOT_USED",
+    "reason": "",
+    "order": [],
+    "call_count": 0,
+    "request_id": null
+  },
+  "metrics": {
+    "recall_at_15": 0.2,
+    "precision_returned": 1,
+    "ndcg_at_15": 0.23354705095134268,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

@@ -1,0 +1,15 @@
+{
+  "queries": 120,
+  "blocked": [],
+  "order_known": 88,
+  "stored": {
+    "recall": 0.6738242210464432,
+    "precision": 0.7203009586672953,
+    "precision_defined": 101,
+    "hit10": 95,
+    "nonempty": 101
+  },
+  "stored_ok": true,
+  "cache_errors": [],
+  "goal": 0.5180921763704607
+}

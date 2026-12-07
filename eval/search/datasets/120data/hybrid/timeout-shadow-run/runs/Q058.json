@@ -1,0 +1,95 @@
+{
+  "query_id": "Q058",
+  "expected_match": "Yes",
+  "role": "window",
+  "reason": "TIMEOUT",
+  "bucket": "timeout_with_cards",
+  "judgeable": true,
+  "triggered": true,
+  "calls": [
+    {
+      "query": "选点放样",
+      "executed": true,
+      "video_ids": [
+        "5ff1e8726ac700340109e2d6330baad3"
+      ]
+    },
+    {
+      "query": "图纸放样",
+      "executed": true,
+      "video_ids": [
+        "ff49d0d36acf5194008775f20a2ff555"
+      ]
+    },
+    {
+      "query": "图纸选点",
+      "executed": true,
+      "video_ids": []
+    }
+  ],
+  "fallback_ids": [
+    "5ff1e8726ac700340109e2d6330baad3",
+    "ff49d0d36acf5194008775f20a2ff555"
+  ],
+  "control_top15": [
+    "7656f58f6ac9e03a0000d559784db0f3",
+    "345cf9926ab495c20137a840277ddf80",
+    "650815a96ab798ef00fd62ef044df5ff",
+    "d32b92d06aa9003801f5167547131844",
+    "345cf9926ab499a601386c5d0996556d",
+    "f12163ca6ac7012700f720907041fafb",
+    "7656f58f6acdaa4e0028e8fa5b6018d3",
+    "7656f58f6accdbf70021023577434562",
+    "5ff1e8726ac700340109e2d6330baad3",
+    "95a7b0886ac8c17d012944450298f83f",
+    "650815a96aafc78300737791465cb258",
+    "345cf9926ab49eb4013909814d532a20",
+    "025756256ac9de0f0000fb366d2a10bf",
+    "7656f58f6aca2b750003dcff266a28e0"
+  ],
+  "shadow_top15": [
+    "5ff1e8726ac700340109e2d6330baad3",
+    "7656f58f6ac9e03a0000d559784db0f3",
+    "345cf9926ab495c20137a840277ddf80",
+    "ff49d0d36acf5194008775f20a2ff555",
+    "650815a96ab798ef00fd62ef044df5ff",
+    "d32b92d06aa9003801f5167547131844",
+    "345cf9926ab499a601386c5d0996556d",
+    "f12163ca6ac7012700f720907041fafb",
+    "7656f58f6acdaa4e0028e8fa5b6018d3",
+    "7656f58f6accdbf70021023577434562",
+    "95a7b0886ac8c17d012944450298f83f",
+    "650815a96aafc78300737791465cb258",
+    "345cf9926ab49eb4013909814d532a20",
+    "025756256ac9de0f0000fb366d2a10bf",
+    "7656f58f6aca2b750003dcff266a28e0"
+  ],
+  "control": {
+    "returned": 14,
+    "relevant": 10,
+    "unlabeled": 4,
+    "recall": 1,
+    "precision": 0.7142857142857143,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "shadow": {
+    "returned": 15,
+    "relevant": 10,
+    "unlabeled": 5,
+    "recall": 1,
+    "precision": 0.6666666666666666,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "diff": {
+    "added_relevant": [],
+    "added_unlabeled": [
+      "ff49d0d36acf5194008775f20a2ff555"
+    ],
+    "displaced_relevant": []
+  },
+  "first_changed": true,
+  "empty_to_nonempty": false,
+  "model_calls_added_by_shadow": 0
+}

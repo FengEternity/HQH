@@ -1,0 +1,188 @@
+{
+  "complete": true,
+  "layer": "fixed-keyword-rag",
+  "query_id": "Q062",
+  "query": "司南设备怎么连接手簿？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "candidate_ids": [
+    "025756256aca38fc001b486954fdf2ef",
+    "2612439e6aa91474033da2c867ee8bb2",
+    "37138adf6aa904690235adc568efbd12",
+    "95a7b0886ac7035d00fcf0d4274f2d55",
+    "d023402f6ac70595011a0f0c5114290c",
+    "d023402f6ac70b1e011ab6ac599bc59e",
+    "d32b92d06aa9016b01f5256220895aa6",
+    "d32b92d06aa9034401f5445d7debc6eb",
+    "f12163ca6ac7021800f7337465f0c3eb"
+  ],
+  "input_sha256": "6b1e27c0357e239a23d2881ff607e2637d3aee72ac79754e43422518cea7b7ef",
+  "historical_dual_lane_rrf": {
+    "kind": "historical-dual-lane-rrf",
+    "not_group_a": true,
+    "order": [
+      "95a7b0886ac7035d00fcf0d4274f2d55",
+      "37138adf6aa904690235adc568efbd12",
+      "2612439e6aa91474033da2c867ee8bb2",
+      "025756256aca38fc001b486954fdf2ef",
+      "f12163ca6ac7021800f7337465f0c3eb",
+      "d32b92d06aa9034401f5445d7debc6eb",
+      "d32b92d06aa9016b01f5256220895aa6",
+      "d023402f6ac70595011a0f0c5114290c",
+      "d023402f6ac70b1e011ab6ac599bc59e"
+    ],
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 9,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 0.3333333333333333,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 0.3333333333333333,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": null,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "95a7b0886ac7035d00fcf0d4274f2d55",
+      "025756256aca38fc001b486954fdf2ef",
+      "2612439e6aa91474033da2c867ee8bb2",
+      "37138adf6aa904690235adc568efbd12",
+      "d023402f6ac70595011a0f0c5114290c",
+      "d023402f6ac70b1e011ab6ac599bc59e",
+      "d32b92d06aa9034401f5445d7debc6eb",
+      "d32b92d06aa9016b01f5256220895aa6",
+      "f12163ca6ac7021800f7337465f0c3eb"
+    ],
+    "candidate_ids": [
+      "025756256aca38fc001b486954fdf2ef",
+      "2612439e6aa91474033da2c867ee8bb2",
+      "37138adf6aa904690235adc568efbd12",
+      "95a7b0886ac7035d00fcf0d4274f2d55",
+      "d023402f6ac70595011a0f0c5114290c",
+      "d023402f6ac70b1e011ab6ac599bc59e",
+      "d32b92d06aa9016b01f5256220895aa6",
+      "d32b92d06aa9034401f5445d7debc6eb",
+      "f12163ca6ac7021800f7337465f0c3eb"
+    ],
+    "input_sha256": "6b1e27c0357e239a23d2881ff607e2637d3aee72ac79754e43422518cea7b7ef",
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "025756256aca38fc001b486954fdf2ef": "WEAK",
+        "2612439e6aa91474033da2c867ee8bb2": "WEAK",
+        "37138adf6aa904690235adc568efbd12": "WEAK",
+        "95a7b0886ac7035d00fcf0d4274f2d55": "HIGH",
+        "d023402f6ac70595011a0f0c5114290c": "WEAK",
+        "d023402f6ac70b1e011ab6ac599bc59e": "WEAK",
+        "d32b92d06aa9016b01f5256220895aa6": "UNRELATED",
+        "d32b92d06aa9034401f5445d7debc6eb": "WEAK",
+        "f12163ca6ac7021800f7337465f0c3eb": "UNRELATED"
+      },
+      "parsed_ratings": {
+        "025756256aca38fc001b486954fdf2ef": "WEAK",
+        "2612439e6aa91474033da2c867ee8bb2": "WEAK",
+        "37138adf6aa904690235adc568efbd12": "WEAK",
+        "95a7b0886ac7035d00fcf0d4274f2d55": "HIGH",
+        "d023402f6ac70595011a0f0c5114290c": "WEAK",
+        "d023402f6ac70b1e011ab6ac599bc59e": "WEAK",
+        "d32b92d06aa9016b01f5256220895aa6": "UNRELATED",
+        "d32b92d06aa9034401f5445d7debc6eb": "WEAK",
+        "f12163ca6ac7021800f7337465f0c3eb": "UNRELATED"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "95a7b0886ac7035d00fcf0d4274f2d55",
+        "025756256aca38fc001b486954fdf2ef",
+        "2612439e6aa91474033da2c867ee8bb2",
+        "37138adf6aa904690235adc568efbd12",
+        "d023402f6ac70595011a0f0c5114290c",
+        "d023402f6ac70b1e011ab6ac599bc59e",
+        "d32b92d06aa9034401f5445d7debc6eb",
+        "d32b92d06aa9016b01f5256220895aa6",
+        "f12163ca6ac7021800f7337465f0c3eb"
+      ],
+      "raw_content": "{\"ratings\": {\"025756256aca38fc001b486954fdf2ef\": \"WEAK\", \"2612439e6aa91474033da2c867ee8bb2\": \"WEAK\", \"37138adf6aa904690235adc568efbd12\": \"WEAK\", \"95a7b0886ac7035d00fcf0d4274f2d55\": \"HIGH\", \"d023402f6ac70595011a0f0c5114290c\": \"WEAK\", \"d023402f6ac70b1e011ab6ac599bc59e\": \"WEAK\", \"d32b92d06aa9016b01f5256220895aa6\": \"UNRELATED\", \"d32b92d06aa9034401f5445d7debc6eb\": \"WEAK\", \"f12163ca6ac7021800f7337465f0c3eb\": \"UNRELATED\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"司南设备怎么连接手簿？\",\"candidates\":[{\"id\":\"025756256aca38fc001b486954fdf2ef\",\"title\":\"司南仪器如何注册\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"\",\"intro\":\"司南导航 RTK 接收机通过测量大师软件完成仪器注册，蓝牙连接主机后读取 SN 序列号，向厂商申请注册码，扫码或录入注册码并重启接收机，激活 RTK、惯导、AR 实景放样等测量功能。\"},{\"id\":\"2612439e6aa91474033da2c867ee8bb2\",\"title\":\"司南手簿无线升级\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"更新升级\",\"intro\":\"司南手簿无线升级，测量大师联网检测新版本，WiFi 下载安装包直接更新软件，无需数据线，外业现场即可完成手簿程序升级。\"},{\"id\":\"37138adf6aa904690235adc568efbd12\",\"title\":\"司南手簿有线升级\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"升级更新\",\"intro\":\"司南手簿有线升级，USB 连接电脑与手簿，拷贝测量大师安装包到手簿存储，本地安装更新，无需网络，升级稳定可靠。\"},{\"id\":\"95a7b0886ac7035d00fcf0d4274f2d55\",\"title\":\"司南仪器设备连接\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"\",\"intro\":\"司南仪器设备连接，手簿支持蓝牙、WiFi 与 RTK 主机通讯，配套测量软件快速建立连接，稳定传输差分与测点数据，高效完成外业测绘放样工作。\"},{\"id\":\"d023402f6ac70595011a0f0c5114290c\",\"title\":\"司南仪器基站平移功能\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"\",\"intro\":\"司南基站平移功能，在已知控制点采集坐标，软件自动计算平移参数并修正坐标，保障外业测量放样精度，适配单机架站作业。\"},{\"id\":\"d023402f6ac70b1e011ab6ac599bc59e\",\"title\":\"司南仪器自动测量\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"\",\"intro\":\"司南自动测量功能，支持按时间或距离间隔自动采集点位，固定解达标后自动记录坐标，减少手动点击操作，适合地形测绘、断面采集，提升外业测点效率。\"},{\"id\":\"d32b92d06aa9016b01f5256220895aa6\",\"title\":\"南方手簿有线升级\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"升级更新\",\"intro\":\"手簿有线升级\\n南方手簿有线升级，USB 数据线连接电脑与手簿，拷贝安装包至设备，本地完成工程之星或手簿系统更新，无需网络，升级稳定可靠。\"},{\"id\":\"d32b92d06aa9034401f5445d7debc6eb\",\"title\":\"司南RTK数据导入\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"数据传输\",\"intro\":\"司南 RTK 有线数据导入，USB 连接手簿与电脑，拷贝坐标文件到手簿，在测量大师匹配字段导入点位，即可可加载放样数据。\"},{\"id\":\"f12163ca6ac7021800f7337465f0c3eb\",\"title\":\"千寻仪器如何设备连接\",\"brand\":\"千寻\",\"model\":\"\",\"tags\":\"\",\"intro\":\"手簿长按电源键开机。主机长按电源键开机。屏幕向右滑动。找到侧背软件。点击进入。点击左上角菜单。点击设备连接。点击选择使用模式。选择连接主机作用。连接方式推荐使用Wi-Fi。点击搜索。点击选择主机对应SN号。手部与主机连上。\"}]}",
+      "input_sha256": "6b1e27c0357e239a23d2881ff607e2637d3aee72ac79754e43422518cea7b7ef",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 1292,
+      "completion_tokens": 219,
+      "latency_ms": 4056,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.002168,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 9,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 0.3333333333333333,
+        "ndcg": 0.9421945763140684,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 0.3333333333333333,
+        "ndcg": 0.9421945763140684,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 4056,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  }
+}

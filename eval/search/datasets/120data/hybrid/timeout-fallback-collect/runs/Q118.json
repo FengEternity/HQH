@@ -1,0 +1,68 @@
+{
+  "query_id": "Q118",
+  "group": "无匹配",
+  "status": "OK",
+  "reason": "OK_EMPTY",
+  "ranked_by": "",
+  "turns": [
+    {
+      "turn": 1,
+      "latency_ms": 7048,
+      "remaining_ms": 20000,
+      "outcome": "OK"
+    },
+    {
+      "turn": 2,
+      "latency_ms": 9508,
+      "remaining_ms": 12951,
+      "outcome": "OK"
+    }
+  ],
+  "tool_queries": [
+    {
+      "query": "静态数据",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "数据坐标",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "坐标处理",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "采集数据",
+      "executed": false,
+      "video_ids": []
+    }
+  ],
+  "accepted_ids": [],
+  "fallback_ids": [],
+  "control_top15": [
+    "ff49d0d36acf527c0087881c001401ef"
+  ],
+  "experiment_top15": [
+    "ff49d0d36acf527c0087881c001401ef"
+  ],
+  "card_count": 0,
+  "usage": {
+    "input_tokens": 628,
+    "output_tokens": 835,
+    "priced_calls": 2,
+    "unpriced_calls": 0,
+    "list_price_cny": 0.003968,
+    "list_price_complete": true
+  },
+  "judged": {
+    "gained_relevant": [],
+    "displaced_relevant": [],
+    "new_unlabeled": [],
+    "added_videos": [],
+    "first_changed": false,
+    "empty_to_nonempty": false
+  }
+}

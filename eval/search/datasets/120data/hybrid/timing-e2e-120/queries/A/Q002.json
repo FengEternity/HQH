@@ -1,0 +1,101 @@
+{
+  "architecture": "A",
+  "query_id": "Q002",
+  "query": "项目参数计算",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 20024,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 4,
+      "duration_ms": 4
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 359,
+      "duration_ms": 359
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 359,
+      "end_ms": 360,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 2,
+      "end_ms": 20024,
+      "duration_ms": 20021
+    },
+    {
+      "name": "rrf",
+      "start_ms": 20024,
+      "end_ms": 20024,
+      "duration_ms": 0
+    },
+    {
+      "name": "assembly",
+      "start_ms": 20024,
+      "end_ms": 20024,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [],
+  "llm_ids": [],
+  "pool_ids": [],
+  "order": [],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 4,
+      "total": 4
+    },
+    "request_id": "d1d2d16c-bdcf-4266-9d29-c5643672c914",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "FAILED",
+    "reason": "TIMEOUT",
+    "ranked_by": "",
+    "calls": [
+      {
+        "latency_ms": 5705,
+        "request_id": "34149d5a-0085-430e-bde5-9b993fbe89bb",
+        "input_tokens": 350,
+        "output_tokens": 238,
+        "list_price_estimate_cny": 0.001302,
+        "failure": ""
+      },
+      {
+        "latency_ms": 14312,
+        "request_id": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "list_price_estimate_cny": null,
+        "failure": "TIMEOUT"
+      }
+    ]
+  },
+  "rerank": {
+    "status": "NOT_USED",
+    "reason": "",
+    "order": [],
+    "call_count": 0,
+    "request_id": null
+  },
+  "metrics": {
+    "recall_at_15": 0,
+    "precision_returned": null,
+    "ndcg_at_15": 0,
+    "hit_at_1": 0,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "timeout"
+}

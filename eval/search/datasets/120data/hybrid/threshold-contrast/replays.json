@@ -1,0 +1,510 @@
+[
+  {
+    "query_id": "Q002",
+    "query": "项目参数计算",
+    "source": "C2",
+    "timed_out": [
+      "A",
+      "C1"
+    ],
+    "llm_ids": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "2f65da756aec4e0c00bd5af3460accd4",
+      "650815a96aafa5e500701ad512cf3789",
+      "ff49d0d36acdd6c5006156bd2b258871"
+    ],
+    "relevant_beyond_dual": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "2f65da756aec4e0c00bd5af3460accd4",
+      "650815a96aafa5e500701ad512cf3789",
+      "ff49d0d36acdd6c5006156bd2b258871"
+    ],
+    "beyond_goal_vector": [],
+    "entered_top15": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "2f65da756aec4e0c00bd5af3460accd4",
+      "650815a96aafa5e500701ad512cf3789",
+      "ff49d0d36acdd6c5006156bd2b258871"
+    ],
+    "missed_top15": [],
+    "gained_relevant": [],
+    "displaced_relevant": [],
+    "unlabeled_in_top15": 0
+  },
+  {
+    "query_id": "Q013",
+    "query": "导入数据",
+    "source": "A",
+    "timed_out": [
+      "C1"
+    ],
+    "llm_ids": [
+      "70d1f9116af01a7900208ef364a09f2c",
+      "c1dc89f26aa8f97f0318e3550783736e",
+      "d32b92d06aa9034401f5445d7debc6eb",
+      "345cf9926aa94e9200027f73664d7a9c",
+      "650815a96ab79acf00fd6fb869c5c3c9",
+      "6d00d0e56aa9502b0002bce042f533fd",
+      "d32b92d06aa0d9060178d6ed0ddea39d",
+      "d32b92d06aa8ff4301f50bd257be4030"
+    ],
+    "relevant_beyond_dual": [
+      "345cf9926aa94e9200027f73664d7a9c",
+      "650815a96ab79acf00fd6fb869c5c3c9",
+      "6d00d0e56aa9502b0002bce042f533fd",
+      "d32b92d06aa0d9060178d6ed0ddea39d",
+      "d32b92d06aa8ff4301f50bd257be4030"
+    ],
+    "beyond_goal_vector": [
+      "345cf9926aa94e9200027f73664d7a9c",
+      "650815a96ab79acf00fd6fb869c5c3c9",
+      "d32b92d06aa8ff4301f50bd257be4030"
+    ],
+    "entered_top15": [
+      "345cf9926aa94e9200027f73664d7a9c",
+      "650815a96ab79acf00fd6fb869c5c3c9",
+      "6d00d0e56aa9502b0002bce042f533fd",
+      "d32b92d06aa0d9060178d6ed0ddea39d",
+      "d32b92d06aa8ff4301f50bd257be4030"
+    ],
+    "missed_top15": [],
+    "gained_relevant": [],
+    "displaced_relevant": [],
+    "unlabeled_in_top15": 0
+  },
+  {
+    "query_id": "Q013",
+    "query": "导入数据",
+    "source": "C2",
+    "timed_out": [
+      "C1"
+    ],
+    "llm_ids": [
+      "345cf9926aa94e9200027f73664d7a9c",
+      "650815a96ab79acf00fd6fb869c5c3c9",
+      "6d00d0e56aa9502b0002bce042f533fd",
+      "70d1f9116af01a7900208ef364a09f2c",
+      "c1dc89f26aa8f97f0318e3550783736e",
+      "d32b92d06aa0d9060178d6ed0ddea39d",
+      "d32b92d06aa8ff4301f50bd257be4030",
+      "d32b92d06aa9034401f5445d7debc6eb"
+    ],
+    "relevant_beyond_dual": [
+      "345cf9926aa94e9200027f73664d7a9c",
+      "650815a96ab79acf00fd6fb869c5c3c9",
+      "6d00d0e56aa9502b0002bce042f533fd",
+      "d32b92d06aa0d9060178d6ed0ddea39d",
+      "d32b92d06aa8ff4301f50bd257be4030"
+    ],
+    "beyond_goal_vector": [
+      "345cf9926aa94e9200027f73664d7a9c",
+      "650815a96ab79acf00fd6fb869c5c3c9",
+      "d32b92d06aa8ff4301f50bd257be4030"
+    ],
+    "entered_top15": [
+      "345cf9926aa94e9200027f73664d7a9c",
+      "650815a96ab79acf00fd6fb869c5c3c9",
+      "6d00d0e56aa9502b0002bce042f533fd",
+      "d32b92d06aa0d9060178d6ed0ddea39d",
+      "d32b92d06aa8ff4301f50bd257be4030"
+    ],
+    "missed_top15": [],
+    "gained_relevant": [],
+    "displaced_relevant": [],
+    "unlabeled_in_top15": 0
+  },
+  {
+    "query_id": "Q031",
+    "query": "主机固件升级",
+    "source": "A",
+    "timed_out": [
+      "C2"
+    ],
+    "llm_ids": [
+      "2612439e6aa90205033aa34c4b823fe4",
+      "345cf9926ab7981901c2db921d775eac",
+      "c1dc89f26aa8fdd30319553f692b1e89",
+      "d32b92d06aa8fc4401f4e01e4fbd9237",
+      "d32b92d06aa919bb01f6c6fd55a066f8"
+    ],
+    "relevant_beyond_dual": [
+      "c1dc89f26aa8fdd30319553f692b1e89",
+      "d32b92d06aa8fc4401f4e01e4fbd9237",
+      "d32b92d06aa919bb01f6c6fd55a066f8"
+    ],
+    "beyond_goal_vector": [
+      "c1dc89f26aa8fdd30319553f692b1e89",
+      "d32b92d06aa8fc4401f4e01e4fbd9237"
+    ],
+    "entered_top15": [
+      "c1dc89f26aa8fdd30319553f692b1e89",
+      "d32b92d06aa8fc4401f4e01e4fbd9237",
+      "d32b92d06aa919bb01f6c6fd55a066f8"
+    ],
+    "missed_top15": [],
+    "gained_relevant": [],
+    "displaced_relevant": [],
+    "unlabeled_in_top15": 0
+  },
+  {
+    "query_id": "Q031",
+    "query": "主机固件升级",
+    "source": "C1",
+    "timed_out": [
+      "C2"
+    ],
+    "llm_ids": [
+      "2612439e6aa90205033aa34c4b823fe4",
+      "345cf9926ab7981901c2db921d775eac",
+      "c1dc89f26aa8fdd30319553f692b1e89",
+      "d32b92d06aa8fc4401f4e01e4fbd9237",
+      "d32b92d06aa919bb01f6c6fd55a066f8"
+    ],
+    "relevant_beyond_dual": [
+      "c1dc89f26aa8fdd30319553f692b1e89",
+      "d32b92d06aa8fc4401f4e01e4fbd9237",
+      "d32b92d06aa919bb01f6c6fd55a066f8"
+    ],
+    "beyond_goal_vector": [
+      "c1dc89f26aa8fdd30319553f692b1e89",
+      "d32b92d06aa8fc4401f4e01e4fbd9237"
+    ],
+    "entered_top15": [
+      "c1dc89f26aa8fdd30319553f692b1e89",
+      "d32b92d06aa8fc4401f4e01e4fbd9237",
+      "d32b92d06aa919bb01f6c6fd55a066f8"
+    ],
+    "missed_top15": [],
+    "gained_relevant": [],
+    "displaced_relevant": [],
+    "unlabeled_in_top15": 0
+  },
+  {
+    "query_id": "Q043",
+    "query": "四参数怎么求？",
+    "source": "A",
+    "timed_out": [
+      "C1"
+    ],
+    "llm_ids": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "ff49d0d36acdd6c5006156bd2b258871"
+    ],
+    "relevant_beyond_dual": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "ff49d0d36acdd6c5006156bd2b258871"
+    ],
+    "beyond_goal_vector": [
+      "2612439e6aa0d5df027dabba60e15ed6"
+    ],
+    "entered_top15": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "ff49d0d36acdd6c5006156bd2b258871"
+    ],
+    "missed_top15": [],
+    "gained_relevant": [
+      "2612439e6aa0d5df027dabba60e15ed6"
+    ],
+    "displaced_relevant": [],
+    "unlabeled_in_top15": 0
+  },
+  {
+    "query_id": "Q051",
+    "query": "手簿软件怎么更新？",
+    "source": "C1",
+    "timed_out": [
+      "A"
+    ],
+    "llm_ids": [
+      "d32b92d06aa8fb0601f4c7cf42f8038a"
+    ],
+    "relevant_beyond_dual": [
+      "d32b92d06aa8fb0601f4c7cf42f8038a"
+    ],
+    "beyond_goal_vector": [],
+    "entered_top15": [
+      "d32b92d06aa8fb0601f4c7cf42f8038a"
+    ],
+    "missed_top15": [],
+    "gained_relevant": [],
+    "displaced_relevant": [],
+    "unlabeled_in_top15": 0
+  },
+  {
+    "query_id": "Q051",
+    "query": "手簿软件怎么更新？",
+    "source": "C2",
+    "timed_out": [
+      "A"
+    ],
+    "llm_ids": [
+      "d32b92d06aa8fb0601f4c7cf42f8038a"
+    ],
+    "relevant_beyond_dual": [
+      "d32b92d06aa8fb0601f4c7cf42f8038a"
+    ],
+    "beyond_goal_vector": [],
+    "entered_top15": [
+      "d32b92d06aa8fb0601f4c7cf42f8038a"
+    ],
+    "missed_top15": [],
+    "gained_relevant": [],
+    "displaced_relevant": [],
+    "unlabeled_in_top15": 0
+  },
+  {
+    "query_id": "Q052",
+    "query": "没有数据线能升级手簿吗？",
+    "source": "C1",
+    "timed_out": [
+      "A"
+    ],
+    "llm_ids": [
+      "2612439e6aa91474033da2c867ee8bb2",
+      "650815a96aa951c20001cd165090c2cf",
+      "c1dc89f26aa8fa980318fffa611f12a2",
+      "d023402f6ac6fc190118d5a6548f6881",
+      "d32b92d06aa901b501f5297c434b9ca8"
+    ],
+    "relevant_beyond_dual": [
+      "c1dc89f26aa8fa980318fffa611f12a2"
+    ],
+    "beyond_goal_vector": [],
+    "entered_top15": [
+      "c1dc89f26aa8fa980318fffa611f12a2"
+    ],
+    "missed_top15": [],
+    "gained_relevant": [],
+    "displaced_relevant": [],
+    "unlabeled_in_top15": 5
+  },
+  {
+    "query_id": "Q052",
+    "query": "没有数据线能升级手簿吗？",
+    "source": "C2",
+    "timed_out": [
+      "A"
+    ],
+    "llm_ids": [
+      "2612439e6aa91474033da2c867ee8bb2",
+      "650815a96aa951c20001cd165090c2cf",
+      "c1dc89f26aa8fa980318fffa611f12a2",
+      "d023402f6ac6fc190118d5a6548f6881",
+      "d32b92d06aa901b501f5297c434b9ca8"
+    ],
+    "relevant_beyond_dual": [
+      "c1dc89f26aa8fa980318fffa611f12a2"
+    ],
+    "beyond_goal_vector": [],
+    "entered_top15": [
+      "c1dc89f26aa8fa980318fffa611f12a2"
+    ],
+    "missed_top15": [],
+    "gained_relevant": [],
+    "displaced_relevant": [],
+    "unlabeled_in_top15": 5
+  },
+  {
+    "query_id": "Q069",
+    "query": "高程拟合怎么设置？",
+    "source": "C1",
+    "timed_out": [
+      "A",
+      "C2"
+    ],
+    "llm_ids": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "2f65da756aec4e0c00bd5af3460accd4",
+      "ff49d0d36acdd6c5006156bd2b258871"
+    ],
+    "relevant_beyond_dual": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "2f65da756aec4e0c00bd5af3460accd4",
+      "ff49d0d36acdd6c5006156bd2b258871"
+    ],
+    "beyond_goal_vector": [
+      "2f65da756aec4e0c00bd5af3460accd4",
+      "ff49d0d36acdd6c5006156bd2b258871"
+    ],
+    "entered_top15": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "2f65da756aec4e0c00bd5af3460accd4",
+      "ff49d0d36acdd6c5006156bd2b258871"
+    ],
+    "missed_top15": [],
+    "gained_relevant": [],
+    "displaced_relevant": [],
+    "unlabeled_in_top15": 0
+  },
+  {
+    "query_id": "Q075",
+    "query": "施工坐标怎么转换？",
+    "source": "C2",
+    "timed_out": [
+      "A",
+      "C1"
+    ],
+    "llm_ids": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "650815a96aafa5e500701ad512cf3789"
+    ],
+    "relevant_beyond_dual": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "650815a96aafa5e500701ad512cf3789"
+    ],
+    "beyond_goal_vector": [
+      "2612439e6aa0d5df027dabba60e15ed6"
+    ],
+    "entered_top15": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "650815a96aafa5e500701ad512cf3789"
+    ],
+    "missed_top15": [],
+    "gained_relevant": [
+      "2612439e6aa0d5df027dabba60e15ed6"
+    ],
+    "displaced_relevant": [],
+    "unlabeled_in_top15": 3
+  },
+  {
+    "query_id": "Q084",
+    "query": "外业采集的点位如何交给内业做图？",
+    "source": "C1",
+    "timed_out": [
+      "A",
+      "C2"
+    ],
+    "llm_ids": [
+      "37138adf6aa0d81601adb32e7c46965d",
+      "37138adf6aa9037b02359ad1332f4c93"
+    ],
+    "relevant_beyond_dual": [
+      "37138adf6aa0d81601adb32e7c46965d",
+      "37138adf6aa9037b02359ad1332f4c93"
+    ],
+    "beyond_goal_vector": [
+      "37138adf6aa0d81601adb32e7c46965d",
+      "37138adf6aa9037b02359ad1332f4c93"
+    ],
+    "entered_top15": [
+      "37138adf6aa0d81601adb32e7c46965d",
+      "37138adf6aa9037b02359ad1332f4c93"
+    ],
+    "missed_top15": [],
+    "gained_relevant": [
+      "37138adf6aa0d81601adb32e7c46965d",
+      "37138adf6aa9037b02359ad1332f4c93"
+    ],
+    "displaced_relevant": [],
+    "unlabeled_in_top15": 8
+  },
+  {
+    "query_id": "Q093",
+    "query": "接收机程序需要更新，怎么不连电脑完成？",
+    "source": "C1",
+    "timed_out": [
+      "A"
+    ],
+    "llm_ids": [
+      "345cf9926ab7981901c2db921d775eac",
+      "c1dc89f26aa8fdd30319553f692b1e89"
+    ],
+    "relevant_beyond_dual": [
+      "345cf9926ab7981901c2db921d775eac",
+      "c1dc89f26aa8fdd30319553f692b1e89"
+    ],
+    "beyond_goal_vector": [
+      "345cf9926ab7981901c2db921d775eac",
+      "c1dc89f26aa8fdd30319553f692b1e89"
+    ],
+    "entered_top15": [
+      "345cf9926ab7981901c2db921d775eac",
+      "c1dc89f26aa8fdd30319553f692b1e89"
+    ],
+    "missed_top15": [],
+    "gained_relevant": [
+      "345cf9926ab7981901c2db921d775eac",
+      "c1dc89f26aa8fdd30319553f692b1e89"
+    ],
+    "displaced_relevant": [],
+    "unlabeled_in_top15": 1
+  },
+  {
+    "query_id": "Q093",
+    "query": "接收机程序需要更新，怎么不连电脑完成？",
+    "source": "C2",
+    "timed_out": [
+      "A"
+    ],
+    "llm_ids": [
+      "345cf9926ab7981901c2db921d775eac",
+      "c1dc89f26aa8fdd30319553f692b1e89"
+    ],
+    "relevant_beyond_dual": [
+      "345cf9926ab7981901c2db921d775eac",
+      "c1dc89f26aa8fdd30319553f692b1e89"
+    ],
+    "beyond_goal_vector": [
+      "345cf9926ab7981901c2db921d775eac",
+      "c1dc89f26aa8fdd30319553f692b1e89"
+    ],
+    "entered_top15": [
+      "345cf9926ab7981901c2db921d775eac",
+      "c1dc89f26aa8fdd30319553f692b1e89"
+    ],
+    "missed_top15": [],
+    "gained_relevant": [
+      "345cf9926ab7981901c2db921d775eac",
+      "c1dc89f26aa8fdd30319553f692b1e89"
+    ],
+    "displaced_relevant": [],
+    "unlabeled_in_top15": 1
+  },
+  {
+    "query_id": "Q095",
+    "query": "别人发了一个提取码，怎样把图纸或点位文件取到设备？",
+    "source": "C2",
+    "timed_out": [
+      "A",
+      "C1"
+    ],
+    "llm_ids": [
+      "d32b92d06aa8ff4301f50bd257be4030"
+    ],
+    "relevant_beyond_dual": [
+      "d32b92d06aa8ff4301f50bd257be4030"
+    ],
+    "beyond_goal_vector": [],
+    "entered_top15": [
+      "d32b92d06aa8ff4301f50bd257be4030"
+    ],
+    "missed_top15": [],
+    "gained_relevant": [],
+    "displaced_relevant": [],
+    "unlabeled_in_top15": 5
+  },
+  {
+    "query_id": "Q100",
+    "query": "移动站连不上网络差分，服务账号信息要怎么配置？",
+    "source": "A",
+    "timed_out": [
+      "C1"
+    ],
+    "llm_ids": [
+      "650815a96aa94f6f00016a0609338028"
+    ],
+    "relevant_beyond_dual": [
+      "650815a96aa94f6f00016a0609338028"
+    ],
+    "beyond_goal_vector": [
+      "650815a96aa94f6f00016a0609338028"
+    ],
+    "entered_top15": [
+      "650815a96aa94f6f00016a0609338028"
+    ],
+    "missed_top15": [],
+    "gained_relevant": [],
+    "displaced_relevant": [],
+    "unlabeled_in_top15": 0
+  }
+]

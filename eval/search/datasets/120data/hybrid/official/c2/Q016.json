@@ -1,0 +1,152 @@
+{
+  "complete": true,
+  "arm": "C2",
+  "query_id": "Q016",
+  "query": "中海达导出数据",
+  "expected_match": "Yes",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "endpoint": "https://api.siliconflow.cn/v1/rerank",
+  "candidate_ids": [
+    "2612439e6aa8ff88033a6c8a74bd68d0",
+    "37138adf6aa8c22102304eeb0c13480a",
+    "c1dc89f26aa8f97f0318e3550783736e",
+    "d32b92d06aa8ff4301f50bd257be4030"
+  ],
+  "candidate_documents": [
+    "标题：中海达云盘数据导出\n品牌：中海达\n型号：\n标签：\n简介：Hi‑Survey 手簿外业成果上传云端生成 4 位分享码，微信小程序获取数据文件，无需数据线，快速把测量数据传回手机。",
+    "标题：中海达仪器数据文件导出\n品牌：中海达\n型号：\n标签：数据传输\n简介：中海达 RTK 数据导出实操教学，Hi‑Survey 手簿导出坐标文件，数据转电脑，简单易懂。",
+    "标题：中海达数据导入\n品牌：中海达\n型号：\n标签：数据传输\n简介：中海达有线数据导入，USB 数据线连接电脑与手簿，开启文件传输，拷贝坐标、图纸文件至设备，Hi‑Survey 匹配模板加载数据，稳定可靠，不受网络限制。",
+    "标题：中海达云盘数据导入\n品牌：中海达\n型号：\n标签：\n简介：中海达云盘可通过微信小程序上传文件生成提取码，Hi‑Survey 手簿联网输入提取码无线导入图纸与坐标数据，无需数据线，便捷完成外业数据接收。"
+  ],
+  "metadata_source": "fixed_b_same_pool_user_message",
+  "input_sha256": "f2a9c58f33eec306f0ae445b6ee834c16df06fc320333a3504b82a3379dafbb3",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "request_body": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "query": "中海达导出数据",
+    "documents": [
+      "标题：中海达云盘数据导出\n品牌：中海达\n型号：\n标签：\n简介：Hi‑Survey 手簿外业成果上传云端生成 4 位分享码，微信小程序获取数据文件，无需数据线，快速把测量数据传回手机。",
+      "标题：中海达仪器数据文件导出\n品牌：中海达\n型号：\n标签：数据传输\n简介：中海达 RTK 数据导出实操教学，Hi‑Survey 手簿导出坐标文件，数据转电脑，简单易懂。",
+      "标题：中海达数据导入\n品牌：中海达\n型号：\n标签：数据传输\n简介：中海达有线数据导入，USB 数据线连接电脑与手簿，开启文件传输，拷贝坐标、图纸文件至设备，Hi‑Survey 匹配模板加载数据，稳定可靠，不受网络限制。",
+      "标题：中海达云盘数据导入\n品牌：中海达\n型号：\n标签：\n简介：中海达云盘可通过微信小程序上传文件生成提取码，Hi‑Survey 手簿联网输入提取码无线导入图纸与坐标数据，无需数据线，便捷完成外业数据接收。"
+    ],
+    "top_n": 4,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a1efa3d08f778494f5593760ca2162",
+    "results": [
+      {
+        "index": 1,
+        "document": null,
+        "relevance_score": 0.9970190525054932
+      },
+      {
+        "index": 2,
+        "document": null,
+        "relevance_score": 0.9963811039924622
+      },
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.9953183531761169
+      },
+      {
+        "index": 3,
+        "document": null,
+        "relevance_score": 0.9886608123779297
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 331,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 331,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "relevance_scores": [
+    {
+      "index": 1,
+      "video_id": "37138adf6aa8c22102304eeb0c13480a",
+      "relevance_score": 0.9970190525054932
+    },
+    {
+      "index": 2,
+      "video_id": "c1dc89f26aa8f97f0318e3550783736e",
+      "relevance_score": 0.9963811039924622
+    },
+    {
+      "index": 0,
+      "video_id": "2612439e6aa8ff88033a6c8a74bd68d0",
+      "relevance_score": 0.9953183531761169
+    },
+    {
+      "index": 3,
+      "video_id": "d32b92d06aa8ff4301f50bd257be4030",
+      "relevance_score": 0.9886608123779297
+    }
+  ],
+  "final_order": [
+    "37138adf6aa8c22102304eeb0c13480a",
+    "c1dc89f26aa8f97f0318e3550783736e",
+    "2612439e6aa8ff88033a6c8a74bd68d0",
+    "d32b92d06aa8ff4301f50bd257be4030"
+  ],
+  "request_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "http_status": 200,
+      "latency_ms": 241,
+      "request_id": "ti_hz6arp06usm1m09qed",
+      "error": ""
+    }
+  ],
+  "request_latency_ms": 241,
+  "input_tokens": 331,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 331,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_hz6arp06usm1m09qed",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "abort": false,
+  "status": "OK",
+  "failure_reason": "",
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 4,
+    "precision_defined": true,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": 1,
+      "precision": 0.5,
+      "ndcg": 0.9197207891481876,
+      "hit_at_1": 1
+    },
+    "end_to_end": {
+      "recall": 1,
+      "precision": 0.5,
+      "ndcg": 0.9197207891481876,
+      "hit_at_1": 1
+    },
+    "empty_status": "HAS_RESULTS"
+  }
+}

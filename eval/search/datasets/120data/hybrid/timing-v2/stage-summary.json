@@ -1,0 +1,841 @@
+{
+  "queries": [
+    {
+      "query_id": "Q001",
+      "stages": {
+        "keyword_ms": 0,
+        "query_embedding_ms": 366,
+        "vector_similarity_ms": 2,
+        "llm_recall_ms": 20005,
+        "rrf_ms": 0,
+        "rerank_v21_B_ms": 2375,
+        "rerank_v21_C1_ms": 2375,
+        "bge_ms": 496,
+        "assembly_A_ms": 0,
+        "assembly_B_ms": 0,
+        "assembly_C1_ms": 0,
+        "assembly_C2_ms": 0
+      },
+      "path_ms": {
+        "vector_ms": 368,
+        "A_ms": 20005,
+        "B_ms": 2743,
+        "C1_ms": 22380,
+        "C2_ms": 20501,
+        "note": "路径值按依赖关系取关键路径。关键词、向量和主动召回互不依赖，向量内部是嵌入完成后再做相似度。共用阶段的这条路径不是四套架构各自独立秒表。"
+      },
+      "shared_run_wall_ms": 23244,
+      "share_rerank": true,
+      "recall_status": "FAILED",
+      "recall_reason": "TIMEOUT",
+      "b_status": "OK",
+      "c1_status": "OK",
+      "c2_status": "OK",
+      "metrics": {
+        "A": {
+          "recall_at_15": 1,
+          "precision_returned": 1,
+          "ndcg_at_15": 1,
+          "hit_at_1": 1,
+          "window": 15
+        },
+        "B": {
+          "recall_at_15": 1,
+          "precision_returned": 1,
+          "ndcg_at_15": 1,
+          "hit_at_1": 1,
+          "window": 15
+        },
+        "C1": {
+          "recall_at_15": 1,
+          "precision_returned": 1,
+          "ndcg_at_15": 1,
+          "hit_at_1": 1,
+          "window": 15
+        },
+        "C2": {
+          "recall_at_15": 1,
+          "precision_returned": 1,
+          "ndcg_at_15": 1,
+          "hit_at_1": 1,
+          "window": 15
+        }
+      }
+    },
+    {
+      "query_id": "Q009",
+      "stages": {
+        "keyword_ms": 0,
+        "query_embedding_ms": 329,
+        "vector_similarity_ms": 0,
+        "llm_recall_ms": 17552,
+        "rrf_ms": 0,
+        "rerank_v21_B_ms": 7680,
+        "rerank_v21_C1_ms": 7680,
+        "bge_ms": 665,
+        "assembly_A_ms": 0,
+        "assembly_B_ms": 0,
+        "assembly_C1_ms": 0,
+        "assembly_C2_ms": 0
+      },
+      "path_ms": {
+        "vector_ms": 329,
+        "A_ms": 17552,
+        "B_ms": 8009,
+        "C1_ms": 25232,
+        "C2_ms": 18217,
+        "note": "路径值按依赖关系取关键路径。关键词、向量和主动召回互不依赖，向量内部是嵌入完成后再做相似度。共用阶段的这条路径不是四套架构各自独立秒表。"
+      },
+      "shared_run_wall_ms": 26226,
+      "share_rerank": true,
+      "recall_status": "OK",
+      "recall_reason": "OK_NONEMPTY",
+      "b_status": "OK",
+      "c1_status": "OK",
+      "c2_status": "OK",
+      "metrics": {
+        "A": {
+          "recall_at_15": 1,
+          "precision_returned": 0.26666666666666666,
+          "ndcg_at_15": 0.9907470245716753,
+          "hit_at_1": 1,
+          "window": 15
+        },
+        "B": {
+          "recall_at_15": 0.75,
+          "precision_returned": 0.2,
+          "ndcg_at_15": 0.90906666971382,
+          "hit_at_1": 1,
+          "window": 15
+        },
+        "C1": {
+          "recall_at_15": 0.75,
+          "precision_returned": 0.2,
+          "ndcg_at_15": 0.90906666971382,
+          "hit_at_1": 1,
+          "window": 15
+        },
+        "C2": {
+          "recall_at_15": 1,
+          "precision_returned": 0.26666666666666666,
+          "ndcg_at_15": 0.9327727567269367,
+          "hit_at_1": 1,
+          "window": 15
+        }
+      }
+    },
+    {
+      "query_id": "Q013",
+      "stages": {
+        "keyword_ms": 0,
+        "query_embedding_ms": 377,
+        "vector_similarity_ms": 0,
+        "llm_recall_ms": 20015,
+        "rrf_ms": 0,
+        "rerank_v21_B_ms": 2064,
+        "rerank_v21_C1_ms": 2064,
+        "bge_ms": 155,
+        "assembly_A_ms": 0,
+        "assembly_B_ms": 0,
+        "assembly_C1_ms": 0,
+        "assembly_C2_ms": 0
+      },
+      "path_ms": {
+        "vector_ms": 377,
+        "A_ms": 20015,
+        "B_ms": 2441,
+        "C1_ms": 22079,
+        "C2_ms": 20170,
+        "note": "路径值按依赖关系取关键路径。关键词、向量和主动召回互不依赖，向量内部是嵌入完成后再做相似度。共用阶段的这条路径不是四套架构各自独立秒表。"
+      },
+      "shared_run_wall_ms": 22611,
+      "share_rerank": true,
+      "recall_status": "FAILED",
+      "recall_reason": "TIMEOUT",
+      "b_status": "OK",
+      "c1_status": "OK",
+      "c2_status": "OK",
+      "metrics": {
+        "A": {
+          "recall_at_15": 0.3,
+          "precision_returned": 1,
+          "ndcg_at_15": 0.46900009332067477,
+          "hit_at_1": 1,
+          "window": 15
+        },
+        "B": {
+          "recall_at_15": 0.3,
+          "precision_returned": 1,
+          "ndcg_at_15": 0.46900009332067477,
+          "hit_at_1": 1,
+          "window": 15
+        },
+        "C1": {
+          "recall_at_15": 0.3,
+          "precision_returned": 1,
+          "ndcg_at_15": 0.46900009332067477,
+          "hit_at_1": 1,
+          "window": 15
+        },
+        "C2": {
+          "recall_at_15": 0.3,
+          "precision_returned": 1,
+          "ndcg_at_15": 0.46900009332067477,
+          "hit_at_1": 1,
+          "window": 15
+        }
+      }
+    },
+    {
+      "query_id": "Q019",
+      "stages": {
+        "keyword_ms": 0,
+        "query_embedding_ms": 433,
+        "vector_similarity_ms": 0,
+        "llm_recall_ms": 20003,
+        "rrf_ms": 0,
+        "rerank_v21_B_ms": 7802,
+        "rerank_v21_C1_ms": 7802,
+        "bge_ms": 638,
+        "assembly_A_ms": 0,
+        "assembly_B_ms": 0,
+        "assembly_C1_ms": 0,
+        "assembly_C2_ms": 0
+      },
+      "path_ms": {
+        "vector_ms": 433,
+        "A_ms": 20003,
+        "B_ms": 8235,
+        "C1_ms": 27805,
+        "C2_ms": 20641,
+        "note": "路径值按依赖关系取关键路径。关键词、向量和主动召回互不依赖，向量内部是嵌入完成后再做相似度。共用阶段的这条路径不是四套架构各自独立秒表。"
+      },
+      "shared_run_wall_ms": 28876,
+      "share_rerank": true,
+      "recall_status": "FAILED",
+      "recall_reason": "TIMEOUT",
+      "b_status": "OK",
+      "c1_status": "OK",
+      "c2_status": "OK",
+      "metrics": {
+        "A": {
+          "recall_at_15": 1,
+          "precision_returned": 0.26666666666666666,
+          "ndcg_at_15": 1,
+          "hit_at_1": 1,
+          "window": 15
+        },
+        "B": {
+          "recall_at_15": 1,
+          "precision_returned": 0.26666666666666666,
+          "ndcg_at_15": 1,
+          "hit_at_1": 1,
+          "window": 15
+        },
+        "C1": {
+          "recall_at_15": 1,
+          "precision_returned": 0.26666666666666666,
+          "ndcg_at_15": 1,
+          "hit_at_1": 1,
+          "window": 15
+        },
+        "C2": {
+          "recall_at_15": 1,
+          "precision_returned": 0.26666666666666666,
+          "ndcg_at_15": 1,
+          "hit_at_1": 1,
+          "window": 15
+        }
+      }
+    },
+    {
+      "query_id": "Q012",
+      "stages": {
+        "keyword_ms": 0,
+        "query_embedding_ms": 399,
+        "vector_similarity_ms": 0,
+        "llm_recall_ms": 20012,
+        "rrf_ms": 0,
+        "rerank_v21_B_ms": 0,
+        "rerank_v21_C1_ms": 0,
+        "bge_ms": 0,
+        "assembly_A_ms": 0,
+        "assembly_B_ms": 0,
+        "assembly_C1_ms": 0,
+        "assembly_C2_ms": 0
+      },
+      "path_ms": {
+        "vector_ms": 399,
+        "A_ms": 20012,
+        "B_ms": 399,
+        "C1_ms": 20012,
+        "C2_ms": 20012,
+        "note": "路径值按依赖关系取关键路径。关键词、向量和主动召回互不依赖，向量内部是嵌入完成后再做相似度。共用阶段的这条路径不是四套架构各自独立秒表。"
+      },
+      "shared_run_wall_ms": 20411,
+      "share_rerank": false,
+      "recall_status": "FAILED",
+      "recall_reason": "TIMEOUT",
+      "b_status": "NO_CANDIDATES",
+      "c1_status": "NO_CANDIDATES",
+      "c2_status": "NO_CANDIDATES",
+      "metrics": {
+        "A": {
+          "recall_at_15": 0,
+          "precision_returned": null,
+          "ndcg_at_15": 0,
+          "hit_at_1": 0,
+          "window": 15
+        },
+        "B": {
+          "recall_at_15": 0,
+          "precision_returned": null,
+          "ndcg_at_15": 0,
+          "hit_at_1": 0,
+          "window": 15
+        },
+        "C1": {
+          "recall_at_15": 0,
+          "precision_returned": null,
+          "ndcg_at_15": 0,
+          "hit_at_1": 0,
+          "window": 15
+        },
+        "C2": {
+          "recall_at_15": 0,
+          "precision_returned": null,
+          "ndcg_at_15": 0,
+          "hit_at_1": 0,
+          "window": 15
+        }
+      }
+    },
+    {
+      "query_id": "Q042",
+      "stages": {
+        "keyword_ms": 0,
+        "query_embedding_ms": 370,
+        "vector_similarity_ms": 0,
+        "llm_recall_ms": 19134,
+        "rrf_ms": 0,
+        "rerank_v21_B_ms": 0,
+        "rerank_v21_C1_ms": 0,
+        "bge_ms": 0,
+        "assembly_A_ms": 0,
+        "assembly_B_ms": 0,
+        "assembly_C1_ms": 0,
+        "assembly_C2_ms": 0
+      },
+      "path_ms": {
+        "vector_ms": 370,
+        "A_ms": 19134,
+        "B_ms": 370,
+        "C1_ms": 19134,
+        "C2_ms": 19134,
+        "note": "路径值按依赖关系取关键路径。关键词、向量和主动召回互不依赖，向量内部是嵌入完成后再做相似度。共用阶段的这条路径不是四套架构各自独立秒表。"
+      },
+      "shared_run_wall_ms": 19504,
+      "share_rerank": false,
+      "recall_status": "OK",
+      "recall_reason": "OK_EMPTY",
+      "b_status": "NO_CANDIDATES",
+      "c1_status": "NO_CANDIDATES",
+      "c2_status": "NO_CANDIDATES",
+      "metrics": {
+        "A": {
+          "recall_at_15": 0,
+          "precision_returned": null,
+          "ndcg_at_15": 0,
+          "hit_at_1": 0,
+          "window": 15
+        },
+        "B": {
+          "recall_at_15": 0,
+          "precision_returned": null,
+          "ndcg_at_15": 0,
+          "hit_at_1": 0,
+          "window": 15
+        },
+        "C1": {
+          "recall_at_15": 0,
+          "precision_returned": null,
+          "ndcg_at_15": 0,
+          "hit_at_1": 0,
+          "window": 15
+        },
+        "C2": {
+          "recall_at_15": 0,
+          "precision_returned": null,
+          "ndcg_at_15": 0,
+          "hit_at_1": 0,
+          "window": 15
+        }
+      }
+    },
+    {
+      "query_id": "Q051",
+      "stages": {
+        "keyword_ms": 0,
+        "query_embedding_ms": 374,
+        "vector_similarity_ms": 0,
+        "llm_recall_ms": 8729,
+        "rrf_ms": 0,
+        "rerank_v21_B_ms": 3201,
+        "rerank_v21_C1_ms": 3967,
+        "bge_ms": 480,
+        "assembly_A_ms": 0,
+        "assembly_B_ms": 0,
+        "assembly_C1_ms": 0,
+        "assembly_C2_ms": 0
+      },
+      "path_ms": {
+        "vector_ms": 374,
+        "A_ms": 8729,
+        "B_ms": 3575,
+        "C1_ms": 12696,
+        "C2_ms": 9209,
+        "note": "路径值按依赖关系取关键路径。关键词、向量和主动召回互不依赖，向量内部是嵌入完成后再做相似度。共用阶段的这条路径不是四套架构各自独立秒表。"
+      },
+      "shared_run_wall_ms": 16751,
+      "share_rerank": false,
+      "recall_status": "OK",
+      "recall_reason": "OK_NONEMPTY",
+      "b_status": "OK",
+      "c1_status": "OK",
+      "c2_status": "OK",
+      "metrics": {
+        "A": {
+          "recall_at_15": 0.7777777777777778,
+          "precision_returned": 1,
+          "ndcg_at_15": 0.8550956239938448,
+          "hit_at_1": 1,
+          "window": 15
+        },
+        "B": {
+          "recall_at_15": 0.6666666666666666,
+          "precision_returned": 1,
+          "ndcg_at_15": 0.7767471075223498,
+          "hit_at_1": 1,
+          "window": 15
+        },
+        "C1": {
+          "recall_at_15": 0.7777777777777778,
+          "precision_returned": 1,
+          "ndcg_at_15": 0.8550956239938448,
+          "hit_at_1": 1,
+          "window": 15
+        },
+        "C2": {
+          "recall_at_15": 0.7777777777777778,
+          "precision_returned": 1,
+          "ndcg_at_15": 0.8550956239938448,
+          "hit_at_1": 1,
+          "window": 15
+        }
+      }
+    },
+    {
+      "query_id": "Q058",
+      "stages": {
+        "keyword_ms": 0,
+        "query_embedding_ms": 360,
+        "vector_similarity_ms": 0,
+        "llm_recall_ms": 15884,
+        "rrf_ms": 0,
+        "rerank_v21_B_ms": 4837,
+        "rerank_v21_C1_ms": 4888,
+        "bge_ms": 582,
+        "assembly_A_ms": 0,
+        "assembly_B_ms": 0,
+        "assembly_C1_ms": 0,
+        "assembly_C2_ms": 0
+      },
+      "path_ms": {
+        "vector_ms": 360,
+        "A_ms": 15884,
+        "B_ms": 5197,
+        "C1_ms": 20772,
+        "C2_ms": 16466,
+        "note": "路径值按依赖关系取关键路径。关键词、向量和主动召回互不依赖，向量内部是嵌入完成后再做相似度。共用阶段的这条路径不是四套架构各自独立秒表。"
+      },
+      "shared_run_wall_ms": 26551,
+      "share_rerank": false,
+      "recall_status": "OK",
+      "recall_reason": "OK_NONEMPTY",
+      "b_status": "OK",
+      "c1_status": "OK",
+      "c2_status": "OK",
+      "metrics": {
+        "A": {
+          "recall_at_15": 1,
+          "precision_returned": 0.6666666666666666,
+          "ndcg_at_15": 0.9449914693385048,
+          "hit_at_1": 1,
+          "window": 15
+        },
+        "B": {
+          "recall_at_15": 1,
+          "precision_returned": 0.7142857142857143,
+          "ndcg_at_15": 0.8656405288254366,
+          "hit_at_1": 1,
+          "window": 15
+        },
+        "C1": {
+          "recall_at_15": 1,
+          "precision_returned": 0.6666666666666666,
+          "ndcg_at_15": 0.9900226938970113,
+          "hit_at_1": 1,
+          "window": 15
+        },
+        "C2": {
+          "recall_at_15": 1,
+          "precision_returned": 0.6666666666666666,
+          "ndcg_at_15": 0.980332494727632,
+          "hit_at_1": 1,
+          "window": 15
+        }
+      }
+    },
+    {
+      "query_id": "Q077",
+      "stages": {
+        "keyword_ms": 0,
+        "query_embedding_ms": 382,
+        "vector_similarity_ms": 0,
+        "llm_recall_ms": 16428,
+        "rrf_ms": 0,
+        "rerank_v21_B_ms": 2135,
+        "rerank_v21_C1_ms": 2135,
+        "bge_ms": 121,
+        "assembly_A_ms": 0,
+        "assembly_B_ms": 0,
+        "assembly_C1_ms": 0,
+        "assembly_C2_ms": 0
+      },
+      "path_ms": {
+        "vector_ms": 382,
+        "A_ms": 16428,
+        "B_ms": 2517,
+        "C1_ms": 18563,
+        "C2_ms": 16549,
+        "note": "路径值按依赖关系取关键路径。关键词、向量和主动召回互不依赖，向量内部是嵌入完成后再做相似度。共用阶段的这条路径不是四套架构各自独立秒表。"
+      },
+      "shared_run_wall_ms": 19066,
+      "share_rerank": true,
+      "recall_status": "OK",
+      "recall_reason": "OK_EMPTY",
+      "b_status": "OK",
+      "c1_status": "OK",
+      "c2_status": "OK",
+      "metrics": {
+        "A": {
+          "recall_at_15": null,
+          "precision_returned": 0,
+          "ndcg_at_15": null,
+          "hit_at_1": 0,
+          "window": 15
+        },
+        "B": {
+          "recall_at_15": null,
+          "precision_returned": 0,
+          "ndcg_at_15": null,
+          "hit_at_1": 0,
+          "window": 15
+        },
+        "C1": {
+          "recall_at_15": null,
+          "precision_returned": 0,
+          "ndcg_at_15": null,
+          "hit_at_1": 0,
+          "window": 15
+        },
+        "C2": {
+          "recall_at_15": null,
+          "precision_returned": 0,
+          "ndcg_at_15": null,
+          "hit_at_1": 0,
+          "window": 15
+        }
+      }
+    },
+    {
+      "query_id": "Q086",
+      "stages": {
+        "keyword_ms": 0,
+        "query_embedding_ms": 345,
+        "vector_similarity_ms": 0,
+        "llm_recall_ms": 12180,
+        "rrf_ms": 0,
+        "rerank_v21_B_ms": 1988,
+        "rerank_v21_C1_ms": 1988,
+        "bge_ms": 125,
+        "assembly_A_ms": 0,
+        "assembly_B_ms": 0,
+        "assembly_C1_ms": 0,
+        "assembly_C2_ms": 0
+      },
+      "path_ms": {
+        "vector_ms": 345,
+        "A_ms": 12180,
+        "B_ms": 2333,
+        "C1_ms": 14168,
+        "C2_ms": 12305,
+        "note": "路径值按依赖关系取关键路径。关键词、向量和主动召回互不依赖，向量内部是嵌入完成后再做相似度。共用阶段的这条路径不是四套架构各自独立秒表。"
+      },
+      "shared_run_wall_ms": 14638,
+      "share_rerank": true,
+      "recall_status": "OK",
+      "recall_reason": "OK_EMPTY",
+      "b_status": "OK",
+      "c1_status": "OK",
+      "c2_status": "OK",
+      "metrics": {
+        "A": {
+          "recall_at_15": 0.5,
+          "precision_returned": 0.5,
+          "ndcg_at_15": 0.6366824387328317,
+          "hit_at_1": 1,
+          "window": 15
+        },
+        "B": {
+          "recall_at_15": 0.5,
+          "precision_returned": 0.5,
+          "ndcg_at_15": 0.6366824387328317,
+          "hit_at_1": 1,
+          "window": 15
+        },
+        "C1": {
+          "recall_at_15": 0.5,
+          "precision_returned": 0.5,
+          "ndcg_at_15": 0.6366824387328317,
+          "hit_at_1": 1,
+          "window": 15
+        },
+        "C2": {
+          "recall_at_15": 0.5,
+          "precision_returned": 0.5,
+          "ndcg_at_15": 0.6366824387328317,
+          "hit_at_1": 1,
+          "window": 15
+        }
+      }
+    },
+    {
+      "query_id": "Q081",
+      "stages": {
+        "keyword_ms": 0,
+        "query_embedding_ms": 371,
+        "vector_similarity_ms": 0,
+        "llm_recall_ms": 9683,
+        "rrf_ms": 0,
+        "rerank_v21_B_ms": 2455,
+        "rerank_v21_C1_ms": 2455,
+        "bge_ms": 141,
+        "assembly_A_ms": 0,
+        "assembly_B_ms": 0,
+        "assembly_C1_ms": 0,
+        "assembly_C2_ms": 0
+      },
+      "path_ms": {
+        "vector_ms": 371,
+        "A_ms": 9683,
+        "B_ms": 2826,
+        "C1_ms": 12138,
+        "C2_ms": 9824,
+        "note": "路径值按依赖关系取关键路径。关键词、向量和主动召回互不依赖，向量内部是嵌入完成后再做相似度。共用阶段的这条路径不是四套架构各自独立秒表。"
+      },
+      "shared_run_wall_ms": 12650,
+      "share_rerank": true,
+      "recall_status": "OK",
+      "recall_reason": "OK_EMPTY",
+      "b_status": "OK",
+      "c1_status": "OK",
+      "c2_status": "OK",
+      "metrics": {
+        "A": {
+          "recall_at_15": 0.6666666666666666,
+          "precision_returned": 1,
+          "ndcg_at_15": 0.7642460814057193,
+          "hit_at_1": 1,
+          "window": 15
+        },
+        "B": {
+          "recall_at_15": 0.6666666666666666,
+          "precision_returned": 1,
+          "ndcg_at_15": 0.8039780223338813,
+          "hit_at_1": 1,
+          "window": 15
+        },
+        "C1": {
+          "recall_at_15": 0.6666666666666666,
+          "precision_returned": 1,
+          "ndcg_at_15": 0.8039780223338813,
+          "hit_at_1": 1,
+          "window": 15
+        },
+        "C2": {
+          "recall_at_15": 0.6666666666666666,
+          "precision_returned": 1,
+          "ndcg_at_15": 0.7642460814057193,
+          "hit_at_1": 1,
+          "window": 15
+        }
+      }
+    },
+    {
+      "query_id": "Q118",
+      "stages": {
+        "keyword_ms": 0,
+        "query_embedding_ms": 358,
+        "vector_similarity_ms": 0,
+        "llm_recall_ms": 20006,
+        "rrf_ms": 0,
+        "rerank_v21_B_ms": 0,
+        "rerank_v21_C1_ms": 0,
+        "bge_ms": 0,
+        "assembly_A_ms": 0,
+        "assembly_B_ms": 0,
+        "assembly_C1_ms": 0,
+        "assembly_C2_ms": 0
+      },
+      "path_ms": {
+        "vector_ms": 358,
+        "A_ms": 20006,
+        "B_ms": 358,
+        "C1_ms": 20006,
+        "C2_ms": 20006,
+        "note": "路径值按依赖关系取关键路径。关键词、向量和主动召回互不依赖，向量内部是嵌入完成后再做相似度。共用阶段的这条路径不是四套架构各自独立秒表。"
+      },
+      "shared_run_wall_ms": 20364,
+      "share_rerank": false,
+      "recall_status": "FAILED",
+      "recall_reason": "TIMEOUT",
+      "b_status": "NO_CANDIDATES",
+      "c1_status": "NO_CANDIDATES",
+      "c2_status": "NO_CANDIDATES",
+      "metrics": {
+        "A": {
+          "recall_at_15": null,
+          "precision_returned": null,
+          "ndcg_at_15": null,
+          "hit_at_1": 0,
+          "window": 15
+        },
+        "B": {
+          "recall_at_15": null,
+          "precision_returned": null,
+          "ndcg_at_15": null,
+          "hit_at_1": 0,
+          "window": 15
+        },
+        "C1": {
+          "recall_at_15": null,
+          "precision_returned": null,
+          "ndcg_at_15": null,
+          "hit_at_1": 0,
+          "window": 15
+        },
+        "C2": {
+          "recall_at_15": null,
+          "precision_returned": null,
+          "ndcg_at_15": null,
+          "hit_at_1": 0,
+          "window": 15
+        }
+      }
+    }
+  ],
+  "stages": {
+    "keyword_ms": {
+      "n": 12,
+      "p50_ms": 0,
+      "p95_ms": 0
+    },
+    "query_embedding_ms": {
+      "n": 12,
+      "p50_ms": 370,
+      "p95_ms": 433
+    },
+    "vector_similarity_ms": {
+      "n": 12,
+      "p50_ms": 0,
+      "p95_ms": 2
+    },
+    "llm_recall_ms": {
+      "n": 12,
+      "p50_ms": 17552,
+      "p95_ms": 20015
+    },
+    "rrf_ms": {
+      "n": 12,
+      "p50_ms": 0,
+      "p95_ms": 0
+    },
+    "rerank_v21_B_ms": {
+      "n": 9,
+      "p50_ms": 2455,
+      "p95_ms": 7802
+    },
+    "rerank_v21_C1_ms": {
+      "n": 9,
+      "p50_ms": 2455,
+      "p95_ms": 7802
+    },
+    "bge_ms": {
+      "n": 9,
+      "p50_ms": 480,
+      "p95_ms": 665
+    }
+  },
+  "path_including_timeout": {
+    "n": 12,
+    "A_p50_ms": 17552,
+    "A_p95_ms": 20015,
+    "B_p50_ms": 2517,
+    "B_p95_ms": 8235,
+    "C1_p50_ms": 20006,
+    "C1_p95_ms": 27805,
+    "C2_p50_ms": 18217,
+    "C2_p95_ms": 20641
+  },
+  "path_excluding_timeout": {
+    "n": 7,
+    "A_p50_ms": 15884,
+    "A_p95_ms": 19134,
+    "B_p50_ms": 2826,
+    "B_p95_ms": 8009,
+    "C1_p50_ms": 18563,
+    "C1_p95_ms": 25232,
+    "C2_p50_ms": 16466,
+    "C2_p95_ms": 19134
+  },
+  "timeout_query_ids": [
+    "Q001",
+    "Q013",
+    "Q019",
+    "Q012",
+    "Q118"
+  ],
+  "calls": {
+    "embed": 12,
+    "recall": 28,
+    "b_rerank": 9,
+    "c1_extra": 2,
+    "c2": 9
+  },
+  "cost": {
+    "incremental_hy3_list_price_cny": 0.067852,
+    "incremental_hy3_priced_calls": 34,
+    "incremental_hy3_unpriced_calls": 5,
+    "recall_list_price_cny": 0.04301599999999999,
+    "b_list_price_cny": 0.019809999999999998,
+    "c1_extra_list_price_cny": 0.005026,
+    "c1_independent_list_price_cny": 0.06321199999999999,
+    "c1_independent_note": "独立 C1 包含召回，以及全部非空 C1 重排序。与 B 共用的调用在增量成本里只计一次，在独立 C1 里按这一次的用量计入。只属于 B 的重排序不计入 C1。",
+    "shared_rerank_list_price_cny": 0.01517,
+    "embed_list_price_cny": null,
+    "c2_input_tokens": 7454,
+    "c2_list_price_cny": null,
+    "cost_is_bill": false
+  }
+}

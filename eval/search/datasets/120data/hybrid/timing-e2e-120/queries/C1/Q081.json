@@ -1,0 +1,129 @@
+{
+  "architecture": "C1",
+  "query_id": "Q081",
+  "query": "新工地开工，测量坐标系要怎么配？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 13591,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 5,
+      "duration_ms": 5
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 360,
+      "duration_ms": 360
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 360,
+      "end_ms": 361,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 3,
+      "end_ms": 10919,
+      "duration_ms": 10916
+    },
+    {
+      "name": "rerank_v21",
+      "start_ms": 10919,
+      "end_ms": 13591,
+      "duration_ms": 2672
+    },
+    {
+      "name": "assembly",
+      "start_ms": 13591,
+      "end_ms": 13591,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "650815a96aafa5e500701ad512cf3789",
+    "025756256acc580f00a3e13243cce5c8",
+    "2f65da756aec4e0c00bd5af3460accd4",
+    "ff49d0d36acdd6c5006156bd2b258871"
+  ],
+  "llm_ids": [],
+  "pool_ids": [
+    "025756256acc580f00a3e13243cce5c8",
+    "2f65da756aec4e0c00bd5af3460accd4",
+    "650815a96aafa5e500701ad512cf3789",
+    "ff49d0d36acdd6c5006156bd2b258871"
+  ],
+  "order": [
+    "2f65da756aec4e0c00bd5af3460accd4",
+    "650815a96aafa5e500701ad512cf3789",
+    "ff49d0d36acdd6c5006156bd2b258871",
+    "025756256acc580f00a3e13243cce5c8"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 12,
+      "total": 12
+    },
+    "request_id": "bfd519e4-cad6-4d00-af18-963d149fb306",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "OK",
+    "reason": "OK_EMPTY",
+    "ranked_by": "",
+    "calls": [
+      {
+        "latency_ms": 4910,
+        "request_id": "926f6650-4cb3-4cf5-b88e-c2f15dd8f9c0",
+        "input_tokens": 357,
+        "output_tokens": 206,
+        "list_price_estimate_cny": 0.001181,
+        "failure": ""
+      },
+      {
+        "latency_ms": 2950,
+        "request_id": "6afc64b1-af50-468c-97c8-694f9e9c6f82",
+        "input_tokens": 218,
+        "output_tokens": 103,
+        "list_price_estimate_cny": 0.00063,
+        "failure": ""
+      },
+      {
+        "latency_ms": 3046,
+        "request_id": "b3c8410a-4ef3-4da4-a994-6acf0801bef4",
+        "input_tokens": 242,
+        "output_tokens": 157,
+        "list_price_estimate_cny": 0.00087,
+        "failure": ""
+      }
+    ]
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "2f65da756aec4e0c00bd5af3460accd4",
+      "650815a96aafa5e500701ad512cf3789",
+      "ff49d0d36acdd6c5006156bd2b258871",
+      "025756256acc580f00a3e13243cce5c8"
+    ],
+    "call_count": 1,
+    "request_id": "f276dd91-6d25-4b13-92d0-f74f63f07aa3"
+  },
+  "metrics": {
+    "recall_at_15": 0.6666666666666666,
+    "precision_returned": 1,
+    "ndcg_at_15": 0.8039780223338813,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

@@ -1,0 +1,236 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q051",
+  "query": "手簿软件怎么更新？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "FAILED",
+    "reason": "TIMEOUT",
+    "ranked_by": "",
+    "proposed_ids": [],
+    "accepted_ids": [],
+    "latency_ms": 20008,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 2,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 353,
+        "completion_tokens": 138,
+        "latency_ms": 4382,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户问\"手簿软件怎么更新？\"我需要把这个改写成更短的词来调用find_videos。\n\n\"手簿软件怎么更新\" → 可以改写成\"软件更新\"或者\"手簿更新\"\n\n让我尝试几个短查询：\n- \"软件更新\"\n- \"手簿更新\"\n\n我应该多次调用，把原句改写成更短的词。让我先试\"手簿更新\"和\"软件更新\"。\n\n这两个查询是独立的，可以并行调用。"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 2,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 593,
+        "completion_tokens": 42,
+        "latency_ms": 2496,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": ""
+      },
+      {
+        "status": "FAILED",
+        "reason": "TIMEOUT",
+        "phase": "model_request",
+        "prompt_tokens": "",
+        "completion_tokens": "",
+        "latency_ms": 13129
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": false,
+    "llm_status": "TIMEOUT",
+    "candidate_ids": [
+      "2612439e6aa91474033da2c867ee8bb2",
+      "37138adf6aa904690235adc568efbd12",
+      "650815a96aa951c20001cd165090c2cf",
+      "d023402f6ac6fc190118d5a6548f6881",
+      "d32b92d06aa9016b01f5256220895aa6",
+      "d32b92d06aa901b501f5297c434b9ca8"
+    ],
+    "order": [
+      "d023402f6ac6fc190118d5a6548f6881",
+      "37138adf6aa904690235adc568efbd12",
+      "2612439e6aa91474033da2c867ee8bb2",
+      "d32b92d06aa901b501f5297c434b9ca8",
+      "d32b92d06aa9016b01f5256220895aa6",
+      "650815a96aa951c20001cd165090c2cf"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 6,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.6666666666666666,
+        "precision": 1,
+        "ndcg": 0.7767471075223498,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.6666666666666666,
+        "precision": 1,
+        "ndcg": 0.7767471075223498,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 20008,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "2612439e6aa91474033da2c867ee8bb2",
+      "37138adf6aa904690235adc568efbd12",
+      "650815a96aa951c20001cd165090c2cf",
+      "d023402f6ac6fc190118d5a6548f6881",
+      "d32b92d06aa9016b01f5256220895aa6",
+      "d32b92d06aa901b501f5297c434b9ca8"
+    ],
+    "input_sha256": "87b4b48a5a23a72efff58b6ba4725efd65fc800d70e741b66ef3701036eef65d",
+    "order": [
+      "2612439e6aa91474033da2c867ee8bb2",
+      "37138adf6aa904690235adc568efbd12",
+      "650815a96aa951c20001cd165090c2cf",
+      "d023402f6ac6fc190118d5a6548f6881",
+      "d32b92d06aa9016b01f5256220895aa6",
+      "d32b92d06aa901b501f5297c434b9ca8"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 6,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.6666666666666666,
+        "precision": 1,
+        "ndcg": 0.7767471075223498,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.6666666666666666,
+        "precision": 1,
+        "ndcg": 0.7767471075223498,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 2680,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "2612439e6aa91474033da2c867ee8bb2",
+      "37138adf6aa904690235adc568efbd12",
+      "650815a96aa951c20001cd165090c2cf",
+      "d023402f6ac6fc190118d5a6548f6881",
+      "d32b92d06aa9016b01f5256220895aa6",
+      "d32b92d06aa901b501f5297c434b9ca8"
+    ],
+    "input_sha256": "87b4b48a5a23a72efff58b6ba4725efd65fc800d70e741b66ef3701036eef65d",
+    "order": [
+      "2612439e6aa91474033da2c867ee8bb2",
+      "37138adf6aa904690235adc568efbd12",
+      "650815a96aa951c20001cd165090c2cf",
+      "d023402f6ac6fc190118d5a6548f6881",
+      "d32b92d06aa9016b01f5256220895aa6",
+      "d32b92d06aa901b501f5297c434b9ca8"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 6,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.6666666666666666,
+        "precision": 1,
+        "ndcg": 0.7767471075223498,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.6666666666666666,
+        "precision": 1,
+        "ndcg": 0.7767471075223498,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 20008,
+      "rank_ms": 2680,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q051",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

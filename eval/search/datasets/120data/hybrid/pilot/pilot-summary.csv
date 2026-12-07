@@ -1,0 +1,13 @@
+﻿query_id,query,query_type,expected_match,scale,pool_b,pool_c1,recall_status,recall_json_ok,recall_calls,recall_accepted,recall_new,recall_prompt_tokens,recall_completion_tokens,recall_latency_ms,recall_reason,response_model,rerank_b_status,rerank_b_json_ok,rerank_b_coverage,rerank_b_calls,rerank_b_prompt_tokens,rerank_b_completion_tokens,rerank_b_latency_ms,rerank_b_reason,rerank_c1_status,rerank_c1_json_ok,rerank_c1_coverage,rerank_c1_calls,rerank_c1_prompt_tokens,rerank_c1_completion_tokens,rerank_c1_latency_ms,rerank_c1_reason
+Q002,项目参数计算,DIRECT,Yes,small,0,4,OK,Yes,2,4,4,1635,833,12078,,hy3|hy3|hy3|hy3,OK,Yes,1,1,91,6,1452,,OK,Yes,1,1,477,82,2609,
+Q032,主机无线升级,DIRECT,Yes,median,3,3,OK,Yes,2,3,0,2538,1340,16131,,hy3|hy3|hy3|hy3,OK,Yes,1,1,373,64,2167,,OK,Yes,1,1,373,64,1829,
+Q019,RTK点测量,DIRECT,Yes,large,23,23,OK,Yes,2,3,0,2315,1460,16163,,hy3|hy3|hy3|hy3,FAILED,Yes,0.9130434782608695,1,2120,444,5145,RERANK_FAILED,FAILED,Yes,0.9130434782608695,1,2120,444,5346,RERANK_FAILED
+Q042,项目参数在哪里设置？,NATURAL_LANGUAGE,Yes,small,0,0,FAILED,No,2,0,0,565,276,5088,BAD_JSON,hy3|hy3,NO_CANDIDATES,,,0,0,0,0,NO_CANDIDATES,NO_CANDIDATES,,,0,0,0,0,NO_CANDIDATES
+Q074,图纸底图怎么校正？,NATURAL_LANGUAGE,Yes,median,1,1,FAILED,No,3,0,0,1262,1577,15069,BAD_JSON,hy3|hy3|hy3|hy3|hy3,OK,Yes,1,1,187,24,1776,,OK,Yes,1,1,187,24,1528,
+Q059,怎么用实景画面找放样点？,NATURAL_LANGUAGE,Yes,large,14,14,FAILED,No,2,0,0,,,20017,BAD_JSON,hy3|hy3|hy3,FAILED,Yes,1,1,1368,350,5955,RERANK_FAILED,OK,Yes,1,1,1368,255,4947,
+Q084,外业采集的点位如何交给内业做图？,SEMANTIC_REWRITE,Yes,small,0,0,FAILED,No,2,0,0,608,784,15538,BAD_JSON,hy3|hy3,NO_CANDIDATES,,,0,0,0,0,NO_CANDIDATES,NO_CANDIDATES,,,0,0,0,0,NO_CANDIDATES
+Q082,图纸上的坐标和仪器测出来的不一致怎么办？,SEMANTIC_REWRITE,Yes,median,1,1,FAILED,No,2,0,0,780,647,11789,BAD_JSON,hy3|hy3|hy3|hy3,OK,Yes,1,1,191,24,1676,,OK,Yes,1,1,191,24,1581,
+Q092,野外没有电脑，能不能直接更新测量软件？,SEMANTIC_REWRITE,Yes,large,5,5,FAILED,No,2,0,0,779,874,12395,BAD_JSON,hy3|hy3|hy3|hy3,OK,Yes,1,1,515,97,2398,,OK,Yes,1,1,515,97,2229,
+Q037,全站仪后方交会,DIRECT,No,small,0,0,FAILED,No,2,0,0,569,1132,15121,BAD_JSON,hy3|hy3,NO_CANDIDATES,,,0,0,0,0,NO_CANDIDATES,NO_CANDIDATES,,,0,0,0,0,NO_CANDIDATES
+Q079,无人机怎么生成正射影像？,NATURAL_LANGUAGE,No,median,0,0,FAILED,No,2,0,0,602,1048,16593,BAD_JSON,hy3|hy3,NO_CANDIDATES,,,0,0,0,0,NO_CANDIDATES,NO_CANDIDATES,,,0,0,0,0,NO_CANDIDATES
+Q077,全站仪怎么进行导线测量？,NATURAL_LANGUAGE,No,large,3,3,FAILED,No,2,0,0,575,390,7216,BAD_JSON,hy3|hy3|hy3|hy3,OK,Yes,1,1,348,61,1906,,OK,Yes,1,1,348,61,2010,

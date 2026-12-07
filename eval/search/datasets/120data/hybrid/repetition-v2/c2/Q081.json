@@ -1,0 +1,108 @@
+{
+  "complete": true,
+  "repetition": 1,
+  "arm": "C2",
+  "query_id": "Q081",
+  "query": "新工地开工，测量坐标系要怎么配？",
+  "candidate_ids": [
+    "025756256acc580f00a3e13243cce5c8",
+    "2f65da756aec4e0c00bd5af3460accd4",
+    "650815a96aafa5e500701ad512cf3789",
+    "ff49d0d36acdd6c5006156bd2b258871"
+  ],
+  "historical_input_sha256": "cb52d9ac3dd7274b55d0dd452293417702f2a75f8ab9997015f040f25d55f2ad",
+  "schema_sha256": "",
+  "request_body_sha256": "1f6e5fd70872d0303ef14c87fcb058c5ff2f4c58e9f1622475bd6e9d35aa5804",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "params": {
+    "top_n": 4,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a207e3a6857fbabb9b64d746c0eefb",
+    "results": [
+      {
+        "index": 3,
+        "document": null,
+        "relevance_score": 0.3285066783428192
+      },
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.010433475486934185
+      },
+      {
+        "index": 2,
+        "document": null,
+        "relevance_score": 0.00783788412809372
+      },
+      {
+        "index": 1,
+        "document": null,
+        "relevance_score": 0.0003323510172776878
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 401,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 401,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "http_status": 200,
+  "relevance_scores": [
+    {
+      "index": 3,
+      "video_id": "ff49d0d36acdd6c5006156bd2b258871",
+      "relevance_score": 0.3285066783428192
+    },
+    {
+      "index": 0,
+      "video_id": "025756256acc580f00a3e13243cce5c8",
+      "relevance_score": 0.010433475486934185
+    },
+    {
+      "index": 2,
+      "video_id": "650815a96aafa5e500701ad512cf3789",
+      "relevance_score": 0.00783788412809372
+    },
+    {
+      "index": 1,
+      "video_id": "2f65da756aec4e0c00bd5af3460accd4",
+      "relevance_score": 0.0003323510172776878
+    }
+  ],
+  "final_order": [
+    "ff49d0d36acdd6c5006156bd2b258871",
+    "025756256acc580f00a3e13243cce5c8",
+    "650815a96aafa5e500701ad512cf3789",
+    "2f65da756aec4e0c00bd5af3460accd4"
+  ],
+  "failure_reason": "",
+  "latency_ms": 139,
+  "input_tokens": 401,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 401,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_55jgdrc79q60mgdsr8",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "call_count": 1,
+  "retry_count": 0
+}

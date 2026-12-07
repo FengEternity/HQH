@@ -1,0 +1,110 @@
+{
+  "complete": true,
+  "arm": "C2",
+  "query_id": "Q007",
+  "query": "基站平移",
+  "expected_match": "Yes",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "endpoint": "https://api.siliconflow.cn/v1/rerank",
+  "candidate_ids": [
+    "d023402f6ac70595011a0f0c5114290c"
+  ],
+  "candidate_documents": [
+    "标题：司南仪器基站平移功能\n品牌：司南\n型号：\n标签：\n简介：司南基站平移功能，在已知控制点采集坐标，软件自动计算平移参数并修正坐标，保障外业测量放样精度，适配单机架站作业。"
+  ],
+  "metadata_source": "fixed_b_same_pool_user_message",
+  "input_sha256": "8c780b37c0d80d27fc113652d45cccbe73fba96ba3a5ad381cf96c8255ba1da5",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "request_body": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "query": "基站平移",
+    "documents": [
+      "标题：司南仪器基站平移功能\n品牌：司南\n型号：\n标签：\n简介：司南基站平移功能，在已知控制点采集坐标，软件自动计算平移参数并修正坐标，保障外业测量放样精度，适配单机架站作业。"
+    ],
+    "top_n": 1,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a1efa3cbc372baab323a39a0788ecf",
+    "results": [
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.9870651960372925
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 79,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 79,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "relevance_scores": [
+    {
+      "index": 0,
+      "video_id": "d023402f6ac70595011a0f0c5114290c",
+      "relevance_score": 0.9870651960372925
+    }
+  ],
+  "final_order": [
+    "d023402f6ac70595011a0f0c5114290c"
+  ],
+  "request_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "http_status": 200,
+      "latency_ms": 82,
+      "request_id": "ti_t14k3trt3ly1g7hu0n",
+      "error": ""
+    }
+  ],
+  "request_latency_ms": 82,
+  "input_tokens": 79,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 79,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_t14k3trt3ly1g7hu0n",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "abort": false,
+  "status": "OK",
+  "failure_reason": "",
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 1,
+    "precision_defined": true,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": 1,
+      "precision": 1,
+      "ndcg": 1,
+      "hit_at_1": 1
+    },
+    "end_to_end": {
+      "recall": 1,
+      "precision": 1,
+      "ndcg": 1,
+      "hit_at_1": 1
+    },
+    "empty_status": "HAS_RESULTS"
+  }
+}

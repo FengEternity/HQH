@@ -1,0 +1,109 @@
+{
+  "architecture": "C1",
+  "query_id": "Q060",
+  "query": "CORS账号和密码在哪填？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 12331,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 6,
+      "duration_ms": 6
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 401,
+      "duration_ms": 401
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 401,
+      "end_ms": 401,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 3,
+      "end_ms": 10596,
+      "duration_ms": 10592
+    },
+    {
+      "name": "rerank_v21",
+      "start_ms": 10596,
+      "end_ms": 12331,
+      "duration_ms": 1734
+    },
+    {
+      "name": "assembly",
+      "start_ms": 12331,
+      "end_ms": 12331,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [],
+  "llm_ids": [
+    "650815a96aa94f6f00016a0609338028"
+  ],
+  "pool_ids": [
+    "650815a96aa94f6f00016a0609338028"
+  ],
+  "order": [
+    "650815a96aa94f6f00016a0609338028"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 8,
+      "total": 8
+    },
+    "request_id": "0afbb2a3-7308-4947-a3dd-db8d5ddd8293",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "calls": [
+      {
+        "latency_ms": 5317,
+        "request_id": "2e6f8419-2891-4d66-8187-59371855af84",
+        "input_tokens": 354,
+        "output_tokens": 397,
+        "list_price_estimate_cny": 0.001942,
+        "failure": ""
+      },
+      {
+        "latency_ms": 5270,
+        "request_id": "c72622f3-e271-4328-a2f0-0dcc2c56107e",
+        "input_tokens": 442,
+        "output_tokens": 354,
+        "list_price_estimate_cny": 0.0018579999999999998,
+        "failure": ""
+      }
+    ]
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "650815a96aa94f6f00016a0609338028"
+    ],
+    "call_count": 1,
+    "request_id": "650defe1-3cee-4d1a-9978-953c051b8d0e"
+  },
+  "metrics": {
+    "recall_at_15": 1,
+    "precision_returned": 1,
+    "ndcg_at_15": 1,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

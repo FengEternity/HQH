@@ -1,0 +1,201 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q083",
+  "query": "已知几个控制点，怎样让测量结果套到施工坐标上？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "FAILED",
+    "reason": "TIMEOUT",
+    "ranked_by": "",
+    "proposed_ids": [],
+    "accepted_ids": [],
+    "latency_ms": 20003,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 4,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 361,
+        "completion_tokens": 373,
+        "latency_ms": 5165,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户问的是：已知几个控制点，怎样让测量结果套到施工坐标上？\n\n这是一个关于测量仪器的操作问题。我需要把这个原句改写成更短的词，多次调用 find_videos 来找已上架的讲解视频。\n\n关键概念：\n- 控制点\n- 测量结果套到施工坐标\n- 可能涉及\"坐标转换\"、\"控制点设置\"、\"已知点\"、\"施工坐标\"、\"坐标系统\"等\n\n让我想想怎么改写。\n\n原句：已知几个控制点，怎样让测量结果套到施工坐标上？\n\n拆解成短查询：\n- \"控制点\" - 太泛\n- \"施工坐标\" - 可以\n- \"坐标转换\" - 可以\n- \"控制点设置\" - 可以\n- \"已知点\" - 可以\n- \"坐标系统\" - 可以\n- \"测量放样\" - 可能相关\n- \"坐标匹配\"\n\n我需要把原句改写成更短的词多次查询。\n\n让我先做几个并行查询：\n- \"施工坐标\"\n- \"控制点\"\n- \"坐标转换\"\n- \"已知点\"\n\n其实我应该更聚焦。用户问的核心是：通过控制点把测量数据转换到施工坐标系。这在测量里叫\"坐标转换\"、\"测站设置\"、\"已知点校正\"、\"控制点校正\"等。\n\n让我先并行查几个：\n- \"施工坐标\"\n- \"控制点\"\n- \"坐标转换\"\n- \"已知点\"\n\n这些是独立的，可以放在同一个block"
+      },
+      {
+        "status": "FAILED",
+        "reason": "TIMEOUT",
+        "phase": "model_request",
+        "prompt_tokens": "",
+        "completion_tokens": "",
+        "latency_ms": 14837
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": false,
+    "llm_status": "TIMEOUT",
+    "candidate_ids": [
+      "025756256acc580f00a3e13243cce5c8",
+      "2612439e6aa0d9a3027de8f25cc39db4",
+      "37138adf6aa148aa01b7e6f0296e7f92"
+    ],
+    "order": [
+      "025756256acc580f00a3e13243cce5c8",
+      "37138adf6aa148aa01b7e6f0296e7f92",
+      "2612439e6aa0d9a3027de8f25cc39db4"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 3,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.2,
+        "precision": 0.3333333333333333,
+        "ndcg": 0.1571355027258874,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.2,
+        "precision": 0.3333333333333333,
+        "ndcg": 0.1571355027258874,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 20003,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "025756256acc580f00a3e13243cce5c8",
+      "2612439e6aa0d9a3027de8f25cc39db4",
+      "37138adf6aa148aa01b7e6f0296e7f92"
+    ],
+    "input_sha256": "a331c8872ecb2af219b9688a8ea7dee7eaf05f9d133fa886054db1399dc71c53",
+    "order": [
+      "025756256acc580f00a3e13243cce5c8",
+      "2612439e6aa0d9a3027de8f25cc39db4",
+      "37138adf6aa148aa01b7e6f0296e7f92"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 3,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.2,
+        "precision": 0.3333333333333333,
+        "ndcg": 0.1571355027258874,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.2,
+        "precision": 0.3333333333333333,
+        "ndcg": 0.1571355027258874,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 2863,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "025756256acc580f00a3e13243cce5c8",
+      "2612439e6aa0d9a3027de8f25cc39db4",
+      "37138adf6aa148aa01b7e6f0296e7f92"
+    ],
+    "input_sha256": "a331c8872ecb2af219b9688a8ea7dee7eaf05f9d133fa886054db1399dc71c53",
+    "order": [
+      "025756256acc580f00a3e13243cce5c8",
+      "2612439e6aa0d9a3027de8f25cc39db4",
+      "37138adf6aa148aa01b7e6f0296e7f92"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 3,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.2,
+        "precision": 0.3333333333333333,
+        "ndcg": 0.1571355027258874,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.2,
+        "precision": 0.3333333333333333,
+        "ndcg": 0.1571355027258874,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 20003,
+      "rank_ms": 2863,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q083",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

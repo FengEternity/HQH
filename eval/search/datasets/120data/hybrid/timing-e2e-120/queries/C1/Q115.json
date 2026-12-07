@@ -1,0 +1,101 @@
+{
+  "architecture": "C1",
+  "query_id": "Q115",
+  "query": "新买的接收机要先做什么才能启用测量功能？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 6285,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 7,
+      "duration_ms": 7
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 382,
+      "duration_ms": 382
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 382,
+      "end_ms": 382,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 3,
+      "end_ms": 6285,
+      "duration_ms": 6281
+    },
+    {
+      "name": "rerank_v21",
+      "start_ms": 6285,
+      "end_ms": 6285,
+      "duration_ms": 0
+    },
+    {
+      "name": "assembly",
+      "start_ms": 6285,
+      "end_ms": 6285,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [],
+  "llm_ids": [],
+  "pool_ids": [],
+  "order": [],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 13,
+      "total": 13
+    },
+    "request_id": "57ca7610-d5ee-4d71-b677-956b6caf9239",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "OK",
+    "reason": "OK_EMPTY",
+    "ranked_by": "",
+    "calls": [
+      {
+        "latency_ms": 4869,
+        "request_id": "3b6dccb1-7650-47b0-9646-fbbd438cd779",
+        "input_tokens": 358,
+        "output_tokens": 243,
+        "list_price_estimate_cny": 0.00133,
+        "failure": ""
+      },
+      {
+        "latency_ms": 1406,
+        "request_id": "426fa0a2-4645-417a-b9c0-d1528c2369d2",
+        "input_tokens": 275,
+        "output_tokens": 3,
+        "list_price_estimate_cny": 0.00028700000000000004,
+        "failure": ""
+      }
+    ]
+  },
+  "rerank": {
+    "status": "NO_CANDIDATES",
+    "reason": "NO_CANDIDATES",
+    "order": [],
+    "call_count": 0,
+    "request_id": null
+  },
+  "metrics": {
+    "recall_at_15": 0,
+    "precision_returned": null,
+    "ndcg_at_15": 0,
+    "hit_at_1": 0,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "empty"
+}

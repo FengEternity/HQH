@@ -1,0 +1,202 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q026",
+  "query": "坡度计算",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "proposed_ids": [
+      "70d1f9116af116e2002d560f2fdb0f70"
+    ],
+    "accepted_ids": [
+      "70d1f9116af116e2002d560f2fdb0f70"
+    ],
+    "latency_ms": 4224,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 1,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 349,
+        "completion_tokens": 71,
+        "latency_ms": 1966,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户想找关于\"坡度计算\"的讲解视频。原句是\"坡度计算\"，这已经是很短的词了。我可以直接用\"坡度计算\"来调用find_videos。\n\n让我直接调用find_videos查询\"坡度计算\"。"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 570,
+        "completion_tokens": 121,
+        "latency_ms": 2258,
+        "response_model": "hy3",
+        "content": "[\"70d1f9116af116e2002d560f2fdb0f70\"]",
+        "reasoning_content": "找到了一个视频，id是70d1f9116af116e2002d560f2fdb0f70，标题是\"南方仪器坡度计算\"。查询是\"坡度计算\"，已经返回了相关视频。\n\n用户只问了\"坡度计算\"，我找到了一个相关视频。应该输出JSON数组。\n\n让我确认是否还需要更多查询。用户原句就是\"坡度计算\"，我直接用这个查询找到了视频。应该足够了。\n\n最后输出JSON数组"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": true,
+    "llm_status": "OK",
+    "candidate_ids": [
+      "70d1f9116af116e2002d560f2fdb0f70"
+    ],
+    "order": [
+      "70d1f9116af116e2002d560f2fdb0f70"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 4224,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "70d1f9116af116e2002d560f2fdb0f70"
+    ],
+    "input_sha256": "6c29c99df25f373b2c2db16161294c4b48fe10a21c6aa0736dcc7a0dff0dd2ea",
+    "order": [
+      "70d1f9116af116e2002d560f2fdb0f70"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 2289,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "70d1f9116af116e2002d560f2fdb0f70"
+    ],
+    "input_sha256": "6c29c99df25f373b2c2db16161294c4b48fe10a21c6aa0736dcc7a0dff0dd2ea",
+    "order": [
+      "70d1f9116af116e2002d560f2fdb0f70"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 4224,
+      "rank_ms": 2289,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q026",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

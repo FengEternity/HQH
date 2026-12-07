@@ -1,0 +1,186 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q040",
+  "query": "激光水平仪校准",
+  "expected_match": "No",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_EMPTY",
+    "ranked_by": "",
+    "proposed_ids": [],
+    "accepted_ids": [],
+    "latency_ms": 8973,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 4,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 351,
+        "completion_tokens": 236,
+        "latency_ms": 3779,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户想要找关于\"激光水平仪校准\"的讲解视频。我需要把原句改写成更短的词，多次调用 find_videos。\n\n\"激光水平仪校准\"本身已经比较短了。我可以尝试：\n- \"激光水平仪校准\"\n- 或者拆成 \"水平仪校准\"、\"激光校准\" 等\n\n让我先尝试几个不同的短查询。由于它们之间没有依赖关系，我可以并行调用。\n\n原句：激光水平仪校准\n改写短词：\n- \"激光水平仪校准\"\n- \"水平仪校准\"\n- \"激光校准\"\n- \"仪器校准\"\n\n让我先调用 find_videos 试试这几个。其实我应该围绕\"激光水平仪校准\"这个主题，用不同短词查询。\n\n我先并行调用多个查询"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 268,
+        "completion_tokens": 454,
+        "latency_ms": 5194,
+        "response_model": "hy3",
+        "content": "[]",
+        "reasoning_content": "用户要求找已上架的讲解视频，关于“激光水平仪校准”。\n用户原句：“激光水平仪校准”\n我需要把原句改写成更短的词，多次调用 find_videos。\nfind_videos 只认整句连续出现：把「怎么设置账号」收成「账号设置」才查得到。\n不要闲聊。找齐或次数用尽后，最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。\nid 必须来自本轮 find_videos 返回的卡片，不要自己编。\n\n我刚才做了调用：\n1. find_videos(\"激光水平仪校准\") -> cards: []\n2. find_videos(\"水平仪校准\") -> cards: []\n3. find_videos(\"激光校准\") -> cards: []\n4. find_videos(\"仪器校准\") -> budget_exhausted: true, executed: false, cards: [] (因为次数用尽，没执行)\n\n根据规则：“找齐或次数用尽后，最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。id 必须来自本轮 find_videos 返回的卡片，不要自己编。”\n\n本轮 find_videos 返回的卡片中，所有 cards 都是空数组 []。没有返回任何视频 id。\n所以相关的视频 id 列表为空。\n\n最后一轮只输出一个 JSON 数组。\n由于没有找到任何视频，数组应该是空数组 []。\n\n检查一下：\n调用1返回：{\"cards\":[]}\n调用2返回：{\"cards\":[]}\n调用3返回：{\"cards\":[]}\n调用4返回：{\"budget_exhausted\":true,\"executed\":false,\"cards\":[],\"message\":\"工具调用次数已达上限，这次调用没有执行。\"} -> 注意这里说 executed:false，但 cards:[] 是它带的字段还是说因为没执行所以没有cards？它里面写了 \"cards\":[]，但说这次调用没有执行。不过前三次都是执行的，且cards为空。\n所有执行的调用返回的cards都是空。\n\n因此，认定相关的视频 id 集合为空。\n输出：[] \n\n必须只输出 JSON 数组，不要闲聊。\n所以最终输出：\n[]"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": false,
+    "llm_status": "OK_EMPTY",
+    "candidate_ids": [],
+    "order": [],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 0,
+      "precision_defined": false,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": null,
+        "precision": null,
+        "ndcg": null,
+        "hit_at_1": null
+      },
+      "end_to_end": {
+        "recall": null,
+        "precision": null,
+        "ndcg": null,
+        "hit_at_1": null
+      },
+      "empty_status": "EMPTY"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 8973,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "NO_CANDIDATES",
+    "reason": "NO_CANDIDATES",
+    "candidate_ids": [],
+    "input_sha256": "",
+    "order": [],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 0,
+      "precision_defined": false,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": null,
+        "precision": null,
+        "ndcg": null,
+        "hit_at_1": null
+      },
+      "end_to_end": {
+        "recall": null,
+        "precision": null,
+        "ndcg": null,
+        "hit_at_1": null
+      },
+      "empty_status": "EMPTY"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": true,
+    "status": "NO_CANDIDATES",
+    "reason": "NO_CANDIDATES",
+    "candidate_ids": [],
+    "input_sha256": "",
+    "order": [],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 0,
+      "precision_defined": false,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": null,
+        "precision": null,
+        "ndcg": null,
+        "hit_at_1": null
+      },
+      "end_to_end": {
+        "recall": null,
+        "precision": null,
+        "ndcg": null,
+        "hit_at_1": null
+      },
+      "empty_status": "EMPTY"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 8973,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q040",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

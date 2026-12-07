@@ -1,0 +1,110 @@
+{
+  "complete": true,
+  "arm": "C2",
+  "query_id": "Q003",
+  "query": "南方仪器计算参数",
+  "expected_match": "Yes",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "endpoint": "https://api.siliconflow.cn/v1/rerank",
+  "candidate_ids": [
+    "ff49d0d36acdd6c5006156bd2b258871"
+  ],
+  "candidate_documents": [
+    "标题：南方仪器新建项目及参数计算（求转换参数）\n品牌：南方\n型号：\n标签：\n简介：南方 RTK 工程之星新建项目，录入椭球与中央子午线，现场采集控制点，输入已知坐标，求解四参数 + 高程拟合，完成大地坐标转施工坐标系，用于测量放样。"
+  ],
+  "metadata_source": "fixed_b_same_pool_user_message",
+  "input_sha256": "b953e052c6c178fd1599d993d52ed14df3058fa167dc84eb0976c5fb526119e1",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "request_body": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "query": "南方仪器计算参数",
+    "documents": [
+      "标题：南方仪器新建项目及参数计算（求转换参数）\n品牌：南方\n型号：\n标签：\n简介：南方 RTK 工程之星新建项目，录入椭球与中央子午线，现场采集控制点，输入已知坐标，求解四参数 + 高程拟合，完成大地坐标转施工坐标系，用于测量放样。"
+    ],
+    "top_n": 1,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a1efa3ca067afdb624ed494389b56e",
+    "results": [
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.9916242957115173
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 95,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 95,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "relevance_scores": [
+    {
+      "index": 0,
+      "video_id": "ff49d0d36acdd6c5006156bd2b258871",
+      "relevance_score": 0.9916242957115173
+    }
+  ],
+  "final_order": [
+    "ff49d0d36acdd6c5006156bd2b258871"
+  ],
+  "request_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "http_status": 200,
+      "latency_ms": 86,
+      "request_id": "ti_eauiltnpq2lzx7onfa",
+      "error": ""
+    }
+  ],
+  "request_latency_ms": 86,
+  "input_tokens": 95,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 95,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_eauiltnpq2lzx7onfa",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "abort": false,
+  "status": "OK",
+  "failure_reason": "",
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 1,
+    "precision_defined": true,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": 1,
+      "precision": 1,
+      "ndcg": 1,
+      "hit_at_1": 1
+    },
+    "end_to_end": {
+      "recall": 1,
+      "precision": 1,
+      "ndcg": 1,
+      "hit_at_1": 1
+    },
+    "empty_status": "HAS_RESULTS"
+  }
+}

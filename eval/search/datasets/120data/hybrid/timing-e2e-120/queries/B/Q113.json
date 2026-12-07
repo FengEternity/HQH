@@ -1,0 +1,78 @@
+{
+  "architecture": "B",
+  "query_id": "Q113",
+  "query": "拿到别人发来的项目文件，怎样在自己的手簿继续使用？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 325,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 2,
+      "duration_ms": 2
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 324,
+      "duration_ms": 324
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 324,
+      "end_ms": 325,
+      "duration_ms": 0
+    },
+    {
+      "name": "rerank_v21",
+      "start_ms": 325,
+      "end_ms": 325,
+      "duration_ms": 0
+    },
+    {
+      "name": "assembly",
+      "start_ms": 325,
+      "end_ms": 325,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [],
+  "llm_ids": [],
+  "pool_ids": [],
+  "order": [],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 16,
+      "total": 16
+    },
+    "request_id": "afa9f566-c3c4-43ab-a4ce-e5e46676e248",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "NOT_USED",
+    "reason": "",
+    "ranked_by": "",
+    "calls": []
+  },
+  "rerank": {
+    "status": "NO_CANDIDATES",
+    "reason": "NO_CANDIDATES",
+    "order": [],
+    "call_count": 0,
+    "request_id": null
+  },
+  "metrics": {
+    "recall_at_15": 0,
+    "precision_returned": null,
+    "ndcg_at_15": 0,
+    "hit_at_1": 0,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "empty"
+}

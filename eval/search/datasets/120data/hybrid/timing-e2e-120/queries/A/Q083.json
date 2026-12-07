@@ -1,0 +1,113 @@
+{
+  "architecture": "A",
+  "query_id": "Q083",
+  "query": "已知几个控制点，怎样让测量结果套到施工坐标上？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 20008,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 4,
+      "duration_ms": 4
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 356,
+      "duration_ms": 356
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 356,
+      "end_ms": 356,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 2,
+      "end_ms": 20008,
+      "duration_ms": 20005
+    },
+    {
+      "name": "rrf",
+      "start_ms": 20008,
+      "end_ms": 20008,
+      "duration_ms": 0
+    },
+    {
+      "name": "assembly",
+      "start_ms": 20008,
+      "end_ms": 20008,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "025756256acc580f00a3e13243cce5c8",
+    "37138adf6aa148aa01b7e6f0296e7f92",
+    "2612439e6aa0d9a3027de8f25cc39db4"
+  ],
+  "llm_ids": [],
+  "pool_ids": [
+    "025756256acc580f00a3e13243cce5c8",
+    "2612439e6aa0d9a3027de8f25cc39db4",
+    "37138adf6aa148aa01b7e6f0296e7f92"
+  ],
+  "order": [
+    "025756256acc580f00a3e13243cce5c8",
+    "37138adf6aa148aa01b7e6f0296e7f92",
+    "2612439e6aa0d9a3027de8f25cc39db4"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 17,
+      "total": 17
+    },
+    "request_id": "4b166dd4-8474-48e0-a520-f27cc3d0fa94",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "FAILED",
+    "reason": "TIMEOUT",
+    "ranked_by": "",
+    "calls": [
+      {
+        "latency_ms": 7014,
+        "request_id": "da1b91a0-e904-477b-9631-0ca7c52dffd4",
+        "input_tokens": 361,
+        "output_tokens": 335,
+        "list_price_estimate_cny": 0.001701,
+        "failure": ""
+      },
+      {
+        "latency_ms": 12987,
+        "request_id": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "list_price_estimate_cny": null,
+        "failure": "TIMEOUT"
+      }
+    ]
+  },
+  "rerank": {
+    "status": "NOT_USED",
+    "reason": "",
+    "order": [],
+    "call_count": 0,
+    "request_id": null
+  },
+  "metrics": {
+    "recall_at_15": 0.2,
+    "precision_returned": 0.3333333333333333,
+    "ndcg_at_15": 0.1571355027258874,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "timeout"
+}

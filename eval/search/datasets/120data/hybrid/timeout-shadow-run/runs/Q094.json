@@ -1,0 +1,86 @@
+{
+  "query_id": "Q094",
+  "expected_match": "Yes",
+  "role": "window",
+  "reason": "TIMEOUT",
+  "bucket": "timeout_with_cards",
+  "judgeable": true,
+  "triggered": true,
+  "calls": [
+    {
+      "query": "固件升级",
+      "executed": true,
+      "video_ids": [
+        "2612439e6aa90205033aa34c4b823fe4",
+        "345cf9926ab7981901c2db921d775eac",
+        "c1dc89f26aa8fdd30319553f692b1e89"
+      ]
+    },
+    {
+      "query": "固件更新",
+      "executed": true,
+      "video_ids": [
+        "d32b92d06aa8fc4401f4e01e4fbd9237",
+        "d32b92d06aa919bb01f6c6fd55a066f8"
+      ]
+    },
+    {
+      "query": "主机固件",
+      "executed": true,
+      "video_ids": [
+        "2612439e6aa90205033aa34c4b823fe4",
+        "345cf9926ab7981901c2db921d775eac",
+        "c1dc89f26aa8fdd30319553f692b1e89",
+        "d32b92d06aa8fc4401f4e01e4fbd9237",
+        "d32b92d06aa919bb01f6c6fd55a066f8"
+      ]
+    },
+    {
+      "query": "固件传输",
+      "executed": false,
+      "video_ids": []
+    }
+  ],
+  "fallback_ids": [
+    "2612439e6aa90205033aa34c4b823fe4",
+    "d32b92d06aa8fc4401f4e01e4fbd9237",
+    "345cf9926ab7981901c2db921d775eac"
+  ],
+  "control_top15": [],
+  "shadow_top15": [
+    "2612439e6aa90205033aa34c4b823fe4",
+    "d32b92d06aa8fc4401f4e01e4fbd9237",
+    "345cf9926ab7981901c2db921d775eac"
+  ],
+  "control": {
+    "returned": 0,
+    "relevant": 0,
+    "unlabeled": 0,
+    "recall": 0,
+    "precision": null,
+    "hit10": 0,
+    "first_relevant_rank": null
+  },
+  "shadow": {
+    "returned": 3,
+    "relevant": 1,
+    "unlabeled": 2,
+    "recall": 0.3333333333333333,
+    "precision": 0.3333333333333333,
+    "hit10": 1,
+    "first_relevant_rank": 3
+  },
+  "diff": {
+    "added_relevant": [
+      "345cf9926ab7981901c2db921d775eac"
+    ],
+    "added_unlabeled": [
+      "2612439e6aa90205033aa34c4b823fe4",
+      "d32b92d06aa8fc4401f4e01e4fbd9237"
+    ],
+    "displaced_relevant": []
+  },
+  "first_changed": true,
+  "empty_to_nonempty": true,
+  "model_calls_added_by_shadow": 0
+}

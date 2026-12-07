@@ -1,0 +1,160 @@
+{
+  "complete": true,
+  "layer": "fixed-keyword-rag",
+  "query_id": "Q061",
+  "query": "南方RTK怎么连差分？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "candidate_ids": [
+    "025756256ac9de0f0000fb366d2a10bf",
+    "345cf9926ab49eb4013909814d532a20",
+    "37138adf6aa148aa01b7e6f0296e7f92",
+    "70d1f9116af11fa9002de54575d90d1d",
+    "ff49d0d36acdd6c5006156bd2b258871"
+  ],
+  "input_sha256": "95e1099e980ebbd86d507ba57fc6cfe5e5167c49454daa4550f6dcae04c87447",
+  "historical_dual_lane_rrf": {
+    "kind": "historical-dual-lane-rrf",
+    "not_group_a": true,
+    "order": [
+      "ff49d0d36acdd6c5006156bd2b258871",
+      "37138adf6aa148aa01b7e6f0296e7f92",
+      "70d1f9116af11fa9002de54575d90d1d",
+      "025756256ac9de0f0000fb366d2a10bf",
+      "345cf9926ab49eb4013909814d532a20"
+    ],
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 5,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.6666666666666666,
+        "precision": 0.4,
+        "ndcg": 0.3064450606126921,
+        "hit_at_1": 0
+      },
+      "end_to_end": {
+        "recall": 0.6666666666666666,
+        "precision": 0.4,
+        "ndcg": 0.3064450606126921,
+        "hit_at_1": 0
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": null,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "025756256ac9de0f0000fb366d2a10bf",
+      "345cf9926ab49eb4013909814d532a20",
+      "37138adf6aa148aa01b7e6f0296e7f92",
+      "70d1f9116af11fa9002de54575d90d1d",
+      "ff49d0d36acdd6c5006156bd2b258871"
+    ],
+    "candidate_ids": [
+      "025756256ac9de0f0000fb366d2a10bf",
+      "345cf9926ab49eb4013909814d532a20",
+      "37138adf6aa148aa01b7e6f0296e7f92",
+      "70d1f9116af11fa9002de54575d90d1d",
+      "ff49d0d36acdd6c5006156bd2b258871"
+    ],
+    "input_sha256": "95e1099e980ebbd86d507ba57fc6cfe5e5167c49454daa4550f6dcae04c87447",
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "025756256ac9de0f0000fb366d2a10bf": "UNRELATED",
+        "345cf9926ab49eb4013909814d532a20": "UNRELATED",
+        "37138adf6aa148aa01b7e6f0296e7f92": "UNRELATED",
+        "70d1f9116af11fa9002de54575d90d1d": "UNRELATED",
+        "ff49d0d36acdd6c5006156bd2b258871": "UNRELATED"
+      },
+      "parsed_ratings": {
+        "025756256ac9de0f0000fb366d2a10bf": "UNRELATED",
+        "345cf9926ab49eb4013909814d532a20": "UNRELATED",
+        "37138adf6aa148aa01b7e6f0296e7f92": "UNRELATED",
+        "70d1f9116af11fa9002de54575d90d1d": "UNRELATED",
+        "ff49d0d36acdd6c5006156bd2b258871": "UNRELATED"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "025756256ac9de0f0000fb366d2a10bf",
+        "345cf9926ab49eb4013909814d532a20",
+        "37138adf6aa148aa01b7e6f0296e7f92",
+        "70d1f9116af11fa9002de54575d90d1d",
+        "ff49d0d36acdd6c5006156bd2b258871"
+      ],
+      "raw_content": "{\"ratings\": {\"025756256ac9de0f0000fb366d2a10bf\": \"UNRELATED\", \"345cf9926ab49eb4013909814d532a20\": \"UNRELATED\", \"37138adf6aa148aa01b7e6f0296e7f92\": \"UNRELATED\", \"70d1f9116af11fa9002de54575d90d1d\": \"UNRELATED\", \"ff49d0d36acdd6c5006156bd2b258871\": \"UNRELATED\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"南方RTK怎么连差分？\",\"candidates\":[{\"id\":\"025756256ac9de0f0000fb366d2a10bf\",\"title\":\"南方RTK点放样\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"\",\"intro\":\"南方 RTK 搭配工程之星软件实现点放样，可手动输入或导入坐标，手簿实时显示方向、距离指引移动，固定解下厘米级定位，适合工地放线、地形点位标定。\"},{\"id\":\"345cf9926ab49eb4013909814d532a20\",\"title\":\"司南RTK仪器实景点放样AR点放样\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"\",\"intro\":\"司南 RTK 实景点放样，依托摄像头实现 AR 实景叠加，实景画面直接标注放样点位，结合惯导与卫星定位，直观导航，完成厘米级点位放样作业。\"},{\"id\":\"37138adf6aa148aa01b7e6f0296e7f92\",\"title\":\"南方点测量\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"\",\"intro\":\"南方 RTK 点测量，工程之星设置好坐标系统，采集点位并录入属性，实时记录坐标保存成果，用于地形、地物点外业数据采集。\"},{\"id\":\"70d1f9116af11fa9002de54575d90d1d\",\"title\":\"南方仪器如何加带号\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"\",\"intro\":\"南方这期讲给RTK添加代号。返回主页点项目栏，开坐标系统，点击影参数，点东向常数，输入图纸多的前两位并确定，再确定更新坐标。点测量栏点测量，坐标变8位与图纸一致。\"},{\"id\":\"ff49d0d36acdd6c5006156bd2b258871\",\"title\":\"南方仪器新建项目及参数计算（求转换参数）\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"\",\"intro\":\"南方 RTK 工程之星新建项目，录入椭球与中央子午线，现场采集控制点，输入已知坐标，求解四参数 + 高程拟合，完成大地坐标转施工坐标系，用于测量放样。\"}]}",
+      "input_sha256": "95e1099e980ebbd86d507ba57fc6cfe5e5167c49454daa4550f6dcae04c87447",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 947,
+      "completion_tokens": 130,
+      "latency_ms": 4461,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.001467,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 5,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.6666666666666666,
+        "precision": 0.4,
+        "ndcg": 0.432992518862129,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.6666666666666666,
+        "precision": 0.4,
+        "ndcg": 0.432992518862129,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 4461,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  }
+}

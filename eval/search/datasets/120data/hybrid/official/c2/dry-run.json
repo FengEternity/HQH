@@ -1,0 +1,60 @@
+{
+  "complete": true,
+  "live_calls": 0,
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "endpoint": "https://api.siliconflow.cn/v1/rerank",
+  "api_key_env": "SILICONFLOW_API_KEY",
+  "aligned_with_c1": true,
+  "query_files": 120,
+  "problems": [],
+  "metadata_source": {
+    "empty_pool": 25,
+    "e2e_c1_user_message": 29,
+    "fixed_b_same_pool_user_message": 66
+  },
+  "pool_sizes": {
+    "empty": 25,
+    "one": 32,
+    "max": 23,
+    "nonempty": 95
+  },
+  "planned_model_requests": 95,
+  "length": {
+    "assumption": "接口文档没有给出硬性 Token 上限。BAAI 用法示例把 tokenizer 的 max_length 设为 512，bge-m3 的位置长度是 8192。这里用字符数作为不超过 512 的保守检查：中文在 XLM-R 里通常一字一个 Token。",
+    "published_example_max_length": 512,
+    "max_query_chars": 25,
+    "max_document_chars": 159,
+    "max_pair_chars": 171,
+    "pairs_over_published_example": 0,
+    "over_examples": [],
+    "silent_truncation": false,
+    "request_disables_chunking": {
+      "max_chunks_per_doc": 1,
+      "overlap_tokens": 0
+    }
+  },
+  "ready_for_live": true,
+  "length_blocked": false,
+  "price": {
+    "written_into_results": false,
+    "verified_unit_price": null,
+    "page": "https://www.siliconflow.cn/pricing",
+    "docs": "https://docs.siliconflow.cn/docs/api/rerank-post",
+    "observation": "中文接口文档的示例模型是 BAAI/bge-reranker-v2-m3。价格页同时列出未标价的 bge-reranker-v2-m3 和标为 ¥0.07 的 Pro 版本。本次抓取没有看到 0.07 的计费单位，所以不写入正式费用。响应里的 meta.tokens 与 meta.billed_units 会原样保存。"
+  },
+  "api": {
+    "model_locked": "BAAI/bge-reranker-v2-m3",
+    "top_n": "等于该查询的候选数量，要求返回全部候选",
+    "chunking": "max_chunks_per_doc=1 且 overlap_tokens=0，避免服务把一篇候选切成多段后只取最高分",
+    "usage_fields": [
+      "id",
+      "results[].index",
+      "results[].relevance_score",
+      "meta.tokens",
+      "meta.billed_units",
+      "x-siliconcloud-trace-id"
+    ],
+    "retry": "429、5xx、超时和网络错误最多再试一次；有 Retry-After 则遵守，上限 60 秒，否则固定等待 2 秒。401、403、404、400 不重试并停止后续查询。",
+    "english_openapi_enum_omits_bge": true
+  }
+}

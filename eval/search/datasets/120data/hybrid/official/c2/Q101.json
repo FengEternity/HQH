@@ -1,0 +1,110 @@
+{
+  "complete": true,
+  "arm": "C2",
+  "query_id": "Q101",
+  "query": "没有手动搜索设备，能不能快速让手簿和主机配对？",
+  "expected_match": "Yes",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "endpoint": "https://api.siliconflow.cn/v1/rerank",
+  "candidate_ids": [
+    "f12163ca6ac7021800f7337465f0c3eb"
+  ],
+  "candidate_documents": [
+    "标题：千寻仪器如何设备连接\n品牌：千寻\n型号：\n标签：\n简介：手簿长按电源键开机。主机长按电源键开机。屏幕向右滑动。找到侧背软件。点击进入。点击左上角菜单。点击设备连接。点击选择使用模式。选择连接主机作用。连接方式推荐使用Wi-Fi。点击搜索。点击选择主机对应SN号。手部与主机连上。"
+  ],
+  "metadata_source": "fixed_b_same_pool_user_message",
+  "input_sha256": "417dbd3fdd21df650f534ed15c15392c463c478f063bb10bb58a6f08ac6d8793",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "request_body": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "query": "没有手动搜索设备，能不能快速让手簿和主机配对？",
+    "documents": [
+      "标题：千寻仪器如何设备连接\n品牌：千寻\n型号：\n标签：\n简介：手簿长按电源键开机。主机长按电源键开机。屏幕向右滑动。找到侧背软件。点击进入。点击左上角菜单。点击设备连接。点击选择使用模式。选择连接主机作用。连接方式推荐使用Wi-Fi。点击搜索。点击选择主机对应SN号。手部与主机连上。"
+    ],
+    "top_n": 1,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a1efa3f33278a596dd7ac0ec12a634",
+    "results": [
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.1739799827337265
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 130,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 130,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "relevance_scores": [
+    {
+      "index": 0,
+      "video_id": "f12163ca6ac7021800f7337465f0c3eb",
+      "relevance_score": 0.1739799827337265
+    }
+  ],
+  "final_order": [
+    "f12163ca6ac7021800f7337465f0c3eb"
+  ],
+  "request_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "http_status": 200,
+      "latency_ms": 90,
+      "request_id": "ti_gp1ksz47tac1yw8s9h",
+      "error": ""
+    }
+  ],
+  "request_latency_ms": 90,
+  "input_tokens": 130,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 130,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_gp1ksz47tac1yw8s9h",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "abort": false,
+  "status": "OK",
+  "failure_reason": "",
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 1,
+    "precision_defined": true,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": 0,
+      "precision": 0,
+      "ndcg": 0,
+      "hit_at_1": 0
+    },
+    "end_to_end": {
+      "recall": 0,
+      "precision": 0,
+      "ndcg": 0,
+      "hit_at_1": 0
+    },
+    "empty_status": "HAS_RESULTS"
+  }
+}

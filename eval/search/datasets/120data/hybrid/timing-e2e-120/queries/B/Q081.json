@@ -1,0 +1,98 @@
+{
+  "architecture": "B",
+  "query_id": "Q081",
+  "query": "新工地开工，测量坐标系要怎么配？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 2906,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 2,
+      "duration_ms": 2
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 344,
+      "duration_ms": 344
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 344,
+      "end_ms": 345,
+      "duration_ms": 0
+    },
+    {
+      "name": "rerank_v21",
+      "start_ms": 345,
+      "end_ms": 2906,
+      "duration_ms": 2561
+    },
+    {
+      "name": "assembly",
+      "start_ms": 2906,
+      "end_ms": 2906,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "650815a96aafa5e500701ad512cf3789",
+    "025756256acc580f00a3e13243cce5c8",
+    "2f65da756aec4e0c00bd5af3460accd4",
+    "ff49d0d36acdd6c5006156bd2b258871"
+  ],
+  "llm_ids": [],
+  "pool_ids": [
+    "025756256acc580f00a3e13243cce5c8",
+    "2f65da756aec4e0c00bd5af3460accd4",
+    "650815a96aafa5e500701ad512cf3789",
+    "ff49d0d36acdd6c5006156bd2b258871"
+  ],
+  "order": [
+    "2f65da756aec4e0c00bd5af3460accd4",
+    "650815a96aafa5e500701ad512cf3789",
+    "ff49d0d36acdd6c5006156bd2b258871",
+    "025756256acc580f00a3e13243cce5c8"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 12,
+      "total": 12
+    },
+    "request_id": "26355ff1-a109-4ee7-94ff-2703d96e2499",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "NOT_USED",
+    "reason": "",
+    "ranked_by": "",
+    "calls": []
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "2f65da756aec4e0c00bd5af3460accd4",
+      "650815a96aafa5e500701ad512cf3789",
+      "ff49d0d36acdd6c5006156bd2b258871",
+      "025756256acc580f00a3e13243cce5c8"
+    ],
+    "call_count": 1,
+    "request_id": "bc309006-2c3d-4d00-b6f7-576ce5c1803e"
+  },
+  "metrics": {
+    "recall_at_15": 0.6666666666666666,
+    "precision_returned": 1,
+    "ndcg_at_15": 0.8039780223338813,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

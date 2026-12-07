@@ -1,0 +1,112 @@
+{
+  "architecture": "C2",
+  "query_id": "Q042",
+  "query": "项目参数在哪里设置？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 15921,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 4,
+      "duration_ms": 4
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 344,
+      "duration_ms": 344
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 344,
+      "end_ms": 344,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 2,
+      "end_ms": 15921,
+      "duration_ms": 15918
+    },
+    {
+      "name": "bge",
+      "start_ms": 15921,
+      "end_ms": 15921,
+      "duration_ms": 0
+    },
+    {
+      "name": "assembly",
+      "start_ms": 15921,
+      "end_ms": 15921,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [],
+  "llm_ids": [],
+  "pool_ids": [],
+  "order": [],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 6,
+      "total": 6
+    },
+    "request_id": "b6b7a176-2838-4b82-a9aa-1609bd821b3d",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "OK",
+    "reason": "OK_EMPTY",
+    "ranked_by": "",
+    "calls": [
+      {
+        "latency_ms": 6920,
+        "request_id": "b30fa794-d000-4845-841d-35dd396ce9e4",
+        "input_tokens": 352,
+        "output_tokens": 295,
+        "list_price_estimate_cny": 0.001532,
+        "failure": ""
+      },
+      {
+        "latency_ms": 5317,
+        "request_id": "936063e9-8c15-4959-9122-3393811d37e3",
+        "input_tokens": 214,
+        "output_tokens": 213,
+        "list_price_estimate_cny": 0.001066,
+        "failure": ""
+      },
+      {
+        "latency_ms": 3674,
+        "request_id": "ab8fb560-538a-426e-bec1-245b1bb412cc",
+        "input_tokens": 238,
+        "output_tokens": 170,
+        "list_price_estimate_cny": 0.0009180000000000001,
+        "failure": ""
+      }
+    ]
+  },
+  "rerank": {
+    "status": "NO_CANDIDATES",
+    "reason": "NO_CANDIDATES",
+    "order": [],
+    "call_count": 0,
+    "request_id": null,
+    "input_tokens": null,
+    "output_tokens": null,
+    "list_price_cny": null
+  },
+  "metrics": {
+    "recall_at_15": 0,
+    "precision_returned": null,
+    "ndcg_at_15": 0,
+    "hit_at_1": 0,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "empty"
+}

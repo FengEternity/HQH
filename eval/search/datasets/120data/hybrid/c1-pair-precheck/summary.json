@@ -1,0 +1,51 @@
+{
+  "arms": [
+    {
+      "name": "方案一",
+      "threshold": 0.5180921763704607,
+      "metrics": {
+        "recall": 0.85815329218107,
+        "precision": 0.5575683402786207,
+        "precision_defined": 107,
+        "hit10": 106,
+        "nonempty": 107,
+        "nomatch_nonempty": 5,
+        "wide": 19
+      },
+      "account": {
+        "skip": 8,
+        "reuse": 101,
+        "fresh": 11
+      }
+    },
+    {
+      "name": "方案二",
+      "threshold": 0.5367256683736744,
+      "metrics": {
+        "recall": 0.8155753968253969,
+        "precision": 0.6129820912839784,
+        "precision_defined": 106,
+        "hit10": 104,
+        "nonempty": 106,
+        "nomatch_nonempty": 4,
+        "wide": 13
+      },
+      "account": {
+        "skip": 10,
+        "reuse": 31,
+        "fresh": 79
+      }
+    }
+  ],
+  "deduped_new_requests": 88,
+  "estimate_cny": 0.2155,
+  "unit": {
+    "calls": 93,
+    "input_tokens": 132064,
+    "output_tokens": 23920,
+    "list_price_cny": 0.227744,
+    "unit_cny": 0.0024488602150537636
+  },
+  "conflicts": 0,
+  "c1_started": false
+}

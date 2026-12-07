@@ -1,0 +1,47 @@
+{
+  "query_id": "Q075",
+  "round": 2,
+  "calls": [
+    {
+      "query": "施工坐标转换",
+      "cards": []
+    },
+    {
+      "query": "坐标转换",
+      "cards": [
+        {
+          "id": "2612439e6aa0d5df027dabba60e15ed6",
+          "title": "中海达rtk新建项目及参数计算",
+          "brandName": "中海达",
+          "brandId": "37138adf6aa0d40101ad7e4d2b03b5e9",
+          "modelName": "",
+          "tags": [
+            "新建项目与参数计算"
+          ],
+          "summary": "中海达 RTK 在 Hi‑Survey 新建项目，设置椭球与投影参数获取当地中央子午线，采集控制点添加对应点，解算四参数或高程拟合，完成坐标转换，保障外业测量放样精度。",
+          "coverFileId": "cloud://cloudbase-d8g9i5lkw466f2316.636c-cloudbase-d8g9i5lkw466f2316-1479681315/cover/1789625595627-21928d9176348.jpg"
+        },
+        {
+          "id": "650815a96aafa5e500701ad512cf3789",
+          "title": "司南新建项目以及参数计算",
+          "brandName": "司南",
+          "brandId": "37138adf6aa0d93801adbfe8660cbb42",
+          "modelName": "",
+          "tags": [],
+          "summary": "司南新建项目以及参数计算\n司南 RTK 万象手簿新建项目与参数计算实操，录入控制点、现场采点，计算参数，工地测绘新手一看就会。",
+          "coverFileId": "cloud://cloudbase-d8g9i5lkw466f2316.636c-cloudbase-d8g9i5lkw466f2316-1479681315/cover/1789905191976-957482c97a74c.jpg"
+        }
+      ]
+    },
+    {
+      "query": "坐标换算",
+      "cards": []
+    }
+  ],
+  "outside_hash": [
+    "2612439e6aa0d5df027dabba60e15ed6 的 brandId 不在内容哈希内",
+    "2612439e6aa0d5df027dabba60e15ed6 的 coverFileId 不在内容哈希内",
+    "650815a96aafa5e500701ad512cf3789 的 brandId 不在内容哈希内",
+    "650815a96aafa5e500701ad512cf3789 的 coverFileId 不在内容哈希内"
+  ]
+}

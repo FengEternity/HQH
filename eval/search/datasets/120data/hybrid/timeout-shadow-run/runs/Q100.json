@@ -1,0 +1,65 @@
+{
+  "query_id": "Q100",
+  "expected_match": "Yes",
+  "role": "window",
+  "reason": "OK_EMPTY",
+  "bucket": "legal_empty",
+  "judgeable": true,
+  "triggered": false,
+  "calls": [
+    {
+      "query": "移动站网络差分",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "网络差分",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "服务账号",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "账号配置",
+      "executed": false,
+      "video_ids": []
+    },
+    {
+      "query": "账号设置",
+      "executed": false,
+      "video_ids": []
+    }
+  ],
+  "fallback_ids": [],
+  "control_top15": [],
+  "shadow_top15": [],
+  "control": {
+    "returned": 0,
+    "relevant": 0,
+    "unlabeled": 0,
+    "recall": 0,
+    "precision": null,
+    "hit10": 0,
+    "first_relevant_rank": null
+  },
+  "shadow": {
+    "returned": 0,
+    "relevant": 0,
+    "unlabeled": 0,
+    "recall": 0,
+    "precision": null,
+    "hit10": 0,
+    "first_relevant_rank": null
+  },
+  "diff": {
+    "added_relevant": [],
+    "added_unlabeled": [],
+    "displaced_relevant": []
+  },
+  "first_changed": false,
+  "empty_to_nonempty": false,
+  "model_calls_added_by_shadow": 0
+}

@@ -1,0 +1,37 @@
+{
+  "printed_before_model_calls": true,
+  "limits": {
+    "embed": 12,
+    "recall_http_expected": 28,
+    "b_rerank": 9,
+    "c1_extra": 4,
+    "c2": 10
+  },
+  "budget": {
+    "embed_calls": 12,
+    "embed_list_price_cny": null,
+    "recall_http_expected": 28,
+    "recall_list_price_cny": 0.060495,
+    "b_rerank_calls": 9,
+    "b_list_price_cny": 0.01981,
+    "c1_extra_calls": 4,
+    "c1_extra_list_price_cny": 0.007741,
+    "hy3_incremental_list_price_cny": 0.088046,
+    "c2_calls": 10,
+    "c2_input_tokens_expected": 8209,
+    "c2_list_price_cny": null,
+    "note": "公开单价估算，不是账单。嵌入和 C2 没有可引用人民币单价。超过 B 9 次、C1 额外 4 次或 C2 10 次就停止，不补调用。"
+  },
+  "concurrency": "查询串行。同一条查询的各阶段分开计时，再按依赖关系合成路径。",
+  "timeout_ms": {
+    "recall_budget": 20000,
+    "rerank_v21": 60000,
+    "bge": 30000,
+    "embed": "沿用 embedSentence"
+  },
+  "retry": {
+    "hy3": "不重试。",
+    "embed": "沿用 embedSentence：超时或失败最多再试一次。",
+    "bge": "429、5xx、超时和网络错误最多再试一次；有 Retry-After 则遵守，上限 60 秒，否则等待 2 秒。400、401、403、404 不重试。"
+  }
+}

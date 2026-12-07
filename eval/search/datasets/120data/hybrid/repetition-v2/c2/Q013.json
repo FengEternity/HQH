@@ -1,0 +1,156 @@
+{
+  "complete": true,
+  "repetition": 1,
+  "arm": "C2",
+  "query_id": "Q013",
+  "query": "导入数据",
+  "candidate_ids": [
+    "345cf9926aa94e9200027f73664d7a9c",
+    "650815a96ab79acf00fd6fb869c5c3c9",
+    "6d00d0e56aa9502b0002bce042f533fd",
+    "70d1f9116af01a7900208ef364a09f2c",
+    "c1dc89f26aa8f97f0318e3550783736e",
+    "d32b92d06aa0d9060178d6ed0ddea39d",
+    "d32b92d06aa8ff4301f50bd257be4030",
+    "d32b92d06aa9034401f5445d7debc6eb"
+  ],
+  "historical_input_sha256": "6ad4746066bc049c9251002cbfe64817d46de6e146f3124fe6ceafbea68e4d47",
+  "schema_sha256": "",
+  "request_body_sha256": "74ccd8907c30e25d555e7ec5d286c12f9b9c511109523c7186870f5a1f7295b9",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "params": {
+    "top_n": 8,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a207e38a4573d79c332fae2691fccd",
+    "results": [
+      {
+        "index": 4,
+        "document": null,
+        "relevance_score": 0.8309878706932068
+      },
+      {
+        "index": 5,
+        "document": null,
+        "relevance_score": 0.8125263452529907
+      },
+      {
+        "index": 1,
+        "document": null,
+        "relevance_score": 0.7287867665290833
+      },
+      {
+        "index": 7,
+        "document": null,
+        "relevance_score": 0.7074393033981323
+      },
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.6981786489486694
+      },
+      {
+        "index": 3,
+        "document": null,
+        "relevance_score": 0.6440078020095825
+      },
+      {
+        "index": 6,
+        "document": null,
+        "relevance_score": 0.6387782096862793
+      },
+      {
+        "index": 2,
+        "document": null,
+        "relevance_score": 0.5266804695129395
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 706,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 706,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "http_status": 200,
+  "relevance_scores": [
+    {
+      "index": 4,
+      "video_id": "c1dc89f26aa8f97f0318e3550783736e",
+      "relevance_score": 0.8309878706932068
+    },
+    {
+      "index": 5,
+      "video_id": "d32b92d06aa0d9060178d6ed0ddea39d",
+      "relevance_score": 0.8125263452529907
+    },
+    {
+      "index": 1,
+      "video_id": "650815a96ab79acf00fd6fb869c5c3c9",
+      "relevance_score": 0.7287867665290833
+    },
+    {
+      "index": 7,
+      "video_id": "d32b92d06aa9034401f5445d7debc6eb",
+      "relevance_score": 0.7074393033981323
+    },
+    {
+      "index": 0,
+      "video_id": "345cf9926aa94e9200027f73664d7a9c",
+      "relevance_score": 0.6981786489486694
+    },
+    {
+      "index": 3,
+      "video_id": "70d1f9116af01a7900208ef364a09f2c",
+      "relevance_score": 0.6440078020095825
+    },
+    {
+      "index": 6,
+      "video_id": "d32b92d06aa8ff4301f50bd257be4030",
+      "relevance_score": 0.6387782096862793
+    },
+    {
+      "index": 2,
+      "video_id": "6d00d0e56aa9502b0002bce042f533fd",
+      "relevance_score": 0.5266804695129395
+    }
+  ],
+  "final_order": [
+    "c1dc89f26aa8f97f0318e3550783736e",
+    "d32b92d06aa0d9060178d6ed0ddea39d",
+    "650815a96ab79acf00fd6fb869c5c3c9",
+    "d32b92d06aa9034401f5445d7debc6eb",
+    "345cf9926aa94e9200027f73664d7a9c",
+    "70d1f9116af01a7900208ef364a09f2c",
+    "d32b92d06aa8ff4301f50bd257be4030",
+    "6d00d0e56aa9502b0002bce042f533fd"
+  ],
+  "failure_reason": "",
+  "latency_ms": 157,
+  "input_tokens": 706,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 706,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_avwfflmhwo4zemt34m",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "call_count": 1,
+  "retry_count": 0
+}

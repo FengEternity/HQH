@@ -1,0 +1,54 @@
+{
+  "complete": true,
+  "arm": "C2",
+  "query_id": "Q006",
+  "plan": "new",
+  "status": "OK",
+  "reason": "",
+  "order": [
+    "2612439e6aa0d5df027dabba60e15ed6",
+    "5ff1e8726ac704a2010a438a43fa1155",
+    "d32b92d06aa8c17001f1213444b6d8e0",
+    "f12163ca6ac7042b00f75df60649eb7e",
+    "2f65da756aec4e0c00bd5af3460accd4",
+    "d32b92d06aa8b4d401f036f500b7f489",
+    "c1dc89f26aa8f97f0318e3550783736e",
+    "37138adf6aa8b330022ebcc46e61c492",
+    "345cf9926ab499a601386c5d0996556d",
+    "37138adf6aa8c22102304eeb0c13480a",
+    "d023402f6ac6ff08011926a03b07290f",
+    "345cf9926ab495c20137a840277ddf80",
+    "95a7b0886ac6fcf300fc472c6ff9cf9f",
+    "95a7b0886ac6fe2600fc648c06278644",
+    "2612439e6aa8ff88033a6c8a74bd68d0",
+    "d32b92d06aa8ff4301f50bd257be4030",
+    "c1dc89f26aa8fa980318fffa611f12a2",
+    "d32b92d06aa8fb0601f4c7cf42f8038a",
+    "650815a96aafc78300737791465cb258"
+  ],
+  "call_count": 1,
+  "input_tokens": 1604,
+  "output_tokens": 0,
+  "abort": false,
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 15,
+    "precision_defined": true,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": 1,
+      "precision": 0.13333333333333333,
+      "ndcg": 0.95583058934618,
+      "hit_at_1": 1
+    },
+    "end_to_end": {
+      "recall": 1,
+      "precision": 0.13333333333333333,
+      "ndcg": 0.95583058934618,
+      "hit_at_1": 1
+    },
+    "empty_status": "HAS_RESULTS"
+  }
+}

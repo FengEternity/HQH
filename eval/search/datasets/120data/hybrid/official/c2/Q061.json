@@ -1,0 +1,166 @@
+{
+  "complete": true,
+  "arm": "C2",
+  "query_id": "Q061",
+  "query": "南方RTK怎么连差分？",
+  "expected_match": "Yes",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "endpoint": "https://api.siliconflow.cn/v1/rerank",
+  "candidate_ids": [
+    "025756256ac9de0f0000fb366d2a10bf",
+    "345cf9926ab49eb4013909814d532a20",
+    "37138adf6aa148aa01b7e6f0296e7f92",
+    "70d1f9116af11fa9002de54575d90d1d",
+    "ff49d0d36acdd6c5006156bd2b258871"
+  ],
+  "candidate_documents": [
+    "标题：南方RTK点放样\n品牌：南方\n型号：\n标签：\n简介：南方 RTK 搭配工程之星软件实现点放样，可手动输入或导入坐标，手簿实时显示方向、距离指引移动，固定解下厘米级定位，适合工地放线、地形点位标定。",
+    "标题：司南RTK仪器实景点放样AR点放样\n品牌：司南\n型号：\n标签：\n简介：司南 RTK 实景点放样，依托摄像头实现 AR 实景叠加，实景画面直接标注放样点位，结合惯导与卫星定位，直观导航，完成厘米级点位放样作业。",
+    "标题：南方点测量\n品牌：南方\n型号：\n标签：\n简介：南方 RTK 点测量，工程之星设置好坐标系统，采集点位并录入属性，实时记录坐标保存成果，用于地形、地物点外业数据采集。",
+    "标题：南方仪器如何加带号\n品牌：南方\n型号：\n标签：\n简介：南方这期讲给RTK添加代号。返回主页点项目栏，开坐标系统，点击影参数，点东向常数，输入图纸多的前两位并确定，再确定更新坐标。点测量栏点测量，坐标变8位与图纸一致。",
+    "标题：南方仪器新建项目及参数计算（求转换参数）\n品牌：南方\n型号：\n标签：\n简介：南方 RTK 工程之星新建项目，录入椭球与中央子午线，现场采集控制点，输入已知坐标，求解四参数 + 高程拟合，完成大地坐标转施工坐标系，用于测量放样。"
+  ],
+  "metadata_source": "fixed_b_same_pool_user_message",
+  "input_sha256": "01e04be1e6ae6799dcbd6f7c7d63cc4e40a6a3c06a687b06eb2ee3f529627a2c",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "request_body": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "query": "南方RTK怎么连差分？",
+    "documents": [
+      "标题：南方RTK点放样\n品牌：南方\n型号：\n标签：\n简介：南方 RTK 搭配工程之星软件实现点放样，可手动输入或导入坐标，手簿实时显示方向、距离指引移动，固定解下厘米级定位，适合工地放线、地形点位标定。",
+      "标题：司南RTK仪器实景点放样AR点放样\n品牌：司南\n型号：\n标签：\n简介：司南 RTK 实景点放样，依托摄像头实现 AR 实景叠加，实景画面直接标注放样点位，结合惯导与卫星定位，直观导航，完成厘米级点位放样作业。",
+      "标题：南方点测量\n品牌：南方\n型号：\n标签：\n简介：南方 RTK 点测量，工程之星设置好坐标系统，采集点位并录入属性，实时记录坐标保存成果，用于地形、地物点外业数据采集。",
+      "标题：南方仪器如何加带号\n品牌：南方\n型号：\n标签：\n简介：南方这期讲给RTK添加代号。返回主页点项目栏，开坐标系统，点击影参数，点东向常数，输入图纸多的前两位并确定，再确定更新坐标。点测量栏点测量，坐标变8位与图纸一致。",
+      "标题：南方仪器新建项目及参数计算（求转换参数）\n品牌：南方\n型号：\n标签：\n简介：南方 RTK 工程之星新建项目，录入椭球与中央子午线，现场采集控制点，输入已知坐标，求解四参数 + 高程拟合，完成大地坐标转施工坐标系，用于测量放样。"
+    ],
+    "top_n": 5,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a1efa3e68a77528f95f1ad5dc53e8d",
+    "results": [
+      {
+        "index": 3,
+        "document": null,
+        "relevance_score": 0.7885475754737854
+      },
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.1539960503578186
+      },
+      {
+        "index": 4,
+        "document": null,
+        "relevance_score": 0.056562282145023346
+      },
+      {
+        "index": 2,
+        "document": null,
+        "relevance_score": 0.0505661703646183
+      },
+      {
+        "index": 1,
+        "document": null,
+        "relevance_score": 0.009594161063432693
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 462,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 462,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "relevance_scores": [
+    {
+      "index": 3,
+      "video_id": "70d1f9116af11fa9002de54575d90d1d",
+      "relevance_score": 0.7885475754737854
+    },
+    {
+      "index": 0,
+      "video_id": "025756256ac9de0f0000fb366d2a10bf",
+      "relevance_score": 0.1539960503578186
+    },
+    {
+      "index": 4,
+      "video_id": "ff49d0d36acdd6c5006156bd2b258871",
+      "relevance_score": 0.056562282145023346
+    },
+    {
+      "index": 2,
+      "video_id": "37138adf6aa148aa01b7e6f0296e7f92",
+      "relevance_score": 0.0505661703646183
+    },
+    {
+      "index": 1,
+      "video_id": "345cf9926ab49eb4013909814d532a20",
+      "relevance_score": 0.009594161063432693
+    }
+  ],
+  "final_order": [
+    "70d1f9116af11fa9002de54575d90d1d",
+    "025756256ac9de0f0000fb366d2a10bf",
+    "ff49d0d36acdd6c5006156bd2b258871",
+    "37138adf6aa148aa01b7e6f0296e7f92",
+    "345cf9926ab49eb4013909814d532a20"
+  ],
+  "request_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "http_status": 200,
+      "latency_ms": 135,
+      "request_id": "ti_jnmle8igrduf4dg88g",
+      "error": ""
+    }
+  ],
+  "request_latency_ms": 135,
+  "input_tokens": 462,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 462,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_jnmle8igrduf4dg88g",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "abort": false,
+  "status": "OK",
+  "failure_reason": "",
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 5,
+    "precision_defined": true,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": 0.6666666666666666,
+      "precision": 0.4,
+      "ndcg": 0.3064450606126921,
+      "hit_at_1": 0
+    },
+    "end_to_end": {
+      "recall": 0.6666666666666666,
+      "precision": 0.4,
+      "ndcg": 0.3064450606126921,
+      "hit_at_1": 0
+    },
+    "empty_status": "HAS_RESULTS"
+  }
+}

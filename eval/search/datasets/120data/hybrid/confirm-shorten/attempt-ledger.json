@@ -1,0 +1,85 @@
+{
+  "limits": {
+    "confirm": 6
+  },
+  "attempts": [
+    {
+      "id": "Q075:Q075:r1:full#1",
+      "key": "Q075:Q075:r1:full",
+      "query_id": "Q075",
+      "stage": "Q075:r1:full",
+      "kind": "confirm",
+      "status": "timeout",
+      "latency_ms": 14542,
+      "input_tokens": null,
+      "output_tokens": null,
+      "request_id": null,
+      "list_price_cny": null
+    },
+    {
+      "id": "Q075:Q075:r1:short#1",
+      "key": "Q075:Q075:r1:short",
+      "query_id": "Q075",
+      "stage": "Q075:r1:short",
+      "kind": "confirm",
+      "status": "timeout",
+      "latency_ms": 14543,
+      "input_tokens": null,
+      "output_tokens": null,
+      "request_id": null,
+      "list_price_cny": null
+    },
+    {
+      "id": "Q075:Q075:r2:short#1",
+      "key": "Q075:Q075:r2:short",
+      "query_id": "Q075",
+      "stage": "Q075:r2:short",
+      "kind": "confirm",
+      "status": "timeout",
+      "latency_ms": 16431,
+      "input_tokens": null,
+      "output_tokens": null,
+      "request_id": null,
+      "list_price_cny": null
+    },
+    {
+      "id": "Q075:Q075:r2:full#1",
+      "key": "Q075:Q075:r2:full",
+      "query_id": "Q075",
+      "stage": "Q075:r2:full",
+      "kind": "confirm",
+      "status": "completed",
+      "latency_ms": 14707,
+      "input_tokens": 577,
+      "output_tokens": 729,
+      "request_id": "d8c80291-4d2f-4d4a-b1b5-cee2bf059928",
+      "list_price_cny": 0.0034930000000000004
+    },
+    {
+      "id": "Q043:Q043:r2:full#1",
+      "key": "Q043:Q043:r2:full",
+      "query_id": "Q043",
+      "stage": "Q043:r2:full",
+      "kind": "confirm",
+      "status": "completed",
+      "latency_ms": 4946,
+      "input_tokens": 593,
+      "output_tokens": 391,
+      "request_id": "c84c5111-2714-44ba-9548-6397e6623868",
+      "list_price_cny": 0.002157
+    },
+    {
+      "id": "Q043:Q043:r2:short#1",
+      "key": "Q043:Q043:r2:short",
+      "query_id": "Q043",
+      "stage": "Q043:r2:short",
+      "kind": "confirm",
+      "status": "timeout",
+      "latency_ms": 14002,
+      "input_tokens": null,
+      "output_tokens": null,
+      "request_id": null,
+      "list_price_cny": null
+    }
+  ]
+}

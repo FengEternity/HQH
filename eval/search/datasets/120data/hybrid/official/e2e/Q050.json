@@ -1,0 +1,231 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q050",
+  "query": "中海达数据怎么传到电脑？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "FAILED",
+    "reason": "TIMEOUT",
+    "ranked_by": "",
+    "proposed_ids": [],
+    "accepted_ids": [],
+    "latency_ms": 20009,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 5,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 354,
+        "completion_tokens": 268,
+        "latency_ms": 3731,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户问\"中海达数据怎么传到电脑？\" 我需要把这个原句改写成更短的词，多次调用 find_videos。\n\n\"中海达数据怎么传到电脑\" 可以拆分成几个短查询：\n- \"中海达数据\" \n- \"数据传输\"\n- \"数据导出\"\n- \"传到电脑\"\n- \"电脑传输\"\n\n更短的改写：\n- \"中海达数据\"\n- \"数据导出\"\n- \"数据导入\"\n- \"传输电脑\"\n- \"导出电脑\"\n\n让我想想，视频可能用\"数据导出\"、\"数据上传\"、\"数据导入\"、\"传输\"等词。\n\n我先尝试几个独立的查询，因为它们之间没有依赖关系，可以同时调用。\n\n可能的短查询：\n1. \"中海达数据\"\n2. \"数据导出\"\n3. \"数据导入\"\n4. \"传输电脑\"\n5. \"数据上传\"\n\n让我先调用这些"
+      },
+      {
+        "status": "FAILED",
+        "reason": "TIMEOUT",
+        "phase": "model_request",
+        "prompt_tokens": "",
+        "completion_tokens": "",
+        "latency_ms": 16276
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": false,
+    "llm_status": "TIMEOUT",
+    "candidate_ids": [
+      "2612439e6aa8ff88033a6c8a74bd68d0",
+      "37138adf6aa8c22102304eeb0c13480a",
+      "95a7b0886ac6fcf300fc472c6ff9cf9f",
+      "c1dc89f26aa8f97f0318e3550783736e",
+      "d023402f6ac6ff08011926a03b07290f",
+      "d32b92d06aa8fb0601f4c7cf42f8038a",
+      "d32b92d06aa8fc4401f4e01e4fbd9237",
+      "d32b92d06aa8ff4301f50bd257be4030"
+    ],
+    "order": [
+      "c1dc89f26aa8f97f0318e3550783736e",
+      "2612439e6aa8ff88033a6c8a74bd68d0",
+      "37138adf6aa8c22102304eeb0c13480a",
+      "d32b92d06aa8ff4301f50bd257be4030",
+      "95a7b0886ac6fcf300fc472c6ff9cf9f",
+      "d32b92d06aa8fb0601f4c7cf42f8038a",
+      "d023402f6ac6ff08011926a03b07290f",
+      "d32b92d06aa8fc4401f4e01e4fbd9237"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 8,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 0.375,
+        "ndcg": 0.6151177610114408,
+        "hit_at_1": 0
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 0.375,
+        "ndcg": 0.6151177610114408,
+        "hit_at_1": 0
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 20009,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "2612439e6aa8ff88033a6c8a74bd68d0",
+      "37138adf6aa8c22102304eeb0c13480a",
+      "95a7b0886ac6fcf300fc472c6ff9cf9f",
+      "c1dc89f26aa8f97f0318e3550783736e",
+      "d023402f6ac6ff08011926a03b07290f",
+      "d32b92d06aa8fb0601f4c7cf42f8038a",
+      "d32b92d06aa8fc4401f4e01e4fbd9237",
+      "d32b92d06aa8ff4301f50bd257be4030"
+    ],
+    "input_sha256": "2d90c143faa2575cac2c9cd82bb20335afc2e9d30ddc0ce4c5f1697c47f03983",
+    "order": [
+      "37138adf6aa8c22102304eeb0c13480a",
+      "2612439e6aa8ff88033a6c8a74bd68d0",
+      "95a7b0886ac6fcf300fc472c6ff9cf9f",
+      "c1dc89f26aa8f97f0318e3550783736e",
+      "d023402f6ac6ff08011926a03b07290f",
+      "d32b92d06aa8fb0601f4c7cf42f8038a",
+      "d32b92d06aa8fc4401f4e01e4fbd9237",
+      "d32b92d06aa8ff4301f50bd257be4030"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 8,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 0.375,
+        "ndcg": 0.9673387413348702,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 0.375,
+        "ndcg": 0.9673387413348702,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 3244,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "2612439e6aa8ff88033a6c8a74bd68d0",
+      "37138adf6aa8c22102304eeb0c13480a",
+      "95a7b0886ac6fcf300fc472c6ff9cf9f",
+      "c1dc89f26aa8f97f0318e3550783736e",
+      "d023402f6ac6ff08011926a03b07290f",
+      "d32b92d06aa8fb0601f4c7cf42f8038a",
+      "d32b92d06aa8fc4401f4e01e4fbd9237",
+      "d32b92d06aa8ff4301f50bd257be4030"
+    ],
+    "input_sha256": "2d90c143faa2575cac2c9cd82bb20335afc2e9d30ddc0ce4c5f1697c47f03983",
+    "order": [
+      "37138adf6aa8c22102304eeb0c13480a",
+      "2612439e6aa8ff88033a6c8a74bd68d0",
+      "95a7b0886ac6fcf300fc472c6ff9cf9f",
+      "c1dc89f26aa8f97f0318e3550783736e",
+      "d023402f6ac6ff08011926a03b07290f",
+      "d32b92d06aa8fb0601f4c7cf42f8038a",
+      "d32b92d06aa8fc4401f4e01e4fbd9237",
+      "d32b92d06aa8ff4301f50bd257be4030"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 8,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 0.375,
+        "ndcg": 0.9673387413348702,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 0.375,
+        "ndcg": 0.9673387413348702,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 20009,
+      "rank_ms": 3244,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q050",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

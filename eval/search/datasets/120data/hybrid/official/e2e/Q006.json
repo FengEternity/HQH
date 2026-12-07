@@ -1,0 +1,226 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q006",
+  "query": "中海达参数计算",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "proposed_ids": [
+      "2612439e6aa0d5df027dabba60e15ed6"
+    ],
+    "accepted_ids": [
+      "2612439e6aa0d5df027dabba60e15ed6"
+    ],
+    "latency_ms": 8897,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 3,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 351,
+        "completion_tokens": 192,
+        "latency_ms": 2960,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户想找关于\"中海达参数计算\"的讲解视频。我需要把原句改写成更短的词来多次调用 find_videos。\n\n\"中海达参数计算\"已经比较短了，但我可以拆分成几个查询：\n- \"中海达参数\"\n- \"参数计算\"\n- \"中海达计算\"\n\n或者更细的：\n- \"中海达\"\n- \"参数计算\"\n\n让我先尝试几个查询。根据用户指示，把原句改写成更短的词，多次调用 find_videos。\n\n\"中海达参数计算\"可以改为：\n- \"中海达参数\"\n- \"参数计算\"\n- \"中海达计算\"\n\n我先并行调用这几个"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 1288,
+        "completion_tokens": 489,
+        "latency_ms": 5936,
+        "response_model": "hy3",
+        "content": "[\"2612439e6aa0d5df027dabba60e15ed6\"]",
+        "reasoning_content": "用户原句：“中海达参数计算”\n我之前调用了：\n- 中海达参数 -> 空\n- 参数计算 -> 返回了一些，其中有一个中海达的：“中海达rtk新建项目及参数计算”（id: 2612439e6aa0d5df027dabba60e15ed6）\n- 中海达计算 -> 空\n\n从“参数计算”的结果里，品牌为“中海达”的视频是：\nid: 2612439e6aa0d5df027dabba60e15ed6\ntitle: 中海达rtk新建项目及参数计算\n品牌：中海达\nsummary提到：中海达 RTK 在 Hi‑Survey 新建项目，设置椭球与投影参数获取当地中央子午线，采集控制点添加对应点，解算四参数或高程拟合，完成坐标转换...（包含了参数计算）\n\n用户要找“中海达参数计算”的讲解视频。\n我已经找到了相关的视频：\n2612439e6aa0d5df027dabba60e15ed6 （中海达rtk新建项目及参数计算）\n\n是否还需要找其他相关的？比如“中海达 参数”等？\n之前“中海达参数”返回空。“参数计算”返回了中海达那个。\n还有没有其他可能？比如“中海达 求参数”？\n但“参数计算”返回的列表中，中海达相关的只有这一个。\n另外一个中海达的是“中海达rtk面测量实操”，不涉及参数计算。\n\n我可以直接认定相关的视频id就是 2612439e6aa0d5df027dabba60e15ed6。\n根据指令：“找齐或次数用尽后，最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。”\n\n我找齐了相关的（就这一个）。最后输出JSON数组。\nid 必须来自本轮 find_videos 返回的卡片。\n2612439e6aa0d5df027dabba60e15ed6 来自“参数计算”的返回。\n\n输出：\n[\"2612439e6aa0d5df027dabba60e15ed6\"]\n\n确认不需要闲聊，只输出JSON数组。"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": true,
+    "llm_status": "OK",
+    "candidate_ids": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "37138adf6aa8c22102304eeb0c13480a",
+      "5ff1e8726ac704a2010a438a43fa1155",
+      "d32b92d06aa8c17001f1213444b6d8e0",
+      "f12163ca6ac7042b00f75df60649eb7e"
+    ],
+    "order": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "37138adf6aa8c22102304eeb0c13480a",
+      "f12163ca6ac7042b00f75df60649eb7e",
+      "5ff1e8726ac704a2010a438a43fa1155",
+      "d32b92d06aa8c17001f1213444b6d8e0"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 5,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 0.4,
+        "ndcg": 0.9176601606601069,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 0.4,
+        "ndcg": 0.9176601606601069,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 8897,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "37138adf6aa8c22102304eeb0c13480a",
+      "5ff1e8726ac704a2010a438a43fa1155",
+      "d32b92d06aa8c17001f1213444b6d8e0",
+      "f12163ca6ac7042b00f75df60649eb7e"
+    ],
+    "input_sha256": "d99f47b10133f79180784b9ff0ddd0f516ad19644de1519a12778cd2787c9c35",
+    "order": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "5ff1e8726ac704a2010a438a43fa1155",
+      "f12163ca6ac7042b00f75df60649eb7e",
+      "37138adf6aa8c22102304eeb0c13480a",
+      "d32b92d06aa8c17001f1213444b6d8e0"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 5,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 0.4,
+        "ndcg": 0.9176601606601069,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 0.4,
+        "ndcg": 0.9176601606601069,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 2383,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "37138adf6aa8c22102304eeb0c13480a",
+      "5ff1e8726ac704a2010a438a43fa1155",
+      "d32b92d06aa8c17001f1213444b6d8e0",
+      "f12163ca6ac7042b00f75df60649eb7e"
+    ],
+    "input_sha256": "d99f47b10133f79180784b9ff0ddd0f516ad19644de1519a12778cd2787c9c35",
+    "order": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "5ff1e8726ac704a2010a438a43fa1155",
+      "f12163ca6ac7042b00f75df60649eb7e",
+      "37138adf6aa8c22102304eeb0c13480a",
+      "d32b92d06aa8c17001f1213444b6d8e0"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 5,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 0.4,
+        "ndcg": 0.9176601606601069,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 0.4,
+        "ndcg": 0.9176601606601069,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 8897,
+      "rank_ms": 2383,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q006",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

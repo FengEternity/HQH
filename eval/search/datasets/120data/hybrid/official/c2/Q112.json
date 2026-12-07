@@ -1,0 +1,138 @@
+{
+  "complete": true,
+  "arm": "C2",
+  "query_id": "Q112",
+  "query": "项目里的点位文件怎么变成可以放样的点库？",
+  "expected_match": "Yes",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "endpoint": "https://api.siliconflow.cn/v1/rerank",
+  "candidate_ids": [
+    "650815a96ab798ef00fd62ef044df5ff",
+    "7656f58f6ac9e03a0000d559784db0f3",
+    "7656f58f6accdbf70021023577434562"
+  ],
+  "candidate_documents": [
+    "标题：司南点放样\n品牌：司南\n型号：\n标签：\n简介：司南点放样司南 RTK 点放样，可导入设计坐标，手簿实时指引方向距离，将图纸点位实地标定。支持单人作业，厘米级精度，适配土建、管线等各类工程放样。",
+    "标题：南方仪器CAD点放样\n品牌：南方\n型号：\n标签：\n简介：南方 RTK 工程之星可导入 DWG/DXF 图纸，在平面图纸上选取目标点位放样，手簿显示坐标、方位与距离，无需提前提取坐标，完成工地点位放线作业。",
+    "标题：千寻仪器AR实景点放样\n品牌：千寻\n型号：\n标签：\n简介：千寻 AR 实景点放样，依托测呗 APP，将设计点位叠加在实景画面，配合千寻厘米级星地增强定位，屏幕直观指引方向，现场快速找到放样点打桩，降低识图难度。"
+  ],
+  "metadata_source": "fixed_b_same_pool_user_message",
+  "input_sha256": "82ebace609065cf23a3be648b396c5943808fbba7537ed23201b4fc19df48efe",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "request_body": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "query": "项目里的点位文件怎么变成可以放样的点库？",
+    "documents": [
+      "标题：司南点放样\n品牌：司南\n型号：\n标签：\n简介：司南点放样司南 RTK 点放样，可导入设计坐标，手簿实时指引方向距离，将图纸点位实地标定。支持单人作业，厘米级精度，适配土建、管线等各类工程放样。",
+      "标题：南方仪器CAD点放样\n品牌：南方\n型号：\n标签：\n简介：南方 RTK 工程之星可导入 DWG/DXF 图纸，在平面图纸上选取目标点位放样，手簿显示坐标、方位与距离，无需提前提取坐标，完成工地点位放线作业。",
+      "标题：千寻仪器AR实景点放样\n品牌：千寻\n型号：\n标签：\n简介：千寻 AR 实景点放样，依托测呗 APP，将设计点位叠加在实景画面，配合千寻厘米级星地增强定位，屏幕直观指引方向，现场快速找到放样点打桩，降低识图难度。"
+    ],
+    "top_n": 3,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a1efa3f73e7059a06c6e2464fe4d74",
+    "results": [
+      {
+        "index": 1,
+        "document": null,
+        "relevance_score": 0.009101828560233116
+      },
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.008204988203942776
+      },
+      {
+        "index": 2,
+        "document": null,
+        "relevance_score": 0.0019304252928122878
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 304,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 304,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "relevance_scores": [
+    {
+      "index": 1,
+      "video_id": "7656f58f6ac9e03a0000d559784db0f3",
+      "relevance_score": 0.009101828560233116
+    },
+    {
+      "index": 0,
+      "video_id": "650815a96ab798ef00fd62ef044df5ff",
+      "relevance_score": 0.008204988203942776
+    },
+    {
+      "index": 2,
+      "video_id": "7656f58f6accdbf70021023577434562",
+      "relevance_score": 0.0019304252928122878
+    }
+  ],
+  "final_order": [
+    "7656f58f6ac9e03a0000d559784db0f3",
+    "650815a96ab798ef00fd62ef044df5ff",
+    "7656f58f6accdbf70021023577434562"
+  ],
+  "request_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "http_status": 200,
+      "latency_ms": 112,
+      "request_id": "ti_lyvts2awgeuaiovpj7",
+      "error": ""
+    }
+  ],
+  "request_latency_ms": 112,
+  "input_tokens": 304,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 304,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_lyvts2awgeuaiovpj7",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "abort": false,
+  "status": "OK",
+  "failure_reason": "",
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 3,
+    "precision_defined": true,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": 0,
+      "precision": 0,
+      "ndcg": 0,
+      "hit_at_1": 0
+    },
+    "end_to_end": {
+      "recall": 0,
+      "precision": 0,
+      "ndcg": 0,
+      "hit_at_1": 0
+    },
+    "empty_status": "HAS_RESULTS"
+  }
+}

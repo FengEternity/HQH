@@ -1,0 +1,45 @@
+{
+  "label": "降阈值后按查询截断展示列表的离线上限",
+  "threshold": "0.5180921763704607",
+  "model_calls": 0,
+  "optimal": true,
+  "recall_scale": 27720,
+  "precision_scale": 360360,
+  "reproduced": {
+    "A": {
+      "recall": "0.850977",
+      "precision": "0.554416",
+      "hit10": "105/108"
+    },
+    "C1": {
+      "recall": "0.855916",
+      "precision": "0.556268",
+      "hit10": "107/108"
+    },
+    "C2": {
+      "recall": "0.854758",
+      "precision": "0.556268",
+      "hit10": "106/108"
+    }
+  },
+  "bounds": {
+    "A": {
+      "precision": "0.843396",
+      "recall": "0.850051",
+      "gap_to_0_65": "0.193396",
+      "reaches_0_65": true
+    },
+    "C1": {
+      "precision": "0.927983",
+      "recall": "0.850129",
+      "gap_to_0_65": "0.277983",
+      "reaches_0_65": true
+    },
+    "C2": {
+      "precision": "0.849337",
+      "recall": "0.850129",
+      "gap_to_0_65": "0.199337",
+      "reaches_0_65": true
+    }
+  }
+}

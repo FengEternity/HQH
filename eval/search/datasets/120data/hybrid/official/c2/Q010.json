@@ -1,0 +1,166 @@
+{
+  "complete": true,
+  "arm": "C2",
+  "query_id": "Q010",
+  "query": "南方数据导入",
+  "expected_match": "Yes",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "endpoint": "https://api.siliconflow.cn/v1/rerank",
+  "candidate_ids": [
+    "345cf9926aa94e9200027f73664d7a9c",
+    "37138adf6aa0d81601adb32e7c46965d",
+    "650815a96ab79acf00fd6fb869c5c3c9",
+    "c31d1f8a6ab79a740113a0d344abde55",
+    "d32b92d06aa0d9060178d6ed0ddea39d"
+  ],
+  "candidate_documents": [
+    "标题：司南云盘数据导入\n品牌：司南\n型号：\n标签：数据传输\n简介：司南云盘数据导入（码上来），测量大师登录云盘获取坐标文件，匹配数据字段导入点库，支持多种坐标格式，无线加载放样点，方便外业测量作业。",
+    "标题：南方数据导出\n品牌：南方\n型号：\n标签：更新升级\n简介：南方 RTK 数据导出，工程之星选择成果，支持 CASS、dat 等多格式输出，将测点成果导出，供内业成图与数据处理。",
+    "标题：南方云盘数据导入\n品牌：南方\n型号：\n标签：\n简介：南方云盘支持 DAT、CSV、DXF、DWG等测量文件上传，生成分享码，工程之星手簿可直接下载导入点位图纸，实现测量数据云端内外业流转。",
+    "标题：南方仪器云盘实景导出\n品牌：南方\n型号：\n标签：\n简介：南方仪器云盘可在线存储工程测量数据，支持项目文件、观测记录上传备份，一键导出 RTK 测量成果，方便外业内业资料流转归档。",
+    "标题：南方数据导入\n品牌：南方\n型号：\n标签：数据传输\n简介：南方 RTK 数据导入，工程之星读取 dat/csv 等坐标文件，匹配字段模板加载放样点，支持有线无线导入，快速完成外业点位加载作业。"
+  ],
+  "metadata_source": "fixed_b_same_pool_user_message",
+  "input_sha256": "a0f58b0fb3544068192bc8612bb1f3044e119e9f907dd4ef79b42545333c10b1",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "request_body": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "query": "南方数据导入",
+    "documents": [
+      "标题：司南云盘数据导入\n品牌：司南\n型号：\n标签：数据传输\n简介：司南云盘数据导入（码上来），测量大师登录云盘获取坐标文件，匹配数据字段导入点库，支持多种坐标格式，无线加载放样点，方便外业测量作业。",
+      "标题：南方数据导出\n品牌：南方\n型号：\n标签：更新升级\n简介：南方 RTK 数据导出，工程之星选择成果，支持 CASS、dat 等多格式输出，将测点成果导出，供内业成图与数据处理。",
+      "标题：南方云盘数据导入\n品牌：南方\n型号：\n标签：\n简介：南方云盘支持 DAT、CSV、DXF、DWG等测量文件上传，生成分享码，工程之星手簿可直接下载导入点位图纸，实现测量数据云端内外业流转。",
+      "标题：南方仪器云盘实景导出\n品牌：南方\n型号：\n标签：\n简介：南方仪器云盘可在线存储工程测量数据，支持项目文件、观测记录上传备份，一键导出 RTK 测量成果，方便外业内业资料流转归档。",
+      "标题：南方数据导入\n品牌：南方\n型号：\n标签：数据传输\n简介：南方 RTK 数据导入，工程之星读取 dat/csv 等坐标文件，匹配字段模板加载放样点，支持有线无线导入，快速完成外业点位加载作业。"
+    ],
+    "top_n": 5,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a1efa3cda17085b19f032c478935f8",
+    "results": [
+      {
+        "index": 4,
+        "document": null,
+        "relevance_score": 0.9980770349502563
+      },
+      {
+        "index": 2,
+        "document": null,
+        "relevance_score": 0.9944847226142883
+      },
+      {
+        "index": 1,
+        "document": null,
+        "relevance_score": 0.9900158047676086
+      },
+      {
+        "index": 3,
+        "document": null,
+        "relevance_score": 0.9388543367385864
+      },
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.9382500052452087
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 399,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 399,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "relevance_scores": [
+    {
+      "index": 4,
+      "video_id": "d32b92d06aa0d9060178d6ed0ddea39d",
+      "relevance_score": 0.9980770349502563
+    },
+    {
+      "index": 2,
+      "video_id": "650815a96ab79acf00fd6fb869c5c3c9",
+      "relevance_score": 0.9944847226142883
+    },
+    {
+      "index": 1,
+      "video_id": "37138adf6aa0d81601adb32e7c46965d",
+      "relevance_score": 0.9900158047676086
+    },
+    {
+      "index": 3,
+      "video_id": "c31d1f8a6ab79a740113a0d344abde55",
+      "relevance_score": 0.9388543367385864
+    },
+    {
+      "index": 0,
+      "video_id": "345cf9926aa94e9200027f73664d7a9c",
+      "relevance_score": 0.9382500052452087
+    }
+  ],
+  "final_order": [
+    "d32b92d06aa0d9060178d6ed0ddea39d",
+    "650815a96ab79acf00fd6fb869c5c3c9",
+    "37138adf6aa0d81601adb32e7c46965d",
+    "c31d1f8a6ab79a740113a0d344abde55",
+    "345cf9926aa94e9200027f73664d7a9c"
+  ],
+  "request_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "http_status": 200,
+      "latency_ms": 135,
+      "request_id": "ti_gmqvgpew1g1laujt93",
+      "error": ""
+    }
+  ],
+  "request_latency_ms": 135,
+  "input_tokens": 399,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 399,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_gmqvgpew1g1laujt93",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "abort": false,
+  "status": "OK",
+  "failure_reason": "",
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 5,
+    "precision_defined": true,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": 1,
+      "precision": 0.4,
+      "ndcg": 1,
+      "hit_at_1": 1
+    },
+    "end_to_end": {
+      "recall": 1,
+      "precision": 0.4,
+      "ndcg": 1,
+      "hit_at_1": 1
+    },
+    "empty_status": "HAS_RESULTS"
+  }
+}

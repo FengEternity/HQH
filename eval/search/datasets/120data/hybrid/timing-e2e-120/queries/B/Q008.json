@@ -1,0 +1,86 @@
+{
+  "architecture": "B",
+  "query_id": "Q008",
+  "query": "项目分享",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 1955,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 2,
+      "duration_ms": 2
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 308,
+      "duration_ms": 307
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 308,
+      "end_ms": 308,
+      "duration_ms": 0
+    },
+    {
+      "name": "rerank_v21",
+      "start_ms": 308,
+      "end_ms": 1955,
+      "duration_ms": 1647
+    },
+    {
+      "name": "assembly",
+      "start_ms": 1955,
+      "end_ms": 1955,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [
+    "025756256acb44ed0086d1d46ce831be"
+  ],
+  "rag_ids": [],
+  "llm_ids": [],
+  "pool_ids": [
+    "025756256acb44ed0086d1d46ce831be"
+  ],
+  "order": [
+    "025756256acb44ed0086d1d46ce831be"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 3,
+      "total": 3
+    },
+    "request_id": "082049da-bed8-4358-8a6c-f0c1bdce0902",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "NOT_USED",
+    "reason": "",
+    "ranked_by": "",
+    "calls": []
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "025756256acb44ed0086d1d46ce831be"
+    ],
+    "call_count": 1,
+    "request_id": "d47a79bb-a9d4-4a99-82fb-1b0e3d5fd678"
+  },
+  "metrics": {
+    "recall_at_15": 1,
+    "precision_returned": 1,
+    "ndcg_at_15": 1,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

@@ -1,0 +1,76 @@
+{
+  "query_id": "Q051",
+  "expected_match": "Yes",
+  "role": "window",
+  "reason": "TIMEOUT",
+  "bucket": "timeout_with_cards",
+  "judgeable": true,
+  "triggered": true,
+  "calls": [
+    {
+      "query": "软件更新",
+      "executed": true,
+      "video_ids": [
+        "d32b92d06aa8fb0601f4c7cf42f8038a"
+      ]
+    },
+    {
+      "query": "手簿更新",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "版本更新",
+      "executed": true,
+      "video_ids": []
+    }
+  ],
+  "fallback_ids": [
+    "d32b92d06aa8fb0601f4c7cf42f8038a"
+  ],
+  "control_top15": [
+    "d023402f6ac6fc190118d5a6548f6881",
+    "37138adf6aa904690235adc568efbd12",
+    "2612439e6aa91474033da2c867ee8bb2",
+    "d32b92d06aa901b501f5297c434b9ca8",
+    "d32b92d06aa9016b01f5256220895aa6",
+    "650815a96aa951c20001cd165090c2cf"
+  ],
+  "shadow_top15": [
+    "d023402f6ac6fc190118d5a6548f6881",
+    "d32b92d06aa8fb0601f4c7cf42f8038a",
+    "37138adf6aa904690235adc568efbd12",
+    "2612439e6aa91474033da2c867ee8bb2",
+    "d32b92d06aa901b501f5297c434b9ca8",
+    "d32b92d06aa9016b01f5256220895aa6",
+    "650815a96aa951c20001cd165090c2cf"
+  ],
+  "control": {
+    "returned": 6,
+    "relevant": 6,
+    "unlabeled": 0,
+    "recall": 0.6666666666666666,
+    "precision": 1,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "shadow": {
+    "returned": 7,
+    "relevant": 7,
+    "unlabeled": 0,
+    "recall": 0.7777777777777778,
+    "precision": 1,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "diff": {
+    "added_relevant": [
+      "d32b92d06aa8fb0601f4c7cf42f8038a"
+    ],
+    "added_unlabeled": [],
+    "displaced_relevant": []
+  },
+  "first_changed": false,
+  "empty_to_nonempty": false,
+  "model_calls_added_by_shadow": 0
+}

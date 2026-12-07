@@ -1,0 +1,90 @@
+{
+  "architecture": "B",
+  "query_id": "Q055",
+  "query": "云盘里的文件怎么导入手簿？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 2152,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 2,
+      "duration_ms": 2
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 290,
+      "duration_ms": 290
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 290,
+      "end_ms": 290,
+      "duration_ms": 0
+    },
+    {
+      "name": "rerank_v21",
+      "start_ms": 290,
+      "end_ms": 2152,
+      "duration_ms": 1862
+    },
+    {
+      "name": "assembly",
+      "start_ms": 2152,
+      "end_ms": 2152,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "ff49d0d36acf527c0087881c001401ef",
+    "2612439e6aa8ff88033a6c8a74bd68d0"
+  ],
+  "llm_ids": [],
+  "pool_ids": [
+    "2612439e6aa8ff88033a6c8a74bd68d0",
+    "ff49d0d36acf527c0087881c001401ef"
+  ],
+  "order": [
+    "ff49d0d36acf527c0087881c001401ef",
+    "2612439e6aa8ff88033a6c8a74bd68d0"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 10,
+      "total": 10
+    },
+    "request_id": "9ec16949-55a1-4075-896b-f52ed0ead584",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "NOT_USED",
+    "reason": "",
+    "ranked_by": "",
+    "calls": []
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "ff49d0d36acf527c0087881c001401ef",
+      "2612439e6aa8ff88033a6c8a74bd68d0"
+    ],
+    "call_count": 1,
+    "request_id": "04b1df39-5e53-428d-8adb-a2f28b3ad3c3"
+  },
+  "metrics": {
+    "recall_at_15": 0.16666666666666666,
+    "precision_returned": 0.5,
+    "ndcg_at_15": 0.30260241349881345,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

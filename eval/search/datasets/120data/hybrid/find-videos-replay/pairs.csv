@@ -1,0 +1,4 @@
+query_id,group,video_id,change
+Q013,yes_control,ff49d0d36acf527c0087881c001401ef,gained_dual_miss
+Q013,yes_control,ff49d0d36acf5194008775f20a2ff555,gained_dual_miss
+Q013,yes_control,d32b92d06aa0d9060178d6ed0ddea39d,lost_relevant

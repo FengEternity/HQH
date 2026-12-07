@@ -1,0 +1,146 @@
+{
+  "complete": true,
+  "layer": "fixed-keyword-rag",
+  "query_id": "Q077",
+  "query": "全站仪怎么进行导线测量？",
+  "expected_match": "No",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "candidate_ids": [
+    "2612439e6aa14a4e0288f6ab1749272b",
+    "345cf9926aafabaf00b5db7200724293",
+    "37138adf6aa90299023589e72b18c17b"
+  ],
+  "input_sha256": "8ad64deae26ba1fd685326ce09a57dd82f30dd22e36ddd1ec852f651b7eccd41",
+  "historical_dual_lane_rrf": {
+    "kind": "historical-dual-lane-rrf",
+    "not_group_a": true,
+    "order": [
+      "345cf9926aafabaf00b5db7200724293",
+      "37138adf6aa90299023589e72b18c17b",
+      "2612439e6aa14a4e0288f6ab1749272b"
+    ],
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 3,
+      "precision_defined": false,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": null,
+        "precision": null,
+        "ndcg": null,
+        "hit_at_1": null
+      },
+      "end_to_end": {
+        "recall": null,
+        "precision": null,
+        "ndcg": null,
+        "hit_at_1": null
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": null,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "2612439e6aa14a4e0288f6ab1749272b",
+      "345cf9926aafabaf00b5db7200724293",
+      "37138adf6aa90299023589e72b18c17b"
+    ],
+    "candidate_ids": [
+      "2612439e6aa14a4e0288f6ab1749272b",
+      "345cf9926aafabaf00b5db7200724293",
+      "37138adf6aa90299023589e72b18c17b"
+    ],
+    "input_sha256": "8ad64deae26ba1fd685326ce09a57dd82f30dd22e36ddd1ec852f651b7eccd41",
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "2612439e6aa14a4e0288f6ab1749272b": "UNRELATED",
+        "345cf9926aafabaf00b5db7200724293": "UNRELATED",
+        "37138adf6aa90299023589e72b18c17b": "UNRELATED"
+      },
+      "parsed_ratings": {
+        "2612439e6aa14a4e0288f6ab1749272b": "UNRELATED",
+        "345cf9926aafabaf00b5db7200724293": "UNRELATED",
+        "37138adf6aa90299023589e72b18c17b": "UNRELATED"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "2612439e6aa14a4e0288f6ab1749272b",
+        "345cf9926aafabaf00b5db7200724293",
+        "37138adf6aa90299023589e72b18c17b"
+      ],
+      "raw_content": "{\"ratings\": {\"2612439e6aa14a4e0288f6ab1749272b\": \"UNRELATED\", \"345cf9926aafabaf00b5db7200724293\": \"UNRELATED\", \"37138adf6aa90299023589e72b18c17b\": \"UNRELATED\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"全站仪怎么进行导线测量？\",\"candidates\":[{\"id\":\"2612439e6aa14a4e0288f6ab1749272b\",\"title\":\"南方线测量\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"基础测量\",\"intro\":\"南方 RTK 线测量，工程之星选取边界或断面线，沿线采集特征点，自动生成线要素，实时查看里程偏距，高效完成道路、地籍线状测绘作业。\"},{\"id\":\"345cf9926aafabaf00b5db7200724293\",\"title\":\"千寻仪器线测量\",\"brand\":\"千寻\",\"model\":\"\",\"tags\":\"\",\"intro\":\"千寻 GNSS 手簿测折线实操，固定解状态采集拐点，自动连线，可测道路、边线、沟渠，现场直接保存线路数据，测绘外业必学。\"},{\"id\":\"37138adf6aa90299023589e72b18c17b\",\"title\":\"司南线测量\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"基础测量\",\"intro\":\"司南 RTK 线测量，测量大师沿地物采集特征点生成线要素，实时查看里程与偏距，高效开展道路、管线等地物线状测绘工作。\"}]}",
+      "input_sha256": "8ad64deae26ba1fd685326ce09a57dd82f30dd22e36ddd1ec852f651b7eccd41",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 743,
+      "completion_tokens": 79,
+      "latency_ms": 2190,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.001059,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 3,
+      "precision_defined": false,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": null,
+        "precision": null,
+        "ndcg": null,
+        "hit_at_1": null
+      },
+      "end_to_end": {
+        "recall": null,
+        "precision": null,
+        "ndcg": null,
+        "hit_at_1": null
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 2190,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q105",
+  "query": "不想一直手动点采集，能不能按时间间隔自动记录？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "proposed_ids": [
+      "d023402f6ac70b1e011ab6ac599bc59e"
+    ],
+    "accepted_ids": [
+      "d023402f6ac70b1e011ab6ac599bc59e"
+    ],
+    "latency_ms": 14383,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 4,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 359,
+        "completion_tokens": 230,
+        "latency_ms": 3976,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户想了解测量仪器能否按时间间隔自动记录数据（而不是手动采集）。原句：\"不想一直手动点采集，能不能按时间间隔自动记录？\"\n\n需要改写成更短的连续整句查询词，多次调用 find_videos。\n\n可能的改写：\n- \"自动记录\"\n- \"时间间隔\"\n- \"定时采集\"\n- \"间隔记录\"\n- \"自动采集\"\n\n我应该把原句拆解成几个短查询，然后并行或串行调用 find_videos。\n\n原意：自动记录、按时间间隔、定时采集。\n\n让我尝试几个短查询：\n1. \"自动记录\"\n2. \"时间间隔\"\n3. \"定时采集\"\n4. \"间隔采集\"\n\n由于这些是独立的查询，我可以在同一块中并行调用。\n\n让我先调用这几个。"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 777,
+        "completion_tokens": 1044,
+        "latency_ms": 10406,
+        "response_model": "hy3",
+        "content": "[\"d023402f6ac70b1e011ab6ac599bc59e\"]",
+        "reasoning_content": "用户想要找关于“按时间间隔自动记录/采集”的已上架讲解视频。\n原句：“不想一直手动点采集，能不能按时间间隔自动记录？”\n\n我改写了几个短词去调用 find_videos：\n1. \"自动记录\" -> 返回两个卡片：\n   - c31d1f8a6aa950b8000206cb0e113175 (千寻仪器点测量，summary提到自动记录坐标，但不是时间间隔)\n   - d023402f6ac70b1e011ab6ac599bc59e (司南仪器自动测量，summary: 支持按时间或距离间隔自动采集点位，自动记录坐标，减少手动点击)\n2. \"时间间隔\" -> 返回一个卡片：\n   - d023402f6ac70b1e011ab6ac599bc59e (同上，明确说了按时间或距离间隔)\n3. \"定时采集\" -> 空\n4. \"间隔采集\" -> 次数用尽，未执行（budget_exhausted: true）\n\n现在我需要找齐或次数用尽后，最后一轮只输出一个 JSON 数组，元素是我认定相关的视频 id。\nid 必须来自本轮 find_videos 返回的卡片。\n\n相关的视频：\n用户问的是“按时间间隔自动记录”（不想手动点采集，自动记录）。\n- c31d1f8a6aa950b8000206cb0e113175: 千寻仪器点测量，summary说“自动记录坐标、点名与属性”，但没明确说按时间间隔自动，只是说现场采集地物点自动记录。可能不完全对应“时间间隔自动记录”，但提到了自动记录。不过司南那个 d023402f... 明确说了“按时间或距离间隔自动采集点位，固定解达标后自动记录坐标，减少手动点击操作”。这完全命中用户需求。\n- d023402f6ac70b1e011ab6ac599bc59e: 完全命中。\n\nc31d1f8a6aa950b8000206cb0e113175 的 summary: \"千寻 RTK 点测量实操讲解，，现场采集地物点，自动记录坐标、点名与属性，外业测绘入门操作。\" 这里“现场采集地物点，自动记录”可能只是说采点的时候自动记录，而不是间隔自动采集。用户的痛点是不想手动点，要按时间间隔自动。所以司南这个视频 d023... 是精准匹配。千寻那个不一定是自动间隔，可能是手动点然后自动存。但为了保险，用户原话“自动记录”，千寻也有“自动记录”字眼，但需求核心是“按时间间隔自动记录/采集”。司南那个明确有间隔和自动采集、减少手动点击。\n\n根据指令：“id 必须来自本轮 find_videos 返回的卡片，不要自己编。”\n认定的相关视频：d023402f6ac70b1e011ab6ac599bc59e 是明确相关的。\nc31d1f8a... 虽然含“自动记录”，但没提间隔，且是“现场采集地物点”可能意味着手动触发采集然后自动记录。但指令说“找齐或次数用尽后，最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id”。\n\n我认为 d023402f6ac70b1e011ab6ac599bc59e 是相关的。\nc31d1f8a6aa950b8000206cb0e113175 可能不太相关（只是手动采点时自动记录，不是定时间间隔）。但是否该放进去？用户问“能不能按时间间隔自动记录”，千寻那个没说间隔，只说自动记录。严格来说不满足“时间间隔”。所以只放司南的。\n\n最后一轮只输出 JSON 数组。\n[\"d023402f6ac70b1e011ab6ac599bc59e\"]\n\n检查要求：\n- 不要闲聊。\n- 最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。\n- id 必须来自本轮 find_videos 返回的卡片。\n\n所以输出：\n[\"d023402f6ac70b1e011ab6ac599bc59e\"]\n\n等等，千寻的卡片里提到了“自动记录坐标”，用户原句“自动记录”。但用户核心需求是“按时间间隔自动记录”以减少“手动点采集”。千寻的摘要：“现场采集地物点，自动记录坐标”，这听起来还是现场采集（手动点）然后自动记录，不是间隔自动。司南的：“支持按时间或距离间隔自动采集点位，固定解达标后自动记录坐标，减少手动点击操作” 完美对应。\n\n因此只取司南的 id。\n\n格式：JSON数组。\n[\"d023402f6ac70b1e011ab6ac599bc59e\"]"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": true,
+    "llm_status": "OK",
+    "candidate_ids": [
+      "d023402f6ac70b1e011ab6ac599bc59e"
+    ],
+    "order": [
+      "d023402f6ac70b1e011ab6ac599bc59e"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 14383,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "NO_CANDIDATES",
+    "reason": "NO_CANDIDATES",
+    "candidate_ids": [],
+    "input_sha256": "",
+    "order": [],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 0,
+      "precision_defined": false,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0,
+        "precision": null,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "end_to_end": {
+        "recall": 0,
+        "precision": null,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "empty_status": "EMPTY"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": false,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "d023402f6ac70b1e011ab6ac599bc59e"
+    ],
+    "input_sha256": "9ba969237bc24c6ef50ce10660b4804c746fd1f46d881dc6c43ecec4c4807026",
+    "order": [
+      "d023402f6ac70b1e011ab6ac599bc59e"
+    ],
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "d023402f6ac70b1e011ab6ac599bc59e": "DIRECT"
+      },
+      "parsed_ratings": {
+        "d023402f6ac70b1e011ab6ac599bc59e": "DIRECT"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "d023402f6ac70b1e011ab6ac599bc59e"
+      ],
+      "raw_content": "{\"ratings\": {\"d023402f6ac70b1e011ab6ac599bc59e\": \"DIRECT\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"不想一直手动点采集，能不能按时间间隔自动记录？\",\"candidates\":[{\"id\":\"d023402f6ac70b1e011ab6ac599bc59e\",\"title\":\"司南仪器自动测量\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"\",\"intro\":\"司南自动测量功能，支持按时间或距离间隔自动采集点位，固定解达标后自动记录坐标，减少手动点击操作，适合地形测绘、断面采集，提升外业测点效率。\"}]}",
+      "input_sha256": "9ba969237bc24c6ef50ce10660b4804c746fd1f46d881dc6c43ecec4c4807026",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 581,
+      "completion_tokens": 29,
+      "latency_ms": 2010,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.000697,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 14383,
+      "rank_ms": 2010,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q105",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

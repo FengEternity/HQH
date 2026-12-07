@@ -1,0 +1,81 @@
+{
+  "query_id": "Q033",
+  "expected_match": "Yes",
+  "role": "window",
+  "reason": "TIMEOUT",
+  "bucket": "timeout_with_cards",
+  "judgeable": true,
+  "triggered": true,
+  "calls": [
+    {
+      "query": "WiFi连接",
+      "executed": true,
+      "video_ids": [
+        "95a7b0886ac6fcf300fc472c6ff9cf9f",
+        "c1dc89f26aa8fdd30319553f692b1e89"
+      ]
+    },
+    {
+      "query": "WiFi设置",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "无线网络",
+      "executed": true,
+      "video_ids": [
+        "2612439e6aa91474033da2c867ee8bb2",
+        "c1dc89f26aa8fa980318fffa611f12a2",
+        "c1dc89f26aa8fdd30319553f692b1e89",
+        "d32b92d06aa901b501f5297c434b9ca8"
+      ]
+    },
+    {
+      "query": "网络配置",
+      "executed": false,
+      "video_ids": []
+    }
+  ],
+  "fallback_ids": [
+    "95a7b0886ac6fcf300fc472c6ff9cf9f",
+    "2612439e6aa91474033da2c867ee8bb2",
+    "c1dc89f26aa8fdd30319553f692b1e89"
+  ],
+  "control_top15": [
+    "95a7b0886ac6fcf300fc472c6ff9cf9f",
+    "c1dc89f26aa8fdd30319553f692b1e89"
+  ],
+  "shadow_top15": [
+    "95a7b0886ac6fcf300fc472c6ff9cf9f",
+    "c1dc89f26aa8fdd30319553f692b1e89",
+    "2612439e6aa91474033da2c867ee8bb2"
+  ],
+  "control": {
+    "returned": 2,
+    "relevant": 2,
+    "unlabeled": 0,
+    "recall": 0.5,
+    "precision": 1,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "shadow": {
+    "returned": 3,
+    "relevant": 2,
+    "unlabeled": 1,
+    "recall": 0.5,
+    "precision": 0.6666666666666666,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "diff": {
+    "added_relevant": [],
+    "added_unlabeled": [
+      "2612439e6aa91474033da2c867ee8bb2"
+    ],
+    "displaced_relevant": []
+  },
+  "first_changed": false,
+  "empty_to_nonempty": false,
+  "model_calls_added_by_shadow": 0
+}

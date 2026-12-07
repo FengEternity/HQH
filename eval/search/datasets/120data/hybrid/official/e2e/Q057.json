@@ -1,0 +1,204 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q057",
+  "query": "CAD图纸怎么放到手簿里？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_EMPTY",
+    "ranked_by": "",
+    "proposed_ids": [],
+    "accepted_ids": [],
+    "latency_ms": 8780,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 4,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 355,
+        "completion_tokens": 356,
+        "latency_ms": 5190,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户问：\"CAD图纸怎么放到手簿里？\"\n\n我需要把这个原句改写成更短的词，多次调用 find_videos。find_videos 只认整句连续出现，把「怎么设置账号」收成「账号设置」才查得到。\n\n原句：\"CAD图纸怎么放到手簿里？\"\n可以改写成：\n- \"CAD图纸导入\"\n- \"图纸导入手簿\"\n- \"CAD导入手簿\"\n- \"手簿导入CAD\"\n- \"CAD图纸手簿\"\n\n让我想想测绘仪器（手簿通常是RTK手簿）的语境。手簿是测量手簿，比如南方、华测、中海达等RTK手簿。CAD图纸放到手簿里，一般是导入CAD底图。\n\n改写短查询：\n- \"CAD导入手簿\"\n- \"CAD图纸导入\"\n- \"图纸导入\"\n- \"手簿导入CAD\"\n\n我应该多次调用，把这些独立的查询都发出去。因为用户原句可能不是视频里的写法，我可以并行查多个。\n\n让我并行调用：\n1. \"CAD导入手簿\"\n2. \"CAD图纸导入\"\n3. \"图纸导入手簿\"\n4. \"手簿导入CAD\"\n\n这些没有依赖关系，可以一起调用。\n\n不过要注意，find_videos 最多返回8张卡片。让我先并行查几个"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 276,
+        "completion_tokens": 154,
+        "latency_ms": 3589,
+        "response_model": "hy3",
+        "content": "[]",
+        "reasoning_content": "用户原句：“CAD图纸怎么放到手簿里？”\n我改写成了：\n1. \"CAD导入手簿\" -> cards: []\n2. \"CAD图纸导入\" -> cards: []\n3. \"图纸导入手簿\" -> cards: []\n4. \"手簿导入CAD\" -> budget_exhausted, 没执行。\n\n找齐或次数用尽后，最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。\nid 必须来自本轮 find_videos 返回的卡片，不要自己编。\n\n返回的卡片都是空的（cards: []），没有返回任何视频 id。\n所以相关的视频 id 列表应该是空数组。\n\n最后一轮只输出一个 JSON 数组。\n所以输出：[]"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": false,
+    "llm_status": "OK_EMPTY",
+    "candidate_ids": [
+      "70d1f9116af01a7900208ef364a09f2c",
+      "ff49d0d36acf5194008775f20a2ff555"
+    ],
+    "order": [
+      "ff49d0d36acf5194008775f20a2ff555",
+      "70d1f9116af01a7900208ef364a09f2c"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 2,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.3333333333333333,
+        "precision": 1,
+        "ndcg": 0.49352327967774806,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.3333333333333333,
+        "precision": 1,
+        "ndcg": 0.49352327967774806,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 8780,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "70d1f9116af01a7900208ef364a09f2c",
+      "ff49d0d36acf5194008775f20a2ff555"
+    ],
+    "input_sha256": "6254415e4a0a4f435fd0e25e7738727c3eea929c298235be0bb0b79e2515334c",
+    "order": [
+      "70d1f9116af01a7900208ef364a09f2c",
+      "ff49d0d36acf5194008775f20a2ff555"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 2,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.3333333333333333,
+        "precision": 1,
+        "ndcg": 0.49352327967774806,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.3333333333333333,
+        "precision": 1,
+        "ndcg": 0.49352327967774806,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 2449,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "70d1f9116af01a7900208ef364a09f2c",
+      "ff49d0d36acf5194008775f20a2ff555"
+    ],
+    "input_sha256": "6254415e4a0a4f435fd0e25e7738727c3eea929c298235be0bb0b79e2515334c",
+    "order": [
+      "70d1f9116af01a7900208ef364a09f2c",
+      "ff49d0d36acf5194008775f20a2ff555"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 2,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.3333333333333333,
+        "precision": 1,
+        "ndcg": 0.49352327967774806,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.3333333333333333,
+        "precision": 1,
+        "ndcg": 0.49352327967774806,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 8780,
+      "rank_ms": 2449,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q057",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

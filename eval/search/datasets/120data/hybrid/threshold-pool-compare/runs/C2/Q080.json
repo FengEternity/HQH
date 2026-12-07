@@ -1,0 +1,36 @@
+{
+  "complete": true,
+  "arm": "C2",
+  "query_id": "Q080",
+  "plan": "new",
+  "status": "OK",
+  "reason": "",
+  "order": [
+    "345cf9926aafabaf00b5db7200724293"
+  ],
+  "call_count": 1,
+  "input_tokens": 84,
+  "output_tokens": 0,
+  "abort": false,
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 1,
+    "precision_defined": false,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": null,
+      "precision": null,
+      "ndcg": null,
+      "hit_at_1": null
+    },
+    "end_to_end": {
+      "recall": null,
+      "precision": null,
+      "ndcg": null,
+      "hit_at_1": null
+    },
+    "empty_status": "HAS_RESULTS"
+  }
+}

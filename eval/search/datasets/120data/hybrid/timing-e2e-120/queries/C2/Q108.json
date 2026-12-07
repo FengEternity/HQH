@@ -1,0 +1,113 @@
+{
+  "architecture": "C2",
+  "query_id": "Q108",
+  "query": "图纸整体有偏移和旋转，怎样按现场控制点纠正？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 10194,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 8,
+      "duration_ms": 8
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 402,
+      "duration_ms": 402
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 402,
+      "end_ms": 402,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 4,
+      "end_ms": 9769,
+      "duration_ms": 9765
+    },
+    {
+      "name": "bge",
+      "start_ms": 9769,
+      "end_ms": 10194,
+      "duration_ms": 424
+    },
+    {
+      "name": "assembly",
+      "start_ms": 10194,
+      "end_ms": 10194,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "025756256acc580f00a3e13243cce5c8"
+  ],
+  "llm_ids": [],
+  "pool_ids": [
+    "025756256acc580f00a3e13243cce5c8"
+  ],
+  "order": [
+    "025756256acc580f00a3e13243cce5c8"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 16,
+      "total": 16
+    },
+    "request_id": "86282233-3fac-4e1e-ae84-4bc5f12e1090",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "OK",
+    "reason": "OK_EMPTY",
+    "ranked_by": "",
+    "calls": [
+      {
+        "latency_ms": 4452,
+        "request_id": "433d09df-7b91-43a8-926d-b940ed3177ca",
+        "input_tokens": 361,
+        "output_tokens": 322,
+        "list_price_estimate_cny": 0.001649,
+        "failure": ""
+      },
+      {
+        "latency_ms": 5305,
+        "request_id": "b4170de7-8f17-4d9d-ad28-1a524b2e7bdc",
+        "input_tokens": 277,
+        "output_tokens": 261,
+        "list_price_estimate_cny": 0.0013210000000000001,
+        "failure": ""
+      }
+    ]
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "025756256acc580f00a3e13243cce5c8"
+    ],
+    "call_count": 1,
+    "request_id": "ti_3o39v3phfoobcha1mj",
+    "input_tokens": 112,
+    "output_tokens": 0,
+    "list_price_cny": null,
+    "http_status": 200
+  },
+  "metrics": {
+    "recall_at_15": 1,
+    "precision_returned": 1,
+    "ndcg_at_15": 1,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

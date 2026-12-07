@@ -1,0 +1,8 @@
+{
+  "query_id": "Q075",
+  "round": 2,
+  "arm": "short",
+  "timed_out": true,
+  "latency_ms": 16434,
+  "failure": "TIMEOUT"
+}

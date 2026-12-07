@@ -1,0 +1,189 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q003",
+  "query": "南方仪器计算参数",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "FAILED",
+    "reason": "TIMEOUT",
+    "ranked_by": "",
+    "proposed_ids": [],
+    "accepted_ids": [],
+    "latency_ms": 20011,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 3,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 351,
+        "completion_tokens": 347,
+        "latency_ms": 4955,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户想要找关于\"南方仪器计算参数\"的讲解视频。我需要把原句改写成更短的词，多次调用 find_videos。\n\n\"南方仪器计算参数\" - 这个可以拆分或缩短。南方仪器是一个品牌，计算参数可能指某些参数设置。\n\n我可以拆成几个短查询：\n- \"南方仪器\"\n- \"计算参数\"\n- \"参数计算\"\n\n不过 find_videos 要求整句连续出现。让我想想用户的原句\"南方仪器计算参数\"可能是\"南方仪器\"的\"计算参数\"。\n\n我应该改写成更短的词。比如：\n- \"南方仪器\"\n- \"参数计算\"\n- \"计算参数\"\n\n让我尝试多个查询并行调用。\n\n不过需要注意，这些查询应该是可能出现在视频文案里的连续词。比如视频里可能有\"南方仪器\"作为品牌名出现，也可能有\"计算参数\"作为一个概念出现。\n\n让我先试试几个不同的短查询。我可以同时调用多个 find_videos，因为这些都是独立的查询。\n\n让我用：\n- \"南方仪器\"\n- \"计算参数\"\n- \"参数设置\"\n\n实际上，用户说\"南方仪器计算参数\"，我应该理解为南方仪器（品牌）相关的计算参数。可能视频文案里有\"南方仪器\"和\"计算参数\"分开出现，但 find_videos 要求整句连续。所以我需要用不同的组合。\n\n我先试试：\n- \"南方仪器\"\n- \"计算参数\"\n\n这两个并行"
+      },
+      {
+        "status": "FAILED",
+        "reason": "TIMEOUT",
+        "phase": "model_request",
+        "prompt_tokens": "",
+        "completion_tokens": "",
+        "latency_ms": 15055
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": false,
+    "llm_status": "TIMEOUT",
+    "candidate_ids": [
+      "ff49d0d36acdd6c5006156bd2b258871"
+    ],
+    "order": [
+      "ff49d0d36acdd6c5006156bd2b258871"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 20011,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "ff49d0d36acdd6c5006156bd2b258871"
+    ],
+    "input_sha256": "3ad2cd46d281701e8b4b2b9499d8aa69cded3be84acce557e02ccb179a9cc311",
+    "order": [
+      "ff49d0d36acdd6c5006156bd2b258871"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 2096,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "ff49d0d36acdd6c5006156bd2b258871"
+    ],
+    "input_sha256": "3ad2cd46d281701e8b4b2b9499d8aa69cded3be84acce557e02ccb179a9cc311",
+    "order": [
+      "ff49d0d36acdd6c5006156bd2b258871"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 20011,
+      "rank_ms": 2096,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q003",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

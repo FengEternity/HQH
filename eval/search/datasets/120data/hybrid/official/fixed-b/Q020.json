@@ -1,0 +1,153 @@
+{
+  "complete": true,
+  "layer": "fixed-keyword-rag",
+  "query_id": "Q020",
+  "query": "线测量",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "candidate_ids": [
+    "2612439e6aa14a4e0288f6ab1749272b",
+    "345cf9926aafabaf00b5db7200724293",
+    "37138adf6aa90299023589e72b18c17b",
+    "d32b92d06aa8b4d401f036f500b7f489"
+  ],
+  "input_sha256": "de0c8dc2a108895fca450f6476824af81f4244c2c116233891b97080eae5e242",
+  "historical_dual_lane_rrf": {
+    "kind": "historical-dual-lane-rrf",
+    "not_group_a": true,
+    "order": [
+      "345cf9926aafabaf00b5db7200724293",
+      "2612439e6aa14a4e0288f6ab1749272b",
+      "37138adf6aa90299023589e72b18c17b",
+      "d32b92d06aa8b4d401f036f500b7f489"
+    ],
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 4,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": null,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "2612439e6aa14a4e0288f6ab1749272b",
+      "345cf9926aafabaf00b5db7200724293",
+      "37138adf6aa90299023589e72b18c17b",
+      "d32b92d06aa8b4d401f036f500b7f489"
+    ],
+    "candidate_ids": [
+      "2612439e6aa14a4e0288f6ab1749272b",
+      "345cf9926aafabaf00b5db7200724293",
+      "37138adf6aa90299023589e72b18c17b",
+      "d32b92d06aa8b4d401f036f500b7f489"
+    ],
+    "input_sha256": "de0c8dc2a108895fca450f6476824af81f4244c2c116233891b97080eae5e242",
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "2612439e6aa14a4e0288f6ab1749272b": "DIRECT",
+        "345cf9926aafabaf00b5db7200724293": "DIRECT",
+        "37138adf6aa90299023589e72b18c17b": "DIRECT",
+        "d32b92d06aa8b4d401f036f500b7f489": "DIRECT"
+      },
+      "parsed_ratings": {
+        "2612439e6aa14a4e0288f6ab1749272b": "DIRECT",
+        "345cf9926aafabaf00b5db7200724293": "DIRECT",
+        "37138adf6aa90299023589e72b18c17b": "DIRECT",
+        "d32b92d06aa8b4d401f036f500b7f489": "DIRECT"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "2612439e6aa14a4e0288f6ab1749272b",
+        "345cf9926aafabaf00b5db7200724293",
+        "37138adf6aa90299023589e72b18c17b",
+        "d32b92d06aa8b4d401f036f500b7f489"
+      ],
+      "raw_content": "{\"ratings\": {\"2612439e6aa14a4e0288f6ab1749272b\": \"DIRECT\", \"345cf9926aafabaf00b5db7200724293\": \"DIRECT\", \"37138adf6aa90299023589e72b18c17b\": \"DIRECT\", \"d32b92d06aa8b4d401f036f500b7f489\": \"DIRECT\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"线测量\",\"candidates\":[{\"id\":\"2612439e6aa14a4e0288f6ab1749272b\",\"title\":\"南方线测量\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"基础测量\",\"intro\":\"南方 RTK 线测量，工程之星选取边界或断面线，沿线采集特征点，自动生成线要素，实时查看里程偏距，高效完成道路、地籍线状测绘作业。\"},{\"id\":\"345cf9926aafabaf00b5db7200724293\",\"title\":\"千寻仪器线测量\",\"brand\":\"千寻\",\"model\":\"\",\"tags\":\"\",\"intro\":\"千寻 GNSS 手簿测折线实操，固定解状态采集拐点，自动连线，可测道路、边线、沟渠，现场直接保存线路数据，测绘外业必学。\"},{\"id\":\"37138adf6aa90299023589e72b18c17b\",\"title\":\"司南线测量\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"基础测量\",\"intro\":\"司南 RTK 线测量，测量大师沿地物采集特征点生成线要素，实时查看里程与偏距，高效开展道路、管线等地物线状测绘工作。\"},{\"id\":\"d32b92d06aa8b4d401f036f500b7f489\",\"title\":\"中海达rtk线测量实操\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"基础测量\",\"intro\":\"中海达 RTK 线测量教程！边线采集、测量线长实操，测绘外业线要素测量新手教学。\"}]}",
+      "input_sha256": "de0c8dc2a108895fca450f6476824af81f4244c2c116233891b97080eae5e242",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 814,
+      "completion_tokens": 98,
+      "latency_ms": 3414,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.001206,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 4,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 3414,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "complete": true,
+  "arm": "C2",
+  "query_id": "Q067",
+  "query": "已知控制点怎么录入项目？",
+  "expected_match": "Yes",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "endpoint": "https://api.siliconflow.cn/v1/rerank",
+  "candidate_ids": [
+    "650815a96aafa5e500701ad512cf3789"
+  ],
+  "candidate_documents": [
+    "标题：司南新建项目以及参数计算\n品牌：司南\n型号：\n标签：\n简介：司南新建项目以及参数计算\n司南 RTK 万象手簿新建项目与参数计算实操，录入控制点、现场采点，计算参数，工地测绘新手一看就会。"
+  ],
+  "metadata_source": "fixed_b_same_pool_user_message",
+  "input_sha256": "38b35aa366e2f078ed99485b7eb92f0aafc2d53232f40dc65cfefa75b2c1f990",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "request_body": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "query": "已知控制点怎么录入项目？",
+    "documents": [
+      "标题：司南新建项目以及参数计算\n品牌：司南\n型号：\n标签：\n简介：司南新建项目以及参数计算\n司南 RTK 万象手簿新建项目与参数计算实操，录入控制点、现场采点，计算参数，工地测绘新手一看就会。"
+    ],
+    "top_n": 1,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a1efa3e98b77a3ad449e515b0ec77f",
+    "results": [
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.10736831277608871
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 84,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 84,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "relevance_scores": [
+    {
+      "index": 0,
+      "video_id": "650815a96aafa5e500701ad512cf3789",
+      "relevance_score": 0.10736831277608871
+    }
+  ],
+  "final_order": [
+    "650815a96aafa5e500701ad512cf3789"
+  ],
+  "request_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "http_status": 200,
+      "latency_ms": 94,
+      "request_id": "ti_dc6ladzxryio21wwc0",
+      "error": ""
+    }
+  ],
+  "request_latency_ms": 94,
+  "input_tokens": 84,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 84,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_dc6ladzxryio21wwc0",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "abort": false,
+  "status": "OK",
+  "failure_reason": "",
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 1,
+    "precision_defined": true,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": 0.2,
+      "precision": 1,
+      "ndcg": 0.3666495063604039,
+      "hit_at_1": 1
+    },
+    "end_to_end": {
+      "recall": 0.2,
+      "precision": 1,
+      "ndcg": 0.3666495063604039,
+      "hit_at_1": 1
+    },
+    "empty_status": "HAS_RESULTS"
+  }
+}

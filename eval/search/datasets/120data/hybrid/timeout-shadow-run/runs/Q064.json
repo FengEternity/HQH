@@ -1,0 +1,74 @@
+{
+  "query_id": "Q064",
+  "expected_match": "Yes",
+  "role": "window",
+  "reason": "TIMEOUT",
+  "bucket": "timeout_with_cards",
+  "judgeable": true,
+  "triggered": true,
+  "calls": [
+    {
+      "query": "蓝牙配对",
+      "executed": true,
+      "video_ids": [
+        "d023402f6ac6ff08011926a03b07290f"
+      ]
+    },
+    {
+      "query": "RTK主机",
+      "executed": true,
+      "video_ids": [
+        "2612439e6aa90205033aa34c4b823fe4",
+        "c1dc89f26aa8fdd30319553f692b1e89"
+      ]
+    },
+    {
+      "query": "RTK配对",
+      "executed": true,
+      "video_ids": []
+    }
+  ],
+  "fallback_ids": [
+    "d023402f6ac6ff08011926a03b07290f",
+    "2612439e6aa90205033aa34c4b823fe4",
+    "c1dc89f26aa8fdd30319553f692b1e89"
+  ],
+  "control_top15": [
+    "d023402f6ac6ff08011926a03b07290f"
+  ],
+  "shadow_top15": [
+    "d023402f6ac6ff08011926a03b07290f",
+    "2612439e6aa90205033aa34c4b823fe4",
+    "c1dc89f26aa8fdd30319553f692b1e89"
+  ],
+  "control": {
+    "returned": 1,
+    "relevant": 1,
+    "unlabeled": 0,
+    "recall": 0.25,
+    "precision": 1,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "shadow": {
+    "returned": 3,
+    "relevant": 2,
+    "unlabeled": 1,
+    "recall": 0.5,
+    "precision": 0.6666666666666666,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "diff": {
+    "added_relevant": [
+      "c1dc89f26aa8fdd30319553f692b1e89"
+    ],
+    "added_unlabeled": [
+      "2612439e6aa90205033aa34c4b823fe4"
+    ],
+    "displaced_relevant": []
+  },
+  "first_changed": false,
+  "empty_to_nonempty": false,
+  "model_calls_added_by_shadow": 0
+}

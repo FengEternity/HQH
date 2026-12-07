@@ -1,0 +1,203 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q073",
+  "query": "怎么采集地块边界？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_EMPTY",
+    "ranked_by": "",
+    "proposed_ids": [],
+    "accepted_ids": [],
+    "latency_ms": 8937,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 3,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 352,
+        "completion_tokens": 220,
+        "latency_ms": 3577,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户问\"怎么采集地块边界？\"，我需要把它改写成更短的词，然后调用 find_videos。\n\n\"怎么采集地块边界\" → 可以收成\"地块边界采集\"或\"边界采集\"或\"地块采集\"。\n\n让我尝试几个短查询：\n- \"地块边界采集\"\n- \"边界采集\"\n- \"地块采集\"\n\n这些是独立的调用，可以同时发起。\n\n不过我应该先尝试最直接的改写。\"怎么采集地块边界\"收成\"地块边界采集\"。\n\n让我同时尝试几个相关的短查询，因为用户原句可能不是视频里的写法，我可以把原句改写成更短的词，多次调用 find_videos。\n\n我先做几个并行调用：\n- \"地块边界采集\"\n- \"边界采集\"\n- \"地块采集\"\n\n这些都是合理的改写，可以同时发起"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 214,
+        "completion_tokens": 96,
+        "latency_ms": 2372,
+        "response_model": "hy3",
+        "content": "<tool_calls:6124c78e>\n<tool_call:6124c78e>find_videos<tool_sep:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n<arg_value:6124c78e>地块边界",
+        "reasoning_content": "没有找到相关视频。再尝试其他改写，比如“地块边界”、“采点”、“打点”、“测量地块”、“圈地块”等。\n\n用户原句：“怎么采集地块边界？”\n改写尝试：\n- 地块边界\n- 采集边界\n- 采集地块\n- 圈地\n- 地块测量\n- 边界点\n\n继续调用 find_videos。"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 238,
+        "completion_tokens": 188,
+        "latency_ms": 2987,
+        "response_model": "hy3",
+        "content": "[]",
+        "reasoning_content": "用户要求找“怎么采集地块边界？”的已上架讲解视频。\n我之前把原句改写为：“地块边界采集”、“边界采集”、“地块采集”三次调用 find_videos。\n返回的卡片都是空的：{\"cards\":[]}\n所以没有任何视频 id 被返回。\n最后一轮要求只输出一个 JSON 数组，元素是我认定相关的视频 id，且 id 必须来自本轮 find_videos 返回的卡片，不要自己编。\n由于返回的 cards 都是空，没有 id。\n所以 JSON 数组应该是空数组 []。\n\n确认指令：“找齐或次数用尽后，最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。id 必须来自本轮 find_videos 返回的卡片，不要自己编。”\n“工具调用已经结束。不要再调用工具。只输出一个 JSON 数组，元素是本次卡片中的视频 id。”\n\n所以输出：[]"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": false,
+    "llm_status": "OK_EMPTY",
+    "candidate_ids": [],
+    "order": [],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 0,
+      "precision_defined": false,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0,
+        "precision": null,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "end_to_end": {
+        "recall": 0,
+        "precision": null,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "empty_status": "EMPTY"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 8937,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "NO_CANDIDATES",
+    "reason": "NO_CANDIDATES",
+    "candidate_ids": [],
+    "input_sha256": "",
+    "order": [],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 0,
+      "precision_defined": false,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0,
+        "precision": null,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "end_to_end": {
+        "recall": 0,
+        "precision": null,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "empty_status": "EMPTY"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": true,
+    "status": "NO_CANDIDATES",
+    "reason": "NO_CANDIDATES",
+    "candidate_ids": [],
+    "input_sha256": "",
+    "order": [],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 0,
+      "precision_defined": false,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0,
+        "precision": null,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "end_to_end": {
+        "recall": 0,
+        "precision": null,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "empty_status": "EMPTY"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 8937,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q073",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "architecture": "C2",
+  "query_id": "Q062",
+  "query": "司南设备怎么连接手簿？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 20563,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 7,
+      "duration_ms": 7
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 390,
+      "duration_ms": 390
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 391,
+      "end_ms": 391,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 3,
+      "end_ms": 20016,
+      "duration_ms": 20012
+    },
+    {
+      "name": "bge",
+      "start_ms": 20016,
+      "end_ms": 20563,
+      "duration_ms": 547
+    },
+    {
+      "name": "assembly",
+      "start_ms": 20563,
+      "end_ms": 20563,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "95a7b0886ac7035d00fcf0d4274f2d55",
+    "37138adf6aa904690235adc568efbd12",
+    "2612439e6aa91474033da2c867ee8bb2",
+    "025756256aca38fc001b486954fdf2ef",
+    "f12163ca6ac7021800f7337465f0c3eb",
+    "d32b92d06aa9034401f5445d7debc6eb",
+    "d32b92d06aa9016b01f5256220895aa6",
+    "d023402f6ac70595011a0f0c5114290c",
+    "d023402f6ac70b1e011ab6ac599bc59e"
+  ],
+  "llm_ids": [],
+  "pool_ids": [
+    "025756256aca38fc001b486954fdf2ef",
+    "2612439e6aa91474033da2c867ee8bb2",
+    "37138adf6aa904690235adc568efbd12",
+    "95a7b0886ac7035d00fcf0d4274f2d55",
+    "d023402f6ac70595011a0f0c5114290c",
+    "d023402f6ac70b1e011ab6ac599bc59e",
+    "d32b92d06aa9016b01f5256220895aa6",
+    "d32b92d06aa9034401f5445d7debc6eb",
+    "f12163ca6ac7021800f7337465f0c3eb"
+  ],
+  "order": [
+    "95a7b0886ac7035d00fcf0d4274f2d55",
+    "d32b92d06aa9034401f5445d7debc6eb",
+    "37138adf6aa904690235adc568efbd12",
+    "2612439e6aa91474033da2c867ee8bb2",
+    "f12163ca6ac7021800f7337465f0c3eb",
+    "d32b92d06aa9016b01f5256220895aa6",
+    "025756256aca38fc001b486954fdf2ef",
+    "d023402f6ac70b1e011ab6ac599bc59e",
+    "d023402f6ac70595011a0f0c5114290c"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 9,
+      "total": 9
+    },
+    "request_id": "c646be93-8355-4eb2-b7aa-c2fe423d43b0",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "FAILED",
+    "reason": "TIMEOUT",
+    "ranked_by": "",
+    "calls": [
+      {
+        "latency_ms": 7557,
+        "request_id": "77c51d1e-1285-4aa4-8313-137d42087075",
+        "input_tokens": 355,
+        "output_tokens": 383,
+        "list_price_estimate_cny": 0.001887,
+        "failure": ""
+      },
+      {
+        "latency_ms": 12448,
+        "request_id": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "list_price_estimate_cny": null,
+        "failure": "TIMEOUT"
+      }
+    ]
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "95a7b0886ac7035d00fcf0d4274f2d55",
+      "d32b92d06aa9034401f5445d7debc6eb",
+      "37138adf6aa904690235adc568efbd12",
+      "2612439e6aa91474033da2c867ee8bb2",
+      "f12163ca6ac7021800f7337465f0c3eb",
+      "d32b92d06aa9016b01f5256220895aa6",
+      "025756256aca38fc001b486954fdf2ef",
+      "d023402f6ac70b1e011ab6ac599bc59e",
+      "d023402f6ac70595011a0f0c5114290c"
+    ],
+    "call_count": 1,
+    "request_id": "ti_gvugznuo9ib8qe4lkh",
+    "input_tokens": 805,
+    "output_tokens": 0,
+    "list_price_cny": null,
+    "http_status": 200
+  },
+  "metrics": {
+    "recall_at_15": 1,
+    "precision_returned": 0.3333333333333333,
+    "ndcg_at_15": 0.9421945763140684,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "timeout"
+}

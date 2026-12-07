@@ -1,0 +1,98 @@
+{
+  "query_id": "Q069",
+  "group": "有答案",
+  "status": "FAILED",
+  "reason": "TIMEOUT",
+  "ranked_by": "",
+  "turns": [
+    {
+      "turn": 1,
+      "latency_ms": 4877,
+      "remaining_ms": 20000,
+      "outcome": "OK"
+    },
+    {
+      "turn": 2,
+      "latency_ms": 14847,
+      "remaining_ms": 15122,
+      "outcome": "OK"
+    },
+    {
+      "turn": 3,
+      "latency_ms": 286,
+      "remaining_ms": 274,
+      "outcome": "TIMEOUT"
+    }
+  ],
+  "tool_queries": [
+    {
+      "query": "高程拟合设置",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "高程拟合",
+      "executed": true,
+      "video_ids": [
+        "2612439e6aa0d5df027dabba60e15ed6",
+        "2f65da756aec4e0c00bd5af3460accd4",
+        "650815a96aafa5e500701ad512cf3789",
+        "ff49d0d36acdd6c5006156bd2b258871"
+      ]
+    },
+    {
+      "query": "设高程拟合",
+      "executed": true,
+      "video_ids": [
+        "2f65da756aec4e0c00bd5af3460accd4"
+      ]
+    },
+    {
+      "query": "高程拟合参数",
+      "executed": false,
+      "video_ids": []
+    },
+    {
+      "query": "设置高程",
+      "executed": false,
+      "video_ids": []
+    }
+  ],
+  "accepted_ids": [],
+  "fallback_ids": [
+    "2612439e6aa0d5df027dabba60e15ed6",
+    "2f65da756aec4e0c00bd5af3460accd4",
+    "650815a96aafa5e500701ad512cf3789"
+  ],
+  "control_top15": [
+    "2612439e6aa0d5df027dabba60e15ed6"
+  ],
+  "experiment_top15": [
+    "2612439e6aa0d5df027dabba60e15ed6",
+    "2f65da756aec4e0c00bd5af3460accd4",
+    "650815a96aafa5e500701ad512cf3789"
+  ],
+  "card_count": 5,
+  "usage": {
+    "input_tokens": 1507,
+    "output_tokens": 885,
+    "priced_calls": 2,
+    "unpriced_calls": 1,
+    "list_price_cny": 0.005047,
+    "list_price_complete": false
+  },
+  "judged": {
+    "gained_relevant": [
+      "2f65da756aec4e0c00bd5af3460accd4",
+      "650815a96aafa5e500701ad512cf3789"
+    ],
+    "displaced_relevant": [],
+    "new_unlabeled": [],
+    "added_videos": [
+      "2f65da756aec4e0c00bd5af3460accd4",
+      "650815a96aafa5e500701ad512cf3789"
+    ],
+    "first_changed": false,
+    "empty_to_nonempty": false
+  }
+}

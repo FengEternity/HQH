@@ -1,0 +1,70 @@
+{
+  "query_id": "Q091",
+  "expected_match": "Yes",
+  "role": "window",
+  "reason": "OK_EMPTY",
+  "bucket": "legal_empty",
+  "judgeable": true,
+  "triggered": false,
+  "calls": [
+    {
+      "query": "测量程序升级",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "手簿版本更新",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "程序版本升级",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "软件更新",
+      "executed": false,
+      "video_ids": []
+    }
+  ],
+  "fallback_ids": [],
+  "control_top15": [
+    "d023402f6ac6fc190118d5a6548f6881",
+    "2612439e6aa91474033da2c867ee8bb2",
+    "37138adf6aa904690235adc568efbd12",
+    "d32b92d06aa901b501f5297c434b9ca8"
+  ],
+  "shadow_top15": [
+    "d023402f6ac6fc190118d5a6548f6881",
+    "2612439e6aa91474033da2c867ee8bb2",
+    "37138adf6aa904690235adc568efbd12",
+    "d32b92d06aa901b501f5297c434b9ca8"
+  ],
+  "control": {
+    "returned": 4,
+    "relevant": 4,
+    "unlabeled": 0,
+    "recall": 0.4444444444444444,
+    "precision": 1,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "shadow": {
+    "returned": 4,
+    "relevant": 4,
+    "unlabeled": 0,
+    "recall": 0.4444444444444444,
+    "precision": 1,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "diff": {
+    "added_relevant": [],
+    "added_unlabeled": [],
+    "displaced_relevant": []
+  },
+  "first_changed": false,
+  "empty_to_nonempty": false,
+  "model_calls_added_by_shadow": 0
+}
