@@ -1,0 +1,53 @@
+{
+  "stopped": "",
+  "table": {
+    "same_trace": true,
+    "yes_queries": 108,
+    "control": {
+      "queries": 108,
+      "recall_at_15": 0.6204805996472663,
+      "hit_at_10": 0.7777777777777778,
+      "nonempty": 87,
+      "nonempty_coverage": 0.8055555555555556,
+      "precision_returned": 0.8200357433116053,
+      "precision_defined": 87
+    },
+    "shadow": {
+      "queries": 108,
+      "recall_at_15": 0.6738242210464432,
+      "hit_at_10": 0.8796296296296297,
+      "nonempty": 101,
+      "nonempty_coverage": 0.9351851851851852,
+      "precision_returned": 0.7203009586672953,
+      "precision_defined": 101
+    },
+    "both_nonempty": {
+      "queries": 87,
+      "control_precision": 0.8200357433116053,
+      "shadow_precision": 0.7653302317095421
+    },
+    "no_match": {
+      "queries": 12,
+      "triggered": 1,
+      "empty_to_nonempty": 1,
+      "added_videos": 3
+    },
+    "historical_reference": {
+      "recall_at_15": 0.66595,
+      "precision_returned": 0.786511
+    },
+    "known_cases_in_denominator": [
+      "Q002",
+      "Q069",
+      "Q100"
+    ]
+  },
+  "opinions": [
+    {
+      "query_id": "Q002",
+      "video_id": "37138adf6aa900e00235378612b8a0e1",
+      "title": "南方面测量",
+      "judgment": "不相关"
+    }
+  ]
+}

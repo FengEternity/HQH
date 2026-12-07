@@ -1,0 +1,71 @@
+{
+  "query_id": "Q013",
+  "expected_match": "Yes",
+  "role": "window",
+  "reason": "TIMEOUT",
+  "bucket": "undetermined",
+  "judgeable": false,
+  "triggered": false,
+  "calls": [
+    {
+      "query": "导入数据",
+      "executed": true,
+      "video_ids": [
+        "70d1f9116af01a7900208ef364a09f2c",
+        "c1dc89f26aa8f97f0318e3550783736e",
+        "d32b92d06aa9034401f5445d7debc6eb"
+      ]
+    },
+    {
+      "query": "数据导入",
+      "executed": true,
+      "video_ids": [
+        "345cf9926aa94e9200027f73664d7a9c",
+        "650815a96ab79acf00fd6fb869c5c3c9",
+        "6d00d0e56aa9502b0002bce042f533fd",
+        "70d1f9116af01a7900208ef364a09f2c",
+        "c1dc89f26aa8f97f0318e3550783736e",
+        "d32b92d06aa0d9060178d6ed0ddea39d",
+        "d32b92d06aa8ff4301f50bd257be4030",
+        "d32b92d06aa9034401f5445d7debc6eb"
+      ]
+    }
+  ],
+  "fallback_ids": [],
+  "control_top15": [
+    "70d1f9116af01a7900208ef364a09f2c",
+    "d32b92d06aa9034401f5445d7debc6eb",
+    "c1dc89f26aa8f97f0318e3550783736e"
+  ],
+  "shadow_top15": [
+    "70d1f9116af01a7900208ef364a09f2c",
+    "d32b92d06aa9034401f5445d7debc6eb",
+    "c1dc89f26aa8f97f0318e3550783736e"
+  ],
+  "control": {
+    "returned": 3,
+    "relevant": 3,
+    "unlabeled": 0,
+    "recall": 0.3,
+    "precision": 1,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "shadow": {
+    "returned": 3,
+    "relevant": 3,
+    "unlabeled": 0,
+    "recall": 0.3,
+    "precision": 1,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "diff": {
+    "added_relevant": [],
+    "added_unlabeled": [],
+    "displaced_relevant": []
+  },
+  "first_changed": false,
+  "empty_to_nonempty": false,
+  "model_calls_added_by_shadow": 0
+}

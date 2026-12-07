@@ -1,0 +1,52 @@
+{
+  "complete": true,
+  "arm": "C2",
+  "query_id": "Q092",
+  "plan": "new",
+  "status": "OK",
+  "reason": "",
+  "order": [
+    "c1dc89f26aa8fa980318fffa611f12a2",
+    "2612439e6aa91474033da2c867ee8bb2",
+    "d32b92d06aa919bb01f6c6fd55a066f8",
+    "650815a96aa951c20001cd165090c2cf",
+    "d32b92d06aa901b501f5297c434b9ca8",
+    "37138adf6aa904690235adc568efbd12",
+    "d023402f6ac6fc190118d5a6548f6881",
+    "ff49d0d36acf527c0087881c001401ef",
+    "d32b92d06aa8fb0601f4c7cf42f8038a",
+    "d32b92d06aa9016b01f5256220895aa6",
+    "c1dc89f26aa8fdd30319553f692b1e89",
+    "6d00d0e56aa951f90002e94a6c663627",
+    "95a7b0886ac7035d00fcf0d4274f2d55",
+    "d023402f6ac70b1e011ab6ac599bc59e",
+    "345cf9926aafabaf00b5db7200724293",
+    "025756256acb44ed0086d1d46ce831be",
+    "345cf9926ab7981901c2db921d775eac"
+  ],
+  "call_count": 1,
+  "input_tokens": 1566,
+  "output_tokens": 0,
+  "abort": false,
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 15,
+    "precision_defined": true,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": 1,
+      "precision": 0.3333333333333333,
+      "ndcg": 0.9434732991210639,
+      "hit_at_1": 1
+    },
+    "end_to_end": {
+      "recall": 1,
+      "precision": 0.3333333333333333,
+      "ndcg": 0.9434732991210639,
+      "hit_at_1": 1
+    },
+    "empty_status": "HAS_RESULTS"
+  }
+}

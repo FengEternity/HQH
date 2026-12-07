@@ -1,0 +1,19 @@
+{
+  "calls": [
+    {
+      "query_id": "Q001",
+      "stage": "query_embedding_and_llm_recall",
+      "saved": false,
+      "list_price_cny": null,
+      "note": "第一次运行在 RAG 名次写入前中断。Q001 的查询嵌入和主动召回已经发出，Token 和请求 ID 没有留下。费用未知，不记为 0 元。"
+    },
+    {
+      "query_id": "Q001",
+      "stage": "rerank_v21_B",
+      "call_count": 1,
+      "saved": false,
+      "list_price_cny": null,
+      "note": "第二次运行在 BGE 传输函数报错前中断。Q001 的 B 重排序已经发出，Token 和请求 ID 没有留下。费用未知，不记为 0 元。续跑又调用了一次，并写入本次结果。"
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q045",
+  "query": "坐标文件怎么导进手簿？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_EMPTY",
+    "ranked_by": "",
+    "proposed_ids": [],
+    "accepted_ids": [],
+    "latency_ms": 6316,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 4,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 355,
+        "completion_tokens": 293,
+        "latency_ms": 3417,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户问：\"坐标文件怎么导进手簿？\"\n\n我需要把这个原句改写成更短的词，多次调用 find_videos。\n\n原句：\"坐标文件怎么导进手簿？\"\n可以改写成：\n- \"坐标文件导入\"\n- \"坐标文件导进\"\n- \"文件导入手簿\"\n- \"坐标导入手簿\"\n- \"手簿导入坐标\"\n\nfind_videos 只认整句连续出现：把「怎么设置账号」收成「账号设置」才查得到。\n\n所以我把\"坐标文件怎么导进手簿\"收成\"坐标文件导入\"或\"手簿导入\"之类。\n\n让我尝试几个查询：\n- \"坐标文件导入\"\n- \"坐标导入手簿\"\n- \"文件导入手簿\"\n\n我可以并行调用多个 find_videos。\n\n让我先想一些可能的改写：\n1. \"坐标文件导入\"\n2. \"坐标导入手簿\"\n3. \"手簿导入坐标\"\n4. \"文件导入手簿\"\n\n这些可以并行调用。让我先调用这些"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 276,
+        "completion_tokens": 169,
+        "latency_ms": 2898,
+        "response_model": "hy3",
+        "content": "[]",
+        "reasoning_content": "用户想要找关于“坐标文件怎么导进手簿”的讲解视频。\n我做了改写：\n- 坐标文件导入 -> 空\n- 坐标导入手簿 -> 空\n- 文件导入手簿 -> 空\n- 手簿导入坐标 -> 次数用尽，没执行\n\n根据指令：“找齐或次数用尽后，最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。id 必须来自本轮 find_videos 返回的卡片，不要自己编。”\n\n所有返回的卡片都是空的（cards: []），没有返回任何视频 id。\n所以相关的视频 id 列表应该是空的。\n\n最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。\n由于没有任何卡片返回，所以输出空数组。\n\n[]"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": false,
+    "llm_status": "OK_EMPTY",
+    "candidate_ids": [
+      "70d1f9116af01a7900208ef364a09f2c",
+      "ff49d0d36acf527c0087881c001401ef"
+    ],
+    "order": [
+      "ff49d0d36acf527c0087881c001401ef",
+      "70d1f9116af01a7900208ef364a09f2c"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 2,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.2222222222222222,
+        "precision": 1,
+        "ndcg": 0.3621237682610707,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.2222222222222222,
+        "precision": 1,
+        "ndcg": 0.3621237682610707,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 6316,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "70d1f9116af01a7900208ef364a09f2c",
+      "ff49d0d36acf527c0087881c001401ef"
+    ],
+    "input_sha256": "492573be114505fae4d3349d3c46b34b22ec54e3cafc959e6c38ae0ef4000307",
+    "order": [
+      "ff49d0d36acf527c0087881c001401ef",
+      "70d1f9116af01a7900208ef364a09f2c"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 2,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.2222222222222222,
+        "precision": 1,
+        "ndcg": 0.3621237682610707,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.2222222222222222,
+        "precision": 1,
+        "ndcg": 0.3621237682610707,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 2929,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "70d1f9116af01a7900208ef364a09f2c",
+      "ff49d0d36acf527c0087881c001401ef"
+    ],
+    "input_sha256": "492573be114505fae4d3349d3c46b34b22ec54e3cafc959e6c38ae0ef4000307",
+    "order": [
+      "ff49d0d36acf527c0087881c001401ef",
+      "70d1f9116af01a7900208ef364a09f2c"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 2,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.2222222222222222,
+        "precision": 1,
+        "ndcg": 0.3621237682610707,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.2222222222222222,
+        "precision": 1,
+        "ndcg": 0.3621237682610707,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 6316,
+      "rank_ms": 2929,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q045",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

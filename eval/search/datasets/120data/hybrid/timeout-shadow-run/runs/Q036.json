@@ -1,0 +1,63 @@
+{
+  "query_id": "Q036",
+  "expected_match": "Yes",
+  "role": "window",
+  "reason": "OK_NONEMPTY",
+  "bucket": "legal_nonempty",
+  "judgeable": true,
+  "triggered": false,
+  "calls": [
+    {
+      "query": "CORS账号",
+      "executed": true,
+      "video_ids": [
+        "650815a96aa94f6f00016a0609338028"
+      ]
+    },
+    {
+      "query": "账号设置",
+      "executed": true,
+      "video_ids": [
+        "650815a96aa94f6f00016a0609338028"
+      ]
+    },
+    {
+      "query": "CORS设置",
+      "executed": true,
+      "video_ids": []
+    }
+  ],
+  "fallback_ids": [],
+  "control_top15": [
+    "650815a96aa94f6f00016a0609338028"
+  ],
+  "shadow_top15": [
+    "650815a96aa94f6f00016a0609338028"
+  ],
+  "control": {
+    "returned": 1,
+    "relevant": 1,
+    "unlabeled": 0,
+    "recall": 1,
+    "precision": 1,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "shadow": {
+    "returned": 1,
+    "relevant": 1,
+    "unlabeled": 0,
+    "recall": 1,
+    "precision": 1,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "diff": {
+    "added_relevant": [],
+    "added_unlabeled": [],
+    "displaced_relevant": []
+  },
+  "first_changed": false,
+  "empty_to_nonempty": false,
+  "model_calls_added_by_shadow": 0
+}

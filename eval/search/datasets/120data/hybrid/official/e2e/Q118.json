@@ -1,0 +1,245 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q118",
+  "query": "采集的静态数据，怎么处理成坐标？",
+  "expected_match": "No",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "proposed_ids": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "650815a96aafa5e500701ad512cf3789"
+    ],
+    "accepted_ids": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "650815a96aafa5e500701ad512cf3789"
+    ],
+    "latency_ms": 10861,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 4,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 357,
+        "completion_tokens": 267,
+        "latency_ms": 3426,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户问：\"采集的静态数据，怎么处理成坐标？\"\n\n我需要把这个原句改写成更短的词，多次调用 find_videos。\n\n\"采集的静态数据，怎么处理成坐标？\"\n\n可能的短查询：\n- \"静态数据\"\n- \"数据处理\"\n- \"坐标处理\"\n- \"数据转坐标\"\n- \"静态数据坐标\"\n\n按照规则，find_videos 只认整句连续出现，把长句缩成短词。\n\n让我想想原句的意思：采集了静态数据，将其处理成坐标。\n\n可能的查询词：\n- \"静态数据\"\n- \"数据坐标\"\n- \"坐标转换\"\n- \"处理坐标\"\n- \"数据成坐标\"\n\n我应该先尝试几个不同的短查询，并行调用。\n\n让我并行调用：\n1. \"静态数据\"\n2. \"数据坐标\"\n3. \"坐标处理\"\n4. \"坐标转换\"\n\n这些都可能相关。让我同时"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 634,
+        "completion_tokens": 712,
+        "latency_ms": 7434,
+        "response_model": "hy3",
+        "content": "[\"2612439e6aa0d5df027dabba60e15ed6\",\"650815a96aafa5e500701ad512cf3789\"]",
+        "reasoning_content": "用户原句：“采集的静态数据，怎么处理成坐标？”\n我改写了几个短词查询：\n- \"静态数据\" -> 空\n- \"数据坐标\" -> 空\n- \"坐标转换\" -> 返回两个视频：\n  - 2612439e6aa0d5df027dabba60e15ed6 (中海达rtk新建项目及参数计算，summary提到采集控制点...解算...完成坐标转换)\n  - 650815a96aafa5e500701ad512cf3789 (司南新建项目以及参数计算，summary提到录入控制点、现场采点，计算参数)\n- \"坐标处理\" -> 次数用尽，没执行。\n\n根据要求：“不要闲聊。找齐或次数用尽后，最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。id 必须来自本轮 find_videos 返回的卡片，不要自己编。”\n\n用户问的是“采集的静态数据，怎么处理成坐标？”。\n返回的视频是：\n1. \"中海达rtk新建项目及参数计算\" - 摘要说“采集控制点添加对应点，解算四参数或高程拟合，完成坐标转换”，这跟“采集的数据处理成坐标/坐标转换”相关，虽然不是明确说“静态数据”，但RTK采集控制点解算参数完成坐标转换，与测量仪器将采集数据转为坐标相关。\n2. \"司南新建项目以及参数计算\" - 摘要说“录入控制点、现场采点，计算参数”，也与坐标/参数计算有关。\n\n虽然用户说的是“静态数据”，但find_videos搜“静态数据”为空，搜“坐标转换”得到这两个。在测量语境中，RTK新建项目及参数计算、控制点采集解算，就是将测量数据（控制点等）处理成坐标/转换坐标的过程。这两个视频来自“坐标转换”查询的返回，与“处理成坐标”意图有相关性（坐标转换、参数计算以获得坐标）。\n\n由于次数用尽，最后一轮只输出JSON数组，包含认定的相关视频id。\n认定的相关id：\n\"2612439e6aa0d5df027dabba60e15ed6\"\n\"650815a96aafa5e500701ad512cf3789\"\n\n只输出JSON数组。\n[\"2612439e6aa0d5df027dabba60e15ed6\",\"650815a96aafa5e500701ad512cf3789\"]\n\n检查要求：“最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。id 必须来自本轮 find_videos 返回的卡片，不要自己编。”\n注意：“本轮 find_videos 返回的卡片”——这里“本轮”可能指最后一次成功执行的调用，或者整个对话中的调用。一般是指所有调用返回的成功卡片里。上面\"坐标转换\"调用返回了两个卡片。其他调用为空或没执行。所以id来自这些卡片。\n\n输出格式：纯JSON数组，无闲聊。\n\n[\"2612439e6aa0d5df027dabba60e15ed6\",\"650815a96aafa5e500701ad512cf3789\"]"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": true,
+    "llm_status": "OK",
+    "candidate_ids": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "650815a96aafa5e500701ad512cf3789"
+    ],
+    "order": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "650815a96aafa5e500701ad512cf3789"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 2,
+      "precision_defined": false,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": null,
+        "precision": null,
+        "ndcg": null,
+        "hit_at_1": null
+      },
+      "end_to_end": {
+        "recall": null,
+        "precision": null,
+        "ndcg": null,
+        "hit_at_1": null
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 10861,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "NO_CANDIDATES",
+    "reason": "NO_CANDIDATES",
+    "candidate_ids": [],
+    "input_sha256": "",
+    "order": [],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 0,
+      "precision_defined": false,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": null,
+        "precision": null,
+        "ndcg": null,
+        "hit_at_1": null
+      },
+      "end_to_end": {
+        "recall": null,
+        "precision": null,
+        "ndcg": null,
+        "hit_at_1": null
+      },
+      "empty_status": "EMPTY"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": false,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "650815a96aafa5e500701ad512cf3789"
+    ],
+    "input_sha256": "220ae0923cd60e492f6f8c15dccb48b21c3997ba20de382a16e4c49c408e047a",
+    "order": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "650815a96aafa5e500701ad512cf3789"
+    ],
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "2612439e6aa0d5df027dabba60e15ed6": "PARTIAL",
+        "650815a96aafa5e500701ad512cf3789": "PARTIAL"
+      },
+      "parsed_ratings": {
+        "2612439e6aa0d5df027dabba60e15ed6": "PARTIAL",
+        "650815a96aafa5e500701ad512cf3789": "PARTIAL"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "2612439e6aa0d5df027dabba60e15ed6",
+        "650815a96aafa5e500701ad512cf3789"
+      ],
+      "raw_content": "{\"ratings\": {\"2612439e6aa0d5df027dabba60e15ed6\": \"PARTIAL\", \"650815a96aafa5e500701ad512cf3789\": \"PARTIAL\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"采集的静态数据，怎么处理成坐标？\",\"candidates\":[{\"id\":\"2612439e6aa0d5df027dabba60e15ed6\",\"title\":\"中海达rtk新建项目及参数计算\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"新建项目与参数计算\",\"intro\":\"中海达 RTK 在 Hi‑Survey 新建项目，设置椭球与投影参数获取当地中央子午线，采集控制点添加对应点，解算四参数或高程拟合，完成坐标转换，保障外业测量放样精度。\"},{\"id\":\"650815a96aafa5e500701ad512cf3789\",\"title\":\"司南新建项目以及参数计算\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"\",\"intro\":\"司南新建项目以及参数计算\\n司南 RTK 万象手簿新建项目与参数计算实操，录入控制点、现场采点，计算参数，工地测绘新手一看就会。\"}]}",
+      "input_sha256": "220ae0923cd60e492f6f8c15dccb48b21c3997ba20de382a16e4c49c408e047a",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 682,
+      "completion_tokens": 52,
+      "latency_ms": 2141,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.00089,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 2,
+      "precision_defined": false,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": null,
+        "precision": null,
+        "ndcg": null,
+        "hit_at_1": null
+      },
+      "end_to_end": {
+        "recall": null,
+        "precision": null,
+        "ndcg": null,
+        "hit_at_1": null
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 10861,
+      "rank_ms": 2141,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q118",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

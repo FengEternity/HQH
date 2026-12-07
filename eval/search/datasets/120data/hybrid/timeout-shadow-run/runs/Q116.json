@@ -1,0 +1,68 @@
+{
+  "query_id": "Q116",
+  "expected_match": "Yes",
+  "role": "window",
+  "reason": "OK_NONEMPTY",
+  "bucket": "legal_nonempty",
+  "judgeable": true,
+  "triggered": false,
+  "calls": [
+    {
+      "query": "现场采点",
+      "executed": true,
+      "video_ids": [
+        "650815a96aafa5e500701ad512cf3789"
+      ]
+    },
+    {
+      "query": "地形草图",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "采点画草图",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "画地形",
+      "executed": false,
+      "video_ids": []
+    }
+  ],
+  "fallback_ids": [],
+  "control_top15": [
+    "650815a96aafa5e500701ad512cf3789",
+    "f12163ca6ac7120d00f879771953fe9a"
+  ],
+  "shadow_top15": [
+    "650815a96aafa5e500701ad512cf3789",
+    "f12163ca6ac7120d00f879771953fe9a"
+  ],
+  "control": {
+    "returned": 2,
+    "relevant": 1,
+    "unlabeled": 1,
+    "recall": 1,
+    "precision": 0.5,
+    "hit10": 1,
+    "first_relevant_rank": 2
+  },
+  "shadow": {
+    "returned": 2,
+    "relevant": 1,
+    "unlabeled": 1,
+    "recall": 1,
+    "precision": 0.5,
+    "hit10": 1,
+    "first_relevant_rank": 2
+  },
+  "diff": {
+    "added_relevant": [],
+    "added_unlabeled": [],
+    "displaced_relevant": []
+  },
+  "first_changed": false,
+  "empty_to_nonempty": false,
+  "model_calls_added_by_shadow": 0
+}

@@ -1,0 +1,82 @@
+{
+  "query_id": "Q068",
+  "expected_match": "Yes",
+  "role": "window",
+  "reason": "TIMEOUT",
+  "bucket": "timeout_with_cards",
+  "judgeable": true,
+  "triggered": true,
+  "calls": [
+    {
+      "query": "测量点匹配",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "已知点匹配",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "测量点",
+      "executed": true,
+      "video_ids": [
+        "025756256acf69e500d9cb32387b2054",
+        "2612439e6aa0d5df027dabba60e15ed6",
+        "2f65da756aec4e0c00bd5af3460accd4",
+        "345cf9926aa94de70002728e68f8fe51",
+        "37138adf6aa8b330022ebcc46e61c492",
+        "37138adf6aa9037b02359ad1332f4c93",
+        "650815a96aafa5e500701ad512cf3789",
+        "6d00d0e56aa9511f0002cfd84495d2da"
+      ]
+    },
+    {
+      "query": "已知点",
+      "executed": false,
+      "video_ids": []
+    }
+  ],
+  "fallback_ids": [
+    "025756256acf69e500d9cb32387b2054",
+    "2612439e6aa0d5df027dabba60e15ed6",
+    "2f65da756aec4e0c00bd5af3460accd4"
+  ],
+  "control_top15": [],
+  "shadow_top15": [
+    "025756256acf69e500d9cb32387b2054",
+    "2612439e6aa0d5df027dabba60e15ed6",
+    "2f65da756aec4e0c00bd5af3460accd4"
+  ],
+  "control": {
+    "returned": 0,
+    "relevant": 0,
+    "unlabeled": 0,
+    "recall": 0,
+    "precision": null,
+    "hit10": 0,
+    "first_relevant_rank": null
+  },
+  "shadow": {
+    "returned": 3,
+    "relevant": 2,
+    "unlabeled": 1,
+    "recall": 0.3333333333333333,
+    "precision": 0.6666666666666666,
+    "hit10": 1,
+    "first_relevant_rank": 2
+  },
+  "diff": {
+    "added_relevant": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "2f65da756aec4e0c00bd5af3460accd4"
+    ],
+    "added_unlabeled": [
+      "025756256acf69e500d9cb32387b2054"
+    ],
+    "displaced_relevant": []
+  },
+  "first_changed": true,
+  "empty_to_nonempty": true,
+  "model_calls_added_by_shadow": 0
+}

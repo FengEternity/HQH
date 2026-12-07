@@ -1,0 +1,186 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q120",
+  "query": "三维扫描的数据，怎么做成模型？",
+  "expected_match": "No",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_EMPTY",
+    "ranked_by": "",
+    "proposed_ids": [],
+    "accepted_ids": [],
+    "latency_ms": 8749,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 4,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 355,
+        "completion_tokens": 327,
+        "latency_ms": 4621,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户想知道\"三维扫描的数据，怎么做成模型？\"相关的讲解视频。\n\n我需要把原句改写成更短的词，多次调用 find_videos。\n\n原句：\"三维扫描的数据，怎么做成模型？\"\n可能的改写：\n- \"三维扫描数据\"（太长了）\n- \"扫描数据\"（更短）\n- \"三维扫描\"\n- \"模型制作\"\n- \"扫描建模\"\n- \"点云模型\"\n- \"数据建模\"\n\n根据提示，find_videos 只认整句连续出现。把\"怎么设置账号\"收成\"账号设置\"才查得到。\n\n所以我要把\"三维扫描的数据，怎么做成模型\"改写成更短的词：\n- \"三维扫描\"\n- \"扫描数据\"\n- \"扫描建模\"\n- \"数据模型\"\n\n让我先尝试几个查询，它们是独立的，可以并行调用。\n\n先试：\n- \"三维扫描\"\n- \"扫描数据\"\n- \"扫描建模\"\n- \"三维建模\"\n\n这些都是独立的调用，可以放在同一个block里。\n\n不过我需要谨慎，提示说\"找齐或次数用尽后，最后一轮只输出一个 JSON 数组\"。所以我应该先调用几次 find_videos，然后汇总结果，最后输出 JSON。\n\n让我先并行调用多个查询"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 269,
+        "completion_tokens": 267,
+        "latency_ms": 4127,
+        "response_model": "hy3",
+        "content": "[]",
+        "reasoning_content": "用户要求我找已上架的讲解视频，原句是“三维扫描的数据，怎么做成模型？”。\n\n我按照指示，把原句改写成更短的词，多次调用 find_videos。\n我调用了：\n1. \"三维扫描\" -> 返回 []\n2. \"扫描数据\" -> 返回 []\n3. \"扫描建模\" -> 返回 []\n4. \"数据建模\" -> 返回 budget_exhausted，没执行。\n\n根据规则：“找齐或次数用尽后，最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。id 必须来自本轮 find_videos 返回的卡片，不要自己编。”\n\n由于所有返回的 cards 都是空的（[]），并且次数用尽（第4次达到上限），我认定相关的视频 id 集合为空。\n\n最后一轮只输出一个 JSON 数组：\n[]\n\n注意：不要闲聊，只输出 JSON 数组。\n\n检查：\n- 原句：三维扫描的数据，怎么做成模型？\n- 改写：三维扫描、扫描数据、扫描建模、数据建模（其实还可以有“做成模型”->“模型制作”等，但次数已尽）\n- 返回都是空卡片。\n- 所以结果数组是空。\n\n输出：\n[]"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": false,
+    "llm_status": "OK_EMPTY",
+    "candidate_ids": [],
+    "order": [],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 0,
+      "precision_defined": false,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": null,
+        "precision": null,
+        "ndcg": null,
+        "hit_at_1": null
+      },
+      "end_to_end": {
+        "recall": null,
+        "precision": null,
+        "ndcg": null,
+        "hit_at_1": null
+      },
+      "empty_status": "EMPTY"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 8749,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "NO_CANDIDATES",
+    "reason": "NO_CANDIDATES",
+    "candidate_ids": [],
+    "input_sha256": "",
+    "order": [],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 0,
+      "precision_defined": false,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": null,
+        "precision": null,
+        "ndcg": null,
+        "hit_at_1": null
+      },
+      "end_to_end": {
+        "recall": null,
+        "precision": null,
+        "ndcg": null,
+        "hit_at_1": null
+      },
+      "empty_status": "EMPTY"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": true,
+    "status": "NO_CANDIDATES",
+    "reason": "NO_CANDIDATES",
+    "candidate_ids": [],
+    "input_sha256": "",
+    "order": [],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 0,
+      "precision_defined": false,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": null,
+        "precision": null,
+        "ndcg": null,
+        "hit_at_1": null
+      },
+      "end_to_end": {
+        "recall": null,
+        "precision": null,
+        "ndcg": null,
+        "hit_at_1": null
+      },
+      "empty_status": "EMPTY"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 8749,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q120",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

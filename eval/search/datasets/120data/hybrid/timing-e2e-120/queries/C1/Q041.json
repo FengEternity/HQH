@@ -1,0 +1,126 @@
+{
+  "architecture": "C1",
+  "query_id": "Q041",
+  "query": "RTK怎么新建项目？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 16308,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 6,
+      "duration_ms": 6
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 392,
+      "duration_ms": 392
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 392,
+      "end_ms": 393,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 3,
+      "end_ms": 13733,
+      "duration_ms": 13729
+    },
+    {
+      "name": "rerank_v21",
+      "start_ms": 13733,
+      "end_ms": 16308,
+      "duration_ms": 2575
+    },
+    {
+      "name": "assembly",
+      "start_ms": 16308,
+      "end_ms": 16308,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "2f65da756aec4e0c00bd5af3460accd4",
+    "650815a96aafa5e500701ad512cf3789",
+    "2612439e6aa0d5df027dabba60e15ed6",
+    "ff49d0d36acdd6c5006156bd2b258871"
+  ],
+  "llm_ids": [
+    "2612439e6aa0d5df027dabba60e15ed6",
+    "2f65da756aec4e0c00bd5af3460accd4",
+    "650815a96aafa5e500701ad512cf3789",
+    "ff49d0d36acdd6c5006156bd2b258871"
+  ],
+  "pool_ids": [
+    "2612439e6aa0d5df027dabba60e15ed6",
+    "2f65da756aec4e0c00bd5af3460accd4",
+    "650815a96aafa5e500701ad512cf3789",
+    "ff49d0d36acdd6c5006156bd2b258871"
+  ],
+  "order": [
+    "2612439e6aa0d5df027dabba60e15ed6",
+    "2f65da756aec4e0c00bd5af3460accd4",
+    "650815a96aafa5e500701ad512cf3789",
+    "ff49d0d36acdd6c5006156bd2b258871"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 7,
+      "total": 7
+    },
+    "request_id": "26f9cb1d-9e15-4506-bebd-fdab2b0d1a63",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "calls": [
+      {
+        "latency_ms": 4078,
+        "request_id": "3a4a7ae6-bff7-433a-bc2b-a51fa7c668dc",
+        "input_tokens": 353,
+        "output_tokens": 238,
+        "list_price_estimate_cny": 0.0013050000000000002,
+        "failure": ""
+      },
+      {
+        "latency_ms": 9645,
+        "request_id": "d3b48141-e0a3-4e46-94bb-41162b5a7321",
+        "input_tokens": 1346,
+        "output_tokens": 645,
+        "list_price_estimate_cny": 0.003926,
+        "failure": ""
+      }
+    ]
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "2f65da756aec4e0c00bd5af3460accd4",
+      "650815a96aafa5e500701ad512cf3789",
+      "ff49d0d36acdd6c5006156bd2b258871"
+    ],
+    "call_count": 1,
+    "request_id": "957d879c-6db0-4e09-8102-cadf02dc84fe"
+  },
+  "metrics": {
+    "recall_at_15": 1,
+    "precision_returned": 1,
+    "ndcg_at_15": 1,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

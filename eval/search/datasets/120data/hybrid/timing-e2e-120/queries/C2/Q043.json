@@ -1,0 +1,104 @@
+{
+  "architecture": "C2",
+  "query_id": "Q043",
+  "query": "四参数怎么求？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 16043,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 7,
+      "duration_ms": 7
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 395,
+      "duration_ms": 394
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 395,
+      "end_ms": 395,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 3,
+      "end_ms": 16043,
+      "duration_ms": 16039
+    },
+    {
+      "name": "bge",
+      "start_ms": 16043,
+      "end_ms": 16043,
+      "duration_ms": 0
+    },
+    {
+      "name": "assembly",
+      "start_ms": 16043,
+      "end_ms": 16043,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [],
+  "llm_ids": [],
+  "pool_ids": [],
+  "order": [],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 6,
+      "total": 6
+    },
+    "request_id": "40d12bb9-d298-45ec-ba85-48708ef48adf",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "OK",
+    "reason": "OK_EMPTY",
+    "ranked_by": "",
+    "calls": [
+      {
+        "latency_ms": 6755,
+        "request_id": "e64629ab-e8d2-46ce-8986-929787f1d388",
+        "input_tokens": 352,
+        "output_tokens": 319,
+        "list_price_estimate_cny": 0.001628,
+        "failure": ""
+      },
+      {
+        "latency_ms": 9277,
+        "request_id": "76f9445f-2c74-4e48-8f5c-54585fca6224",
+        "input_tokens": 270,
+        "output_tokens": 406,
+        "list_price_estimate_cny": 0.001894,
+        "failure": ""
+      }
+    ]
+  },
+  "rerank": {
+    "status": "NO_CANDIDATES",
+    "reason": "NO_CANDIDATES",
+    "order": [],
+    "call_count": 0,
+    "request_id": null,
+    "input_tokens": null,
+    "output_tokens": null,
+    "list_price_cny": null
+  },
+  "metrics": {
+    "recall_at_15": 0,
+    "precision_returned": null,
+    "ndcg_at_15": 0,
+    "hit_at_1": 0,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "empty"
+}

@@ -1,0 +1,9 @@
+{
+  "baseline_recall_at_15": 0.665950176366843,
+  "upper_recall_at_15": 0.9788580246913577,
+  "best_threshold": "0.383247",
+  "best_recall_at_15": 0.9346009700176366,
+  "goal_threshold": "0.518092",
+  "scanned_thresholds": 3314,
+  "extra_chunk_source_ids": []
+}

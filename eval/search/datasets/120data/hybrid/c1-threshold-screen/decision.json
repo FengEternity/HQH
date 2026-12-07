@@ -1,0 +1,28 @@
+{
+  "lines": [
+    {
+      "floor": 0.7,
+      "best_recall": 0.6942203115814226,
+      "both": false,
+      "interval": null
+    },
+    {
+      "floor": 0.65,
+      "best_recall": 0.7795708406819516,
+      "both": false,
+      "interval": null
+    },
+    {
+      "floor": 0.6,
+      "best_recall": 0.8155753968253969,
+      "both": false,
+      "interval": null
+    }
+  ],
+  "best_precision_when_recall_at_least_085": 0.5496861653403712,
+  "excluded": true,
+  "recommended": [],
+  "new_requests": 0,
+  "estimate_cny": 0,
+  "c1_started": false
+}

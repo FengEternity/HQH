@@ -1,0 +1,146 @@
+{
+  "complete": true,
+  "layer": "fixed-keyword-rag",
+  "query_id": "Q112",
+  "query": "项目里的点位文件怎么变成可以放样的点库？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "candidate_ids": [
+    "650815a96ab798ef00fd62ef044df5ff",
+    "7656f58f6ac9e03a0000d559784db0f3",
+    "7656f58f6accdbf70021023577434562"
+  ],
+  "input_sha256": "1568ce2b656e75fb4189a9e4020e816d000dec98f169415e330d1fa078abb9b0",
+  "historical_dual_lane_rrf": {
+    "kind": "historical-dual-lane-rrf",
+    "not_group_a": true,
+    "order": [
+      "650815a96ab798ef00fd62ef044df5ff",
+      "7656f58f6accdbf70021023577434562",
+      "7656f58f6ac9e03a0000d559784db0f3"
+    ],
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 3,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0,
+        "precision": 0,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "end_to_end": {
+        "recall": 0,
+        "precision": 0,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": null,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "650815a96ab798ef00fd62ef044df5ff",
+      "7656f58f6ac9e03a0000d559784db0f3",
+      "7656f58f6accdbf70021023577434562"
+    ],
+    "candidate_ids": [
+      "650815a96ab798ef00fd62ef044df5ff",
+      "7656f58f6ac9e03a0000d559784db0f3",
+      "7656f58f6accdbf70021023577434562"
+    ],
+    "input_sha256": "1568ce2b656e75fb4189a9e4020e816d000dec98f169415e330d1fa078abb9b0",
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "650815a96ab798ef00fd62ef044df5ff": "PARTIAL",
+        "7656f58f6ac9e03a0000d559784db0f3": "PARTIAL",
+        "7656f58f6accdbf70021023577434562": "PARTIAL"
+      },
+      "parsed_ratings": {
+        "650815a96ab798ef00fd62ef044df5ff": "PARTIAL",
+        "7656f58f6ac9e03a0000d559784db0f3": "PARTIAL",
+        "7656f58f6accdbf70021023577434562": "PARTIAL"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "650815a96ab798ef00fd62ef044df5ff",
+        "7656f58f6ac9e03a0000d559784db0f3",
+        "7656f58f6accdbf70021023577434562"
+      ],
+      "raw_content": "{\"ratings\": {\"650815a96ab798ef00fd62ef044df5ff\": \"PARTIAL\", \"7656f58f6ac9e03a0000d559784db0f3\": \"PARTIAL\", \"7656f58f6accdbf70021023577434562\": \"PARTIAL\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"项目里的点位文件怎么变成可以放样的点库？\",\"candidates\":[{\"id\":\"650815a96ab798ef00fd62ef044df5ff\",\"title\":\"司南点放样\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"\",\"intro\":\"司南点放样司南 RTK 点放样，可导入设计坐标，手簿实时指引方向距离，将图纸点位实地标定。支持单人作业，厘米级精度，适配土建、管线等各类工程放样。\"},{\"id\":\"7656f58f6ac9e03a0000d559784db0f3\",\"title\":\"南方仪器CAD点放样\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"\",\"intro\":\"南方 RTK 工程之星可导入 DWG/DXF 图纸，在平面图纸上选取目标点位放样，手簿显示坐标、方位与距离，无需提前提取坐标，完成工地点位放线作业。\"},{\"id\":\"7656f58f6accdbf70021023577434562\",\"title\":\"千寻仪器AR实景点放样\",\"brand\":\"千寻\",\"model\":\"\",\"tags\":\"\",\"intro\":\"千寻 AR 实景点放样，依托测呗 APP，将设计点位叠加在实景画面，配合千寻厘米级星地增强定位，屏幕直观指引方向，现场快速找到放样点打桩，降低识图难度。\"}]}",
+      "input_sha256": "1568ce2b656e75fb4189a9e4020e816d000dec98f169415e330d1fa078abb9b0",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 772,
+      "completion_tokens": 74,
+      "latency_ms": 2387,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.001068,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 3,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0,
+        "precision": 0,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "end_to_end": {
+        "recall": 0,
+        "precision": 0,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 2387,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  }
+}

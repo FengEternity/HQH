@@ -1,0 +1,202 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q082",
+  "query": "图纸上的坐标和仪器测出来的不一致怎么办？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "proposed_ids": [
+      "025756256acc580f00a3e13243cce5c8"
+    ],
+    "accepted_ids": [
+      "025756256acc580f00a3e13243cce5c8"
+    ],
+    "latency_ms": 11150,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 8,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 357,
+        "completion_tokens": 415,
+        "latency_ms": 5299,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "The user is asking about a measurement instrument issue: \"图纸上的坐标和仪器测出来的不一致怎么办？\" (What to do when the coordinates on the drawing don't match those measured by the instrument?)\n\nI need to rewrite this into shorter queries and call find_videos multiple times. The find_videos tool only matches if the entire normalized query appears continuously in the video transcript.\n\nLet me break this down into shorter phrases:\n- 坐标不一致 (coordinate mismatch)\n- 图纸坐标 (drawing coordinates)\n- 坐标设置 (coordinate setting)\n- 坐标校准 (coordinate calibration)\n- 坐标转换 (coordinate conversion)\n- 坐标系 (coordinate system)\n- 仪器坐标 (instrument coordinates)\n\nLet me start with several independent queries. Since these are independent, I can call them all in the same block.\n\nLet me think about what relevant concepts might be:\n1. 坐标不一致 - coordinate mismatch\n2. 图纸坐标 - drawing coordinates\n3. 坐标校准 - coordinate calibration\n4. 坐标系设置 - coordinate system setting\n5. 坐标转换 - coordinate conversion\n6. 坐标偏移 - coordinate offset\n7. 仪器对点 - instrument centering/pointing\n8. 坐标输入 - coordinate input\n\nLet me make multiple calls in one block. I'll try several short"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 663,
+        "completion_tokens": 474,
+        "latency_ms": 5851,
+        "response_model": "hy3",
+        "content": "[\"025756256acc580f00a3e13243cce5c8\"]",
+        "reasoning_content": "用户原问题：\"图纸上的坐标和仪器测出来的不一致怎么办？\"\n\n我改写了几个短词去调用 find_videos：\n1. \"坐标不一致\" -> 空\n2. \"图纸坐标\" -> 返回了 id 为 \"025756256acc580f00a3e13243cce5c8\" 的卡片，标题\"司南仪器CAD底图矫正\"，摘要说底图矫正，把图纸坐标转为工程施工坐标系等。这个和\"图纸上的坐标和仪器测出来的不一致\"非常相关，因为底图矫正就是解决图纸坐标和实地测量坐标不一致的问题。\n3. \"坐标校准\" -> 空（次数用尽前没返回？不对，看返回：第三个调用返回空数组，第四个\"坐标转换\"返回 budget_exhausted，说明我只成功执行了前三个？等等，看返回顺序：\n- 第一个：[] \n- 第二个：有卡片\n- 第三个：[]\n- 第四个到第八个：budget_exhausted\n\n实际上，用户说“找齐或次数用尽后，最后一轮只输出一个 JSON 数组”。我调用了8次，但系统只允许3次有效调用（前三个有返回，后五个 budget_exhausted）。实际上工具调用次数上限似乎是3次？看返回：前三个执行了（第一个空，第二个有，第三个空），第四个开始 exhausted。所以次数用尽了。\n\n现在需要最后一轮只输出一个 JSON 数组，元素是我认定相关的视频 id。\n来自本轮 find_videos 返回的卡片：只有第二个调用返回了卡片，id 是 \"025756256acc580f00a3e13243cce5c8\"。\n这个视频是关于CAD底图矫正，将图纸坐标转为实地坐标，正好对应“图纸上的坐标和仪器测出来的不一致”的问题（通过矫正底图来解决不一致）。\n\n所以相关视频 id 就是 \"025756256acc580f00a3e13243cce5c8\"。\n\n输出格式：JSON 数组，例如 [\"025756256acc580f00a3e13243cce5c8\"]\n\n不要闲聊。只输出这个数组。"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": true,
+    "llm_status": "OK",
+    "candidate_ids": [
+      "025756256acc580f00a3e13243cce5c8"
+    ],
+    "order": [
+      "025756256acc580f00a3e13243cce5c8"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.16666666666666666,
+        "precision": 1,
+        "ndcg": 0.5030904516575293,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.16666666666666666,
+        "precision": 1,
+        "ndcg": 0.5030904516575293,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 11150,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "025756256acc580f00a3e13243cce5c8"
+    ],
+    "input_sha256": "1bdf51cbeecbaabd39e650be3887c1c941a32f0389eef3794b1114b4a9b908a7",
+    "order": [
+      "025756256acc580f00a3e13243cce5c8"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.16666666666666666,
+        "precision": 1,
+        "ndcg": 0.5030904516575293,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.16666666666666666,
+        "precision": 1,
+        "ndcg": 0.5030904516575293,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 2397,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "025756256acc580f00a3e13243cce5c8"
+    ],
+    "input_sha256": "1bdf51cbeecbaabd39e650be3887c1c941a32f0389eef3794b1114b4a9b908a7",
+    "order": [
+      "025756256acc580f00a3e13243cce5c8"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.16666666666666666,
+        "precision": 1,
+        "ndcg": 0.5030904516575293,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.16666666666666666,
+        "precision": 1,
+        "ndcg": 0.5030904516575293,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 11150,
+      "rank_ms": 2397,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q082",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

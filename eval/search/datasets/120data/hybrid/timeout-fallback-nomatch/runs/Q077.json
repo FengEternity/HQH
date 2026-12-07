@@ -1,0 +1,61 @@
+{
+  "query_id": "Q077",
+  "reason": "OK_EMPTY",
+  "trigger": "none",
+  "triggered": false,
+  "other_reason": "",
+  "control_top15": [
+    {
+      "video_id": "345cf9926aafabaf00b5db7200724293",
+      "title": "千寻仪器线测量"
+    },
+    {
+      "video_id": "37138adf6aa90299023589e72b18c17b",
+      "title": "司南线测量"
+    },
+    {
+      "video_id": "2612439e6aa14a4e0288f6ab1749272b",
+      "title": "南方线测量"
+    }
+  ],
+  "experiment_top15": [
+    {
+      "video_id": "345cf9926aafabaf00b5db7200724293",
+      "title": "千寻仪器线测量"
+    },
+    {
+      "video_id": "37138adf6aa90299023589e72b18c17b",
+      "title": "司南线测量"
+    },
+    {
+      "video_id": "2612439e6aa14a4e0288f6ab1749272b",
+      "title": "南方线测量"
+    }
+  ],
+  "empty_to_nonempty": false,
+  "added_to_nonempty": [],
+  "first_changed": false,
+  "fallback_ids": [],
+  "tool_queries": [
+    {
+      "query": "全站仪导线测量",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "导线测量",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "全站仪",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "导线",
+      "executed": false,
+      "video_ids": []
+    }
+  ]
+}

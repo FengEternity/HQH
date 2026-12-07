@@ -1,0 +1,30 @@
+{
+  "status": "OK",
+  "reason": "",
+  "ratings": {
+    "345cf9926ab495c20137a840277ddf80": "DIRECT",
+    "345cf9926ab499a601386c5d0996556d": "DIRECT",
+    "5ff1e8726ac700340109e2d6330baad3": "DIRECT",
+    "650815a96ab798ef00fd62ef044df5ff": "WEAK",
+    "7656f58f6ac9e03a0000d559784db0f3": "DIRECT",
+    "f12163ca6ac7012700f720907041fafb": "DIRECT",
+    "f12163ca6ac7120d00f879771953fe9a": "PARTIAL",
+    "ff49d0d36acf527c0087881c001401ef": "WEAK"
+  },
+  "order": [
+    "345cf9926ab495c20137a840277ddf80",
+    "345cf9926ab499a601386c5d0996556d",
+    "5ff1e8726ac700340109e2d6330baad3",
+    "7656f58f6ac9e03a0000d559784db0f3",
+    "f12163ca6ac7012700f720907041fafb",
+    "f12163ca6ac7120d00f879771953fe9a",
+    "650815a96ab798ef00fd62ef044df5ff",
+    "ff49d0d36acf527c0087881c001401ef"
+  ],
+  "ratings_available": true,
+  "input_sha256": "fca490a9161ec1bb5ff679251d95dcb39da2572b195e4f91495b9d94174224c9",
+  "request_id": "c412d18b-d81f-4d91-8b02-f142502fa1d4",
+  "prompt_tokens": 1228,
+  "completion_tokens": 183,
+  "reused": false
+}

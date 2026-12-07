@@ -1,0 +1,30 @@
+{
+  "no_match": {
+    "queries": 12,
+    "timeouts": 0,
+    "timeouts_with_cards": 0,
+    "fallback_triggered": 0,
+    "empty_to_nonempty": 0,
+    "gained_relevant": 0,
+    "displaced_relevant": 0,
+    "new_unlabeled": 0
+  },
+  "yes": {
+    "queries": 8,
+    "timeouts": 5,
+    "timeouts_with_cards": 5,
+    "fallback_triggered": 5,
+    "empty_to_nonempty": 1,
+    "gained_relevant": 4,
+    "displaced_relevant": 0,
+    "new_unlabeled": 5
+  },
+  "list_price_cny": 0.06643500000000001,
+  "cost_is_bill": false,
+  "historical_positive_held_out": [
+    "Q084",
+    "Q093",
+    "Q043",
+    "Q075"
+  ]
+}

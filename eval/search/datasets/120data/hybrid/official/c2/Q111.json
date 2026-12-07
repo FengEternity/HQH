@@ -1,0 +1,110 @@
+{
+  "complete": true,
+  "arm": "C2",
+  "query_id": "Q111",
+  "query": "想知道边坡的坡度，需要采集哪些位置的数据？",
+  "expected_match": "Yes",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "endpoint": "https://api.siliconflow.cn/v1/rerank",
+  "candidate_ids": [
+    "70d1f9116af116e2002d560f2fdb0f70"
+  ],
+  "candidate_documents": [
+    "标题：南方仪器坡度计算\n品牌：南方\n型号：\n标签：\n简介：南方这期讲解RTK坡度计算。先连机固定，点测量采坡底和坡顶并居中气泡。再进坡度计算，库选两点，得出高差、平面距离与坡度。"
+  ],
+  "metadata_source": "fixed_b_same_pool_user_message",
+  "input_sha256": "05ad779ad964e0bc477e2af742c82cb219bee82f7f486ee90a6186d5fc466c4b",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "request_body": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "query": "想知道边坡的坡度，需要采集哪些位置的数据？",
+    "documents": [
+      "标题：南方仪器坡度计算\n品牌：南方\n型号：\n标签：\n简介：南方这期讲解RTK坡度计算。先连机固定，点测量采坡底和坡顶并居中气泡。再进坡度计算，库选两点，得出高差、平面距离与坡度。"
+    ],
+    "top_n": 1,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a1efa3f6d8739e8cba93f3ddc4ca69",
+    "results": [
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.01304696500301361
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 90,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 90,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "relevance_scores": [
+    {
+      "index": 0,
+      "video_id": "70d1f9116af116e2002d560f2fdb0f70",
+      "relevance_score": 0.01304696500301361
+    }
+  ],
+  "final_order": [
+    "70d1f9116af116e2002d560f2fdb0f70"
+  ],
+  "request_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "http_status": 200,
+      "latency_ms": 98,
+      "request_id": "ti_qi3hkvtxdjq7ieey58",
+      "error": ""
+    }
+  ],
+  "request_latency_ms": 98,
+  "input_tokens": 90,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 90,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_qi3hkvtxdjq7ieey58",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "abort": false,
+  "status": "OK",
+  "failure_reason": "",
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 1,
+    "precision_defined": true,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": 1,
+      "precision": 1,
+      "ndcg": 1,
+      "hit_at_1": 1
+    },
+    "end_to_end": {
+      "recall": 1,
+      "precision": 1,
+      "ndcg": 1,
+      "hit_at_1": 1
+    },
+    "empty_status": "HAS_RESULTS"
+  }
+}

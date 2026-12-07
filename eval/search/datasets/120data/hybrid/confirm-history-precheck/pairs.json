@@ -1,0 +1,103 @@
+{
+  "label": "确认请求缩短预检",
+  "model_calls_sent": 0,
+  "cloud_reads": 0,
+  "pairable_runs": 0,
+  "pairable_queries": [],
+  "q075_pairable": false,
+  "other_control_queries": 0,
+  "next_round_request_cap": 0,
+  "embedding_calls": 0,
+  "reranker_calls": 0,
+  "recall_reruns": 0,
+  "list_price_cny": null,
+  "cost_note": "没有可发送的确认请求，费用未知，不是账单。",
+  "blocked_because": "确认请求 messages 和 toCard 卡片载荷都没有保存。只有视频 id，不能代填后称为原请求。",
+  "planned_body_difference": {
+    "same": ["model", "stream", "tools", "tool_choice", "timeout_remaining_ms", "card_fields", "card_order"],
+    "control_only": ["assistant.tool_calls", "role_tool_responses"],
+    "experiment_only": ["short_history_of_user_query_plus_returned_cards"]
+  },
+  "runs": [
+    {
+      "query_id": "Q075",
+      "round": 1,
+      "entered_confirmation": true,
+      "remaining_ms": 14538,
+      "outcome": "TIMEOUT",
+      "pairable": false,
+      "reason": "进入了选片，目标卡片 id 已返回，但没有原请求体和卡片载荷。"
+    },
+    {
+      "query_id": "Q075",
+      "round": 2,
+      "entered_confirmation": true,
+      "remaining_ms": 16419,
+      "outcome": "TIMEOUT",
+      "pairable": false,
+      "reason": "同一次查询的另一次运行。同样没有原请求体和卡片载荷。"
+    },
+    {
+      "query_id": "Q084",
+      "round": 1,
+      "entered_confirmation": true,
+      "remaining_ms": 9917,
+      "outcome": "TIMEOUT",
+      "pairable": false,
+      "reason": "相关卡片 id 已返回，第 4 个工具词未执行。请求体和卡片载荷缺失。"
+    },
+    {
+      "query_id": "Q084",
+      "round": 2,
+      "entered_confirmation": true,
+      "remaining_ms": 6495,
+      "outcome": "TIMEOUT",
+      "pairable": false,
+      "reason": "相关卡片 id 已返回，第 4 个工具词未执行。请求体和卡片载荷缺失。"
+    },
+    {
+      "query_id": "Q084",
+      "round": "official",
+      "entered_confirmation": true,
+      "outcome": "OK_EMPTY",
+      "pairable": false,
+      "reason": "数据导出排第 4 且未执行，排除出本次确认实验。"
+    },
+    {
+      "query_id": "Q043",
+      "round": 2,
+      "entered_confirmation": true,
+      "remaining_ms": 13997,
+      "outcome": "OK_NONEMPTY",
+      "pairable": false,
+      "reason": "原先按时选中相关视频，可作对照类型，但请求体和卡片载荷缺失。"
+    },
+    {
+      "query_id": "Q043",
+      "round": 1,
+      "entered_confirmation": true,
+      "remaining_ms": 13464,
+      "outcome": "OK_EMPTY",
+      "pairable": false,
+      "reason": "已执行工具返回的卡片为空，不是有卡片但应返回空名单。"
+    },
+    {
+      "query_id": "Q093",
+      "round": 1,
+      "entered_confirmation": true,
+      "remaining_ms": 5516,
+      "outcome": "TIMEOUT",
+      "pairable": false,
+      "reason": "请求体和卡片载荷缺失。"
+    },
+    {
+      "query_id": "Q093",
+      "round": 2,
+      "entered_confirmation": true,
+      "remaining_ms": 12356,
+      "outcome": "TIMEOUT",
+      "pairable": false,
+      "reason": "请求体和卡片载荷缺失，且预先记录的目标不在已返回卡片里。"
+    }
+  ]
+}

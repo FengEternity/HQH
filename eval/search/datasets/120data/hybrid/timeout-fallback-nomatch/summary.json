@@ -1,0 +1,6 @@
+{
+  "model_calls_cap": 6,
+  "auto_retry": false,
+  "triggered_queries": 0,
+  "neither_triggered": true
+}

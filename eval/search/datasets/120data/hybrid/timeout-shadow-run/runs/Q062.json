@@ -1,0 +1,82 @@
+{
+  "query_id": "Q062",
+  "expected_match": "Yes",
+  "role": "window",
+  "reason": "TIMEOUT",
+  "bucket": "timeout_with_cards",
+  "judgeable": true,
+  "triggered": true,
+  "calls": [
+    {
+      "query": "司南设备连接",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "手簿连接",
+      "executed": true,
+      "video_ids": [
+        "345cf9926ab7981901c2db921d775eac"
+      ]
+    },
+    {
+      "query": "设备连接手簿",
+      "executed": true,
+      "video_ids": []
+    }
+  ],
+  "fallback_ids": [
+    "345cf9926ab7981901c2db921d775eac"
+  ],
+  "control_top15": [
+    "95a7b0886ac7035d00fcf0d4274f2d55",
+    "37138adf6aa904690235adc568efbd12",
+    "2612439e6aa91474033da2c867ee8bb2",
+    "025756256aca38fc001b486954fdf2ef",
+    "f12163ca6ac7021800f7337465f0c3eb",
+    "d32b92d06aa9034401f5445d7debc6eb",
+    "d32b92d06aa9016b01f5256220895aa6",
+    "d023402f6ac70595011a0f0c5114290c",
+    "d023402f6ac70b1e011ab6ac599bc59e"
+  ],
+  "shadow_top15": [
+    "345cf9926ab7981901c2db921d775eac",
+    "95a7b0886ac7035d00fcf0d4274f2d55",
+    "37138adf6aa904690235adc568efbd12",
+    "2612439e6aa91474033da2c867ee8bb2",
+    "025756256aca38fc001b486954fdf2ef",
+    "f12163ca6ac7021800f7337465f0c3eb",
+    "d32b92d06aa9034401f5445d7debc6eb",
+    "d32b92d06aa9016b01f5256220895aa6",
+    "d023402f6ac70595011a0f0c5114290c",
+    "d023402f6ac70b1e011ab6ac599bc59e"
+  ],
+  "control": {
+    "returned": 9,
+    "relevant": 3,
+    "unlabeled": 6,
+    "recall": 1,
+    "precision": 0.3333333333333333,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "shadow": {
+    "returned": 10,
+    "relevant": 3,
+    "unlabeled": 7,
+    "recall": 1,
+    "precision": 0.3,
+    "hit10": 1,
+    "first_relevant_rank": 2
+  },
+  "diff": {
+    "added_relevant": [],
+    "added_unlabeled": [
+      "345cf9926ab7981901c2db921d775eac"
+    ],
+    "displaced_relevant": []
+  },
+  "first_changed": true,
+  "empty_to_nonempty": false,
+  "model_calls_added_by_shadow": 0
+}

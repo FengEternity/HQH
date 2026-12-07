@@ -1,0 +1,117 @@
+{
+  "architecture": "C2",
+  "query_id": "Q026",
+  "query": "坡度计算",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 9731,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 7,
+      "duration_ms": 7
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 340,
+      "duration_ms": 340
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 340,
+      "end_ms": 340,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 3,
+      "end_ms": 9416,
+      "duration_ms": 9412
+    },
+    {
+      "name": "bge",
+      "start_ms": 9416,
+      "end_ms": 9731,
+      "duration_ms": 315
+    },
+    {
+      "name": "assembly",
+      "start_ms": 9731,
+      "end_ms": 9731,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [
+    "70d1f9116af116e2002d560f2fdb0f70"
+  ],
+  "rag_ids": [
+    "70d1f9116af116e2002d560f2fdb0f70"
+  ],
+  "llm_ids": [
+    "70d1f9116af116e2002d560f2fdb0f70"
+  ],
+  "pool_ids": [
+    "70d1f9116af116e2002d560f2fdb0f70"
+  ],
+  "order": [
+    "70d1f9116af116e2002d560f2fdb0f70"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 4,
+      "total": 4
+    },
+    "request_id": "b258b98f-69cd-4bc4-a112-4f097bed02b8",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "calls": [
+      {
+        "latency_ms": 3818,
+        "request_id": "096f201c-0545-41f4-a796-35c70028ff79",
+        "input_tokens": 349,
+        "output_tokens": 243,
+        "list_price_estimate_cny": 0.0013210000000000001,
+        "failure": ""
+      },
+      {
+        "latency_ms": 5587,
+        "request_id": "c5372f5e-5bd9-49fe-94f1-4ad21a23e592",
+        "input_tokens": 632,
+        "output_tokens": 290,
+        "list_price_estimate_cny": 0.001792,
+        "failure": ""
+      }
+    ]
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "70d1f9116af116e2002d560f2fdb0f70"
+    ],
+    "call_count": 1,
+    "request_id": "ti_tsep0o16e7g63mmdgw",
+    "input_tokens": 80,
+    "output_tokens": 0,
+    "list_price_cny": null,
+    "http_status": 200
+  },
+  "metrics": {
+    "recall_at_15": 1,
+    "precision_returned": 1,
+    "ndcg_at_15": 1,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

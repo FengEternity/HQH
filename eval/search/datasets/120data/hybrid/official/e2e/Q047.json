@@ -1,0 +1,203 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q047",
+  "query": "怎么测一条边线？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_EMPTY",
+    "ranked_by": "",
+    "proposed_ids": [],
+    "accepted_ids": [],
+    "latency_ms": 11284,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 3,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 353,
+        "completion_tokens": 241,
+        "latency_ms": 4068,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户问\"怎么测一条边线？\"，这是在问测量仪器如何测量一条边线。我需要把原句改写成更短的词来查找视频。\n\n\"怎么测一条边线\" 可以改写成：\n- \"边线测量\"\n- \"测边线\"\n- \"测量边线\"\n\n让我尝试几个查询。我应该把这些短查询多次调用 find_videos。\n\n可能的改写：\n- \"边线测量\"\n- \"测边线\"\n- \"测量边线\"\n\n让我先试几个。由于这些查询之间无依赖关系，我可以并行调用。\n\n实际上，我应该考虑这个仪器可能是某种测距仪、激光测量仪等。边线可能是边界线、边缘线。\n\n我先尝试几个短词：\n1. \"边线测量\"\n2. \"测边线\"\n3. \"测量边线\"\n\n这些都是独立的，可以一起调用"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 217,
+        "completion_tokens": 85,
+        "latency_ms": 3138,
+        "response_model": "hy3",
+        "content": "<tool_calls:6124c78e>\n<tool_call:6124c78e>find_videos<tool_sep:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n<arg_value:6124c78e>边线",
+        "reasoning_content": "没有找到任何视频。继续尝试其他改写。\n\n原句：怎么测一条边线？\n尝试更短或不同的词：\n- 边线\n- 测边\n- 单边测量\n- 边长\n- 测边长\n- 线条测量\n- 边线测\n\n让我多试几次。"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 241,
+        "completion_tokens": 99,
+        "latency_ms": 4077,
+        "response_model": "hy3",
+        "content": "[]",
+        "reasoning_content": "用户要求测量一条边线，我调用了三次find_videos：\n1. \"边线测量\" -> []\n2. \"测边线\" -> []\n3. \"测量边线\" -> []\n\n所有返回的卡片都是空的，没有找到任何视频。\n最后一轮只输出一个 JSON 数组，元素是我认定相关的视频 id。因为没有返回任何卡片，id必须来自本轮find_videos返回的卡片，没有卡片就没有id。\n\n所以应该是空数组。"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": false,
+    "llm_status": "OK_EMPTY",
+    "candidate_ids": [],
+    "order": [],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 0,
+      "precision_defined": false,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0,
+        "precision": null,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "end_to_end": {
+        "recall": 0,
+        "precision": null,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "empty_status": "EMPTY"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 11284,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "NO_CANDIDATES",
+    "reason": "NO_CANDIDATES",
+    "candidate_ids": [],
+    "input_sha256": "",
+    "order": [],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 0,
+      "precision_defined": false,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0,
+        "precision": null,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "end_to_end": {
+        "recall": 0,
+        "precision": null,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "empty_status": "EMPTY"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": true,
+    "status": "NO_CANDIDATES",
+    "reason": "NO_CANDIDATES",
+    "candidate_ids": [],
+    "input_sha256": "",
+    "order": [],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 0,
+      "precision_defined": false,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0,
+        "precision": null,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "end_to_end": {
+        "recall": 0,
+        "precision": null,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "empty_status": "EMPTY"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 11284,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q047",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

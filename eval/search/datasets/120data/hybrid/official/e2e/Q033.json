@@ -1,0 +1,208 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q033",
+  "query": "WiFi连接",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "proposed_ids": [
+      "95a7b0886ac6fcf300fc472c6ff9cf9f"
+    ],
+    "accepted_ids": [
+      "95a7b0886ac6fcf300fc472c6ff9cf9f"
+    ],
+    "latency_ms": 14492,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 4,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 349,
+        "completion_tokens": 309,
+        "latency_ms": 5201,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户想要找关于\"WiFi连接\"的讲解视频。我需要把原句改写成更短的词来多次调用find_videos。\n\n\"WiFi连接\"本身已经是一个比较短的词了。但用户原句可能是\"怎么连接WiFi\"之类的。我应该把\"WiFi连接\"作为查询。\n\n不过根据指示，我可以把原句收成更短的词多次查询。让我考虑相关的短查询词：\n- WiFi连接\n- WiFi设置\n- 无线连接\n- 网络设置\n\n但用户的原句是\"WiFi连接\"，这已经比较短了。我应该先查\"WiFi连接\"。\n\n让我直接查几个相关的短词，因为这些都是独立的调用，可以并行：\n- WiFi连接\n- WiFi设置\n- 无线WiFi\n- 网络连接\n\n实际上，我应该围绕\"WiFi连接\"这个核心概念展开多个短查询。指令说\"把原句改写成更短的词，多次调用find_videos\"。\n\n\"WiFi连接\"已经很短了。但可能还有相关的词：\n- WiFi连接\n- 连接WiFi\n- WiFi设置\n- 网络配置\n\n让我并行调用几个相关的短"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 623,
+        "completion_tokens": 988,
+        "latency_ms": 9291,
+        "response_model": "hy3",
+        "content": "[\"95a7b0886ac6fcf300fc472c6ff9cf9f\"]",
+        "reasoning_content": "用户原句是“WiFi连接”。\n我调用了 find_videos：\n1. \"WiFi连接\" -> 返回两个卡片：\n   - 95a7b0886ac6fcf300fc472c6ff9cf9f: 中海达仪器wifi连接\n   - c1dc89f26aa8fdd30319553f692b1e89: 中海达主机无线升级 (这个是关于无线升级，通过WiFi/蓝牙连接，但标题是无线升级，摘要提到WiFi连接主机。不过用户只说了“WiFi连接”，是否相关？第一个明显相关。第二个提到WiFi连接主机，但也算是WiFi连接相关的仪器操作？但用户原句“WiFi连接”，第一个视频直接就是WiFi连接。第二个是无线升级，但涉及WiFi连接。我应该判定相关的视频id。\n   其实第二个摘要说“通过 Hi‑Survey 手簿 WiFi / 蓝牙连接主机”，也包含了WiFi连接动作。但严格来说用户找的是“WiFi连接”讲解视频。第一个视频标题就是“中海达仪器wifi连接”，肯定相关。第二个是“中海达主机无线升级”，虽然提到WiFi，但核心是升级。为了准确，我可能只取第一个？或者两个都算？用户说“找已上架的讲解视频”，“认定相关的视频 id”。第一个直接匹配。第二个算不算讲解WiFi连接？它讲解的是无线升级，不是专门讲WiFi连接。但通常这种小程序里，如果讲升级用到了WiFi连接，可能也算相关？但更严谨的是只取直接相关的。或者看用户意图：“WiFi连接” -> 找讲解WiFi连接的视频。第一个就是。第二个是升级。\n   我再看返回：\n   1. 95a7b0886ac6fcf300fc472c6ff9cf9f - 中海达仪器wifi连接 -> 相关\n   2. c1dc89f26aa8fdd30319553f692b1e89 - 中海达主机无线升级 -> 可能不太相关，因为是升级。\n   但指令说“找齐或次数用尽后，最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。id 必须来自本轮 find_videos 返回的卡片”。\n   本轮 find_videos 返回的卡片只有第一个查询有结果，包含上述两个id。\n   我认定相关的：至少95a7...是相关的。c1dc...是否相关？用户原句“WiFi连接”。第二个视频摘要“通过 WiFi / 蓝牙连接主机”，算是涉及WiFi连接，但主主题是升级。如果我是讲解小程序，用户搜“WiFi连接”，视频“中海达仪器wifi连接”完美匹配。视频“中海达主机无线升级”可能不会被当作WiFi连接视频。我倾向于只选第一个。\n   但等一下，指令说“不要闲聊。找齐或次数用尽后，最后一轮只输出一个 JSON 数组”。次数用尽了（网络设置那次说budget_exhausted，但前面三次执行了）。所以最后一轮输出JSON数组。\n   数组元素：[\"95a7b0886ac6fcf300fc472c6ff9cf9f\"] 或者包含两个？\n   再读：“为一个测量仪器讲解小程序找已上架的讲解视频。用户原句可能不是视频里的写法。你可以把原句改写成更短的词，多次调用 find_videos。find_videos 只认整句连续出现”\n   用户原句“WiFi连接”。我改写了“WiFi连接”（本身短），“WiFi设置”，“无线连接”，“网络设置”。\n   返回中，WiFi连接找到了两个。其中第二个是“中海达主机无线升级”，这个不是讲WiFi连接，是讲升级，虽然用到了WiFi。通常检索系统返回了，但人判定相关性。我认为只有第一个是讲WiFi连接的。\n   所以输出：[\"95a7b0886ac6fcf300fc472c6ff9cf9f\"]\n   为了安全，也可以把第二个加进去？不，第二个标题是无线升级，tags是升级更新。明显不是WiFi连接讲解。只取第一个。\n\n   最后一轮只输出一个 JSON 数组。不要闲聊。\n   所以直接输出：\n   [\"95a7b0886ac6fcf300fc472c6ff9cf9f\"]\n   或者如果认为第二个也相关（因为提到了WiFi连接主机），但“认定相关”由我判定。我判定第一个。\n   确认格式：JSON数组。\n   [\"95a7b0886ac6fcf300fc472c6ff9cf9f\"]\n"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": true,
+    "llm_status": "OK",
+    "candidate_ids": [
+      "95a7b0886ac6fcf300fc472c6ff9cf9f",
+      "c1dc89f26aa8fdd30319553f692b1e89"
+    ],
+    "order": [
+      "95a7b0886ac6fcf300fc472c6ff9cf9f",
+      "c1dc89f26aa8fdd30319553f692b1e89"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 2,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.5,
+        "precision": 1,
+        "ndcg": 0.5486484523511332,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.5,
+        "precision": 1,
+        "ndcg": 0.5486484523511332,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 14492,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "95a7b0886ac6fcf300fc472c6ff9cf9f",
+      "c1dc89f26aa8fdd30319553f692b1e89"
+    ],
+    "input_sha256": "227f3b3830ba5b7be680dc3bd14d6419e7ba8d8c3a48d4a9d8fbb71b7acbca59",
+    "order": [
+      "95a7b0886ac6fcf300fc472c6ff9cf9f",
+      "c1dc89f26aa8fdd30319553f692b1e89"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 2,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.5,
+        "precision": 1,
+        "ndcg": 0.5486484523511332,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.5,
+        "precision": 1,
+        "ndcg": 0.5486484523511332,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 2161,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "95a7b0886ac6fcf300fc472c6ff9cf9f",
+      "c1dc89f26aa8fdd30319553f692b1e89"
+    ],
+    "input_sha256": "227f3b3830ba5b7be680dc3bd14d6419e7ba8d8c3a48d4a9d8fbb71b7acbca59",
+    "order": [
+      "95a7b0886ac6fcf300fc472c6ff9cf9f",
+      "c1dc89f26aa8fdd30319553f692b1e89"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 2,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.5,
+        "precision": 1,
+        "ndcg": 0.5486484523511332,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.5,
+        "precision": 1,
+        "ndcg": 0.5486484523511332,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 14492,
+      "rank_ms": 2161,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q033",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

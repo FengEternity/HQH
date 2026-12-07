@@ -1,0 +1,254 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q094",
+  "query": "主机和手簿已经连上，如何把新固件传给主机？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "proposed_ids": [
+      "345cf9926ab7981901c2db921d775eac",
+      "c1dc89f26aa8fdd30319553f692b1e89",
+      "d32b92d06aa919bb01f6c6fd55a066f8"
+    ],
+    "accepted_ids": [
+      "345cf9926ab7981901c2db921d775eac",
+      "c1dc89f26aa8fdd30319553f692b1e89",
+      "d32b92d06aa919bb01f6c6fd55a066f8"
+    ],
+    "latency_ms": 13224,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 4,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 363,
+        "completion_tokens": 282,
+        "latency_ms": 5072,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户问：主机和手簿已经连上，如何把新固件传给主机？\n\n我需要把这个查询改写成更短的词语，然后多次调用 find_videos 来查找相关视频。\n\n原句是\"主机和手簿已经连上，如何把新固件传给主机？\"\n\n我需要把它改写成短查询，比如：\n- \"固件传输\"\n- \"新固件\"\n- \"固件升级\"\n- \"主机固件\"\n- \"手簿连接\"\n\nfind_videos 只认整句连续出现，所以要短。\n\n让我想想这个测量仪器（RTK/GNSS）的语境。主机是GNSS接收机，手簿是控制器。固件传输可能是\"固件升级\"、\"固件更新\"、\"固件传输\"。\n\n让我先尝试几个短查询：\n- \"固件升级\"\n- \"固件更新\"\n- \"固件传输\"\n- \"主机固件\"\n\n这些可以并行调用，因为它们之间没有依赖关系。\n\n让我开始调用"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 1183,
+        "completion_tokens": 824,
+        "latency_ms": 8151,
+        "response_model": "hy3",
+        "content": "[\"345cf9926ab7981901c2db921d775eac\",\"c1dc89f26aa8fdd30319553f692b1e89\",\"d32b92d06aa919bb01f6c6fd55a066f8\"]",
+        "reasoning_content": "用户原句：\"主机和手簿已经连上，如何把新固件传给主机？\"\n\n意图：主机和手簿已连接，将新固件传输/升级到主机。\n关键词改写：\n- \"固件升级\" -> 返回了3个视频：南方主机有线升级(2612439e...), 千寻仪器主机固件无线升级(345cf992...), 中海达主机无线升级(c1dc89f2...)\n- \"固件更新\" -> 返回了2个视频：中海达主机固件有线升级(d32b92d0...), 司南主机无线升级(d32b92d0...)\n- \"固件传输\" -> 空\n- \"主机固件\" -> 次数耗尽，没执行\n\n我们找的是“主机和手簿已经连上，如何把新固件传给主机”。\n相关视频应该是讲连接手簿后传输/升级固件的。\n看返回的卡片：\n1. \"南方主机有线升级\" - USB连电脑，不是手簿连主机。摘要：\"USB 数据线连接电脑与主机\"，不相关。\n2. \"千寻仪器主机固件无线升级\" - \"主机与手簿连接后，系统自动下载安装包...\" 相关！id: 345cf9926ab7981901c2db921d775eac\n3. \"中海达主机无线升级\" - \"通过 Hi‑Survey 手簿 WiFi / 蓝牙连接主机，在线检测并更新固件\" 相关！id: c1dc89f26aa8fdd30319553f692b1e89\n4. \"中海达主机固件有线升级\" - USB连电脑，不相关。\n5. \"司南主机无线升级\" - \"手簿测量大师蓝牙连接主机，联网下载固件包无线推送升级\" 相关！id: d32b92d06aa919bb01f6c6fd55a066f8\n\n用户问的是\"主机和手簿已经连上，如何把新固件传给主机\"，也就是手簿连主机后传固件。无线升级（手簿连接）相关的就是那三个无线升级（手簿参与）的视频。\n南方和中海达的有线升级是连电脑，不符合\"主机和手簿已经连上\"的前提（虽然用户可能用手簿当通道，但摘要明确说是电脑）。\n\n但是，我们需要确认\"传给主机\"是否包括手簿直接推送。千寻、中海达无线、司南无线都是手簿连接后升级。\n所以相关id:\n345cf9926ab7981901c2db921d775eac\nc1dc89f26aa8fdd30319553f692b1e89\nd32b92d06aa919bb01f6c6fd55a066f8\n\n最后一轮只输出JSON数组。\n[\"345cf9926ab7981901c2db921d775eac\",\"c1dc89f26aa8fdd30319553f692b1e89\",\"d32b92d06aa919bb01f6c6fd55a066f8\"]\n\n检查要求：\"最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。id 必须来自本轮 find_videos 返回的卡片，不要自己编。\"\n\n没错，这三个都来自返回的卡片，并且符合手簿连主机传固件的情境。\n\n南方有线是连电脑，不符合\"主机和手簿连上\"。\n中海达有线也是连电脑。\n\n所以选这三个无线的。\n\n输出JSON数组。不要闲聊。"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": true,
+    "llm_status": "OK",
+    "candidate_ids": [
+      "345cf9926ab7981901c2db921d775eac",
+      "c1dc89f26aa8fdd30319553f692b1e89",
+      "d32b92d06aa919bb01f6c6fd55a066f8"
+    ],
+    "order": [
+      "345cf9926ab7981901c2db921d775eac",
+      "c1dc89f26aa8fdd30319553f692b1e89",
+      "d32b92d06aa919bb01f6c6fd55a066f8"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 3,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 13224,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "NO_CANDIDATES",
+    "reason": "NO_CANDIDATES",
+    "candidate_ids": [],
+    "input_sha256": "",
+    "order": [],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 0,
+      "precision_defined": false,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0,
+        "precision": null,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "end_to_end": {
+        "recall": 0,
+        "precision": null,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "empty_status": "EMPTY"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": false,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "345cf9926ab7981901c2db921d775eac",
+      "c1dc89f26aa8fdd30319553f692b1e89",
+      "d32b92d06aa919bb01f6c6fd55a066f8"
+    ],
+    "input_sha256": "ef7202aa27687af31891a7612fc77c57cb3c418ff12cd807fdd02a7f3e7b1595",
+    "order": [
+      "345cf9926ab7981901c2db921d775eac",
+      "c1dc89f26aa8fdd30319553f692b1e89",
+      "d32b92d06aa919bb01f6c6fd55a066f8"
+    ],
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "345cf9926ab7981901c2db921d775eac": "DIRECT",
+        "c1dc89f26aa8fdd30319553f692b1e89": "HIGH",
+        "d32b92d06aa919bb01f6c6fd55a066f8": "HIGH"
+      },
+      "parsed_ratings": {
+        "345cf9926ab7981901c2db921d775eac": "DIRECT",
+        "c1dc89f26aa8fdd30319553f692b1e89": "HIGH",
+        "d32b92d06aa919bb01f6c6fd55a066f8": "HIGH"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "345cf9926ab7981901c2db921d775eac",
+        "c1dc89f26aa8fdd30319553f692b1e89",
+        "d32b92d06aa919bb01f6c6fd55a066f8"
+      ],
+      "raw_content": "{\"ratings\": {\"345cf9926ab7981901c2db921d775eac\": \"DIRECT\", \"c1dc89f26aa8fdd30319553f692b1e89\": \"HIGH\", \"d32b92d06aa919bb01f6c6fd55a066f8\": \"HIGH\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"主机和手簿已经连上，如何把新固件传给主机？\",\"candidates\":[{\"id\":\"345cf9926ab7981901c2db921d775eac\",\"title\":\"千寻仪器主机固件无线升级\",\"brand\":\"千寻\",\"model\":\"\",\"tags\":\"\",\"intro\":\"千寻仪器本期教大家如何通过无线模式升级主机固件。主机与手簿连接后，系统自动下载安装包，下载成功弹窗提示，点击确认。重启主机后，指示灯蓝绿闪烁表示升级中，提示音响起即升级完成。\"},{\"id\":\"c1dc89f26aa8fdd30319553f692b1e89\",\"title\":\"中海达主机无线升级\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"升级更新\",\"intro\":\"中海达 RTK 主机无线固件升级，通过 Hi‑Survey 手簿 WiFi / 蓝牙连接主机，在线检测并更新固件，无需数据线，现场即可完成版本迭代，优化仪器性能。\"},{\"id\":\"d32b92d06aa919bb01f6c6fd55a066f8\",\"title\":\"司南主机无线升级\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"数据传输\",\"intro\":\"司南 RTK 主机固件无线升级，手簿测量大师蓝牙连接主机，联网下载固件包无线推送升级，主机自动重启，无需数据线，野外可更新接收机固件。\"}]}",
+      "input_sha256": "ef7202aa27687af31891a7612fc77c57cb3c418ff12cd807fdd02a7f3e7b1595",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 781,
+      "completion_tokens": 78,
+      "latency_ms": 2415,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.001093,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 3,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 13224,
+      "rank_ms": 2415,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q094",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

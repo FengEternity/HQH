@@ -1,0 +1,129 @@
+{
+  "architecture": "C1",
+  "query_id": "Q001",
+  "query": "RTK新建项目",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 15331,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 5,
+      "duration_ms": 5
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 219,
+      "duration_ms": 218
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 219,
+      "end_ms": 219,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 3,
+      "end_ms": 12826,
+      "duration_ms": 12823
+    },
+    {
+      "name": "rerank_v21",
+      "start_ms": 12826,
+      "end_ms": 15331,
+      "duration_ms": 2505
+    },
+    {
+      "name": "assembly",
+      "start_ms": 15331,
+      "end_ms": 15331,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [
+    "2f65da756aec4e0c00bd5af3460accd4",
+    "2612439e6aa0d5df027dabba60e15ed6"
+  ],
+  "rag_ids": [
+    "2f65da756aec4e0c00bd5af3460accd4",
+    "650815a96aafa5e500701ad512cf3789",
+    "2612439e6aa0d5df027dabba60e15ed6",
+    "ff49d0d36acdd6c5006156bd2b258871"
+  ],
+  "llm_ids": [
+    "2612439e6aa0d5df027dabba60e15ed6",
+    "2f65da756aec4e0c00bd5af3460accd4",
+    "650815a96aafa5e500701ad512cf3789",
+    "ff49d0d36acdd6c5006156bd2b258871"
+  ],
+  "pool_ids": [
+    "2612439e6aa0d5df027dabba60e15ed6",
+    "2f65da756aec4e0c00bd5af3460accd4",
+    "650815a96aafa5e500701ad512cf3789",
+    "ff49d0d36acdd6c5006156bd2b258871"
+  ],
+  "order": [
+    "2612439e6aa0d5df027dabba60e15ed6",
+    "2f65da756aec4e0c00bd5af3460accd4",
+    "650815a96aafa5e500701ad512cf3789",
+    "ff49d0d36acdd6c5006156bd2b258871"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 5,
+      "total": 5
+    },
+    "request_id": "f8688d7e-63ff-46b0-85ab-ad665a96306e",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "calls": [
+      {
+        "latency_ms": 4697,
+        "request_id": "e14e7718-e36c-4bbb-82b1-987f8b54e742",
+        "input_tokens": 351,
+        "output_tokens": 210,
+        "list_price_estimate_cny": 0.001191,
+        "failure": ""
+      },
+      {
+        "latency_ms": 8120,
+        "request_id": "e24ec6db-6bba-4a8f-8d50-f5fee8ee7615",
+        "input_tokens": 1344,
+        "output_tokens": 621,
+        "list_price_estimate_cny": 0.003828,
+        "failure": ""
+      }
+    ]
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "2f65da756aec4e0c00bd5af3460accd4",
+      "650815a96aafa5e500701ad512cf3789",
+      "ff49d0d36acdd6c5006156bd2b258871"
+    ],
+    "call_count": 1,
+    "request_id": "c857603d-c7a1-4291-aadf-804ea7d3c432"
+  },
+  "metrics": {
+    "recall_at_15": 1,
+    "precision_returned": 1,
+    "ndcg_at_15": 1,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

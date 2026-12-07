@@ -1,0 +1,132 @@
+{
+  "complete": true,
+  "layer": "fixed-keyword-rag",
+  "query_id": "Q027",
+  "query": "CAD绘图",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "candidate_ids": [
+    "f12163ca6ac7120d00f879771953fe9a"
+  ],
+  "input_sha256": "50656e70ab4d3c36ed8503bb6e51bc92960e7b8feb72b8666ea9748af8be30e3",
+  "historical_dual_lane_rrf": {
+    "kind": "historical-dual-lane-rrf",
+    "not_group_a": true,
+    "order": [
+      "f12163ca6ac7120d00f879771953fe9a"
+    ],
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": null,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "f12163ca6ac7120d00f879771953fe9a"
+    ],
+    "candidate_ids": [
+      "f12163ca6ac7120d00f879771953fe9a"
+    ],
+    "input_sha256": "50656e70ab4d3c36ed8503bb6e51bc92960e7b8feb72b8666ea9748af8be30e3",
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "f12163ca6ac7120d00f879771953fe9a": "DIRECT"
+      },
+      "parsed_ratings": {
+        "f12163ca6ac7120d00f879771953fe9a": "DIRECT"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "f12163ca6ac7120d00f879771953fe9a"
+      ],
+      "raw_content": "{\"ratings\": {\"f12163ca6ac7120d00f879771953fe9a\": \"DIRECT\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"CAD绘图\",\"candidates\":[{\"id\":\"f12163ca6ac7120d00f879771953fe9a\",\"title\":\"司南仪器CAD绘图\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"\",\"intro\":\"司南测量软件支持现场 CAD 绘图，可直接采集地形点、线、面要素，实时生成图形，同步保存坐标数据，外业现场快速完成草图绘制，提升测绘成图效率。\"}]}",
+      "input_sha256": "50656e70ab4d3c36ed8503bb6e51bc92960e7b8feb72b8666ea9748af8be30e3",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 571,
+      "completion_tokens": 28,
+      "latency_ms": 1838,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.000683,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 1838,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  }
+}

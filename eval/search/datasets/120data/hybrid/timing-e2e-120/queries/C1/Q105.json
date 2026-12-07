@@ -1,0 +1,109 @@
+{
+  "architecture": "C1",
+  "query_id": "Q105",
+  "query": "不想一直手动点采集，能不能按时间间隔自动记录？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 19979,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 6,
+      "duration_ms": 6
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 377,
+      "duration_ms": 377
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 377,
+      "end_ms": 377,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 4,
+      "end_ms": 18199,
+      "duration_ms": 18195
+    },
+    {
+      "name": "rerank_v21",
+      "start_ms": 18199,
+      "end_ms": 19979,
+      "duration_ms": 1780
+    },
+    {
+      "name": "assembly",
+      "start_ms": 19979,
+      "end_ms": 19979,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [],
+  "llm_ids": [
+    "d023402f6ac70b1e011ab6ac599bc59e"
+  ],
+  "pool_ids": [
+    "d023402f6ac70b1e011ab6ac599bc59e"
+  ],
+  "order": [
+    "d023402f6ac70b1e011ab6ac599bc59e"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 14,
+      "total": 14
+    },
+    "request_id": "268818c9-090d-4654-99cd-1deea9f3ff53",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "calls": [
+      {
+        "latency_ms": 5144,
+        "request_id": "b61fa762-9931-4a7c-a3a8-ec8c233d0f47",
+        "input_tokens": 359,
+        "output_tokens": 202,
+        "list_price_estimate_cny": 0.001167,
+        "failure": ""
+      },
+      {
+        "latency_ms": 13045,
+        "request_id": "697d26ad-f9f4-43ac-864f-90f4b30353cf",
+        "input_tokens": 777,
+        "output_tokens": 748,
+        "list_price_estimate_cny": 0.0037689999999999998,
+        "failure": ""
+      }
+    ]
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "d023402f6ac70b1e011ab6ac599bc59e"
+    ],
+    "call_count": 1,
+    "request_id": "74f4e896-4966-49d6-a2f1-40bf9544a76a"
+  },
+  "metrics": {
+    "recall_at_15": 1,
+    "precision_returned": 1,
+    "ndcg_at_15": 1,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

@@ -1,0 +1,121 @@
+{
+  "architecture": "C2",
+  "query_id": "Q070",
+  "query": "怎么让仪器自动采点？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 20603,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 9,
+      "duration_ms": 9
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 377,
+      "duration_ms": 377
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 377,
+      "end_ms": 377,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 6,
+      "end_ms": 20025,
+      "duration_ms": 20019
+    },
+    {
+      "name": "bge",
+      "start_ms": 20025,
+      "end_ms": 20603,
+      "duration_ms": 577
+    },
+    {
+      "name": "assembly",
+      "start_ms": 20603,
+      "end_ms": 20603,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "d023402f6ac70b1e011ab6ac599bc59e"
+  ],
+  "llm_ids": [],
+  "pool_ids": [
+    "d023402f6ac70b1e011ab6ac599bc59e"
+  ],
+  "order": [
+    "d023402f6ac70b1e011ab6ac599bc59e"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 8,
+      "total": 8
+    },
+    "request_id": "a3180ec6-f102-44a2-88b0-495653d20489",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "FAILED",
+    "reason": "TIMEOUT",
+    "ranked_by": "",
+    "calls": [
+      {
+        "latency_ms": 4199,
+        "request_id": "0be6b2be-92dd-42c4-aa13-6e7c53fe0244",
+        "input_tokens": 354,
+        "output_tokens": 168,
+        "list_price_estimate_cny": 0.001026,
+        "failure": ""
+      },
+      {
+        "latency_ms": 2654,
+        "request_id": "b0c483b5-b63d-4a2c-b4a7-9788f25032f1",
+        "input_tokens": 418,
+        "output_tokens": 81,
+        "list_price_estimate_cny": 0.000742,
+        "failure": ""
+      },
+      {
+        "latency_ms": 13155,
+        "request_id": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "list_price_estimate_cny": null,
+        "failure": "TIMEOUT"
+      }
+    ]
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "d023402f6ac70b1e011ab6ac599bc59e"
+    ],
+    "call_count": 1,
+    "request_id": "ti_fwq3ewv99y2if37h67",
+    "input_tokens": 85,
+    "output_tokens": 0,
+    "list_price_cny": null,
+    "http_status": 200
+  },
+  "metrics": {
+    "recall_at_15": 1,
+    "precision_returned": 1,
+    "ndcg_at_15": 1,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "timeout"
+}

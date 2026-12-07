@@ -1,0 +1,569 @@
+[
+  {
+    "name": "正常返回",
+    "query_id": "正常返回",
+    "expected_match": "Yes",
+    "role": "simulation",
+    "reason": "OK_NONEMPTY",
+    "bucket": "legal_nonempty",
+    "judgeable": true,
+    "triggered": false,
+    "calls": [
+      {
+        "query": "甲",
+        "executed": true,
+        "video_ids": [
+          "rel",
+          "plain"
+        ]
+      },
+      {
+        "query": "乙",
+        "executed": true,
+        "video_ids": [
+          "other"
+        ]
+      },
+      {
+        "query": "丙",
+        "executed": true,
+        "video_ids": []
+      }
+    ],
+    "fallback_ids": [],
+    "control_top15": [
+      "kw",
+      "rel",
+      "vec"
+    ],
+    "shadow_top15": [
+      "kw",
+      "rel",
+      "vec"
+    ],
+    "control": {
+      "returned": 3,
+      "relevant": 2,
+      "unlabeled": 1,
+      "recall": 0.6666666666666666,
+      "precision": 0.6666666666666666,
+      "hit10": 1,
+      "first_relevant_rank": 2
+    },
+    "shadow": {
+      "returned": 3,
+      "relevant": 2,
+      "unlabeled": 1,
+      "recall": 0.6666666666666666,
+      "precision": 0.6666666666666666,
+      "hit10": 1,
+      "first_relevant_rank": 2
+    },
+    "diff": {
+      "added_relevant": [],
+      "added_unlabeled": [],
+      "displaced_relevant": []
+    },
+    "first_changed": false,
+    "empty_to_nonempty": false,
+    "model_calls_added_by_shadow": 0
+  },
+  {
+    "name": "合法空名单",
+    "query_id": "合法空名单",
+    "expected_match": "Yes",
+    "role": "simulation",
+    "reason": "OK_EMPTY",
+    "bucket": "legal_empty",
+    "judgeable": true,
+    "triggered": false,
+    "calls": [
+      {
+        "query": "甲",
+        "executed": true,
+        "video_ids": [
+          "rel",
+          "plain"
+        ]
+      },
+      {
+        "query": "乙",
+        "executed": true,
+        "video_ids": [
+          "other"
+        ]
+      },
+      {
+        "query": "丙",
+        "executed": true,
+        "video_ids": []
+      }
+    ],
+    "fallback_ids": [],
+    "control_top15": [],
+    "shadow_top15": [],
+    "control": {
+      "returned": 0,
+      "relevant": 0,
+      "unlabeled": 0,
+      "recall": 0,
+      "precision": null,
+      "hit10": 0,
+      "first_relevant_rank": null
+    },
+    "shadow": {
+      "returned": 0,
+      "relevant": 0,
+      "unlabeled": 0,
+      "recall": 0,
+      "precision": null,
+      "hit10": 0,
+      "first_relevant_rank": null
+    },
+    "diff": {
+      "added_relevant": [],
+      "added_unlabeled": [],
+      "displaced_relevant": []
+    },
+    "first_changed": false,
+    "empty_to_nonempty": false,
+    "model_calls_added_by_shadow": 0
+  },
+  {
+    "name": "确认超时有卡片",
+    "query_id": "确认超时有卡片",
+    "expected_match": "Yes",
+    "role": "simulation",
+    "reason": "TIMEOUT",
+    "bucket": "timeout_with_cards",
+    "judgeable": true,
+    "triggered": true,
+    "calls": [
+      {
+        "query": "甲",
+        "executed": true,
+        "video_ids": [
+          "rel",
+          "plain"
+        ]
+      },
+      {
+        "query": "乙",
+        "executed": true,
+        "video_ids": [
+          "other"
+        ]
+      },
+      {
+        "query": "丙",
+        "executed": true,
+        "video_ids": []
+      }
+    ],
+    "fallback_ids": [
+      "rel",
+      "other",
+      "plain"
+    ],
+    "control_top15": [],
+    "shadow_top15": [
+      "rel",
+      "other",
+      "plain"
+    ],
+    "control": {
+      "returned": 0,
+      "relevant": 0,
+      "unlabeled": 0,
+      "recall": 0,
+      "precision": null,
+      "hit10": 0,
+      "first_relevant_rank": null
+    },
+    "shadow": {
+      "returned": 3,
+      "relevant": 1,
+      "unlabeled": 2,
+      "recall": 0.3333333333333333,
+      "precision": 0.3333333333333333,
+      "hit10": 1,
+      "first_relevant_rank": 1
+    },
+    "diff": {
+      "added_relevant": [
+        "rel"
+      ],
+      "added_unlabeled": [
+        "other",
+        "plain"
+      ],
+      "displaced_relevant": []
+    },
+    "first_changed": true,
+    "empty_to_nonempty": true,
+    "model_calls_added_by_shadow": 0
+  },
+  {
+    "name": "确认超时无卡片",
+    "query_id": "确认超时无卡片",
+    "expected_match": "Yes",
+    "role": "simulation",
+    "reason": "TIMEOUT",
+    "bucket": "timeout_no_cards",
+    "judgeable": true,
+    "triggered": false,
+    "calls": [
+      {
+        "query": "甲",
+        "executed": true,
+        "video_ids": []
+      },
+      {
+        "query": "乙",
+        "executed": true,
+        "video_ids": []
+      },
+      {
+        "query": "丙",
+        "executed": true,
+        "video_ids": []
+      }
+    ],
+    "fallback_ids": [],
+    "control_top15": [
+      "vec"
+    ],
+    "shadow_top15": [
+      "vec"
+    ],
+    "control": {
+      "returned": 1,
+      "relevant": 1,
+      "unlabeled": 0,
+      "recall": 0.3333333333333333,
+      "precision": 1,
+      "hit10": 1,
+      "first_relevant_rank": 1
+    },
+    "shadow": {
+      "returned": 1,
+      "relevant": 1,
+      "unlabeled": 0,
+      "recall": 0.3333333333333333,
+      "precision": 1,
+      "hit10": 1,
+      "first_relevant_rank": 1
+    },
+    "diff": {
+      "added_relevant": [],
+      "added_unlabeled": [],
+      "displaced_relevant": []
+    },
+    "first_changed": false,
+    "empty_to_nonempty": false,
+    "model_calls_added_by_shadow": 0
+  },
+  {
+    "name": "非确认阶段超时",
+    "query_id": "非确认阶段超时",
+    "expected_match": "Yes",
+    "role": "simulation",
+    "reason": "TIMEOUT",
+    "bucket": "timeout_before_confirmation",
+    "judgeable": true,
+    "triggered": false,
+    "calls": [],
+    "fallback_ids": [],
+    "control_top15": [
+      "vec"
+    ],
+    "shadow_top15": [
+      "vec"
+    ],
+    "control": {
+      "returned": 1,
+      "relevant": 1,
+      "unlabeled": 0,
+      "recall": 0.3333333333333333,
+      "precision": 1,
+      "hit10": 1,
+      "first_relevant_rank": 1
+    },
+    "shadow": {
+      "returned": 1,
+      "relevant": 1,
+      "unlabeled": 0,
+      "recall": 0.3333333333333333,
+      "precision": 1,
+      "hit10": 1,
+      "first_relevant_rank": 1
+    },
+    "diff": {
+      "added_relevant": [],
+      "added_unlabeled": [],
+      "displaced_relevant": []
+    },
+    "first_changed": false,
+    "empty_to_nonempty": false,
+    "model_calls_added_by_shadow": 0
+  },
+  {
+    "name": "确认格式失败",
+    "query_id": "确认格式失败",
+    "expected_match": "Yes",
+    "role": "simulation",
+    "reason": "FINAL_FORMAT",
+    "bucket": "format_failure",
+    "judgeable": true,
+    "triggered": false,
+    "calls": [
+      {
+        "query": "甲",
+        "executed": true,
+        "video_ids": [
+          "rel",
+          "plain"
+        ]
+      },
+      {
+        "query": "乙",
+        "executed": true,
+        "video_ids": [
+          "other"
+        ]
+      },
+      {
+        "query": "丙",
+        "executed": true,
+        "video_ids": []
+      }
+    ],
+    "fallback_ids": [],
+    "control_top15": [],
+    "shadow_top15": [],
+    "control": {
+      "returned": 0,
+      "relevant": 0,
+      "unlabeled": 0,
+      "recall": 0,
+      "precision": null,
+      "hit10": 0,
+      "first_relevant_rank": null
+    },
+    "shadow": {
+      "returned": 0,
+      "relevant": 0,
+      "unlabeled": 0,
+      "recall": 0,
+      "precision": null,
+      "hit10": 0,
+      "first_relevant_rank": null
+    },
+    "diff": {
+      "added_relevant": [],
+      "added_unlabeled": [],
+      "displaced_relevant": []
+    },
+    "first_changed": false,
+    "empty_to_nonempty": false,
+    "model_calls_added_by_shadow": 0
+  },
+  {
+    "name": "无法判定",
+    "query_id": "无法判定",
+    "expected_match": "Yes",
+    "role": "simulation",
+    "reason": "TIMEOUT",
+    "bucket": "undetermined",
+    "judgeable": false,
+    "triggered": false,
+    "calls": [
+      {
+        "query": "甲",
+        "executed": true,
+        "video_ids": [
+          "rel"
+        ]
+      }
+    ],
+    "fallback_ids": [],
+    "control_top15": [],
+    "shadow_top15": [],
+    "control": {
+      "returned": 0,
+      "relevant": 0,
+      "unlabeled": 0,
+      "recall": 0,
+      "precision": null,
+      "hit10": 0,
+      "first_relevant_rank": null
+    },
+    "shadow": {
+      "returned": 0,
+      "relevant": 0,
+      "unlabeled": 0,
+      "recall": 0,
+      "precision": null,
+      "hit10": 0,
+      "first_relevant_rank": null
+    },
+    "diff": {
+      "added_relevant": [],
+      "added_unlabeled": [],
+      "displaced_relevant": []
+    },
+    "first_changed": false,
+    "empty_to_nonempty": false,
+    "model_calls_added_by_shadow": 0
+  },
+  {
+    "name": "无匹配空变非空",
+    "query_id": "无匹配空变非空",
+    "expected_match": "No",
+    "role": "simulation",
+    "reason": "TIMEOUT",
+    "bucket": "timeout_with_cards",
+    "judgeable": true,
+    "triggered": true,
+    "calls": [
+      {
+        "query": "甲",
+        "executed": true,
+        "video_ids": [
+          "rel",
+          "plain"
+        ]
+      },
+      {
+        "query": "乙",
+        "executed": true,
+        "video_ids": [
+          "other"
+        ]
+      },
+      {
+        "query": "丙",
+        "executed": true,
+        "video_ids": []
+      }
+    ],
+    "fallback_ids": [
+      "rel",
+      "other",
+      "plain"
+    ],
+    "control_top15": [],
+    "shadow_top15": [
+      "rel",
+      "other",
+      "plain"
+    ],
+    "control": {
+      "returned": 0,
+      "relevant": 0,
+      "unlabeled": 0,
+      "recall": null,
+      "precision": null,
+      "hit10": 0,
+      "first_relevant_rank": null
+    },
+    "shadow": {
+      "returned": 3,
+      "relevant": 0,
+      "unlabeled": 3,
+      "recall": null,
+      "precision": 0,
+      "hit10": 0,
+      "first_relevant_rank": null
+    },
+    "diff": {
+      "added_relevant": [],
+      "added_unlabeled": [
+        "rel",
+        "other",
+        "plain"
+      ],
+      "displaced_relevant": []
+    },
+    "first_changed": true,
+    "empty_to_nonempty": true,
+    "model_calls_added_by_shadow": 0
+  },
+  {
+    "name": "原本非空",
+    "query_id": "原本非空",
+    "expected_match": "Yes",
+    "role": "simulation",
+    "reason": "TIMEOUT",
+    "bucket": "timeout_with_cards",
+    "judgeable": true,
+    "triggered": true,
+    "calls": [
+      {
+        "query": "甲",
+        "executed": true,
+        "video_ids": [
+          "plain",
+          "rel"
+        ]
+      },
+      {
+        "query": "乙",
+        "executed": true,
+        "video_ids": [
+          "more"
+        ]
+      },
+      {
+        "query": "丙",
+        "executed": true,
+        "video_ids": []
+      }
+    ],
+    "fallback_ids": [
+      "plain",
+      "more",
+      "rel"
+    ],
+    "control_top15": [
+      "old"
+    ],
+    "shadow_top15": [
+      "old",
+      "plain",
+      "more",
+      "rel"
+    ],
+    "control": {
+      "returned": 1,
+      "relevant": 1,
+      "unlabeled": 0,
+      "recall": 0.3333333333333333,
+      "precision": 1,
+      "hit10": 1,
+      "first_relevant_rank": 1
+    },
+    "shadow": {
+      "returned": 4,
+      "relevant": 2,
+      "unlabeled": 2,
+      "recall": 0.6666666666666666,
+      "precision": 0.5,
+      "hit10": 1,
+      "first_relevant_rank": 1
+    },
+    "diff": {
+      "added_relevant": [
+        "rel"
+      ],
+      "added_unlabeled": [
+        "plain",
+        "more"
+      ],
+      "displaced_relevant": []
+    },
+    "first_changed": false,
+    "empty_to_nonempty": false,
+    "model_calls_added_by_shadow": 0
+  }
+]

@@ -1,0 +1,166 @@
+{
+  "complete": true,
+  "arm": "C2",
+  "query_id": "Q092",
+  "query": "野外没有电脑，能不能直接更新测量软件？",
+  "expected_match": "Yes",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "endpoint": "https://api.siliconflow.cn/v1/rerank",
+  "candidate_ids": [
+    "2612439e6aa91474033da2c867ee8bb2",
+    "37138adf6aa904690235adc568efbd12",
+    "c1dc89f26aa8fa980318fffa611f12a2",
+    "d023402f6ac6fc190118d5a6548f6881",
+    "d32b92d06aa901b501f5297c434b9ca8"
+  ],
+  "candidate_documents": [
+    "标题：司南手簿无线升级\n品牌：司南\n型号：\n标签：更新升级\n简介：司南手簿无线升级，测量大师联网检测新版本，WiFi 下载安装包直接更新软件，无需数据线，外业现场即可完成手簿程序升级。",
+    "标题：司南手簿有线升级\n品牌：司南\n型号：\n标签：升级更新\n简介：司南手簿有线升级，USB 连接电脑与手簿，拷贝测量大师安装包到手簿存储，本地安装更新，无需网络，升级稳定可靠。",
+    "标题：中海达手簿无线升级\n品牌：中海达\n型号：\n标签：更新升级\n简介：中海达 RTK 手簿无线升级，联网即可在线检测下载 Hi‑Survey 新版本，无需电脑数据线，一键安装立即使用，野外现场便捷更新测绘软件",
+    "标题：华测手簿无线升级\n品牌：华测\n型号：\n标签：\n简介：华测手簿无线升级，依托 WiFi / 网络在线检测更新，无需数据线。可升级手簿软件，现场一键操作，简化仪器维护，优化设备性能。",
+    "标题：南方手簿无线升级\n品牌：南方\n型号：\n标签：升级更新\n简介：南方手簿无线升级\n南方手簿无线升级，工程之星联网检测新版本，无线下载安装包，直接更新软件，无需数据线，外业现场即可完成手簿程序升级。"
+  ],
+  "metadata_source": "fixed_b_same_pool_user_message",
+  "input_sha256": "b761a86f7bddc5846d73fa257a7f744374114b24e4368a4ca0dfb49b47b575f2",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "request_body": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "query": "野外没有电脑，能不能直接更新测量软件？",
+    "documents": [
+      "标题：司南手簿无线升级\n品牌：司南\n型号：\n标签：更新升级\n简介：司南手簿无线升级，测量大师联网检测新版本，WiFi 下载安装包直接更新软件，无需数据线，外业现场即可完成手簿程序升级。",
+      "标题：司南手簿有线升级\n品牌：司南\n型号：\n标签：升级更新\n简介：司南手簿有线升级，USB 连接电脑与手簿，拷贝测量大师安装包到手簿存储，本地安装更新，无需网络，升级稳定可靠。",
+      "标题：中海达手簿无线升级\n品牌：中海达\n型号：\n标签：更新升级\n简介：中海达 RTK 手簿无线升级，联网即可在线检测下载 Hi‑Survey 新版本，无需电脑数据线，一键安装立即使用，野外现场便捷更新测绘软件",
+      "标题：华测手簿无线升级\n品牌：华测\n型号：\n标签：\n简介：华测手簿无线升级，依托 WiFi / 网络在线检测更新，无需数据线。可升级手簿软件，现场一键操作，简化仪器维护，优化设备性能。",
+      "标题：南方手簿无线升级\n品牌：南方\n型号：\n标签：升级更新\n简介：南方手簿无线升级\n南方手簿无线升级，工程之星联网检测新版本，无线下载安装包，直接更新软件，无需数据线，外业现场即可完成手簿程序升级。"
+    ],
+    "top_n": 5,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a1efa3f08a7c3f8be3f1c5804070a9",
+    "results": [
+      {
+        "index": 2,
+        "document": null,
+        "relevance_score": 0.6151534914970398
+      },
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.5138251185417175
+      },
+      {
+        "index": 4,
+        "document": null,
+        "relevance_score": 0.04670737683773041
+      },
+      {
+        "index": 1,
+        "document": null,
+        "relevance_score": 0.03331076726317406
+      },
+      {
+        "index": 3,
+        "document": null,
+        "relevance_score": 0.019457975402474403
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 412,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 412,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "relevance_scores": [
+    {
+      "index": 2,
+      "video_id": "c1dc89f26aa8fa980318fffa611f12a2",
+      "relevance_score": 0.6151534914970398
+    },
+    {
+      "index": 0,
+      "video_id": "2612439e6aa91474033da2c867ee8bb2",
+      "relevance_score": 0.5138251185417175
+    },
+    {
+      "index": 4,
+      "video_id": "d32b92d06aa901b501f5297c434b9ca8",
+      "relevance_score": 0.04670737683773041
+    },
+    {
+      "index": 1,
+      "video_id": "37138adf6aa904690235adc568efbd12",
+      "relevance_score": 0.03331076726317406
+    },
+    {
+      "index": 3,
+      "video_id": "d023402f6ac6fc190118d5a6548f6881",
+      "relevance_score": 0.019457975402474403
+    }
+  ],
+  "final_order": [
+    "c1dc89f26aa8fa980318fffa611f12a2",
+    "2612439e6aa91474033da2c867ee8bb2",
+    "d32b92d06aa901b501f5297c434b9ca8",
+    "37138adf6aa904690235adc568efbd12",
+    "d023402f6ac6fc190118d5a6548f6881"
+  ],
+  "request_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "http_status": 200,
+      "latency_ms": 126,
+      "request_id": "ti_lsgwsj9b2btogpny8m",
+      "error": ""
+    }
+  ],
+  "request_latency_ms": 126,
+  "input_tokens": 412,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 412,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_lsgwsj9b2btogpny8m",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "abort": false,
+  "status": "OK",
+  "failure_reason": "",
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 5,
+    "precision_defined": true,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": 0.8,
+      "precision": 0.8,
+      "ndcg": 0.8539316501572934,
+      "hit_at_1": 1
+    },
+    "end_to_end": {
+      "recall": 0.8,
+      "precision": 0.8,
+      "ndcg": 0.8539316501572934,
+      "hit_at_1": 1
+    },
+    "empty_status": "HAS_RESULTS"
+  }
+}

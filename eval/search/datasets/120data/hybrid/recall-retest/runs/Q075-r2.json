@@ -1,0 +1,67 @@
+{
+  "query_id": "Q075",
+  "round": 2,
+  "status": "FAILED",
+  "reason": "TIMEOUT",
+  "ranked_by": "",
+  "turns": [
+    {
+      "turn": 1,
+      "latency_ms": 3581,
+      "remaining_ms": 20000,
+      "outcome": "OK"
+    },
+    {
+      "turn": 2,
+      "latency_ms": 16426,
+      "remaining_ms": 16419,
+      "outcome": "TIMEOUT"
+    }
+  ],
+  "tool_queries": [
+    {
+      "query": "施工坐标转换",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "坐标转换",
+      "executed": true,
+      "video_ids": [
+        "2612439e6aa0d5df027dabba60e15ed6",
+        "650815a96aafa5e500701ad512cf3789"
+      ]
+    },
+    {
+      "query": "坐标换算",
+      "executed": true,
+      "video_ids": []
+    }
+  ],
+  "accepted_ids": [],
+  "top15": [
+    "025756256acc580f00a3e13243cce5c8",
+    "ff49d0d36acdd6c5006156bd2b258871",
+    "d023402f6ac70595011a0f0c5114290c",
+    "025756256acb44ed0086d1d46ce831be",
+    "650815a96aafa5e500701ad512cf3789",
+    "345cf9926aa94e9200027f73664d7a9c",
+    "f12163ca6ac7012700f720907041fafb"
+  ],
+  "targets": [
+    {
+      "video_id": "2612439e6aa0d5df027dabba60e15ed6",
+      "grade": 3,
+      "tool_found": true,
+      "model_selected": false,
+      "in_top15": false
+    }
+  ],
+  "gained_relevant": [],
+  "displaced_relevant": [],
+  "unlabeled": [
+    "025756256acb44ed0086d1d46ce831be",
+    "345cf9926aa94e9200027f73664d7a9c",
+    "f12163ca6ac7012700f720907041fafb"
+  ]
+}

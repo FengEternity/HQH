@@ -1,0 +1,86 @@
+{
+  "architecture": "B",
+  "query_id": "Q108",
+  "query": "图纸整体有偏移和旋转，怎样按现场控制点纠正？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 2120,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 1,
+      "duration_ms": 1
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 338,
+      "duration_ms": 338
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 338,
+      "end_ms": 339,
+      "duration_ms": 0
+    },
+    {
+      "name": "rerank_v21",
+      "start_ms": 339,
+      "end_ms": 2120,
+      "duration_ms": 1780
+    },
+    {
+      "name": "assembly",
+      "start_ms": 2120,
+      "end_ms": 2120,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "025756256acc580f00a3e13243cce5c8"
+  ],
+  "llm_ids": [],
+  "pool_ids": [
+    "025756256acc580f00a3e13243cce5c8"
+  ],
+  "order": [
+    "025756256acc580f00a3e13243cce5c8"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 16,
+      "total": 16
+    },
+    "request_id": "51dd83da-0716-4cf0-8a2a-37983146d110",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "NOT_USED",
+    "reason": "",
+    "ranked_by": "",
+    "calls": []
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "025756256acc580f00a3e13243cce5c8"
+    ],
+    "call_count": 1,
+    "request_id": "dc24b26d-2e32-4e38-9765-6ace689d5f85"
+  },
+  "metrics": {
+    "recall_at_15": 1,
+    "precision_returned": 1,
+    "ndcg_at_15": 1,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

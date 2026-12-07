@@ -1,0 +1,208 @@
+{
+  "complete": true,
+  "arm": "C2",
+  "query_id": "Q050",
+  "query": "中海达数据怎么传到电脑？",
+  "expected_match": "Yes",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "endpoint": "https://api.siliconflow.cn/v1/rerank",
+  "candidate_ids": [
+    "2612439e6aa8ff88033a6c8a74bd68d0",
+    "37138adf6aa8c22102304eeb0c13480a",
+    "95a7b0886ac6fcf300fc472c6ff9cf9f",
+    "c1dc89f26aa8f97f0318e3550783736e",
+    "d023402f6ac6ff08011926a03b07290f",
+    "d32b92d06aa8fb0601f4c7cf42f8038a",
+    "d32b92d06aa8fc4401f4e01e4fbd9237",
+    "d32b92d06aa8ff4301f50bd257be4030"
+  ],
+  "candidate_documents": [
+    "标题：中海达云盘数据导出\n品牌：中海达\n型号：\n标签：\n简介：Hi‑Survey 手簿外业成果上传云端生成 4 位分享码，微信小程序获取数据文件，无需数据线，快速把测量数据传回手机。",
+    "标题：中海达仪器数据文件导出\n品牌：中海达\n型号：\n标签：数据传输\n简介：中海达 RTK 数据导出实操教学，Hi‑Survey 手簿导出坐标文件，数据转电脑，简单易懂。",
+    "标题：中海达仪器wifi连接\n品牌：中海达\n型号：\n标签：\n简介：中海达仪器 WiFi 连接，手簿通过 WiFi 对接 RTK 主机，无线传输数据。快速建立通讯，方便现场测绘作业，提升放样、测点操作便捷性。",
+    "标题：中海达数据导入\n品牌：中海达\n型号：\n标签：数据传输\n简介：中海达有线数据导入，USB 数据线连接电脑与手簿，开启文件传输，拷贝坐标、图纸文件至设备，Hi‑Survey 匹配模板加载数据，稳定可靠，不受网络限制。",
+    "标题：中海达仪器蓝牙连接\n品牌：中海达\n型号：\n标签：\n简介：中海达仪器蓝牙连接，手簿通过蓝牙与 RTK 主机建立无线通讯，传输测点数据。连接稳定，适配野外测绘，满足放样、采集等常规测量作业需求。",
+    "标题：中海达手簿有线升级\n品牌：中海达\n型号：\n标签：升级更新\n简介：中海达手簿有线升级，USB 线连接电脑，官网下载安装包拷贝至手簿，本地执行安装，完成手簿系统与 Hi‑Survey 软件更新。",
+    "标题：中海达主机固件有线升级\n品牌：中海达\n型号：\n标签：更新升级\n简介：中海达主机固件有线升级，USB 数据线直连电脑，将固件包拷贝至主机任意盘，断开连线重启主机，设备自动识别并完成主机固件更新。",
+    "标题：中海达云盘数据导入\n品牌：中海达\n型号：\n标签：\n简介：中海达云盘可通过微信小程序上传文件生成提取码，Hi‑Survey 手簿联网输入提取码无线导入图纸与坐标数据，无需数据线，便捷完成外业数据接收。"
+  ],
+  "metadata_source": "fixed_b_same_pool_user_message",
+  "input_sha256": "04315578f0b64230130c11755b18b1b8c28957157d7d51748794b18c4df35053",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "request_body": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "query": "中海达数据怎么传到电脑？",
+    "documents": [
+      "标题：中海达云盘数据导出\n品牌：中海达\n型号：\n标签：\n简介：Hi‑Survey 手簿外业成果上传云端生成 4 位分享码，微信小程序获取数据文件，无需数据线，快速把测量数据传回手机。",
+      "标题：中海达仪器数据文件导出\n品牌：中海达\n型号：\n标签：数据传输\n简介：中海达 RTK 数据导出实操教学，Hi‑Survey 手簿导出坐标文件，数据转电脑，简单易懂。",
+      "标题：中海达仪器wifi连接\n品牌：中海达\n型号：\n标签：\n简介：中海达仪器 WiFi 连接，手簿通过 WiFi 对接 RTK 主机，无线传输数据。快速建立通讯，方便现场测绘作业，提升放样、测点操作便捷性。",
+      "标题：中海达数据导入\n品牌：中海达\n型号：\n标签：数据传输\n简介：中海达有线数据导入，USB 数据线连接电脑与手簿，开启文件传输，拷贝坐标、图纸文件至设备，Hi‑Survey 匹配模板加载数据，稳定可靠，不受网络限制。",
+      "标题：中海达仪器蓝牙连接\n品牌：中海达\n型号：\n标签：\n简介：中海达仪器蓝牙连接，手簿通过蓝牙与 RTK 主机建立无线通讯，传输测点数据。连接稳定，适配野外测绘，满足放样、采集等常规测量作业需求。",
+      "标题：中海达手簿有线升级\n品牌：中海达\n型号：\n标签：升级更新\n简介：中海达手簿有线升级，USB 线连接电脑，官网下载安装包拷贝至手簿，本地执行安装，完成手簿系统与 Hi‑Survey 软件更新。",
+      "标题：中海达主机固件有线升级\n品牌：中海达\n型号：\n标签：更新升级\n简介：中海达主机固件有线升级，USB 数据线直连电脑，将固件包拷贝至主机任意盘，断开连线重启主机，设备自动识别并完成主机固件更新。",
+      "标题：中海达云盘数据导入\n品牌：中海达\n型号：\n标签：\n简介：中海达云盘可通过微信小程序上传文件生成提取码，Hi‑Survey 手簿联网输入提取码无线导入图纸与坐标数据，无需数据线，便捷完成外业数据接收。"
+    ],
+    "top_n": 8,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a1efa3df8471d59bbed6c5e789641c",
+    "results": [
+      {
+        "index": 3,
+        "document": null,
+        "relevance_score": 0.9865824580192566
+      },
+      {
+        "index": 1,
+        "document": null,
+        "relevance_score": 0.9027731418609619
+      },
+      {
+        "index": 7,
+        "document": null,
+        "relevance_score": 0.756702184677124
+      },
+      {
+        "index": 5,
+        "document": null,
+        "relevance_score": 0.7254431843757629
+      },
+      {
+        "index": 6,
+        "document": null,
+        "relevance_score": 0.6575210690498352
+      },
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.4948093593120575
+      },
+      {
+        "index": 4,
+        "document": null,
+        "relevance_score": 0.24241796135902405
+      },
+      {
+        "index": 2,
+        "document": null,
+        "relevance_score": 0.21625514328479767
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 698,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 698,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "relevance_scores": [
+    {
+      "index": 3,
+      "video_id": "c1dc89f26aa8f97f0318e3550783736e",
+      "relevance_score": 0.9865824580192566
+    },
+    {
+      "index": 1,
+      "video_id": "37138adf6aa8c22102304eeb0c13480a",
+      "relevance_score": 0.9027731418609619
+    },
+    {
+      "index": 7,
+      "video_id": "d32b92d06aa8ff4301f50bd257be4030",
+      "relevance_score": 0.756702184677124
+    },
+    {
+      "index": 5,
+      "video_id": "d32b92d06aa8fb0601f4c7cf42f8038a",
+      "relevance_score": 0.7254431843757629
+    },
+    {
+      "index": 6,
+      "video_id": "d32b92d06aa8fc4401f4e01e4fbd9237",
+      "relevance_score": 0.6575210690498352
+    },
+    {
+      "index": 0,
+      "video_id": "2612439e6aa8ff88033a6c8a74bd68d0",
+      "relevance_score": 0.4948093593120575
+    },
+    {
+      "index": 4,
+      "video_id": "d023402f6ac6ff08011926a03b07290f",
+      "relevance_score": 0.24241796135902405
+    },
+    {
+      "index": 2,
+      "video_id": "95a7b0886ac6fcf300fc472c6ff9cf9f",
+      "relevance_score": 0.21625514328479767
+    }
+  ],
+  "final_order": [
+    "c1dc89f26aa8f97f0318e3550783736e",
+    "37138adf6aa8c22102304eeb0c13480a",
+    "d32b92d06aa8ff4301f50bd257be4030",
+    "d32b92d06aa8fb0601f4c7cf42f8038a",
+    "d32b92d06aa8fc4401f4e01e4fbd9237",
+    "2612439e6aa8ff88033a6c8a74bd68d0",
+    "d023402f6ac6ff08011926a03b07290f",
+    "95a7b0886ac6fcf300fc472c6ff9cf9f"
+  ],
+  "request_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "http_status": 200,
+      "latency_ms": 151,
+      "request_id": "ti_6ztyiwgnmtv5we99zn",
+      "error": ""
+    }
+  ],
+  "request_latency_ms": 151,
+  "input_tokens": 698,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 698,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_6ztyiwgnmtv5we99zn",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "abort": false,
+  "status": "OK",
+  "failure_reason": "",
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 8,
+    "precision_defined": true,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": 1,
+      "precision": 0.375,
+      "ndcg": 0.6240028228839981,
+      "hit_at_1": 0
+    },
+    "end_to_end": {
+      "recall": 1,
+      "precision": 0.375,
+      "ndcg": 0.6240028228839981,
+      "hit_at_1": 0
+    },
+    "empty_status": "HAS_RESULTS"
+  }
+}

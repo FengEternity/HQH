@@ -1,0 +1,245 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q087",
+  "query": "沿着道路边走边记录，怎么形成一条线？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "proposed_ids": [
+      "2612439e6aa14a4e0288f6ab1749272b",
+      "d32b92d06aa8b4d401f036f500b7f489"
+    ],
+    "accepted_ids": [
+      "2612439e6aa14a4e0288f6ab1749272b",
+      "d32b92d06aa8b4d401f036f500b7f489"
+    ],
+    "latency_ms": 11143,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 6,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 359,
+        "completion_tokens": 454,
+        "latency_ms": 5841,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户问：\"沿着道路边走边记录，怎么形成一条线？\"\n\n这是关于测量仪器的小程序讲解视频。用户原句可能不是视频里的写法，需要改写成更短的词，多次调用 find_videos。\n\n\"沿着道路边走边记录，怎么形成一条线？\" 这听起来像是轨迹记录、路线绘制、沿路测量等功能。\n\n我需要把原句改写成更短的词，多次调用 find_videos。\n\n可能的改写：\n- \"轨迹记录\"\n- \"路线绘制\"\n- \"沿路测量\"\n- \"轨迹形成\"\n- \"道路记录\"\n- \"线状测量\"\n- \"轨迹线\"\n- \"沿路行走\"\n- \"记录成线\"\n\n让我想想测量仪器（如RTK、全站仪、GPS接收机）的常见功能。沿着道路边走边记录，形成一条线，这通常是\"轨迹记录\"、\"线采集\"、\"道路放样\"或\"线放样\"等。\n\n常见的术语：\n- \"轨迹\" \n- \"轨迹记录\"\n- \"线采集\" / \"线状采集\"\n- \"道路采集\"\n- \"沿路记录\"\n- \"连续记录\"\n- \"轨迹线\"\n\n让我先尝试几个查询。由于是独立的调用，我可以并行调用多个。\n\n但是 find_videos 只认整句连续出现，所以我把短语缩短。\n\n让我尝试：\n1. \"轨迹记录\"\n2. \"线采集\"\n3. \"道路记录\"\n4. \"轨迹线\"\n5. \"沿路测量\"\n6. \"连续记录\"\n\n我先并行调用几个看看返回什么。\n\n实际上我应该谨慎，因为返回的视频需要相关。让我先调用几个核心的。"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 719,
+        "completion_tokens": 364,
+        "latency_ms": 5301,
+        "response_model": "hy3",
+        "content": "[\"2612439e6aa14a4e0288f6ab1749272b\",\"d32b92d06aa8b4d401f036f500b7f489\"]",
+        "reasoning_content": "用户原句：“沿着道路边走边记录，怎么形成一条线？”\n我改写成短词调用 find_videos：\n1. 轨迹记录 -> [] 空\n2. 线采集 -> 返回两个视频：\n   - 2612439e6aa14a4e0288f6ab1749272b (南方线测量)\n   - d32b92d06aa8b4d401f036f500b7f489 (中海达rtk线测量实操)\n3. 道路记录 -> [] 空\n4. 沿路测量 -> 次数耗尽\n5. 轨迹线 -> 次数耗尽\n6. 连续记录 -> 次数耗尽\n\n根据返回的卡片，相关的视频 id 是：\n- 2612439e6aa14a4e0288f6ab1749272b\n- d32b92d06aa8b4d401f036f500b7f489\n\n这两个视频都涉及“线测量”、“沿线采集特征点，自动生成线要素”、“边线采集”等，与“沿着道路边走边记录，怎么形成一条线”高度相关（即线状要素采集/线测量）。\n\n最后一轮只输出一个 JSON 数组，元素是我认定相关的视频 id。\n[\"2612439e6aa14a4e0288f6ab1749272b\",\"d32b92d06aa8b4d401f036f500b7f489\"]\n\n不需要闲聊，只输出 JSON 数组。"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": true,
+    "llm_status": "OK",
+    "candidate_ids": [
+      "2612439e6aa14a4e0288f6ab1749272b",
+      "d32b92d06aa8b4d401f036f500b7f489"
+    ],
+    "order": [
+      "2612439e6aa14a4e0288f6ab1749272b",
+      "d32b92d06aa8b4d401f036f500b7f489"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 2,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.5,
+        "precision": 1,
+        "ndcg": 0.6366824387328317,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.5,
+        "precision": 1,
+        "ndcg": 0.6366824387328317,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 11143,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "NO_CANDIDATES",
+    "reason": "NO_CANDIDATES",
+    "candidate_ids": [],
+    "input_sha256": "",
+    "order": [],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 0,
+      "precision_defined": false,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0,
+        "precision": null,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "end_to_end": {
+        "recall": 0,
+        "precision": null,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "empty_status": "EMPTY"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": false,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "2612439e6aa14a4e0288f6ab1749272b",
+      "d32b92d06aa8b4d401f036f500b7f489"
+    ],
+    "input_sha256": "fb48f3798dde6f4218536621578a996796bcc09f6e8d2621b2ef57ec1a87d40a",
+    "order": [
+      "2612439e6aa14a4e0288f6ab1749272b",
+      "d32b92d06aa8b4d401f036f500b7f489"
+    ],
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "2612439e6aa14a4e0288f6ab1749272b": "DIRECT",
+        "d32b92d06aa8b4d401f036f500b7f489": "DIRECT"
+      },
+      "parsed_ratings": {
+        "2612439e6aa14a4e0288f6ab1749272b": "DIRECT",
+        "d32b92d06aa8b4d401f036f500b7f489": "DIRECT"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "2612439e6aa14a4e0288f6ab1749272b",
+        "d32b92d06aa8b4d401f036f500b7f489"
+      ],
+      "raw_content": "{\"ratings\": {\"2612439e6aa14a4e0288f6ab1749272b\": \"DIRECT\", \"d32b92d06aa8b4d401f036f500b7f489\": \"DIRECT\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"沿着道路边走边记录，怎么形成一条线？\",\"candidates\":[{\"id\":\"2612439e6aa14a4e0288f6ab1749272b\",\"title\":\"南方线测量\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"基础测量\",\"intro\":\"南方 RTK 线测量，工程之星选取边界或断面线，沿线采集特征点，自动生成线要素，实时查看里程偏距，高效完成道路、地籍线状测绘作业。\"},{\"id\":\"d32b92d06aa8b4d401f036f500b7f489\",\"title\":\"中海达rtk线测量实操\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"基础测量\",\"intro\":\"中海达 RTK 线测量教程！边线采集、测量线长实操，测绘外业线要素测量新手教学。\"}]}",
+      "input_sha256": "fb48f3798dde6f4218536621578a996796bcc09f6e8d2621b2ef57ec1a87d40a",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 657,
+      "completion_tokens": 55,
+      "latency_ms": 2200,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.0008770000000000001,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 2,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.5,
+        "precision": 1,
+        "ndcg": 0.6366824387328317,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.5,
+        "precision": 1,
+        "ndcg": 0.6366824387328317,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 11143,
+      "rank_ms": 2200,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q087",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

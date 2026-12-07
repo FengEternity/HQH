@@ -1,0 +1,153 @@
+{
+  "complete": true,
+  "layer": "fixed-keyword-rag",
+  "query_id": "Q018",
+  "query": "云盘文件导出",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "candidate_ids": [
+    "025756256acf69e500d9cb32387b2054",
+    "2612439e6aa8ff88033a6c8a74bd68d0",
+    "345cf9926aa94de70002728e68f8fe51",
+    "c31d1f8a6ab79a740113a0d344abde55"
+  ],
+  "input_sha256": "91d940d2e9d218df0f6c980a82b4cf27e2dacdb3d85d8c0803fa61d957a87d9e",
+  "historical_dual_lane_rrf": {
+    "kind": "historical-dual-lane-rrf",
+    "not_group_a": true,
+    "order": [
+      "c31d1f8a6ab79a740113a0d344abde55",
+      "2612439e6aa8ff88033a6c8a74bd68d0",
+      "025756256acf69e500d9cb32387b2054",
+      "345cf9926aa94de70002728e68f8fe51"
+    ],
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 4,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": null,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "025756256acf69e500d9cb32387b2054",
+      "345cf9926aa94de70002728e68f8fe51",
+      "c31d1f8a6ab79a740113a0d344abde55",
+      "2612439e6aa8ff88033a6c8a74bd68d0"
+    ],
+    "candidate_ids": [
+      "025756256acf69e500d9cb32387b2054",
+      "2612439e6aa8ff88033a6c8a74bd68d0",
+      "345cf9926aa94de70002728e68f8fe51",
+      "c31d1f8a6ab79a740113a0d344abde55"
+    ],
+    "input_sha256": "91d940d2e9d218df0f6c980a82b4cf27e2dacdb3d85d8c0803fa61d957a87d9e",
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "025756256acf69e500d9cb32387b2054": "DIRECT",
+        "2612439e6aa8ff88033a6c8a74bd68d0": "HIGH",
+        "345cf9926aa94de70002728e68f8fe51": "DIRECT",
+        "c31d1f8a6ab79a740113a0d344abde55": "DIRECT"
+      },
+      "parsed_ratings": {
+        "025756256acf69e500d9cb32387b2054": "DIRECT",
+        "2612439e6aa8ff88033a6c8a74bd68d0": "HIGH",
+        "345cf9926aa94de70002728e68f8fe51": "DIRECT",
+        "c31d1f8a6ab79a740113a0d344abde55": "DIRECT"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "025756256acf69e500d9cb32387b2054",
+        "345cf9926aa94de70002728e68f8fe51",
+        "c31d1f8a6ab79a740113a0d344abde55",
+        "2612439e6aa8ff88033a6c8a74bd68d0"
+      ],
+      "raw_content": "{\"ratings\": {\"025756256acf69e500d9cb32387b2054\": \"DIRECT\", \"2612439e6aa8ff88033a6c8a74bd68d0\": \"HIGH\", \"345cf9926aa94de70002728e68f8fe51\": \"DIRECT\", \"c31d1f8a6ab79a740113a0d344abde55\": \"DIRECT\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"云盘文件导出\",\"candidates\":[{\"id\":\"025756256acf69e500d9cb32387b2054\",\"title\":\"千寻仪器云盘数据导出\",\"brand\":\"千寻\",\"model\":\"\",\"tags\":\"\",\"intro\":\"千寻测呗 APP 云盘，可将云端存储的点位数据导出为文件，支持下载保存或生成分享码，方便外业成果传输，快速把测量点位数据取出归档。\"},{\"id\":\"2612439e6aa8ff88033a6c8a74bd68d0\",\"title\":\"中海达云盘数据导出\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"\",\"intro\":\"Hi‑Survey 手簿外业成果上传云端生成 4 位分享码，微信小程序获取数据文件，无需数据线，快速把测量数据传回手机。\"},{\"id\":\"345cf9926aa94de70002728e68f8fe51\",\"title\":\"司南云盘数据导出\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"数据传输\",\"intro\":\"司南云盘数据导出（码上飞），测量大师选择测量成果，导出 dat/csv 等格式上传云盘，云端留存成果，电脑或手机可直接下载，便于内业处理。\"},{\"id\":\"c31d1f8a6ab79a740113a0d344abde55\",\"title\":\"南方仪器云盘实景导出\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"\",\"intro\":\"南方仪器云盘可在线存储工程测量数据，支持项目文件、观测记录上传备份，一键导出 RTK 测量成果，方便外业内业资料流转归档。\"}]}",
+      "input_sha256": "91d940d2e9d218df0f6c980a82b4cf27e2dacdb3d85d8c0803fa61d957a87d9e",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 823,
+      "completion_tokens": 99,
+      "latency_ms": 3145,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.001219,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 4,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 3145,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  }
+}

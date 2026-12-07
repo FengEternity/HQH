@@ -1,0 +1,111 @@
+{
+  "architecture": "C1",
+  "query_id": "Q035",
+  "query": "NFC连接",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 15789,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 5,
+      "duration_ms": 5
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 432,
+      "duration_ms": 432
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 432,
+      "end_ms": 433,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 2,
+      "end_ms": 13818,
+      "duration_ms": 13815
+    },
+    {
+      "name": "rerank_v21",
+      "start_ms": 13818,
+      "end_ms": 15789,
+      "duration_ms": 1971
+    },
+    {
+      "name": "assembly",
+      "start_ms": 15789,
+      "end_ms": 15789,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [
+    "95a7b0886ac6fe2600fc648c06278644"
+  ],
+  "rag_ids": [],
+  "llm_ids": [
+    "95a7b0886ac6fe2600fc648c06278644"
+  ],
+  "pool_ids": [
+    "95a7b0886ac6fe2600fc648c06278644"
+  ],
+  "order": [
+    "95a7b0886ac6fe2600fc648c06278644"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 4,
+      "total": 4
+    },
+    "request_id": "e4b99c40-6296-43b4-b35e-9a52f84f4ef7",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "calls": [
+      {
+        "latency_ms": 8028,
+        "request_id": "d80ba397-d7f0-49eb-88e7-a2c89fb379a9",
+        "input_tokens": 350,
+        "output_tokens": 382,
+        "list_price_estimate_cny": 0.0018780000000000001,
+        "failure": ""
+      },
+      {
+        "latency_ms": 5781,
+        "request_id": "db208b42-87c5-41ce-ac8b-4f558592fdb3",
+        "input_tokens": 442,
+        "output_tokens": 272,
+        "list_price_estimate_cny": 0.0015300000000000001,
+        "failure": ""
+      }
+    ]
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "95a7b0886ac6fe2600fc648c06278644"
+    ],
+    "call_count": 1,
+    "request_id": "cc405a57-d2cc-4ec3-9d8b-a2ff42576124"
+  },
+  "metrics": {
+    "recall_at_15": 1,
+    "precision_returned": 1,
+    "ndcg_at_15": 1,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

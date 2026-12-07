@@ -1,0 +1,107 @@
+{
+  "architecture": "A",
+  "query_id": "Q003",
+  "query": "南方仪器计算参数",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 20009,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 4,
+      "duration_ms": 4
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 351,
+      "duration_ms": 351
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 351,
+      "end_ms": 352,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 2,
+      "end_ms": 20008,
+      "duration_ms": 20006
+    },
+    {
+      "name": "rrf",
+      "start_ms": 20009,
+      "end_ms": 20009,
+      "duration_ms": 0
+    },
+    {
+      "name": "assembly",
+      "start_ms": 20009,
+      "end_ms": 20009,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "ff49d0d36acdd6c5006156bd2b258871"
+  ],
+  "llm_ids": [],
+  "pool_ids": [
+    "ff49d0d36acdd6c5006156bd2b258871"
+  ],
+  "order": [
+    "ff49d0d36acdd6c5006156bd2b258871"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 5,
+      "total": 5
+    },
+    "request_id": "0e9b635e-b43f-40d4-b6c9-8c8939cf4b74",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "FAILED",
+    "reason": "TIMEOUT",
+    "ranked_by": "",
+    "calls": [
+      {
+        "latency_ms": 4932,
+        "request_id": "db6a63b7-d8d9-4ace-97cf-cd59416ce9d9",
+        "input_tokens": 351,
+        "output_tokens": 313,
+        "list_price_estimate_cny": 0.001603,
+        "failure": ""
+      },
+      {
+        "latency_ms": 15070,
+        "request_id": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "list_price_estimate_cny": null,
+        "failure": "TIMEOUT"
+      }
+    ]
+  },
+  "rerank": {
+    "status": "NOT_USED",
+    "reason": "",
+    "order": [],
+    "call_count": 0,
+    "request_id": null
+  },
+  "metrics": {
+    "recall_at_15": 1,
+    "precision_returned": 1,
+    "ndcg_at_15": 1,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "timeout"
+}

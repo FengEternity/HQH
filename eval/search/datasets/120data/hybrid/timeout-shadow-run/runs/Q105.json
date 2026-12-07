@@ -1,0 +1,73 @@
+{
+  "query_id": "Q105",
+  "expected_match": "Yes",
+  "role": "window",
+  "reason": "TIMEOUT",
+  "bucket": "timeout_with_cards",
+  "judgeable": true,
+  "triggered": true,
+  "calls": [
+    {
+      "query": "自动记录",
+      "executed": true,
+      "video_ids": [
+        "c31d1f8a6aa950b8000206cb0e113175",
+        "d023402f6ac70b1e011ab6ac599bc59e"
+      ]
+    },
+    {
+      "query": "定时采集",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "间隔测量",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "自动采集",
+      "executed": false,
+      "video_ids": []
+    }
+  ],
+  "fallback_ids": [
+    "c31d1f8a6aa950b8000206cb0e113175",
+    "d023402f6ac70b1e011ab6ac599bc59e"
+  ],
+  "control_top15": [],
+  "shadow_top15": [
+    "c31d1f8a6aa950b8000206cb0e113175",
+    "d023402f6ac70b1e011ab6ac599bc59e"
+  ],
+  "control": {
+    "returned": 0,
+    "relevant": 0,
+    "unlabeled": 0,
+    "recall": 0,
+    "precision": null,
+    "hit10": 0,
+    "first_relevant_rank": null
+  },
+  "shadow": {
+    "returned": 2,
+    "relevant": 1,
+    "unlabeled": 1,
+    "recall": 1,
+    "precision": 0.5,
+    "hit10": 1,
+    "first_relevant_rank": 2
+  },
+  "diff": {
+    "added_relevant": [
+      "d023402f6ac70b1e011ab6ac599bc59e"
+    ],
+    "added_unlabeled": [
+      "c31d1f8a6aa950b8000206cb0e113175"
+    ],
+    "displaced_relevant": []
+  },
+  "first_changed": true,
+  "empty_to_nonempty": true,
+  "model_calls_added_by_shadow": 0
+}

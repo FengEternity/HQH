@@ -1,0 +1,101 @@
+{
+  "architecture": "C1",
+  "query_id": "Q037",
+  "query": "全站仪后方交会",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 8377,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 5,
+      "duration_ms": 5
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 378,
+      "duration_ms": 378
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 378,
+      "end_ms": 379,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 2,
+      "end_ms": 8377,
+      "duration_ms": 8375
+    },
+    {
+      "name": "rerank_v21",
+      "start_ms": 8377,
+      "end_ms": 8377,
+      "duration_ms": 0
+    },
+    {
+      "name": "assembly",
+      "start_ms": 8377,
+      "end_ms": 8377,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [],
+  "llm_ids": [],
+  "pool_ids": [],
+  "order": [],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 7,
+      "total": 7
+    },
+    "request_id": "1dee5f44-cee4-4519-8ac1-28e0a81282d6",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "OK",
+    "reason": "OK_EMPTY",
+    "ranked_by": "",
+    "calls": [
+      {
+        "latency_ms": 4238,
+        "request_id": "c2218a21-f3f2-45fe-b885-554c72217502",
+        "input_tokens": 352,
+        "output_tokens": 262,
+        "list_price_estimate_cny": 0.0014000000000000002,
+        "failure": ""
+      },
+      {
+        "latency_ms": 4130,
+        "request_id": "51c87c62-6a62-411b-bbf7-8bc91c778bf0",
+        "input_tokens": 217,
+        "output_tokens": 130,
+        "list_price_estimate_cny": 0.0007369999999999999,
+        "failure": ""
+      }
+    ]
+  },
+  "rerank": {
+    "status": "NO_CANDIDATES",
+    "reason": "NO_CANDIDATES",
+    "order": [],
+    "call_count": 0,
+    "request_id": null
+  },
+  "metrics": {
+    "recall_at_15": null,
+    "precision_returned": null,
+    "ndcg_at_15": null,
+    "hit_at_1": 0,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "empty"
+}

@@ -1,0 +1,116 @@
+{
+  "architecture": "A",
+  "query_id": "Q091",
+  "query": "手簿里的测量程序版本太旧，怎么换成新版？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 16774,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 4,
+      "duration_ms": 4
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 352,
+      "duration_ms": 352
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 352,
+      "end_ms": 352,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 2,
+      "end_ms": 16774,
+      "duration_ms": 16771
+    },
+    {
+      "name": "rrf",
+      "start_ms": 16774,
+      "end_ms": 16774,
+      "duration_ms": 0
+    },
+    {
+      "name": "assembly",
+      "start_ms": 16774,
+      "end_ms": 16774,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "d023402f6ac6fc190118d5a6548f6881",
+    "2612439e6aa91474033da2c867ee8bb2",
+    "37138adf6aa904690235adc568efbd12",
+    "d32b92d06aa901b501f5297c434b9ca8"
+  ],
+  "llm_ids": [],
+  "pool_ids": [
+    "2612439e6aa91474033da2c867ee8bb2",
+    "37138adf6aa904690235adc568efbd12",
+    "d023402f6ac6fc190118d5a6548f6881",
+    "d32b92d06aa901b501f5297c434b9ca8"
+  ],
+  "order": [
+    "d023402f6ac6fc190118d5a6548f6881",
+    "2612439e6aa91474033da2c867ee8bb2",
+    "37138adf6aa904690235adc568efbd12",
+    "d32b92d06aa901b501f5297c434b9ca8"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 14,
+      "total": 14
+    },
+    "request_id": "a585d781-7715-4d56-93c9-ec02166c59d2",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "OK",
+    "reason": "OK_EMPTY",
+    "ranked_by": "",
+    "calls": [
+      {
+        "latency_ms": 9063,
+        "request_id": "db58e3eb-8cde-4923-a355-052f198ac5f4",
+        "input_tokens": 360,
+        "output_tokens": 438,
+        "list_price_estimate_cny": 0.002112,
+        "failure": ""
+      },
+      {
+        "latency_ms": 7704,
+        "request_id": "bf5b5129-22be-46e3-ad02-672e4239a069",
+        "input_tokens": 328,
+        "output_tokens": 627,
+        "list_price_estimate_cny": 0.002836,
+        "failure": ""
+      }
+    ]
+  },
+  "rerank": {
+    "status": "NOT_USED",
+    "reason": "",
+    "order": [],
+    "call_count": 0,
+    "request_id": null
+  },
+  "metrics": {
+    "recall_at_15": 0.4444444444444444,
+    "precision_returned": 1,
+    "ndcg_at_15": 0.6020941629041773,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

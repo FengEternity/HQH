@@ -1,0 +1,32 @@
+{
+  "label": "新增向量尾部截短的内部验证",
+  "threshold": "0.5180921763704607",
+  "model_calls": 0,
+  "m": 0,
+  "validation": {
+    "A": {
+      "precision": "0.552130",
+      "recall": "0.837434",
+      "hit10": "35/36",
+      "reaches_precision": false,
+      "reaches_recall": false,
+      "lost_hit10": []
+    },
+    "C1": {
+      "precision": "0.553982",
+      "recall": "0.842989",
+      "hit10": "36/36",
+      "reaches_precision": false,
+      "reaches_recall": false,
+      "lost_hit10": []
+    },
+    "C2": {
+      "precision": "0.553982",
+      "recall": "0.842989",
+      "hit10": "35/36",
+      "reaches_precision": false,
+      "reaches_recall": false,
+      "lost_hit10": []
+    }
+  }
+}

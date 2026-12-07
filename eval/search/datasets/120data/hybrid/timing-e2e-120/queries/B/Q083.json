@@ -1,0 +1,94 @@
+{
+  "architecture": "B",
+  "query_id": "Q083",
+  "query": "已知几个控制点，怎样让测量结果套到施工坐标上？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 2430,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 2,
+      "duration_ms": 2
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 258,
+      "duration_ms": 258
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 258,
+      "end_ms": 258,
+      "duration_ms": 0
+    },
+    {
+      "name": "rerank_v21",
+      "start_ms": 258,
+      "end_ms": 2430,
+      "duration_ms": 2171
+    },
+    {
+      "name": "assembly",
+      "start_ms": 2430,
+      "end_ms": 2430,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "025756256acc580f00a3e13243cce5c8",
+    "37138adf6aa148aa01b7e6f0296e7f92",
+    "2612439e6aa0d9a3027de8f25cc39db4"
+  ],
+  "llm_ids": [],
+  "pool_ids": [
+    "025756256acc580f00a3e13243cce5c8",
+    "2612439e6aa0d9a3027de8f25cc39db4",
+    "37138adf6aa148aa01b7e6f0296e7f92"
+  ],
+  "order": [
+    "025756256acc580f00a3e13243cce5c8",
+    "2612439e6aa0d9a3027de8f25cc39db4",
+    "37138adf6aa148aa01b7e6f0296e7f92"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 17,
+      "total": 17
+    },
+    "request_id": "71262cdf-69dd-4a69-84a6-4081f4988b32",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "NOT_USED",
+    "reason": "",
+    "ranked_by": "",
+    "calls": []
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "025756256acc580f00a3e13243cce5c8",
+      "2612439e6aa0d9a3027de8f25cc39db4",
+      "37138adf6aa148aa01b7e6f0296e7f92"
+    ],
+    "call_count": 1,
+    "request_id": "6ac6524c-cad1-4211-9ccf-625b79c9f751"
+  },
+  "metrics": {
+    "recall_at_15": 0.2,
+    "precision_returned": 0.3333333333333333,
+    "ndcg_at_15": 0.1571355027258874,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

@@ -1,0 +1,102 @@
+{
+  "architecture": "B",
+  "query_id": "Q006",
+  "query": "中海达参数计算",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 3271,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 2,
+      "duration_ms": 2
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 344,
+      "duration_ms": 344
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 344,
+      "end_ms": 344,
+      "duration_ms": 0
+    },
+    {
+      "name": "rerank_v21",
+      "start_ms": 344,
+      "end_ms": 3271,
+      "duration_ms": 2926
+    },
+    {
+      "name": "assembly",
+      "start_ms": 3271,
+      "end_ms": 3271,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "2612439e6aa0d5df027dabba60e15ed6",
+    "37138adf6aa8c22102304eeb0c13480a",
+    "f12163ca6ac7042b00f75df60649eb7e",
+    "5ff1e8726ac704a2010a438a43fa1155",
+    "d32b92d06aa8c17001f1213444b6d8e0"
+  ],
+  "llm_ids": [],
+  "pool_ids": [
+    "2612439e6aa0d5df027dabba60e15ed6",
+    "37138adf6aa8c22102304eeb0c13480a",
+    "5ff1e8726ac704a2010a438a43fa1155",
+    "d32b92d06aa8c17001f1213444b6d8e0",
+    "f12163ca6ac7042b00f75df60649eb7e"
+  ],
+  "order": [
+    "2612439e6aa0d5df027dabba60e15ed6",
+    "37138adf6aa8c22102304eeb0c13480a",
+    "5ff1e8726ac704a2010a438a43fa1155",
+    "d32b92d06aa8c17001f1213444b6d8e0",
+    "f12163ca6ac7042b00f75df60649eb7e"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 6,
+      "total": 6
+    },
+    "request_id": "34cde8aa-d5e2-40ca-8bcf-df166d4de23e",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "NOT_USED",
+    "reason": "",
+    "ranked_by": "",
+    "calls": []
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "37138adf6aa8c22102304eeb0c13480a",
+      "5ff1e8726ac704a2010a438a43fa1155",
+      "d32b92d06aa8c17001f1213444b6d8e0",
+      "f12163ca6ac7042b00f75df60649eb7e"
+    ],
+    "call_count": 1,
+    "request_id": "14fabd0b-bf46-4162-b259-d8d3ffcd1fe3"
+  },
+  "metrics": {
+    "recall_at_15": 1,
+    "precision_returned": 0.4,
+    "ndcg_at_15": 0.9324441894571632,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

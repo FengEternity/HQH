@@ -1,0 +1,74 @@
+{
+  "name": "确认超时有卡片",
+  "query_id": "确认超时有卡片",
+  "expected_match": "Yes",
+  "role": "simulation",
+  "reason": "TIMEOUT",
+  "bucket": "timeout_with_cards",
+  "judgeable": true,
+  "triggered": true,
+  "calls": [
+    {
+      "query": "甲",
+      "executed": true,
+      "video_ids": [
+        "rel",
+        "plain"
+      ]
+    },
+    {
+      "query": "乙",
+      "executed": true,
+      "video_ids": [
+        "other"
+      ]
+    },
+    {
+      "query": "丙",
+      "executed": true,
+      "video_ids": []
+    }
+  ],
+  "fallback_ids": [
+    "rel",
+    "other",
+    "plain"
+  ],
+  "control_top15": [],
+  "shadow_top15": [
+    "rel",
+    "other",
+    "plain"
+  ],
+  "control": {
+    "returned": 0,
+    "relevant": 0,
+    "unlabeled": 0,
+    "recall": 0,
+    "precision": null,
+    "hit10": 0,
+    "first_relevant_rank": null
+  },
+  "shadow": {
+    "returned": 3,
+    "relevant": 1,
+    "unlabeled": 2,
+    "recall": 0.3333333333333333,
+    "precision": 0.3333333333333333,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "diff": {
+    "added_relevant": [
+      "rel"
+    ],
+    "added_unlabeled": [
+      "other",
+      "plain"
+    ],
+    "displaced_relevant": []
+  },
+  "first_changed": true,
+  "empty_to_nonempty": true,
+  "model_calls_added_by_shadow": 0
+}

@@ -1,0 +1,20 @@
+{
+  "complete": true,
+  "tokenizer": "BAAI/bge-reranker-v2-m3",
+  "tokenizer_python": "D:\\Anaconda3\\python.exe",
+  "tokenizer_class": "XLMRobertaSentencePiece",
+  "tokenizer_model_max_length": 8194,
+  "model_config_max_position_embeddings": 8194,
+  "pairs": 381,
+  "max_tokens": 129,
+  "max_pair": {
+    "query_id": "Q101",
+    "video_id": "f12163ca6ac7021800f7337465f0c3eb",
+    "tokens": 129
+  },
+  "fits_published_example_512": true,
+  "fits_model_position_window": true,
+  "max_chunks_per_doc": 1,
+  "content_dropped": false,
+  "content_loss_reason": "最长 query-document 配对不超过 512 个 Token，小于 BGE 示例截断长度，也小于模型位置长度 8194。max_chunks_per_doc=1 时服务端不会切出第二段，因此不会丢掉候选正文。"
+}

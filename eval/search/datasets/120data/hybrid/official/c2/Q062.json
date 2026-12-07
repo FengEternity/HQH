@@ -1,0 +1,222 @@
+{
+  "complete": true,
+  "arm": "C2",
+  "query_id": "Q062",
+  "query": "司南设备怎么连接手簿？",
+  "expected_match": "Yes",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "endpoint": "https://api.siliconflow.cn/v1/rerank",
+  "candidate_ids": [
+    "025756256aca38fc001b486954fdf2ef",
+    "2612439e6aa91474033da2c867ee8bb2",
+    "37138adf6aa904690235adc568efbd12",
+    "95a7b0886ac7035d00fcf0d4274f2d55",
+    "d023402f6ac70595011a0f0c5114290c",
+    "d023402f6ac70b1e011ab6ac599bc59e",
+    "d32b92d06aa9016b01f5256220895aa6",
+    "d32b92d06aa9034401f5445d7debc6eb",
+    "f12163ca6ac7021800f7337465f0c3eb"
+  ],
+  "candidate_documents": [
+    "标题：司南仪器如何注册\n品牌：司南\n型号：\n标签：\n简介：司南导航 RTK 接收机通过测量大师软件完成仪器注册，蓝牙连接主机后读取 SN 序列号，向厂商申请注册码，扫码或录入注册码并重启接收机，激活 RTK、惯导、AR 实景放样等测量功能。",
+    "标题：司南手簿无线升级\n品牌：司南\n型号：\n标签：更新升级\n简介：司南手簿无线升级，测量大师联网检测新版本，WiFi 下载安装包直接更新软件，无需数据线，外业现场即可完成手簿程序升级。",
+    "标题：司南手簿有线升级\n品牌：司南\n型号：\n标签：升级更新\n简介：司南手簿有线升级，USB 连接电脑与手簿，拷贝测量大师安装包到手簿存储，本地安装更新，无需网络，升级稳定可靠。",
+    "标题：司南仪器设备连接\n品牌：司南\n型号：\n标签：\n简介：司南仪器设备连接，手簿支持蓝牙、WiFi 与 RTK 主机通讯，配套测量软件快速建立连接，稳定传输差分与测点数据，高效完成外业测绘放样工作。",
+    "标题：司南仪器基站平移功能\n品牌：司南\n型号：\n标签：\n简介：司南基站平移功能，在已知控制点采集坐标，软件自动计算平移参数并修正坐标，保障外业测量放样精度，适配单机架站作业。",
+    "标题：司南仪器自动测量\n品牌：司南\n型号：\n标签：\n简介：司南自动测量功能，支持按时间或距离间隔自动采集点位，固定解达标后自动记录坐标，减少手动点击操作，适合地形测绘、断面采集，提升外业测点效率。",
+    "标题：南方手簿有线升级\n品牌：南方\n型号：\n标签：升级更新\n简介：手簿有线升级\n南方手簿有线升级，USB 数据线连接电脑与手簿，拷贝安装包至设备，本地完成工程之星或手簿系统更新，无需网络，升级稳定可靠。",
+    "标题：司南RTK数据导入\n品牌：司南\n型号：\n标签：数据传输\n简介：司南 RTK 有线数据导入，USB 连接手簿与电脑，拷贝坐标文件到手簿，在测量大师匹配字段导入点位，即可可加载放样数据。",
+    "标题：千寻仪器如何设备连接\n品牌：千寻\n型号：\n标签：\n简介：手簿长按电源键开机。主机长按电源键开机。屏幕向右滑动。找到侧背软件。点击进入。点击左上角菜单。点击设备连接。点击选择使用模式。选择连接主机作用。连接方式推荐使用Wi-Fi。点击搜索。点击选择主机对应SN号。手部与主机连上。"
+  ],
+  "metadata_source": "fixed_b_same_pool_user_message",
+  "input_sha256": "4d1027727fe51d1b3e32426a34f3009dd42a2dc895d3973319ff1c81bccbf44d",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "request_body": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "query": "司南设备怎么连接手簿？",
+    "documents": [
+      "标题：司南仪器如何注册\n品牌：司南\n型号：\n标签：\n简介：司南导航 RTK 接收机通过测量大师软件完成仪器注册，蓝牙连接主机后读取 SN 序列号，向厂商申请注册码，扫码或录入注册码并重启接收机，激活 RTK、惯导、AR 实景放样等测量功能。",
+      "标题：司南手簿无线升级\n品牌：司南\n型号：\n标签：更新升级\n简介：司南手簿无线升级，测量大师联网检测新版本，WiFi 下载安装包直接更新软件，无需数据线，外业现场即可完成手簿程序升级。",
+      "标题：司南手簿有线升级\n品牌：司南\n型号：\n标签：升级更新\n简介：司南手簿有线升级，USB 连接电脑与手簿，拷贝测量大师安装包到手簿存储，本地安装更新，无需网络，升级稳定可靠。",
+      "标题：司南仪器设备连接\n品牌：司南\n型号：\n标签：\n简介：司南仪器设备连接，手簿支持蓝牙、WiFi 与 RTK 主机通讯，配套测量软件快速建立连接，稳定传输差分与测点数据，高效完成外业测绘放样工作。",
+      "标题：司南仪器基站平移功能\n品牌：司南\n型号：\n标签：\n简介：司南基站平移功能，在已知控制点采集坐标，软件自动计算平移参数并修正坐标，保障外业测量放样精度，适配单机架站作业。",
+      "标题：司南仪器自动测量\n品牌：司南\n型号：\n标签：\n简介：司南自动测量功能，支持按时间或距离间隔自动采集点位，固定解达标后自动记录坐标，减少手动点击操作，适合地形测绘、断面采集，提升外业测点效率。",
+      "标题：南方手簿有线升级\n品牌：南方\n型号：\n标签：升级更新\n简介：手簿有线升级\n南方手簿有线升级，USB 数据线连接电脑与手簿，拷贝安装包至设备，本地完成工程之星或手簿系统更新，无需网络，升级稳定可靠。",
+      "标题：司南RTK数据导入\n品牌：司南\n型号：\n标签：数据传输\n简介：司南 RTK 有线数据导入，USB 连接手簿与电脑，拷贝坐标文件到手簿，在测量大师匹配字段导入点位，即可可加载放样数据。",
+      "标题：千寻仪器如何设备连接\n品牌：千寻\n型号：\n标签：\n简介：手簿长按电源键开机。主机长按电源键开机。屏幕向右滑动。找到侧背软件。点击进入。点击左上角菜单。点击设备连接。点击选择使用模式。选择连接主机作用。连接方式推荐使用Wi-Fi。点击搜索。点击选择主机对应SN号。手部与主机连上。"
+    ],
+    "top_n": 9,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a1efa3e7137952883153fcc13e0431",
+    "results": [
+      {
+        "index": 3,
+        "document": null,
+        "relevance_score": 0.9951881170272827
+      },
+      {
+        "index": 7,
+        "document": null,
+        "relevance_score": 0.97247713804245
+      },
+      {
+        "index": 2,
+        "document": null,
+        "relevance_score": 0.9509878754615784
+      },
+      {
+        "index": 1,
+        "document": null,
+        "relevance_score": 0.5955970287322998
+      },
+      {
+        "index": 8,
+        "document": null,
+        "relevance_score": 0.2823646366596222
+      },
+      {
+        "index": 6,
+        "document": null,
+        "relevance_score": 0.2800816297531128
+      },
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.14177389442920685
+      },
+      {
+        "index": 5,
+        "document": null,
+        "relevance_score": 0.006353561766445637
+      },
+      {
+        "index": 4,
+        "document": null,
+        "relevance_score": 0.0010583361145108938
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 805,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 805,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "relevance_scores": [
+    {
+      "index": 3,
+      "video_id": "95a7b0886ac7035d00fcf0d4274f2d55",
+      "relevance_score": 0.9951881170272827
+    },
+    {
+      "index": 7,
+      "video_id": "d32b92d06aa9034401f5445d7debc6eb",
+      "relevance_score": 0.97247713804245
+    },
+    {
+      "index": 2,
+      "video_id": "37138adf6aa904690235adc568efbd12",
+      "relevance_score": 0.9509878754615784
+    },
+    {
+      "index": 1,
+      "video_id": "2612439e6aa91474033da2c867ee8bb2",
+      "relevance_score": 0.5955970287322998
+    },
+    {
+      "index": 8,
+      "video_id": "f12163ca6ac7021800f7337465f0c3eb",
+      "relevance_score": 0.2823646366596222
+    },
+    {
+      "index": 6,
+      "video_id": "d32b92d06aa9016b01f5256220895aa6",
+      "relevance_score": 0.2800816297531128
+    },
+    {
+      "index": 0,
+      "video_id": "025756256aca38fc001b486954fdf2ef",
+      "relevance_score": 0.14177389442920685
+    },
+    {
+      "index": 5,
+      "video_id": "d023402f6ac70b1e011ab6ac599bc59e",
+      "relevance_score": 0.006353561766445637
+    },
+    {
+      "index": 4,
+      "video_id": "d023402f6ac70595011a0f0c5114290c",
+      "relevance_score": 0.0010583361145108938
+    }
+  ],
+  "final_order": [
+    "95a7b0886ac7035d00fcf0d4274f2d55",
+    "d32b92d06aa9034401f5445d7debc6eb",
+    "37138adf6aa904690235adc568efbd12",
+    "2612439e6aa91474033da2c867ee8bb2",
+    "f12163ca6ac7021800f7337465f0c3eb",
+    "d32b92d06aa9016b01f5256220895aa6",
+    "025756256aca38fc001b486954fdf2ef",
+    "d023402f6ac70b1e011ab6ac599bc59e",
+    "d023402f6ac70595011a0f0c5114290c"
+  ],
+  "request_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "http_status": 200,
+      "latency_ms": 166,
+      "request_id": "ti_damhvkecag4kfkvxf3",
+      "error": ""
+    }
+  ],
+  "request_latency_ms": 166,
+  "input_tokens": 805,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 805,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_damhvkecag4kfkvxf3",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "abort": false,
+  "status": "OK",
+  "failure_reason": "",
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 9,
+    "precision_defined": true,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": 1,
+      "precision": 0.3333333333333333,
+      "ndcg": 0.9421945763140684,
+      "hit_at_1": 1
+    },
+    "end_to_end": {
+      "recall": 1,
+      "precision": 0.3333333333333333,
+      "ndcg": 0.9421945763140684,
+      "hit_at_1": 1
+    },
+    "empty_status": "HAS_RESULTS"
+  }
+}

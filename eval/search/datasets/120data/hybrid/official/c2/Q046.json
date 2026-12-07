@@ -1,0 +1,110 @@
+{
+  "complete": true,
+  "arm": "C2",
+  "query_id": "Q046",
+  "query": "怎么把采集的点保存下来？",
+  "expected_match": "Yes",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "endpoint": "https://api.siliconflow.cn/v1/rerank",
+  "candidate_ids": [
+    "025756256acf69e500d9cb32387b2054"
+  ],
+  "candidate_documents": [
+    "标题：千寻仪器云盘数据导出\n品牌：千寻\n型号：\n标签：\n简介：千寻测呗 APP 云盘，可将云端存储的点位数据导出为文件，支持下载保存或生成分享码，方便外业成果传输，快速把测量点位数据取出归档。"
+  ],
+  "metadata_source": "fixed_b_same_pool_user_message",
+  "input_sha256": "7fceba38ccd3fe3b780051079c8b37db3be602ecb49456768293d13aee09d815",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "request_body": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "query": "怎么把采集的点保存下来？",
+    "documents": [
+      "标题：千寻仪器云盘数据导出\n品牌：千寻\n型号：\n标签：\n简介：千寻测呗 APP 云盘，可将云端存储的点位数据导出为文件，支持下载保存或生成分享码，方便外业成果传输，快速把测量点位数据取出归档。"
+    ],
+    "top_n": 1,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a1efa3de30761db748d881893be7ad",
+    "results": [
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.07010268419981003
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 87,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 87,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "relevance_scores": [
+    {
+      "index": 0,
+      "video_id": "025756256acf69e500d9cb32387b2054",
+      "relevance_score": 0.07010268419981003
+    }
+  ],
+  "final_order": [
+    "025756256acf69e500d9cb32387b2054"
+  ],
+  "request_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "http_status": 200,
+      "latency_ms": 108,
+      "request_id": "ti_ogtkukh68poonfde60",
+      "error": ""
+    }
+  ],
+  "request_latency_ms": 108,
+  "input_tokens": 87,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 87,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_ogtkukh68poonfde60",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "abort": false,
+  "status": "OK",
+  "failure_reason": "",
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 1,
+    "precision_defined": true,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": 0,
+      "precision": 0,
+      "ndcg": 0,
+      "hit_at_1": 0
+    },
+    "end_to_end": {
+      "recall": 0,
+      "precision": 0,
+      "ndcg": 0,
+      "hit_at_1": 0
+    },
+    "empty_status": "HAS_RESULTS"
+  }
+}

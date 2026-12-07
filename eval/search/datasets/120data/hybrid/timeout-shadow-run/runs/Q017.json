@@ -1,0 +1,67 @@
+{
+  "query_id": "Q017",
+  "expected_match": "Yes",
+  "role": "window",
+  "reason": "OK_NONEMPTY",
+  "bucket": "legal_nonempty",
+  "judgeable": true,
+  "triggered": false,
+  "calls": [
+    {
+      "query": "云盘导入",
+      "executed": true,
+      "video_ids": [
+        "70d1f9116af01a7900208ef364a09f2c",
+        "ff49d0d36acf5194008775f20a2ff555"
+      ]
+    },
+    {
+      "query": "导入云盘",
+      "executed": true,
+      "video_ids": []
+    }
+  ],
+  "fallback_ids": [],
+  "control_top15": [
+    "70d1f9116af01a7900208ef364a09f2c",
+    "ff49d0d36acf5194008775f20a2ff555",
+    "345cf9926aa94e9200027f73664d7a9c",
+    "650815a96ab79acf00fd6fb869c5c3c9",
+    "ff49d0d36acf527c0087881c001401ef",
+    "d32b92d06aa8ff4301f50bd257be4030"
+  ],
+  "shadow_top15": [
+    "70d1f9116af01a7900208ef364a09f2c",
+    "ff49d0d36acf5194008775f20a2ff555",
+    "345cf9926aa94e9200027f73664d7a9c",
+    "650815a96ab79acf00fd6fb869c5c3c9",
+    "ff49d0d36acf527c0087881c001401ef",
+    "d32b92d06aa8ff4301f50bd257be4030"
+  ],
+  "control": {
+    "returned": 6,
+    "relevant": 6,
+    "unlabeled": 0,
+    "recall": 1,
+    "precision": 1,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "shadow": {
+    "returned": 6,
+    "relevant": 6,
+    "unlabeled": 0,
+    "recall": 1,
+    "precision": 1,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "diff": {
+    "added_relevant": [],
+    "added_unlabeled": [],
+    "displaced_relevant": []
+  },
+  "first_changed": false,
+  "empty_to_nonempty": false,
+  "model_calls_added_by_shadow": 0
+}

@@ -1,0 +1,101 @@
+{
+  "architecture": "A",
+  "query_id": "Q084",
+  "query": "外业采集的点位如何交给内业做图？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 20019,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 4,
+      "duration_ms": 4
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 323,
+      "duration_ms": 323
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 323,
+      "end_ms": 324,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 2,
+      "end_ms": 20019,
+      "duration_ms": 20016
+    },
+    {
+      "name": "rrf",
+      "start_ms": 20019,
+      "end_ms": 20019,
+      "duration_ms": 0
+    },
+    {
+      "name": "assembly",
+      "start_ms": 20019,
+      "end_ms": 20019,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [],
+  "llm_ids": [],
+  "pool_ids": [],
+  "order": [],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 14,
+      "total": 14
+    },
+    "request_id": "e4261e08-d7cc-4dc6-b4b4-f01e469123e4",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "FAILED",
+    "reason": "TIMEOUT",
+    "ranked_by": "",
+    "calls": [
+      {
+        "latency_ms": 12668,
+        "request_id": "188b84e2-e19a-4629-9a35-7cb5ee8e4ef2",
+        "input_tokens": 359,
+        "output_tokens": 634,
+        "list_price_estimate_cny": 0.002895,
+        "failure": ""
+      },
+      {
+        "latency_ms": 7344,
+        "request_id": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "list_price_estimate_cny": null,
+        "failure": "TIMEOUT"
+      }
+    ]
+  },
+  "rerank": {
+    "status": "NOT_USED",
+    "reason": "",
+    "order": [],
+    "call_count": 0,
+    "request_id": null
+  },
+  "metrics": {
+    "recall_at_15": 0,
+    "precision_returned": null,
+    "ndcg_at_15": 0,
+    "hit_at_1": 0,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "timeout"
+}

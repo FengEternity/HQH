@@ -1,0 +1,52 @@
+{
+  "complete": true,
+  "repetition": 1,
+  "arm": "C1",
+  "query_id": "Q081",
+  "query": "新工地开工，测量坐标系要怎么配？",
+  "candidate_ids": [
+    "025756256acc580f00a3e13243cce5c8",
+    "2f65da756aec4e0c00bd5af3460accd4",
+    "650815a96aafa5e500701ad512cf3789",
+    "ff49d0d36acdd6c5006156bd2b258871"
+  ],
+  "historical_input_sha256": "152e62e9f5c27d656fdef4b379add9b34b9c1c25614bbbb28870c42caf392998",
+  "schema_sha256": "7c22473952b9b1729a6acc7528885298428831acda9b3190bbf068d71bd93fe5",
+  "request_body_sha256": "3dbefec2bc707fefbc7f01827c47ee08dc2b7d015e37e4ea0294c6204136aa7c",
+  "model_id": "hy3",
+  "params": {
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": "json_schema"
+  },
+  "raw_response": "{\"ratings\": {\"025756256acc580f00a3e13243cce5c8\": \"PARTIAL\", \"2f65da756aec4e0c00bd5af3460accd4\": \"HIGH\", \"650815a96aafa5e500701ad512cf3789\": \"HIGH\", \"ff49d0d36acdd6c5006156bd2b258871\": \"HIGH\"}}",
+  "ratings": {
+    "025756256acc580f00a3e13243cce5c8": "PARTIAL",
+    "2f65da756aec4e0c00bd5af3460accd4": "HIGH",
+    "650815a96aafa5e500701ad512cf3789": "HIGH",
+    "ff49d0d36acdd6c5006156bd2b258871": "HIGH"
+  },
+  "format_anomalies": {
+    "status": "OK",
+    "reason": "",
+    "missing": [],
+    "extra": [],
+    "illegal": []
+  },
+  "final_order": [
+    "2f65da756aec4e0c00bd5af3460accd4",
+    "650815a96aafa5e500701ad512cf3789",
+    "ff49d0d36acdd6c5006156bd2b258871",
+    "025756256acc580f00a3e13243cce5c8"
+  ],
+  "latency_ms": 2953,
+  "prompt_tokens": 866,
+  "completion_tokens": 100,
+  "request_id": "",
+  "list_price_estimate_cny": 0.001266,
+  "cost_is_bill": false,
+  "call_count": 1,
+  "retry_count": 0
+}

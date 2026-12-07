@@ -1,0 +1,139 @@
+{
+  "complete": true,
+  "layer": "fixed-keyword-rag",
+  "query_id": "Q033",
+  "query": "WiFi连接",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "candidate_ids": [
+    "95a7b0886ac6fcf300fc472c6ff9cf9f",
+    "c1dc89f26aa8fdd30319553f692b1e89"
+  ],
+  "input_sha256": "227f3b3830ba5b7be680dc3bd14d6419e7ba8d8c3a48d4a9d8fbb71b7acbca59",
+  "historical_dual_lane_rrf": {
+    "kind": "historical-dual-lane-rrf",
+    "not_group_a": true,
+    "order": [
+      "95a7b0886ac6fcf300fc472c6ff9cf9f",
+      "c1dc89f26aa8fdd30319553f692b1e89"
+    ],
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 2,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.5,
+        "precision": 1,
+        "ndcg": 0.5486484523511332,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.5,
+        "precision": 1,
+        "ndcg": 0.5486484523511332,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": null,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "95a7b0886ac6fcf300fc472c6ff9cf9f",
+      "c1dc89f26aa8fdd30319553f692b1e89"
+    ],
+    "candidate_ids": [
+      "95a7b0886ac6fcf300fc472c6ff9cf9f",
+      "c1dc89f26aa8fdd30319553f692b1e89"
+    ],
+    "input_sha256": "227f3b3830ba5b7be680dc3bd14d6419e7ba8d8c3a48d4a9d8fbb71b7acbca59",
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "95a7b0886ac6fcf300fc472c6ff9cf9f": "DIRECT",
+        "c1dc89f26aa8fdd30319553f692b1e89": "PARTIAL"
+      },
+      "parsed_ratings": {
+        "95a7b0886ac6fcf300fc472c6ff9cf9f": "DIRECT",
+        "c1dc89f26aa8fdd30319553f692b1e89": "PARTIAL"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "95a7b0886ac6fcf300fc472c6ff9cf9f",
+        "c1dc89f26aa8fdd30319553f692b1e89"
+      ],
+      "raw_content": "{\"ratings\": {\"95a7b0886ac6fcf300fc472c6ff9cf9f\": \"DIRECT\", \"c1dc89f26aa8fdd30319553f692b1e89\": \"PARTIAL\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"WiFi连接\",\"candidates\":[{\"id\":\"95a7b0886ac6fcf300fc472c6ff9cf9f\",\"title\":\"中海达仪器wifi连接\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"\",\"intro\":\"中海达仪器 WiFi 连接，手簿通过 WiFi 对接 RTK 主机，无线传输数据。快速建立通讯，方便现场测绘作业，提升放样、测点操作便捷性。\"},{\"id\":\"c1dc89f26aa8fdd30319553f692b1e89\",\"title\":\"中海达主机无线升级\",\"brand\":\"中海达\",\"model\":\"\",\"tags\":\"升级更新\",\"intro\":\"中海达 RTK 主机无线固件升级，通过 Hi‑Survey 手簿 WiFi / 蓝牙连接主机，在线检测并更新固件，无需数据线，现场即可完成版本迭代，优化仪器性能。\"}]}",
+      "input_sha256": "227f3b3830ba5b7be680dc3bd14d6419e7ba8d8c3a48d4a9d8fbb71b7acbca59",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 664,
+      "completion_tokens": 56,
+      "latency_ms": 2161,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.000888,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 2,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.5,
+        "precision": 1,
+        "ndcg": 0.5486484523511332,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.5,
+        "precision": 1,
+        "ndcg": 0.5486484523511332,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 2161,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  }
+}

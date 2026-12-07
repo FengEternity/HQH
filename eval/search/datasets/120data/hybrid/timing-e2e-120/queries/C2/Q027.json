@@ -1,0 +1,115 @@
+{
+  "architecture": "C2",
+  "query_id": "Q027",
+  "query": "CAD绘图",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 20257,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 7,
+      "duration_ms": 6
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 428,
+      "duration_ms": 428
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 428,
+      "end_ms": 428,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 3,
+      "end_ms": 20013,
+      "duration_ms": 20010
+    },
+    {
+      "name": "bge",
+      "start_ms": 20013,
+      "end_ms": 20257,
+      "duration_ms": 243
+    },
+    {
+      "name": "assembly",
+      "start_ms": 20257,
+      "end_ms": 20257,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [
+    "f12163ca6ac7120d00f879771953fe9a"
+  ],
+  "rag_ids": [
+    "f12163ca6ac7120d00f879771953fe9a"
+  ],
+  "llm_ids": [],
+  "pool_ids": [
+    "f12163ca6ac7120d00f879771953fe9a"
+  ],
+  "order": [
+    "f12163ca6ac7120d00f879771953fe9a"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 4,
+      "total": 4
+    },
+    "request_id": "5c35ae19-1c5b-475a-b762-419d38f1c167",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "FAILED",
+    "reason": "TIMEOUT",
+    "ranked_by": "",
+    "calls": [
+      {
+        "latency_ms": 7653,
+        "request_id": "584124f7-dcd8-4b74-addc-b92f559bda50",
+        "input_tokens": 349,
+        "output_tokens": 346,
+        "list_price_estimate_cny": 0.0017330000000000002,
+        "failure": ""
+      },
+      {
+        "latency_ms": 12350,
+        "request_id": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "list_price_estimate_cny": null,
+        "failure": "TIMEOUT"
+      }
+    ]
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "f12163ca6ac7120d00f879771953fe9a"
+    ],
+    "call_count": 1,
+    "request_id": "ti_muk3hfqq65cd9dd7dn",
+    "input_tokens": 82,
+    "output_tokens": 0,
+    "list_price_cny": null,
+    "http_status": 200
+  },
+  "metrics": {
+    "recall_at_15": 1,
+    "precision_returned": 1,
+    "ndcg_at_15": 1,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "timeout"
+}

@@ -1,0 +1,77 @@
+{
+  "query_id": "Q023",
+  "expected_match": "Yes",
+  "role": "window",
+  "reason": "OK_NONEMPTY",
+  "bucket": "legal_nonempty",
+  "judgeable": true,
+  "triggered": false,
+  "calls": [
+    {
+      "query": "线长测量",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "线长",
+      "executed": true,
+      "video_ids": [
+        "d32b92d06aa8b4d401f036f500b7f489"
+      ]
+    },
+    {
+      "query": "长度测量",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "线长校准",
+      "executed": false,
+      "video_ids": []
+    },
+    {
+      "query": "线缆长度",
+      "executed": false,
+      "video_ids": []
+    }
+  ],
+  "fallback_ids": [],
+  "control_top15": [
+    "d32b92d06aa8b4d401f036f500b7f489",
+    "2612439e6aa14a4e0288f6ab1749272b",
+    "345cf9926aafabaf00b5db7200724293",
+    "37138adf6aa90299023589e72b18c17b"
+  ],
+  "shadow_top15": [
+    "d32b92d06aa8b4d401f036f500b7f489",
+    "2612439e6aa14a4e0288f6ab1749272b",
+    "345cf9926aafabaf00b5db7200724293",
+    "37138adf6aa90299023589e72b18c17b"
+  ],
+  "control": {
+    "returned": 4,
+    "relevant": 4,
+    "unlabeled": 0,
+    "recall": 1,
+    "precision": 1,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "shadow": {
+    "returned": 4,
+    "relevant": 4,
+    "unlabeled": 0,
+    "recall": 1,
+    "precision": 1,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "diff": {
+    "added_relevant": [],
+    "added_unlabeled": [],
+    "displaced_relevant": []
+  },
+  "first_changed": false,
+  "empty_to_nonempty": false,
+  "model_calls_added_by_shadow": 0
+}

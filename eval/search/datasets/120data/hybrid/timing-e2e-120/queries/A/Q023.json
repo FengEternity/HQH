@@ -1,0 +1,118 @@
+{
+  "architecture": "A",
+  "query_id": "Q023",
+  "query": "线长测量",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 11006,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 4,
+      "duration_ms": 4
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 353,
+      "duration_ms": 353
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 353,
+      "end_ms": 353,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 2,
+      "end_ms": 11006,
+      "duration_ms": 11003
+    },
+    {
+      "name": "rrf",
+      "start_ms": 11006,
+      "end_ms": 11006,
+      "duration_ms": 0
+    },
+    {
+      "name": "assembly",
+      "start_ms": 11006,
+      "end_ms": 11006,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "2612439e6aa14a4e0288f6ab1749272b",
+    "345cf9926aafabaf00b5db7200724293",
+    "37138adf6aa90299023589e72b18c17b",
+    "d32b92d06aa8b4d401f036f500b7f489"
+  ],
+  "llm_ids": [
+    "d32b92d06aa8b4d401f036f500b7f489"
+  ],
+  "pool_ids": [
+    "2612439e6aa14a4e0288f6ab1749272b",
+    "345cf9926aafabaf00b5db7200724293",
+    "37138adf6aa90299023589e72b18c17b",
+    "d32b92d06aa8b4d401f036f500b7f489"
+  ],
+  "order": [
+    "d32b92d06aa8b4d401f036f500b7f489",
+    "2612439e6aa14a4e0288f6ab1749272b",
+    "345cf9926aafabaf00b5db7200724293",
+    "37138adf6aa90299023589e72b18c17b"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 4,
+      "total": 4
+    },
+    "request_id": "667ca48c-ba2c-4da3-8242-ad62f7f2e797",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "calls": [
+      {
+        "latency_ms": 6350,
+        "request_id": "386b50fa-8485-4a98-aeef-3231ab3d07cd",
+        "input_tokens": 350,
+        "output_tokens": 275,
+        "list_price_estimate_cny": 0.0014500000000000001,
+        "failure": ""
+      },
+      {
+        "latency_ms": 4649,
+        "request_id": "345a1a02-ece9-4db6-a4a4-4ea889660c4c",
+        "input_tokens": 547,
+        "output_tokens": 209,
+        "list_price_estimate_cny": 0.0013830000000000001,
+        "failure": ""
+      }
+    ]
+  },
+  "rerank": {
+    "status": "NOT_USED",
+    "reason": "",
+    "order": [],
+    "call_count": 0,
+    "request_id": null
+  },
+  "metrics": {
+    "recall_at_15": 1,
+    "precision_returned": 1,
+    "ndcg_at_15": 1,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

@@ -1,0 +1,79 @@
+{
+  "query_id": "Q031",
+  "expected_match": "Yes",
+  "role": "window",
+  "reason": "OK_NONEMPTY",
+  "bucket": "legal_nonempty",
+  "judgeable": true,
+  "triggered": false,
+  "calls": [
+    {
+      "query": "固件升级",
+      "executed": true,
+      "video_ids": [
+        "2612439e6aa90205033aa34c4b823fe4",
+        "345cf9926ab7981901c2db921d775eac",
+        "c1dc89f26aa8fdd30319553f692b1e89"
+      ]
+    },
+    {
+      "query": "主机固件",
+      "executed": true,
+      "video_ids": [
+        "2612439e6aa90205033aa34c4b823fe4",
+        "345cf9926ab7981901c2db921d775eac",
+        "c1dc89f26aa8fdd30319553f692b1e89",
+        "d32b92d06aa8fc4401f4e01e4fbd9237",
+        "d32b92d06aa919bb01f6c6fd55a066f8"
+      ]
+    },
+    {
+      "query": "主机升级",
+      "executed": true,
+      "video_ids": [
+        "d32b92d06aa8fc4401f4e01e4fbd9237"
+      ]
+    }
+  ],
+  "fallback_ids": [],
+  "control_top15": [
+    "2612439e6aa90205033aa34c4b823fe4",
+    "345cf9926ab7981901c2db921d775eac",
+    "c1dc89f26aa8fdd30319553f692b1e89",
+    "d32b92d06aa8fc4401f4e01e4fbd9237",
+    "d32b92d06aa919bb01f6c6fd55a066f8"
+  ],
+  "shadow_top15": [
+    "2612439e6aa90205033aa34c4b823fe4",
+    "345cf9926ab7981901c2db921d775eac",
+    "c1dc89f26aa8fdd30319553f692b1e89",
+    "d32b92d06aa8fc4401f4e01e4fbd9237",
+    "d32b92d06aa919bb01f6c6fd55a066f8"
+  ],
+  "control": {
+    "returned": 5,
+    "relevant": 5,
+    "unlabeled": 0,
+    "recall": 1,
+    "precision": 1,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "shadow": {
+    "returned": 5,
+    "relevant": 5,
+    "unlabeled": 0,
+    "recall": 1,
+    "precision": 1,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "diff": {
+    "added_relevant": [],
+    "added_unlabeled": [],
+    "displaced_relevant": []
+  },
+  "first_changed": false,
+  "empty_to_nonempty": false,
+  "model_calls_added_by_shadow": 0
+}

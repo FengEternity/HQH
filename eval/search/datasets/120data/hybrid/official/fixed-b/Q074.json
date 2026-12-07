@@ -1,0 +1,132 @@
+{
+  "complete": true,
+  "layer": "fixed-keyword-rag",
+  "query_id": "Q074",
+  "query": "图纸底图怎么校正？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "candidate_ids": [
+    "025756256acc580f00a3e13243cce5c8"
+  ],
+  "input_sha256": "b1ba2328f7b53b7459df8621cc1ddb5133b3197b49262d7c48459094cc6d9460",
+  "historical_dual_lane_rrf": {
+    "kind": "historical-dual-lane-rrf",
+    "not_group_a": true,
+    "order": [
+      "025756256acc580f00a3e13243cce5c8"
+    ],
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": null,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "025756256acc580f00a3e13243cce5c8"
+    ],
+    "candidate_ids": [
+      "025756256acc580f00a3e13243cce5c8"
+    ],
+    "input_sha256": "b1ba2328f7b53b7459df8621cc1ddb5133b3197b49262d7c48459094cc6d9460",
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "025756256acc580f00a3e13243cce5c8": "DIRECT"
+      },
+      "parsed_ratings": {
+        "025756256acc580f00a3e13243cce5c8": "DIRECT"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "025756256acc580f00a3e13243cce5c8"
+      ],
+      "raw_content": "{\"ratings\": {\"025756256acc580f00a3e13243cce5c8\": \"DIRECT\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"图纸底图怎么校正？\",\"candidates\":[{\"id\":\"025756256acc580f00a3e13243cce5c8\",\"title\":\"司南仪器CAD底图矫正\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"\",\"intro\":\"司南导航测量大师底图矫正，选取图纸上至少两个控制点，输入实地真实坐标，自动完成 DWG 底图平移、旋转、缩放，把图纸坐标转为工程施工坐标系，现场直接 CAD 放样。\"}]}",
+      "input_sha256": "b1ba2328f7b53b7459df8621cc1ddb5133b3197b49262d7c48459094cc6d9460",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 582,
+      "completion_tokens": 28,
+      "latency_ms": 1905,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.0006940000000000001,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 1905,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  }
+}

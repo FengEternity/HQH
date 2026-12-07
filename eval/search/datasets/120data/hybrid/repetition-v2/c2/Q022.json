@@ -1,0 +1,72 @@
+{
+  "complete": true,
+  "repetition": 1,
+  "arm": "C2",
+  "query_id": "Q022",
+  "query": "面积测量",
+  "candidate_ids": [
+    "37138adf6aa900e00235378612b8a0e1"
+  ],
+  "historical_input_sha256": "e4be960a4c53e8d2e350c104027eb509e4fd2665dace97abd29869c1daa6ab06",
+  "schema_sha256": "",
+  "request_body_sha256": "fc33c4c9ba5f97a8cf99e3cd4715f5a9e6bbc5c749cee9acc2b81a40a301b9d4",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "params": {
+    "top_n": 1,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a207e3b86a7829a1835ebba51b2ac6",
+    "results": [
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.3294440507888794
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 76,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 76,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "http_status": 200,
+  "relevance_scores": [
+    {
+      "index": 0,
+      "video_id": "37138adf6aa900e00235378612b8a0e1",
+      "relevance_score": 0.3294440507888794
+    }
+  ],
+  "final_order": [
+    "37138adf6aa900e00235378612b8a0e1"
+  ],
+  "failure_reason": "",
+  "latency_ms": 121,
+  "input_tokens": 76,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 76,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_bz4vlcrepc2gq2n148",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "call_count": 1,
+  "retry_count": 0
+}

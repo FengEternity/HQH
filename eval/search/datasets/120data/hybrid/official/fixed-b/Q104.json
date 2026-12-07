@@ -1,0 +1,139 @@
+{
+  "complete": true,
+  "layer": "fixed-keyword-rag",
+  "query_id": "Q104",
+  "query": "单基站架设位置变了，怎样用已知点修正坐标？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "candidate_ids": [
+    "025756256acc580f00a3e13243cce5c8",
+    "d023402f6ac70595011a0f0c5114290c"
+  ],
+  "input_sha256": "e5ebd364d74f4cec09b458321ceed4dc8a989aa2cea147a65e768ad6f827093b",
+  "historical_dual_lane_rrf": {
+    "kind": "historical-dual-lane-rrf",
+    "not_group_a": true,
+    "order": [
+      "d023402f6ac70595011a0f0c5114290c",
+      "025756256acc580f00a3e13243cce5c8"
+    ],
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 2,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": null,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "d023402f6ac70595011a0f0c5114290c",
+      "025756256acc580f00a3e13243cce5c8"
+    ],
+    "candidate_ids": [
+      "025756256acc580f00a3e13243cce5c8",
+      "d023402f6ac70595011a0f0c5114290c"
+    ],
+    "input_sha256": "e5ebd364d74f4cec09b458321ceed4dc8a989aa2cea147a65e768ad6f827093b",
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "025756256acc580f00a3e13243cce5c8": "WEAK",
+        "d023402f6ac70595011a0f0c5114290c": "DIRECT"
+      },
+      "parsed_ratings": {
+        "025756256acc580f00a3e13243cce5c8": "WEAK",
+        "d023402f6ac70595011a0f0c5114290c": "DIRECT"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "d023402f6ac70595011a0f0c5114290c",
+        "025756256acc580f00a3e13243cce5c8"
+      ],
+      "raw_content": "{\"ratings\": {\"025756256acc580f00a3e13243cce5c8\": \"WEAK\", \"d023402f6ac70595011a0f0c5114290c\": \"DIRECT\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"单基站架设位置变了，怎样用已知点修正坐标？\",\"candidates\":[{\"id\":\"025756256acc580f00a3e13243cce5c8\",\"title\":\"司南仪器CAD底图矫正\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"\",\"intro\":\"司南导航测量大师底图矫正，选取图纸上至少两个控制点，输入实地真实坐标，自动完成 DWG 底图平移、旋转、缩放，把图纸坐标转为工程施工坐标系，现场直接 CAD 放样。\"},{\"id\":\"d023402f6ac70595011a0f0c5114290c\",\"title\":\"司南仪器基站平移功能\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"\",\"intro\":\"司南基站平移功能，在已知控制点采集坐标，软件自动计算平移参数并修正坐标，保障外业测量放样精度，适配单机架站作业。\"}]}",
+      "input_sha256": "e5ebd364d74f4cec09b458321ceed4dc8a989aa2cea147a65e768ad6f827093b",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 669,
+      "completion_tokens": 52,
+      "latency_ms": 2175,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.000877,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 2,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 1,
+        "precision": 1,
+        "ndcg": 1,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 2175,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  }
+}

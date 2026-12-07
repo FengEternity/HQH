@@ -1,0 +1,98 @@
+{
+  "architecture": "B",
+  "query_id": "Q091",
+  "query": "手簿里的测量程序版本太旧，怎么换成新版？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 2507,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 2,
+      "duration_ms": 2
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 320,
+      "duration_ms": 320
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 320,
+      "end_ms": 320,
+      "duration_ms": 0
+    },
+    {
+      "name": "rerank_v21",
+      "start_ms": 320,
+      "end_ms": 2507,
+      "duration_ms": 2186
+    },
+    {
+      "name": "assembly",
+      "start_ms": 2507,
+      "end_ms": 2507,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "d023402f6ac6fc190118d5a6548f6881",
+    "2612439e6aa91474033da2c867ee8bb2",
+    "37138adf6aa904690235adc568efbd12",
+    "d32b92d06aa901b501f5297c434b9ca8"
+  ],
+  "llm_ids": [],
+  "pool_ids": [
+    "2612439e6aa91474033da2c867ee8bb2",
+    "37138adf6aa904690235adc568efbd12",
+    "d023402f6ac6fc190118d5a6548f6881",
+    "d32b92d06aa901b501f5297c434b9ca8"
+  ],
+  "order": [
+    "2612439e6aa91474033da2c867ee8bb2",
+    "37138adf6aa904690235adc568efbd12",
+    "d023402f6ac6fc190118d5a6548f6881",
+    "d32b92d06aa901b501f5297c434b9ca8"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 14,
+      "total": 14
+    },
+    "request_id": "dcf75cde-95c0-4154-84c7-b27c33613737",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "NOT_USED",
+    "reason": "",
+    "ranked_by": "",
+    "calls": []
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "2612439e6aa91474033da2c867ee8bb2",
+      "37138adf6aa904690235adc568efbd12",
+      "d023402f6ac6fc190118d5a6548f6881",
+      "d32b92d06aa901b501f5297c434b9ca8"
+    ],
+    "call_count": 1,
+    "request_id": "8ab70fbe-b364-4582-ac68-7530ea46f074"
+  },
+  "metrics": {
+    "recall_at_15": 0.4444444444444444,
+    "precision_returned": 1,
+    "ndcg_at_15": 0.6020941629041773,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

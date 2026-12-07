@@ -1,0 +1,65 @@
+{
+  "query_id": "Q037",
+  "expected_match": "No",
+  "role": "window",
+  "reason": "OK_EMPTY",
+  "bucket": "legal_empty",
+  "judgeable": true,
+  "triggered": false,
+  "calls": [
+    {
+      "query": "全站仪后方交会",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "后方交会",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "全站仪",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "交会测量",
+      "executed": false,
+      "video_ids": []
+    },
+    {
+      "query": "设站方法",
+      "executed": false,
+      "video_ids": []
+    }
+  ],
+  "fallback_ids": [],
+  "control_top15": [],
+  "shadow_top15": [],
+  "control": {
+    "returned": 0,
+    "relevant": 0,
+    "unlabeled": 0,
+    "recall": null,
+    "precision": null,
+    "hit10": 0,
+    "first_relevant_rank": null
+  },
+  "shadow": {
+    "returned": 0,
+    "relevant": 0,
+    "unlabeled": 0,
+    "recall": null,
+    "precision": null,
+    "hit10": 0,
+    "first_relevant_rank": null
+  },
+  "diff": {
+    "added_relevant": [],
+    "added_unlabeled": [],
+    "displaced_relevant": []
+  },
+  "first_changed": false,
+  "empty_to_nonempty": false,
+  "model_calls_added_by_shadow": 0
+}

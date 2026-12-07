@@ -1,0 +1,133 @@
+{
+  "architecture": "A",
+  "query_id": "Q030",
+  "query": "手簿有线升级",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 20009,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 3,
+      "duration_ms": 3
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 328,
+      "duration_ms": 328
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 328,
+      "end_ms": 329,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 2,
+      "end_ms": 20009,
+      "duration_ms": 20007
+    },
+    {
+      "name": "rrf",
+      "start_ms": 20009,
+      "end_ms": 20009,
+      "duration_ms": 0
+    },
+    {
+      "name": "assembly",
+      "start_ms": 20009,
+      "end_ms": 20009,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [
+    "6d00d0e56aa951f90002e94a6c663627",
+    "37138adf6aa904690235adc568efbd12",
+    "d32b92d06aa9016b01f5256220895aa6",
+    "d32b92d06aa8fb0601f4c7cf42f8038a"
+  ],
+  "rag_ids": [
+    "37138adf6aa904690235adc568efbd12",
+    "d32b92d06aa9016b01f5256220895aa6",
+    "6d00d0e56aa951f90002e94a6c663627",
+    "d32b92d06aa901b501f5297c434b9ca8",
+    "d32b92d06aa8fb0601f4c7cf42f8038a",
+    "d023402f6ac6fc190118d5a6548f6881",
+    "2612439e6aa91474033da2c867ee8bb2",
+    "650815a96aa951c20001cd165090c2cf"
+  ],
+  "llm_ids": [],
+  "pool_ids": [
+    "2612439e6aa91474033da2c867ee8bb2",
+    "37138adf6aa904690235adc568efbd12",
+    "650815a96aa951c20001cd165090c2cf",
+    "6d00d0e56aa951f90002e94a6c663627",
+    "d023402f6ac6fc190118d5a6548f6881",
+    "d32b92d06aa8fb0601f4c7cf42f8038a",
+    "d32b92d06aa9016b01f5256220895aa6",
+    "d32b92d06aa901b501f5297c434b9ca8"
+  ],
+  "order": [
+    "37138adf6aa904690235adc568efbd12",
+    "6d00d0e56aa951f90002e94a6c663627",
+    "d32b92d06aa9016b01f5256220895aa6",
+    "d32b92d06aa8fb0601f4c7cf42f8038a",
+    "d32b92d06aa901b501f5297c434b9ca8",
+    "d023402f6ac6fc190118d5a6548f6881",
+    "2612439e6aa91474033da2c867ee8bb2",
+    "650815a96aa951c20001cd165090c2cf"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 6,
+      "total": 6
+    },
+    "request_id": "4e097064-f0a1-4efe-b131-75d7f4567a5d",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "FAILED",
+    "reason": "TIMEOUT",
+    "ranked_by": "",
+    "calls": [
+      {
+        "latency_ms": 5283,
+        "request_id": "22f41bd5-78fe-495e-99ac-b938d1fa5313",
+        "input_tokens": 351,
+        "output_tokens": 236,
+        "list_price_estimate_cny": 0.001295,
+        "failure": ""
+      },
+      {
+        "latency_ms": 14720,
+        "request_id": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "list_price_estimate_cny": null,
+        "failure": "TIMEOUT"
+      }
+    ]
+  },
+  "rerank": {
+    "status": "NOT_USED",
+    "reason": "",
+    "order": [],
+    "call_count": 0,
+    "request_id": null
+  },
+  "metrics": {
+    "recall_at_15": 1,
+    "precision_returned": 0.5,
+    "ndcg_at_15": 1,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "timeout"
+}

@@ -1,0 +1,256 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q085",
+  "query": "电脑里有一份点位表，怎样放进手簿用于现场施工？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "proposed_ids": [
+      "5ff1e8726ac700340109e2d6330baad3",
+      "f12163ca6ac7012700f720907041fafb"
+    ],
+    "accepted_ids": [
+      "5ff1e8726ac700340109e2d6330baad3",
+      "f12163ca6ac7012700f720907041fafb"
+    ],
+    "latency_ms": 13563,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 4,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 362,
+        "completion_tokens": 646,
+        "latency_ms": 7402,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户问：\"电脑里有一份点位表，怎样放进手簿用于现场施工？\"\n\n我需要把这个长句改写成更短的词，多次调用 find_videos 来找视频。\n\n原句：电脑里有一份点位表，怎样放进手簿用于现场施工？\n\n关键概念：\n- 点位表\n- 电脑 / 导入\n- 手簿（手持设备/测量手簿）\n- 现场施工\n\n我需要改写成短的连续词语，符合视频文案可能的写法。\n\n可能的查询：\n- \"点位表导入\"\n- \"手簿导入\"\n- \"点位表\"\n- \"手簿点位\"\n- \"电脑导入手簿\"\n\n让我想想，find_videos 只认整句连续出现。需要把长句收缩成短视频标题/文案里可能连续出现的词。\n\n用户原句\"怎样设置账号\"收成\"账号设置\"才查得到。所以是把动宾结构收成名词短语。\n\n\"电脑里有一份点位表，怎样放进手簿用于现场施工？\"\n→ 核心：点位表 放进 手簿\n→ \"点位表导入\"\n→ \"手簿导入\"\n→ \"点位表手簿\"\n→ \"导入手簿\"\n→ \"点位数据导入\"\n\n让我先尝试几个查询。这些查询之间没有依赖关系，可以并行调用。\n\n我先用这些查询：\n1. \"点位表导入\"\n2. \"手簿导入\"\n3. \"点位表\"\n4. \"导入手簿\"\n\n让我并行调用这些。\n\n实际上，我应该更系统地想。视频文案里可能的写法是：\n- \"点位表导入手簿\"\n- \"如何导入点位表\"\n- \"点位数据导入\"\n- \"手簿导入点位\"\n\n但 find_videos 要求整句连续出现。所以我应该尝试不同的短查询。\n\n让我先并行尝试：\n- \"点位表导入\"\n- \"导入手簿\"\n- \"手簿点位表\"\n- \"点位数据导入\"\n\n不，我应该基于实际可能的视频标题来想。测量仪器的讲解视频，关于把电脑里的点位表放到手簿里。\n\n常见表述：\n- \"点号导入\"\n- \"坐标导入\"\n- \"点位导入\"\n- \"手簿导入\"\n- \"数据传输\"\n- \"电脑导入\"\n\n让我并行尝试几个：\n1. \"点位表导入\"\n2. \"手簿导入\"\n3. \"坐标导入\"\n4. \"数据传输\"\n\n这样覆盖比较广。然后根据返回结果再细化。\n\n实际上我应该更聚焦。用户说的是\"点位表\"放进\"手簿\"。让我先查：\n- \"点位表\"\n- \"手簿导入\"\n- \"点位导入\"\n- \"导入手簿\"\n\n先并行调用这些。最多8个，我可以一次放4-5个。\n\n让我开始。"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 633,
+        "completion_tokens": 519,
+        "latency_ms": 6161,
+        "response_model": "hy3",
+        "content": "[\"5ff1e8726ac700340109e2d6330baad3\",\"f12163ca6ac7012700f720907041fafb\"]",
+        "reasoning_content": "用户要找关于\"电脑里有一份点位表，怎样放进手簿用于现场施工？\"的讲解视频。\n我调用了 find_videos 四次：\n1. \"点位表导入\" -> []\n2. \"导入手簿\" -> []\n3. \"手簿导入\" -> 返回两个视频：\n   - 5ff1e8726ac700340109e2d6330baad3: 司南仪器CAD实景点放样 (手簿导入 CAD 图纸，结合实景影像直观选点放样...提升施工现场放样效率)\n   - f12163ca6ac7012700f720907041fafb: 司南仪器CAD点放样 (手簿导入 CAD 图纸，直接拾取图上点位开展放样...提升外业测量放样效率)\n4. \"点位表\" -> budget_exhausted, 没执行。\n\n用户的问题是：电脑里有一份点位表，怎样放进手簿用于现场施工？\n返回的视频都是关于\"CAD图纸导入手簿进行放样\"的。点位表可能是CAD图纸，或者是坐标表。但视频提到的是\"CAD图纸导入手簿，拾取图上点位/实景点放样，提升施工现场放样效率\"。这和点位表放进手簿用于现场施工（放样）高度相关。虽然不是直接叫\"点位表\"，但\"CAD图纸/点位\"和\"手簿导入/施工现场放样\"吻合。\n\n我需要认定相关的视频id，并在最后一轮只输出一个JSON数组。\n相关的视频id来自本轮find_videos返回的卡片：\n- 5ff1e8726ac700340109e2d6330baad3\n- f12163ca6ac7012700f720907041fafb\n\n这两个视频都涉及手簿导入（CAD图纸上的点位）用于现场施工放样，符合\"点位表放进手簿用于现场施工\"的需求（点位表很可能就是CAD图上的点位或者坐标，视频讲了手簿导入CAD图纸开展放样）。\n\n最后一轮只输出一个JSON数组，元素是认定的相关视频id。\n\n[\"5ff1e8726ac700340109e2d6330baad3\",\"f12163ca6ac7012700f720907041fafb\"]"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": true,
+    "llm_status": "OK",
+    "candidate_ids": [
+      "5ff1e8726ac700340109e2d6330baad3",
+      "f12163ca6ac7012700f720907041fafb",
+      "ff49d0d36acf527c0087881c001401ef"
+    ],
+    "order": [
+      "5ff1e8726ac700340109e2d6330baad3",
+      "ff49d0d36acf527c0087881c001401ef",
+      "f12163ca6ac7012700f720907041fafb"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 3,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.125,
+        "precision": 0.3333333333333333,
+        "ndcg": 0.08562015540431965,
+        "hit_at_1": 0
+      },
+      "end_to_end": {
+        "recall": 0.125,
+        "precision": 0.3333333333333333,
+        "ndcg": 0.08562015540431965,
+        "hit_at_1": 0
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 13563,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "ff49d0d36acf527c0087881c001401ef"
+    ],
+    "input_sha256": "09bc89f515c8cd6384fcf039fc902cb588700b6772f56e96f88f7823db179345",
+    "order": [
+      "ff49d0d36acf527c0087881c001401ef"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.125,
+        "precision": 1,
+        "ndcg": 0.13570473562176447,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.125,
+        "precision": 1,
+        "ndcg": 0.13570473562176447,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 1690,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": false,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "5ff1e8726ac700340109e2d6330baad3",
+      "f12163ca6ac7012700f720907041fafb",
+      "ff49d0d36acf527c0087881c001401ef"
+    ],
+    "input_sha256": "746f0b7283104de0b0f5423059af77bf1c91442f6a4a8ba59278f82ef32d1515",
+    "order": [
+      "5ff1e8726ac700340109e2d6330baad3",
+      "f12163ca6ac7012700f720907041fafb",
+      "ff49d0d36acf527c0087881c001401ef"
+    ],
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "5ff1e8726ac700340109e2d6330baad3": "PARTIAL",
+        "f12163ca6ac7012700f720907041fafb": "PARTIAL",
+        "ff49d0d36acf527c0087881c001401ef": "PARTIAL"
+      },
+      "parsed_ratings": {
+        "5ff1e8726ac700340109e2d6330baad3": "PARTIAL",
+        "f12163ca6ac7012700f720907041fafb": "PARTIAL",
+        "ff49d0d36acf527c0087881c001401ef": "PARTIAL"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "5ff1e8726ac700340109e2d6330baad3",
+        "f12163ca6ac7012700f720907041fafb",
+        "ff49d0d36acf527c0087881c001401ef"
+      ],
+      "raw_content": "{\"ratings\": {\"5ff1e8726ac700340109e2d6330baad3\": \"PARTIAL\", \"f12163ca6ac7012700f720907041fafb\": \"PARTIAL\", \"ff49d0d36acf527c0087881c001401ef\": \"PARTIAL\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"电脑里有一份点位表，怎样放进手簿用于现场施工？\",\"candidates\":[{\"id\":\"5ff1e8726ac700340109e2d6330baad3\",\"title\":\"司南仪器CAD实景点放样\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"\",\"intro\":\"司南仪器 CAD 实景点放样，手簿导入 CAD 图纸，结合实景影像直观选点放样。依托 AR 实景指引，实时显示点位偏差，免去坐标录入，提升施工现场放样效率。\"},{\"id\":\"f12163ca6ac7012700f720907041fafb\",\"title\":\"司南仪器CAD点放样\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"\",\"intro\":\"司南 CAD 点放样，手簿导入 CAD 图纸，直接拾取图上点位开展放样。实时计算偏差，直观指引移动，无需手动录入坐标，提升外业测量放样效率。\"},{\"id\":\"ff49d0d36acf527c0087881c001401ef\",\"title\":\"千寻仪器云盘数据导入至手簿\",\"brand\":\"千寻\",\"model\":\"\",\"tags\":\"\",\"intro\":\"千寻测呗 APP 数据云盘，上传坐标点位文件存至云端，手簿联网调取云盘数据导入工程，免数据线传输点位，加载放样点库开展野外测量作业。\"}]}",
+      "input_sha256": "746f0b7283104de0b0f5423059af77bf1c91442f6a4a8ba59278f82ef32d1515",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 772,
+      "completion_tokens": 75,
+      "latency_ms": 2841,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.001072,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 3,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.125,
+        "precision": 0.3333333333333333,
+        "ndcg": 0.06785236781088223,
+        "hit_at_1": 0
+      },
+      "end_to_end": {
+        "recall": 0.125,
+        "precision": 0.3333333333333333,
+        "ndcg": 0.06785236781088223,
+        "hit_at_1": 0
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 13563,
+      "rank_ms": 2841,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q085",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

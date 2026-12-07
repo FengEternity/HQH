@@ -1,0 +1,101 @@
+{
+  "architecture": "A",
+  "query_id": "Q078",
+  "query": "数字水准仪怎么测高差？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 15617,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 4,
+      "duration_ms": 4
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 316,
+      "duration_ms": 316
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 316,
+      "end_ms": 316,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 2,
+      "end_ms": 15617,
+      "duration_ms": 15614
+    },
+    {
+      "name": "rrf",
+      "start_ms": 15617,
+      "end_ms": 15617,
+      "duration_ms": 0
+    },
+    {
+      "name": "assembly",
+      "start_ms": 15617,
+      "end_ms": 15617,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [],
+  "llm_ids": [],
+  "pool_ids": [],
+  "order": [],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 9,
+      "total": 9
+    },
+    "request_id": "b7c15f33-b78d-480d-b272-571b969c313e",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "OK",
+    "reason": "OK_EMPTY",
+    "ranked_by": "",
+    "calls": [
+      {
+        "latency_ms": 7956,
+        "request_id": "c27a64fc-bcd5-4172-b66c-d8d0d97615fd",
+        "input_tokens": 355,
+        "output_tokens": 393,
+        "list_price_estimate_cny": 0.0019270000000000001,
+        "failure": ""
+      },
+      {
+        "latency_ms": 7654,
+        "request_id": "1b79e22c-27be-4710-990d-651028693433",
+        "input_tokens": 274,
+        "output_tokens": 422,
+        "list_price_estimate_cny": 0.001962,
+        "failure": ""
+      }
+    ]
+  },
+  "rerank": {
+    "status": "NOT_USED",
+    "reason": "",
+    "order": [],
+    "call_count": 0,
+    "request_id": null
+  },
+  "metrics": {
+    "recall_at_15": null,
+    "precision_returned": null,
+    "ndcg_at_15": null,
+    "hit_at_1": 0,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "empty"
+}

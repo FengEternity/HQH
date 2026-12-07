@@ -1,0 +1,118 @@
+{
+  "architecture": "C2",
+  "query_id": "Q109",
+  "query": "图上点位与实地位置有偏差，怎么调整底图？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 12426,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 8,
+      "duration_ms": 8
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 2802,
+      "duration_ms": 2802
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 2802,
+      "end_ms": 2803,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 4,
+      "end_ms": 11991,
+      "duration_ms": 11986
+    },
+    {
+      "name": "bge",
+      "start_ms": 11991,
+      "end_ms": 12426,
+      "duration_ms": 435
+    },
+    {
+      "name": "assembly",
+      "start_ms": 12426,
+      "end_ms": 12426,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "025756256acc580f00a3e13243cce5c8"
+  ],
+  "llm_ids": [
+    "5ff1e8726ac700340109e2d6330baad3"
+  ],
+  "pool_ids": [
+    "025756256acc580f00a3e13243cce5c8",
+    "5ff1e8726ac700340109e2d6330baad3"
+  ],
+  "order": [
+    "025756256acc580f00a3e13243cce5c8",
+    "5ff1e8726ac700340109e2d6330baad3"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 16,
+      "total": 16
+    },
+    "request_id": "e2fb0201-1e42-472a-855b-0fea5dba52f5",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "calls": [
+      {
+        "latency_ms": 6017,
+        "request_id": "c6e8d672-ff9d-4202-9118-eb3547e8d56a",
+        "input_tokens": 360,
+        "output_tokens": 303,
+        "list_price_estimate_cny": 0.001572,
+        "failure": ""
+      },
+      {
+        "latency_ms": 5960,
+        "request_id": "68c16083-7a5f-426c-b94b-0b6bb4440fc4",
+        "input_tokens": 456,
+        "output_tokens": 458,
+        "list_price_estimate_cny": 0.002288,
+        "failure": ""
+      }
+    ]
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "025756256acc580f00a3e13243cce5c8",
+      "5ff1e8726ac700340109e2d6330baad3"
+    ],
+    "call_count": 1,
+    "request_id": "ti_jnfir9ca9mcdpq5zl8",
+    "input_tokens": 218,
+    "output_tokens": 0,
+    "list_price_cny": null,
+    "http_status": 200
+  },
+  "metrics": {
+    "recall_at_15": 1,
+    "precision_returned": 0.5,
+    "ndcg_at_15": 1,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

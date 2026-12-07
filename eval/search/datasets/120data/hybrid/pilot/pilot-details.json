@@ -1,0 +1,1566 @@
+[
+  {
+    "query": {
+      "scale": "small",
+      "query_id": "Q002",
+      "query": "项目参数计算",
+      "query_type": "DIRECT",
+      "expected_match": "Yes",
+      "keyword_count": 0,
+      "rag_count": 0,
+      "pool": 0
+    },
+    "recall": {
+      "status": "OK",
+      "json_ok": "Yes",
+      "reason": "",
+      "tool_calls": [
+        {
+          "query": "项目参数",
+          "card_cap": 8,
+          "video_order": "video_id_asc",
+          "returned": 0,
+          "cards": []
+        },
+        {
+          "query": "参数计算",
+          "card_cap": 8,
+          "video_order": "video_id_asc",
+          "returned": 6,
+          "cards": [
+            {
+              "id": "2612439e6aa0d5df027dabba60e15ed6",
+              "title": "中海达rtk新建项目及参数计算"
+            },
+            {
+              "id": "2f65da756aec4e0c00bd5af3460accd4",
+              "title": "华测RTK新建项目和参数计算"
+            },
+            {
+              "id": "37138adf6aa900e00235378612b8a0e1",
+              "title": "南方面测量"
+            },
+            {
+              "id": "650815a96aafa5e500701ad512cf3789",
+              "title": "司南新建项目以及参数计算"
+            },
+            {
+              "id": "d32b92d06aa8c17001f1213444b6d8e0",
+              "title": "中海达rtk面测量实操"
+            },
+            {
+              "id": "ff49d0d36acdd6c5006156bd2b258871",
+              "title": "南方仪器新建项目及参数计算（求转换参数）"
+            }
+          ]
+        },
+        {
+          "query": "项目计算",
+          "card_cap": 8,
+          "video_order": "video_id_asc",
+          "returned": 0,
+          "cards": []
+        }
+      ],
+      "model_ids": [
+        "2612439e6aa0d5df027dabba60e15ed6",
+        "2f65da756aec4e0c00bd5af3460accd4",
+        "650815a96aafa5e500701ad512cf3789",
+        "ff49d0d36acdd6c5006156bd2b258871"
+      ],
+      "accepted_ids": [
+        "2612439e6aa0d5df027dabba60e15ed6",
+        "2f65da756aec4e0c00bd5af3460accd4",
+        "650815a96aafa5e500701ad512cf3789",
+        "ff49d0d36acdd6c5006156bd2b258871"
+      ],
+      "prompt_tokens": 1635,
+      "completion_tokens": 833,
+      "latency_ms": 12078,
+      "call_count": 2,
+      "calls": [
+        {
+          "status": "OK",
+          "reason": "",
+          "prompt_tokens": 350,
+          "completion_tokens": 216,
+          "latency_ms": 4009,
+          "response_model": "hy3"
+        },
+        {
+          "status": "OK",
+          "reason": "",
+          "prompt_tokens": 1285,
+          "completion_tokens": 617,
+          "latency_ms": 8067,
+          "response_model": "hy3"
+        }
+      ],
+      "response_model": "hy3|hy3",
+      "final_excerpt": "[\"2612439e6aa0d5df027dabba60e15ed6\",\"2f65da756aec4e0c00bd5af3460accd4\",\"650815a96aafa5e500701ad512cf3789\",\"ff49d0d36acdd6c5006156bd2b258871\"]",
+      "new_ids": [
+        "2612439e6aa0d5df027dabba60e15ed6",
+        "2f65da756aec4e0c00bd5af3460accd4",
+        "650815a96aafa5e500701ad512cf3789",
+        "ff49d0d36acdd6c5006156bd2b258871"
+      ]
+    },
+    "rerank_b": {
+      "status": "OK",
+      "json_ok": "Yes",
+      "coverage": 1,
+      "order": [],
+      "reason": "",
+      "prompt_tokens": 91,
+      "completion_tokens": 6,
+      "latency_ms": 1452,
+      "response_model": "hy3",
+      "content_excerpt": "{\"order\":[]}",
+      "call_count": 1,
+      "calls": [
+        {
+          "prompt_tokens": 91,
+          "completion_tokens": 6,
+          "latency_ms": 1452,
+          "response_model": "hy3",
+          "status": "OK"
+        }
+      ]
+    },
+    "rerank_c1": {
+      "status": "OK",
+      "json_ok": "Yes",
+      "coverage": 1,
+      "order": [
+        "2612439e6aa0d5df027dabba60e15ed6",
+        "2f65da756aec4e0c00bd5af3460accd4",
+        "650815a96aafa5e500701ad512cf3789",
+        "ff49d0d36acdd6c5006156bd2b258871"
+      ],
+      "reason": "",
+      "prompt_tokens": 477,
+      "completion_tokens": 82,
+      "latency_ms": 2609,
+      "response_model": "hy3",
+      "content_excerpt": "{\"order\":[\"2612439e6aa0d5df027dabba60e15ed6\",\"2f65da756aec4e0c00bd5af3460accd4\",\"650815a96aafa5e500701ad512cf3789\",\"ff49d0d36acdd6c5006156bd2b258871\"]}",
+      "call_count": 1,
+      "calls": [
+        {
+          "prompt_tokens": 477,
+          "completion_tokens": 82,
+          "latency_ms": 2609,
+          "response_model": "hy3",
+          "status": "OK"
+        }
+      ]
+    }
+  },
+  {
+    "query": {
+      "scale": "median",
+      "query_id": "Q032",
+      "query": "主机无线升级",
+      "query_type": "DIRECT",
+      "expected_match": "Yes",
+      "keyword_count": 2,
+      "rag_count": 1,
+      "pool": 3
+    },
+    "recall": {
+      "status": "OK",
+      "json_ok": "Yes",
+      "reason": "",
+      "tool_calls": [
+        {
+          "query": "主机升级",
+          "card_cap": 8,
+          "video_order": "video_id_asc",
+          "returned": 1,
+          "cards": [
+            {
+              "id": "d32b92d06aa8fc4401f4e01e4fbd9237",
+              "title": "中海达主机固件有线升级"
+            }
+          ]
+        },
+        {
+          "query": "无线升级",
+          "card_cap": 8,
+          "video_order": "video_id_asc",
+          "returned": 8,
+          "cards": [
+            {
+              "id": "2612439e6aa91474033da2c867ee8bb2",
+              "title": "司南手簿无线升级"
+            },
+            {
+              "id": "345cf9926ab7981901c2db921d775eac",
+              "title": "千寻仪器主机固件无线升级"
+            },
+            {
+              "id": "650815a96aa951c20001cd165090c2cf",
+              "title": "千寻手簿无线升级"
+            },
+            {
+              "id": "c1dc89f26aa8fa980318fffa611f12a2",
+              "title": "中海达手簿无线升级"
+            },
+            {
+              "id": "c1dc89f26aa8fdd30319553f692b1e89",
+              "title": "中海达主机无线升级"
+            },
+            {
+              "id": "d023402f6ac6fc190118d5a6548f6881",
+              "title": "华测手簿无线升级"
+            },
+            {
+              "id": "d32b92d06aa901b501f5297c434b9ca8",
+              "title": "南方手簿无线升级"
+            },
+            {
+              "id": "d32b92d06aa919bb01f6c6fd55a066f8",
+              "title": "司南主机无线升级"
+            }
+          ]
+        },
+        {
+          "query": "主机无线",
+          "card_cap": 8,
+          "video_order": "video_id_asc",
+          "returned": 2,
+          "cards": [
+            {
+              "id": "c1dc89f26aa8fdd30319553f692b1e89",
+              "title": "中海达主机无线升级"
+            },
+            {
+              "id": "d32b92d06aa919bb01f6c6fd55a066f8",
+              "title": "司南主机无线升级"
+            }
+          ]
+        }
+      ],
+      "model_ids": [
+        "345cf9926ab7981901c2db921d775eac",
+        "c1dc89f26aa8fdd30319553f692b1e89",
+        "d32b92d06aa919bb01f6c6fd55a066f8"
+      ],
+      "accepted_ids": [
+        "345cf9926ab7981901c2db921d775eac",
+        "c1dc89f26aa8fdd30319553f692b1e89",
+        "d32b92d06aa919bb01f6c6fd55a066f8"
+      ],
+      "prompt_tokens": 2538,
+      "completion_tokens": 1340,
+      "latency_ms": 16131,
+      "call_count": 2,
+      "calls": [
+        {
+          "status": "OK",
+          "reason": "",
+          "prompt_tokens": 350,
+          "completion_tokens": 256,
+          "latency_ms": 4058,
+          "response_model": "hy3"
+        },
+        {
+          "status": "OK",
+          "reason": "",
+          "prompt_tokens": 2188,
+          "completion_tokens": 1084,
+          "latency_ms": 12071,
+          "response_model": "hy3"
+        }
+      ],
+      "response_model": "hy3|hy3",
+      "final_excerpt": "[\"345cf9926ab7981901c2db921d775eac\",\"c1dc89f26aa8fdd30319553f692b1e89\",\"d32b92d06aa919bb01f6c6fd55a066f8\"]",
+      "new_ids": []
+    },
+    "rerank_b": {
+      "status": "OK",
+      "json_ok": "Yes",
+      "coverage": 1,
+      "order": [
+        "345cf9926ab7981901c2db921d775eac",
+        "c1dc89f26aa8fdd30319553f692b1e89",
+        "d32b92d06aa919bb01f6c6fd55a066f8"
+      ],
+      "reason": "",
+      "prompt_tokens": 373,
+      "completion_tokens": 64,
+      "latency_ms": 2167,
+      "response_model": "hy3",
+      "content_excerpt": "{\"order\":[\"345cf9926ab7981901c2db921d775eac\",\"c1dc89f26aa8fdd30319553f692b1e89\",\"d32b92d06aa919bb01f6c6fd55a066f8\"]}",
+      "call_count": 1,
+      "calls": [
+        {
+          "prompt_tokens": 373,
+          "completion_tokens": 64,
+          "latency_ms": 2167,
+          "response_model": "hy3",
+          "status": "OK"
+        }
+      ]
+    },
+    "rerank_c1": {
+      "status": "OK",
+      "json_ok": "Yes",
+      "coverage": 1,
+      "order": [
+        "345cf9926ab7981901c2db921d775eac",
+        "c1dc89f26aa8fdd30319553f692b1e89",
+        "d32b92d06aa919bb01f6c6fd55a066f8"
+      ],
+      "reason": "",
+      "prompt_tokens": 373,
+      "completion_tokens": 64,
+      "latency_ms": 1829,
+      "response_model": "hy3",
+      "content_excerpt": "{\"order\":[\"345cf9926ab7981901c2db921d775eac\",\"c1dc89f26aa8fdd30319553f692b1e89\",\"d32b92d06aa919bb01f6c6fd55a066f8\"]}",
+      "call_count": 1,
+      "calls": [
+        {
+          "prompt_tokens": 373,
+          "completion_tokens": 64,
+          "latency_ms": 1829,
+          "response_model": "hy3",
+          "status": "OK"
+        }
+      ]
+    }
+  },
+  {
+    "query": {
+      "scale": "large",
+      "query_id": "Q019",
+      "query": "RTK点测量",
+      "query_type": "DIRECT",
+      "expected_match": "Yes",
+      "keyword_count": 1,
+      "rag_count": 23,
+      "pool": 23
+    },
+    "recall": {
+      "status": "OK",
+      "json_ok": "Yes",
+      "reason": "",
+      "tool_calls": [
+        {
+          "query": "RTK点测量",
+          "card_cap": 8,
+          "video_order": "video_id_asc",
+          "returned": 1,
+          "cards": [
+            {
+              "id": "37138adf6aa8b330022ebcc46e61c492",
+              "title": "中海达rtk点测量"
+            }
+          ]
+        },
+        {
+          "query": "RTK测量",
+          "card_cap": 8,
+          "video_order": "video_id_asc",
+          "returned": 1,
+          "cards": [
+            {
+              "id": "650815a96aafa5e500701ad512cf3789",
+              "title": "司南新建项目以及参数计算"
+            }
+          ]
+        },
+        {
+          "query": "点测量",
+          "card_cap": 8,
+          "video_order": "video_id_asc",
+          "returned": 8,
+          "cards": [
+            {
+              "id": "2612439e6aa0d9a3027de8f25cc39db4",
+              "title": "司南点测量"
+            },
+            {
+              "id": "2f65da756aec4e0c00bd5af3460accd4",
+              "title": "华测RTK新建项目和参数计算"
+            },
+            {
+              "id": "37138adf6aa148aa01b7e6f0296e7f92",
+              "title": "南方点测量"
+            },
+            {
+              "id": "37138adf6aa8b330022ebcc46e61c492",
+              "title": "中海达rtk点测量"
+            },
+            {
+              "id": "37138adf6aa90299023589e72b18c17b",
+              "title": "司南线测量"
+            },
+            {
+              "id": "650815a96aafa5e500701ad512cf3789",
+              "title": "司南新建项目以及参数计算"
+            },
+            {
+              "id": "70d1f9116af116e2002d560f2fdb0f70",
+              "title": "南方仪器坡度计算"
+            },
+            {
+              "id": "70d1f9116af11fa9002de54575d90d1d",
+              "title": "南方仪器如何加带号"
+            }
+          ]
+        }
+      ],
+      "model_ids": [
+        "37138adf6aa8b330022ebcc46e61c492",
+        "2612439e6aa0d9a3027de8f25cc39db4",
+        "37138adf6aa148aa01b7e6f0296e7f92"
+      ],
+      "accepted_ids": [
+        "37138adf6aa8b330022ebcc46e61c492",
+        "2612439e6aa0d9a3027de8f25cc39db4",
+        "37138adf6aa148aa01b7e6f0296e7f92"
+      ],
+      "prompt_tokens": 2315,
+      "completion_tokens": 1460,
+      "latency_ms": 16163,
+      "call_count": 2,
+      "calls": [
+        {
+          "status": "OK",
+          "reason": "",
+          "prompt_tokens": 351,
+          "completion_tokens": 283,
+          "latency_ms": 3802,
+          "response_model": "hy3"
+        },
+        {
+          "status": "OK",
+          "reason": "",
+          "prompt_tokens": 1964,
+          "completion_tokens": 1177,
+          "latency_ms": 12360,
+          "response_model": "hy3"
+        }
+      ],
+      "response_model": "hy3|hy3",
+      "final_excerpt": "[\"37138adf6aa8b330022ebcc46e61c492\",\"2612439e6aa0d9a3027de8f25cc39db4\",\"37138adf6aa148aa01b7e6f0296e7f92\"]",
+      "new_ids": []
+    },
+    "rerank_b": {
+      "status": "FAILED",
+      "json_ok": "Yes",
+      "coverage": 0.9130434782608695,
+      "order": [],
+      "reason": "RERANK_FAILED",
+      "prompt_tokens": 2120,
+      "completion_tokens": 444,
+      "latency_ms": 5145,
+      "response_model": "hy3",
+      "content_excerpt": "{\"order\":[\"37138adf6aa148aa01b7e6f0296e7f92\",\"37138adf6aa8b330022ebcc46e61c492\",\"2612439e6aa0d9a3027de8f25cc39db4\",\"c31d1f8a6aa950b8000206cb0e113175\",\"025756256ac9de0f0000fb366d2a10bf\",\"2f65da756aec4e0c00bd5af3460accd4\",\"650815a96aafa5e500701ad512cf3789\",\"ff49d0d36acdd6c5006156bd2b258871\",\"2612439e6aa0d5df027dabba60e15ed6\",\"345cf9926ab49eb4013909814d532a20\",\"7656f58f6acdaa4e0028e8fa5b6018d3\",\"650815a96aafc78300737791465cb258\",\"7656f58f6accdbf70021023577434562\",\"95a7b0886ac8c17d012944450298f83f\",",
+      "call_count": 1,
+      "calls": [
+        {
+          "prompt_tokens": 2120,
+          "completion_tokens": 444,
+          "latency_ms": 5145,
+          "response_model": "hy3",
+          "status": "FAILED"
+        }
+      ]
+    },
+    "rerank_c1": {
+      "status": "FAILED",
+      "json_ok": "Yes",
+      "coverage": 0.9130434782608695,
+      "order": [],
+      "reason": "RERANK_FAILED",
+      "prompt_tokens": 2120,
+      "completion_tokens": 444,
+      "latency_ms": 5346,
+      "response_model": "hy3",
+      "content_excerpt": "{\"order\":[\"37138adf6aa148aa01b7e6f0296e7f92\",\"37138adf6aa8b330022ebcc46e61c492\",\"2612439e6aa0d9a3027de8f25cc39db4\",\"c31d1f8a6aa950b8000206cb0e113175\",\"025756256ac9de0f0000fb366d2a10bf\",\"2f65da756aec4e0c00bd5af3460accd4\",\"650815a96aafa5e500701ad512cf3789\",\"ff49d0d36acdd6c5006156bd2b258871\",\"2612439e6aa0d5df027dabba60e15ed6\",\"7656f58f6acdaa4e0028e8fa5b6018d3\",\"345cf9926ab49eb4013909814d532a20\",\"650815a96aafc78300737791465cb258\",\"7656f58f6accdbf70021023577434562\",\"95a7b0886ac8c17d012944450298f83f\",",
+      "call_count": 1,
+      "calls": [
+        {
+          "prompt_tokens": 2120,
+          "completion_tokens": 444,
+          "latency_ms": 5346,
+          "response_model": "hy3",
+          "status": "FAILED"
+        }
+      ]
+    }
+  },
+  {
+    "query": {
+      "scale": "small",
+      "query_id": "Q042",
+      "query": "项目参数在哪里设置？",
+      "query_type": "NATURAL_LANGUAGE",
+      "expected_match": "Yes",
+      "keyword_count": 0,
+      "rag_count": 0,
+      "pool": 0
+    },
+    "recall": {
+      "status": "FAILED",
+      "json_ok": "No",
+      "reason": "BAD_JSON",
+      "tool_calls": [
+        {
+          "query": "项目参数",
+          "card_cap": 8,
+          "video_order": "video_id_asc",
+          "returned": 0,
+          "cards": []
+        },
+        {
+          "query": "参数设置",
+          "card_cap": 8,
+          "video_order": "video_id_asc",
+          "returned": 0,
+          "cards": []
+        },
+        {
+          "query": "项目设置",
+          "card_cap": 8,
+          "video_order": "video_id_asc",
+          "returned": 0,
+          "cards": []
+        }
+      ],
+      "model_ids": [],
+      "accepted_ids": [],
+      "prompt_tokens": 565,
+      "completion_tokens": 276,
+      "latency_ms": 5088,
+      "call_count": 2,
+      "calls": [
+        {
+          "status": "OK",
+          "reason": "",
+          "prompt_tokens": 352,
+          "completion_tokens": 211,
+          "latency_ms": 3050,
+          "response_model": "hy3"
+        },
+        {
+          "status": "OK",
+          "reason": "",
+          "prompt_tokens": 213,
+          "completion_tokens": 65,
+          "latency_ms": 2036,
+          "response_model": "hy3"
+        }
+      ],
+      "response_model": "hy3|hy3",
+      "final_excerpt": "<tool_calls:6124c78e>\n<tool_call:6124c78e>find_videos</arg_value:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n<arg_value:6124c78e>参数",
+      "new_ids": []
+    },
+    "rerank_b": {
+      "status": "NO_CANDIDATES",
+      "json_ok": "",
+      "coverage": "",
+      "order": [],
+      "reason": "NO_CANDIDATES",
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "latency_ms": 0,
+      "response_model": "",
+      "content_excerpt": "",
+      "call_count": 0,
+      "calls": []
+    },
+    "rerank_c1": {
+      "status": "NO_CANDIDATES",
+      "json_ok": "",
+      "coverage": "",
+      "order": [],
+      "reason": "NO_CANDIDATES",
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "latency_ms": 0,
+      "response_model": "",
+      "content_excerpt": "",
+      "call_count": 0,
+      "calls": []
+    }
+  },
+  {
+    "query": {
+      "scale": "median",
+      "query_id": "Q074",
+      "query": "图纸底图怎么校正？",
+      "query_type": "NATURAL_LANGUAGE",
+      "expected_match": "Yes",
+      "keyword_count": 0,
+      "rag_count": 1,
+      "pool": 1
+    },
+    "recall": {
+      "status": "FAILED",
+      "json_ok": "No",
+      "reason": "BAD_JSON",
+      "tool_calls": [
+        {
+          "query": "底图校正",
+          "card_cap": 8,
+          "video_order": "video_id_asc",
+          "returned": 0,
+          "cards": []
+        },
+        {
+          "query": "图纸校正",
+          "card_cap": 8,
+          "video_order": "video_id_asc",
+          "returned": 0,
+          "cards": []
+        },
+        {
+          "query": "校正",
+          "card_cap": 8,
+          "video_order": "video_id_asc",
+          "returned": 1,
+          "cards": [
+            {
+              "id": "2f65da756aec4e0c00bd5af3460accd4",
+              "title": "华测RTK新建项目和参数计算"
+            }
+          ]
+        }
+      ],
+      "model_ids": [],
+      "accepted_ids": [],
+      "prompt_tokens": 1262,
+      "completion_tokens": 1577,
+      "latency_ms": 15069,
+      "call_count": 3,
+      "calls": [
+        {
+          "status": "OK",
+          "reason": "",
+          "prompt_tokens": 353,
+          "completion_tokens": 152,
+          "latency_ms": 2465,
+          "response_model": "hy3"
+        },
+        {
+          "status": "OK",
+          "reason": "",
+          "prompt_tokens": 416,
+          "completion_tokens": 155,
+          "latency_ms": 2556,
+          "response_model": "hy3"
+        },
+        {
+          "status": "OK",
+          "reason": "",
+          "prompt_tokens": 493,
+          "completion_tokens": 1270,
+          "latency_ms": 10047,
+          "response_model": "hy3"
+        }
+      ],
+      "response_model": "hy3|hy3|hy3",
+      "final_excerpt": "<tool_calls:6124c78e>\n<tool_call:6124c78e>find_videos<tool_sep:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n<arg_value:6124c78e>配准</arg_value:6124c78e>\n</tool_call:6124c78e>\n<tool_call:6124c78e>find_videos</arg_value:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n<arg_key:6124c78e>图校正</arg_value:6124c78e>\n</tool_call:6124c78e>\n<tool_call:6124c78e>find_videos</arg_value:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n<arg_key:6124c78e>底图导入</arg_value:6124c78e>\n</tool_call:6124c",
+      "new_ids": []
+    },
+    "rerank_b": {
+      "status": "OK",
+      "json_ok": "Yes",
+      "coverage": 1,
+      "order": [
+        "025756256acc580f00a3e13243cce5c8"
+      ],
+      "reason": "",
+      "prompt_tokens": 187,
+      "completion_tokens": 24,
+      "latency_ms": 1776,
+      "response_model": "hy3",
+      "content_excerpt": "{\"order\":[\"025756256acc580f00a3e13243cce5c8\"]}",
+      "call_count": 1,
+      "calls": [
+        {
+          "prompt_tokens": 187,
+          "completion_tokens": 24,
+          "latency_ms": 1776,
+          "response_model": "hy3",
+          "status": "OK"
+        }
+      ]
+    },
+    "rerank_c1": {
+      "status": "OK",
+      "json_ok": "Yes",
+      "coverage": 1,
+      "order": [
+        "025756256acc580f00a3e13243cce5c8"
+      ],
+      "reason": "",
+      "prompt_tokens": 187,
+      "completion_tokens": 24,
+      "latency_ms": 1528,
+      "response_model": "hy3",
+      "content_excerpt": "{\"order\":[\"025756256acc580f00a3e13243cce5c8\"]}",
+      "call_count": 1,
+      "calls": [
+        {
+          "prompt_tokens": 187,
+          "completion_tokens": 24,
+          "latency_ms": 1528,
+          "response_model": "hy3",
+          "status": "OK"
+        }
+      ]
+    }
+  },
+  {
+    "query": {
+      "scale": "large",
+      "query_id": "Q059",
+      "query": "怎么用实景画面找放样点？",
+      "query_type": "NATURAL_LANGUAGE",
+      "expected_match": "Yes",
+      "keyword_count": 0,
+      "rag_count": 14,
+      "pool": 14
+    },
+    "recall": {
+      "status": "FAILED",
+      "json_ok": "No",
+      "reason": "BAD_JSON",
+      "tool_calls": [
+        {
+          "query": "实景放样",
+          "card_cap": 8,
+          "video_order": "video_id_asc",
+          "returned": 5,
+          "cards": [
+            {
+              "id": "025756256aca38fc001b486954fdf2ef",
+              "title": "司南仪器如何注册"
+            },
+            {
+              "id": "650815a96aafc78300737791465cb258",
+              "title": "中海达实景点放样"
+            },
+            {
+              "id": "7656f58f6aca2b750003dcff266a28e0",
+              "title": "南方仪器CAD实景点放样"
+            },
+            {
+              "id": "7656f58f6accdbf70021023577434562",
+              "title": "千寻仪器AR实景点放样"
+            },
+            {
+              "id": "d32b92d06aa9003801f5167547131844",
+              "title": "中海达CAD点AR放样"
+            }
+          ]
+        },
+        {
+          "query": "放样点",
+          "card_cap": 8,
+          "video_order": "video_id_asc",
+          "returned": 8,
+          "cards": [
+            {
+              "id": "025756256ac9de0f0000fb366d2a10bf",
+              "title": "南方RTK点放样"
+            },
+            {
+              "id": "345cf9926aa94e9200027f73664d7a9c",
+              "title": "司南云盘数据导入"
+            },
+            {
+              "id": "345cf9926ab495c20137a840277ddf80",
+              "title": "中海达 CAD 点AR点放样  实景点放样"
+            },
+            {
+              "id": "345cf9926ab499a601386c5d0996556d",
+              "title": "中海达RTK仪器CAD点放样"
+            },
+            {
+              "id": "345cf9926ab49eb4013909814d532a20",
+              "title": "司南RTK仪器实景点放样AR点放样"
+            },
+            {
+              "id": "5ff1e8726ac700340109e2d6330baad3",
+              "title": "司南仪器CAD实景点放样"
+            },
+            {
+              "id": "650815a96aafc78300737791465cb258",
+              "title": "中海达实景点放样"
+            },
+            {
+              "id": "650815a96ab798ef00fd62ef044df5ff",
+              "title": "司南点放样"
+            }
+          ]
+        },
+        {
+          "query": "实景画面",
+          "card_cap": 8,
+          "video_order": "video_id_asc",
+          "returned": 4,
+          "cards": [
+            {
+              "id": "345cf9926ab49eb4013909814d532a20",
+              "title": "司南RTK仪器实景点放样AR点放样"
+            },
+            {
+              "id": "650815a96aafc78300737791465cb258",
+              "title": "中海达实景点放样"
+            },
+            {
+              "id": "7656f58f6accdbf70021023577434562",
+              "title": "千寻仪器AR实景点放样"
+            },
+            {
+              "id": "95a7b0886ac8c17d012944450298f83f",
+              "title": "南方仪器实景点放样"
+            }
+          ]
+        }
+      ],
+      "model_ids": [],
+      "accepted_ids": [],
+      "prompt_tokens": "",
+      "completion_tokens": "",
+      "latency_ms": 20017,
+      "call_count": 2,
+      "calls": [
+        {
+          "status": "OK",
+          "reason": "",
+          "prompt_tokens": 356,
+          "completion_tokens": 275,
+          "latency_ms": 4805,
+          "response_model": "hy3"
+        },
+        {
+          "status": "FAILED",
+          "reason": "TIMEOUT",
+          "prompt_tokens": "",
+          "completion_tokens": "",
+          "latency_ms": 15211,
+          "response_model": ""
+        }
+      ],
+      "response_model": "hy3",
+      "final_excerpt": "",
+      "new_ids": []
+    },
+    "rerank_b": {
+      "status": "FAILED",
+      "json_ok": "Yes",
+      "coverage": 1,
+      "order": [],
+      "reason": "RERANK_FAILED",
+      "prompt_tokens": 1368,
+      "completion_tokens": 350,
+      "latency_ms": 5955,
+      "response_model": "hy3",
+      "content_excerpt": "{\n  \"order\": [\n    \"650815a96aafc78300737791465cb258\",\n    \"345cf9926ab495c20137a840277ddf80\",\n    \"345cf9926ab49eb4013909814d532a20\",\n    \"5ff1e8726ac700340109e2d6330baad3\",\n    \"7656f58f6acdaa4e0028e8fa5b6018d3\",\n    \"7656f58f6accdbf70021023577434562\",\n    \"95a7b0886ac8c17d012944450298f83f\",\n    \"7656f58f6aca2b750003dcff266a28e0\",\n    \"d32b92d06aa9003801f5167547131844\",\n    \"025756256ac9de0f0000fb366d2a10bf\",\n    \"650815a96ab798ef00fd62ef044df5ff\",\n    \"7656f58f6ac9e03a0000d559784db0f3\",\n    \"",
+      "call_count": 1,
+      "calls": [
+        {
+          "prompt_tokens": 1368,
+          "completion_tokens": 350,
+          "latency_ms": 5955,
+          "response_model": "hy3",
+          "status": "FAILED"
+        }
+      ]
+    },
+    "rerank_c1": {
+      "status": "OK",
+      "json_ok": "Yes",
+      "coverage": 1,
+      "order": [
+        "345cf9926ab495c20137a840277ddf80",
+        "345cf9926ab49eb4013909814d532a20",
+        "650815a96aafc78300737791465cb258",
+        "5ff1e8726ac700340109e2d6330baad3",
+        "7656f58f6aca2b750003dcff266a28e0",
+        "95a7b0886ac8c17d012944450298f83f",
+        "7656f58f6ac9e03a0000d559784db0f3",
+        "7656f58f6accdbf70021023577434562",
+        "d32b92d06aa9003801f5167547131844",
+        "025756256ac9de0f0000fb366d2a10bf",
+        "650815a96ab798ef00fd62ef044df5ff",
+        "345cf9926ab499a601386c5d0996556d",
+        "7656f58f6acdaa4e0028e8fa5b6018d3",
+        "f12163ca6ac7012700f720907041fafb"
+      ],
+      "reason": "",
+      "prompt_tokens": 1368,
+      "completion_tokens": 255,
+      "latency_ms": 4947,
+      "response_model": "hy3",
+      "content_excerpt": "{\"order\":[\"345cf9926ab495c20137a840277ddf80\",\"345cf9926ab49eb4013909814d532a20\",\"650815a96aafc78300737791465cb258\",\"5ff1e8726ac700340109e2d6330baad3\",\"7656f58f6aca2b750003dcff266a28e0\",\"95a7b0886ac8c17d012944450298f83f\",\"7656f58f6ac9e03a0000d559784db0f3\",\"7656f58f6accdbf70021023577434562\",\"d32b92d06aa9003801f5167547131844\",\"025756256ac9de0f0000fb366d2a10bf\",\"650815a96ab798ef00fd62ef044df5ff\",\"345cf9926ab499a601386c5d0996556d\",\"7656f58f6acdaa4e0028e8fa5b6018d3\",\"f12163ca6ac7012700f720907041fafb\"]",
+      "call_count": 1,
+      "calls": [
+        {
+          "prompt_tokens": 1368,
+          "completion_tokens": 255,
+          "latency_ms": 4947,
+          "response_model": "hy3",
+          "status": "OK"
+        }
+      ]
+    }
+  },
+  {
+    "query": {
+      "scale": "small",
+      "query_id": "Q084",
+      "query": "外业采集的点位如何交给内业做图？",
+      "query_type": "SEMANTIC_REWRITE",
+      "expected_match": "Yes",
+      "keyword_count": 0,
+      "rag_count": 0,
+      "pool": 0
+    },
+    "recall": {
+      "status": "FAILED",
+      "json_ok": "No",
+      "reason": "BAD_JSON",
+      "tool_calls": [
+        {
+          "query": "外业采集",
+          "card_cap": 8,
+          "video_order": "video_id_asc",
+          "returned": 0,
+          "cards": []
+        },
+        {
+          "query": "内业做图",
+          "card_cap": 8,
+          "video_order": "video_id_asc",
+          "returned": 0,
+          "cards": []
+        },
+        {
+          "query": "点位导入",
+          "card_cap": 8,
+          "video_order": "video_id_asc",
+          "returned": 0,
+          "cards": []
+        }
+      ],
+      "model_ids": [],
+      "accepted_ids": [],
+      "prompt_tokens": 608,
+      "completion_tokens": 784,
+      "latency_ms": 15538,
+      "call_count": 2,
+      "calls": [
+        {
+          "status": "OK",
+          "reason": "",
+          "prompt_tokens": 359,
+          "completion_tokens": 678,
+          "latency_ms": 11984,
+          "response_model": "hy3"
+        },
+        {
+          "status": "OK",
+          "reason": "",
+          "prompt_tokens": 249,
+          "completion_tokens": 106,
+          "latency_ms": 3553,
+          "response_model": "hy3"
+        }
+      ],
+      "response_model": "hy3|hy3",
+      "final_excerpt": "<tool_calls:6124c78e>\n<tool_call:6124c78e>find_videos<tool_sep:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n<arg_value:6124c78e>外业",
+      "new_ids": []
+    },
+    "rerank_b": {
+      "status": "NO_CANDIDATES",
+      "json_ok": "",
+      "coverage": "",
+      "order": [],
+      "reason": "NO_CANDIDATES",
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "latency_ms": 0,
+      "response_model": "",
+      "content_excerpt": "",
+      "call_count": 0,
+      "calls": []
+    },
+    "rerank_c1": {
+      "status": "NO_CANDIDATES",
+      "json_ok": "",
+      "coverage": "",
+      "order": [],
+      "reason": "NO_CANDIDATES",
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "latency_ms": 0,
+      "response_model": "",
+      "content_excerpt": "",
+      "call_count": 0,
+      "calls": []
+    }
+  },
+  {
+    "query": {
+      "scale": "median",
+      "query_id": "Q082",
+      "query": "图纸上的坐标和仪器测出来的不一致怎么办？",
+      "query_type": "SEMANTIC_REWRITE",
+      "expected_match": "Yes",
+      "keyword_count": 0,
+      "rag_count": 1,
+      "pool": 1
+    },
+    "recall": {
+      "status": "FAILED",
+      "json_ok": "No",
+      "reason": "BAD_JSON",
+      "tool_calls": [
+        {
+          "query": "坐标不一致",
+          "card_cap": 8,
+          "video_order": "video_id_asc",
+          "returned": 0,
+          "cards": []
+        },
+        {
+          "query": "图纸坐标",
+          "card_cap": 8,
+          "video_order": "video_id_asc",
+          "returned": 1,
+          "cards": [
+            {
+              "id": "025756256acc580f00a3e13243cce5c8",
+              "title": "司南仪器CAD底图矫正"
+            }
+          ]
+        },
+        {
+          "query": "坐标校准",
+          "card_cap": 8,
+          "video_order": "video_id_asc",
+          "returned": 0,
+          "cards": []
+        }
+      ],
+      "model_ids": [],
+      "accepted_ids": [],
+      "prompt_tokens": 780,
+      "completion_tokens": 647,
+      "latency_ms": 11789,
+      "call_count": 2,
+      "calls": [
+        {
+          "status": "OK",
+          "reason": "",
+          "prompt_tokens": 357,
+          "completion_tokens": 242,
+          "latency_ms": 4389,
+          "response_model": "hy3"
+        },
+        {
+          "status": "OK",
+          "reason": "",
+          "prompt_tokens": 423,
+          "completion_tokens": 405,
+          "latency_ms": 7399,
+          "response_model": "hy3"
+        }
+      ],
+      "response_model": "hy3|hy3",
+      "final_excerpt": "<tool_calls:6124c78e>\n<tool_call:6124c78e>find_videos<tool_sep:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n<arg_value:6124c78e>底图矫正</arg_value:6124c78e>\n</tool_call:6124c78e>\n<tool_call:6124c78e>find_videos</arg_value:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n<arg_value:6124c78e>坐标转换</arg_value:6124c78e>\n</tool_call:6124c78e>\n<tool_call:6124c78e>find_videos</arg_value:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n<arg_value:6124c78e>图纸校准</arg_value:6124c78e>\n</tool_cal",
+      "new_ids": []
+    },
+    "rerank_b": {
+      "status": "OK",
+      "json_ok": "Yes",
+      "coverage": 1,
+      "order": [
+        "025756256acc580f00a3e13243cce5c8"
+      ],
+      "reason": "",
+      "prompt_tokens": 191,
+      "completion_tokens": 24,
+      "latency_ms": 1676,
+      "response_model": "hy3",
+      "content_excerpt": "{\"order\":[\"025756256acc580f00a3e13243cce5c8\"]}",
+      "call_count": 1,
+      "calls": [
+        {
+          "prompt_tokens": 191,
+          "completion_tokens": 24,
+          "latency_ms": 1676,
+          "response_model": "hy3",
+          "status": "OK"
+        }
+      ]
+    },
+    "rerank_c1": {
+      "status": "OK",
+      "json_ok": "Yes",
+      "coverage": 1,
+      "order": [
+        "025756256acc580f00a3e13243cce5c8"
+      ],
+      "reason": "",
+      "prompt_tokens": 191,
+      "completion_tokens": 24,
+      "latency_ms": 1581,
+      "response_model": "hy3",
+      "content_excerpt": "{\"order\":[\"025756256acc580f00a3e13243cce5c8\"]}",
+      "call_count": 1,
+      "calls": [
+        {
+          "prompt_tokens": 191,
+          "completion_tokens": 24,
+          "latency_ms": 1581,
+          "response_model": "hy3",
+          "status": "OK"
+        }
+      ]
+    }
+  },
+  {
+    "query": {
+      "scale": "large",
+      "query_id": "Q092",
+      "query": "野外没有电脑，能不能直接更新测量软件？",
+      "query_type": "SEMANTIC_REWRITE",
+      "expected_match": "Yes",
+      "keyword_count": 0,
+      "rag_count": 5,
+      "pool": 5
+    },
+    "recall": {
+      "status": "FAILED",
+      "json_ok": "No",
+      "reason": "BAD_JSON",
+      "tool_calls": [
+        {
+          "query": "软件更新",
+          "card_cap": 8,
+          "video_order": "video_id_asc",
+          "returned": 1,
+          "cards": [
+            {
+              "id": "d32b92d06aa8fb0601f4c7cf42f8038a",
+              "title": "中海达手簿有线升级"
+            }
+          ]
+        },
+        {
+          "query": "离线更新",
+          "card_cap": 8,
+          "video_order": "video_id_asc",
+          "returned": 0,
+          "cards": []
+        },
+        {
+          "query": "野外更新",
+          "card_cap": 8,
+          "video_order": "video_id_asc",
+          "returned": 0,
+          "cards": []
+        }
+      ],
+      "model_ids": [],
+      "accepted_ids": [],
+      "prompt_tokens": 779,
+      "completion_tokens": 874,
+      "latency_ms": 12395,
+      "call_count": 2,
+      "calls": [
+        {
+          "status": "OK",
+          "reason": "",
+          "prompt_tokens": 357,
+          "completion_tokens": 219,
+          "latency_ms": 3436,
+          "response_model": "hy3"
+        },
+        {
+          "status": "OK",
+          "reason": "",
+          "prompt_tokens": 422,
+          "completion_tokens": 655,
+          "latency_ms": 8959,
+          "response_model": "hy3"
+        }
+      ],
+      "response_model": "hy3|hy3",
+      "final_excerpt": "<tool_calls:6124c78e>\n<tool_call:6124c78e>find_videos</arg_value:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n<arg_value:6124c78e>手簿升级</arg_value:6124c78e>\n</tool_call:6124c78e>\n<tool_call:6124c78e>find_videos<tool_sep:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n<arg_value:6124c78e>在线升级</arg_value:6124c78e>\n</tool_call:6124c78e>\n<tool_call:6124c78e>find_videos</arg_value:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n<arg_value:6124c78e>无线升级</arg_value:6124c78e>\n</tool_cal",
+      "new_ids": []
+    },
+    "rerank_b": {
+      "status": "OK",
+      "json_ok": "Yes",
+      "coverage": 1,
+      "order": [
+        "2612439e6aa91474033da2c867ee8bb2",
+        "c1dc89f26aa8fa980318fffa611f12a2",
+        "d023402f6ac6fc190118d5a6548f6881",
+        "d32b92d06aa901b501f5297c434b9ca8",
+        "37138adf6aa904690235adc568efbd12"
+      ],
+      "reason": "",
+      "prompt_tokens": 515,
+      "completion_tokens": 97,
+      "latency_ms": 2398,
+      "response_model": "hy3",
+      "content_excerpt": "{\"order\":[\"2612439e6aa91474033da2c867ee8bb2\",\"c1dc89f26aa8fa980318fffa611f12a2\",\"d023402f6ac6fc190118d5a6548f6881\",\"d32b92d06aa901b501f5297c434b9ca8\",\"37138adf6aa904690235adc568efbd12\"]}",
+      "call_count": 1,
+      "calls": [
+        {
+          "prompt_tokens": 515,
+          "completion_tokens": 97,
+          "latency_ms": 2398,
+          "response_model": "hy3",
+          "status": "OK"
+        }
+      ]
+    },
+    "rerank_c1": {
+      "status": "OK",
+      "json_ok": "Yes",
+      "coverage": 1,
+      "order": [
+        "2612439e6aa91474033da2c867ee8bb2",
+        "c1dc89f26aa8fa980318fffa611f12a2",
+        "d023402f6ac6fc190118d5a6548f6881",
+        "d32b92d06aa901b501f5297c434b9ca8",
+        "37138adf6aa904690235adc568efbd12"
+      ],
+      "reason": "",
+      "prompt_tokens": 515,
+      "completion_tokens": 97,
+      "latency_ms": 2229,
+      "response_model": "hy3",
+      "content_excerpt": "{\"order\":[\"2612439e6aa91474033da2c867ee8bb2\",\"c1dc89f26aa8fa980318fffa611f12a2\",\"d023402f6ac6fc190118d5a6548f6881\",\"d32b92d06aa901b501f5297c434b9ca8\",\"37138adf6aa904690235adc568efbd12\"]}",
+      "call_count": 1,
+      "calls": [
+        {
+          "prompt_tokens": 515,
+          "completion_tokens": 97,
+          "latency_ms": 2229,
+          "response_model": "hy3",
+          "status": "OK"
+        }
+      ]
+    }
+  },
+  {
+    "query": {
+      "scale": "small",
+      "query_id": "Q037",
+      "query": "全站仪后方交会",
+      "query_type": "DIRECT",
+      "expected_match": "No",
+      "keyword_count": 0,
+      "rag_count": 0,
+      "pool": 0
+    },
+    "recall": {
+      "status": "FAILED",
+      "json_ok": "No",
+      "reason": "BAD_JSON",
+      "tool_calls": [
+        {
+          "query": "全站仪后方交会",
+          "card_cap": 8,
+          "video_order": "video_id_asc",
+          "returned": 0,
+          "cards": []
+        },
+        {
+          "query": "后方交会",
+          "card_cap": 8,
+          "video_order": "video_id_asc",
+          "returned": 0,
+          "cards": []
+        },
+        {
+          "query": "全站仪",
+          "card_cap": 8,
+          "video_order": "video_id_asc",
+          "returned": 0,
+          "cards": []
+        }
+      ],
+      "model_ids": [],
+      "accepted_ids": [],
+      "prompt_tokens": 569,
+      "completion_tokens": 1132,
+      "latency_ms": 15121,
+      "call_count": 2,
+      "calls": [
+        {
+          "status": "OK",
+          "reason": "",
+          "prompt_tokens": 352,
+          "completion_tokens": 330,
+          "latency_ms": 5089,
+          "response_model": "hy3"
+        },
+        {
+          "status": "OK",
+          "reason": "",
+          "prompt_tokens": 217,
+          "completion_tokens": 802,
+          "latency_ms": 10031,
+          "response_model": "hy3"
+        }
+      ],
+      "response_model": "hy3|hy3",
+      "final_excerpt": "<tool_calls:6124c78e>\n<tool_call:6124c78e>find_videos<tool_sep:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n<arg_value:6124c78e>交会</arg_value:6124c78e>\n</tool_call:6124c78e>\n<tool_call:6124c78e>find_videos<tool_sep:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n<arg_value:6124c78e>后方",
+      "new_ids": []
+    },
+    "rerank_b": {
+      "status": "NO_CANDIDATES",
+      "json_ok": "",
+      "coverage": "",
+      "order": [],
+      "reason": "NO_CANDIDATES",
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "latency_ms": 0,
+      "response_model": "",
+      "content_excerpt": "",
+      "call_count": 0,
+      "calls": []
+    },
+    "rerank_c1": {
+      "status": "NO_CANDIDATES",
+      "json_ok": "",
+      "coverage": "",
+      "order": [],
+      "reason": "NO_CANDIDATES",
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "latency_ms": 0,
+      "response_model": "",
+      "content_excerpt": "",
+      "call_count": 0,
+      "calls": []
+    }
+  },
+  {
+    "query": {
+      "scale": "median",
+      "query_id": "Q079",
+      "query": "无人机怎么生成正射影像？",
+      "query_type": "NATURAL_LANGUAGE",
+      "expected_match": "No",
+      "keyword_count": 0,
+      "rag_count": 0,
+      "pool": 0
+    },
+    "recall": {
+      "status": "FAILED",
+      "json_ok": "No",
+      "reason": "BAD_JSON",
+      "tool_calls": [
+        {
+          "query": "正射影像",
+          "card_cap": 8,
+          "video_order": "video_id_asc",
+          "returned": 0,
+          "cards": []
+        },
+        {
+          "query": "生成正射影像",
+          "card_cap": 8,
+          "video_order": "video_id_asc",
+          "returned": 0,
+          "cards": []
+        },
+        {
+          "query": "正射影像生成",
+          "card_cap": 8,
+          "video_order": "video_id_asc",
+          "returned": 0,
+          "cards": []
+        }
+      ],
+      "model_ids": [],
+      "accepted_ids": [],
+      "prompt_tokens": 602,
+      "completion_tokens": 1048,
+      "latency_ms": 16593,
+      "call_count": 2,
+      "calls": [
+        {
+          "status": "OK",
+          "reason": "",
+          "prompt_tokens": 354,
+          "completion_tokens": 490,
+          "latency_ms": 8188,
+          "response_model": "hy3"
+        },
+        {
+          "status": "OK",
+          "reason": "",
+          "prompt_tokens": 248,
+          "completion_tokens": 558,
+          "latency_ms": 8404,
+          "response_model": "hy3"
+        }
+      ],
+      "response_model": "hy3|hy3",
+      "final_excerpt": "<tool_calls:6124c78e>\n<tool_call:6124c78e>find_videos<tool_sep:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n无人机\n</tool_call:6124c78e>\n<tool_call:6124c78e>find_videos<tool_sep:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n正射\n</tool_call:6124c78e>\n<tool_call:6124c78e>find_videos<tool_sep:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n影像\n</tool_call:6124c78e>\n<tool_call:6124c78e>find_videos</arg_value:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n正射图\n</tool_call:6124c78e",
+      "new_ids": []
+    },
+    "rerank_b": {
+      "status": "NO_CANDIDATES",
+      "json_ok": "",
+      "coverage": "",
+      "order": [],
+      "reason": "NO_CANDIDATES",
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "latency_ms": 0,
+      "response_model": "",
+      "content_excerpt": "",
+      "call_count": 0,
+      "calls": []
+    },
+    "rerank_c1": {
+      "status": "NO_CANDIDATES",
+      "json_ok": "",
+      "coverage": "",
+      "order": [],
+      "reason": "NO_CANDIDATES",
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "latency_ms": 0,
+      "response_model": "",
+      "content_excerpt": "",
+      "call_count": 0,
+      "calls": []
+    }
+  },
+  {
+    "query": {
+      "scale": "large",
+      "query_id": "Q077",
+      "query": "全站仪怎么进行导线测量？",
+      "query_type": "NATURAL_LANGUAGE",
+      "expected_match": "No",
+      "keyword_count": 0,
+      "rag_count": 3,
+      "pool": 3
+    },
+    "recall": {
+      "status": "FAILED",
+      "json_ok": "No",
+      "reason": "BAD_JSON",
+      "tool_calls": [
+        {
+          "query": "导线测量",
+          "card_cap": 8,
+          "video_order": "video_id_asc",
+          "returned": 0,
+          "cards": []
+        },
+        {
+          "query": "全站仪导线",
+          "card_cap": 8,
+          "video_order": "video_id_asc",
+          "returned": 0,
+          "cards": []
+        },
+        {
+          "query": "全站仪测量",
+          "card_cap": 8,
+          "video_order": "video_id_asc",
+          "returned": 0,
+          "cards": []
+        }
+      ],
+      "model_ids": [],
+      "accepted_ids": [],
+      "prompt_tokens": 575,
+      "completion_tokens": 390,
+      "latency_ms": 7216,
+      "call_count": 2,
+      "calls": [
+        {
+          "status": "OK",
+          "reason": "",
+          "prompt_tokens": 355,
+          "completion_tokens": 174,
+          "latency_ms": 3683,
+          "response_model": "hy3"
+        },
+        {
+          "status": "OK",
+          "reason": "",
+          "prompt_tokens": 220,
+          "completion_tokens": 216,
+          "latency_ms": 3532,
+          "response_model": "hy3"
+        }
+      ],
+      "response_model": "hy3|hy3",
+      "final_excerpt": "<tool_calls:6124c78e>\n<tool_call:6124c78e>find_videos<tool_sep:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n<arg_value:6124c78e>全站仪</arg_value:6124c78e>\n</tool_call:6124c78e>\n<tool_call:6124c78e>find_videos<tool_sep:6124c78e>\n<arg_key:6124c78e>query</arg_key:6124c78e>\n<arg_value:6124c78e>导线",
+      "new_ids": []
+    },
+    "rerank_b": {
+      "status": "OK",
+      "json_ok": "Yes",
+      "coverage": 1,
+      "order": [
+        "2612439e6aa14a4e0288f6ab1749272b",
+        "345cf9926aafabaf00b5db7200724293",
+        "37138adf6aa90299023589e72b18c17b"
+      ],
+      "reason": "",
+      "prompt_tokens": 348,
+      "completion_tokens": 61,
+      "latency_ms": 1906,
+      "response_model": "hy3",
+      "content_excerpt": "{\"order\":[\"2612439e6aa14a4e0288f6ab1749272b\",\"345cf9926aafabaf00b5db7200724293\",\"37138adf6aa90299023589e72b18c17b\"]}",
+      "call_count": 1,
+      "calls": [
+        {
+          "prompt_tokens": 348,
+          "completion_tokens": 61,
+          "latency_ms": 1906,
+          "response_model": "hy3",
+          "status": "OK"
+        }
+      ]
+    },
+    "rerank_c1": {
+      "status": "OK",
+      "json_ok": "Yes",
+      "coverage": 1,
+      "order": [
+        "2612439e6aa14a4e0288f6ab1749272b",
+        "345cf9926aafabaf00b5db7200724293",
+        "37138adf6aa90299023589e72b18c17b"
+      ],
+      "reason": "",
+      "prompt_tokens": 348,
+      "completion_tokens": 61,
+      "latency_ms": 2010,
+      "response_model": "hy3",
+      "content_excerpt": "{\"order\":[\"2612439e6aa14a4e0288f6ab1749272b\",\"345cf9926aafabaf00b5db7200724293\",\"37138adf6aa90299023589e72b18c17b\"]}",
+      "call_count": 1,
+      "calls": [
+        {
+          "prompt_tokens": 348,
+          "completion_tokens": 61,
+          "latency_ms": 2010,
+          "response_model": "hy3",
+          "status": "OK"
+        }
+      ]
+    }
+  }
+]

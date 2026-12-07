@@ -1,0 +1,110 @@
+{
+  "complete": true,
+  "arm": "C2",
+  "query_id": "Q076",
+  "query": "RTK坐标怎么加带号？",
+  "expected_match": "Yes",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "endpoint": "https://api.siliconflow.cn/v1/rerank",
+  "candidate_ids": [
+    "70d1f9116af11fa9002de54575d90d1d"
+  ],
+  "candidate_documents": [
+    "标题：南方仪器如何加带号\n品牌：南方\n型号：\n标签：\n简介：南方这期讲给RTK添加代号。返回主页点项目栏，开坐标系统，点击影参数，点东向常数，输入图纸多的前两位并确定，再确定更新坐标。点测量栏点测量，坐标变8位与图纸一致。"
+  ],
+  "metadata_source": "fixed_b_same_pool_user_message",
+  "input_sha256": "bfa147491921f31a6b98b6bbfeeebc94f02e743e8a616527ecf5c0b29209d366",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "request_body": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "query": "RTK坐标怎么加带号？",
+    "documents": [
+      "标题：南方仪器如何加带号\n品牌：南方\n型号：\n标签：\n简介：南方这期讲给RTK添加代号。返回主页点项目栏，开坐标系统，点击影参数，点东向常数，输入图纸多的前两位并确定，再确定更新坐标。点测量栏点测量，坐标变8位与图纸一致。"
+    ],
+    "top_n": 1,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a1efa3ebf2774fbeef7377544875ed",
+    "results": [
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.9917237162590027
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 100,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 100,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "relevance_scores": [
+    {
+      "index": 0,
+      "video_id": "70d1f9116af11fa9002de54575d90d1d",
+      "relevance_score": 0.9917237162590027
+    }
+  ],
+  "final_order": [
+    "70d1f9116af11fa9002de54575d90d1d"
+  ],
+  "request_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "http_status": 200,
+      "latency_ms": 87,
+      "request_id": "ti_syojmx5k4tkbjaoaxd",
+      "error": ""
+    }
+  ],
+  "request_latency_ms": 87,
+  "input_tokens": 100,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 100,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_syojmx5k4tkbjaoaxd",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "abort": false,
+  "status": "OK",
+  "failure_reason": "",
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 1,
+    "precision_defined": true,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": 1,
+      "precision": 1,
+      "ndcg": 1,
+      "hit_at_1": 1
+    },
+    "end_to_end": {
+      "recall": 1,
+      "precision": 1,
+      "ndcg": 1,
+      "hit_at_1": 1
+    },
+    "empty_status": "HAS_RESULTS"
+  }
+}

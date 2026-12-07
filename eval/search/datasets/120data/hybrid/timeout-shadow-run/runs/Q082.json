@@ -1,0 +1,66 @@
+{
+  "query_id": "Q082",
+  "expected_match": "Yes",
+  "role": "window",
+  "reason": "OK_NONEMPTY",
+  "bucket": "legal_nonempty",
+  "judgeable": true,
+  "triggered": false,
+  "calls": [
+    {
+      "query": "坐标不一致",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "图纸坐标",
+      "executed": true,
+      "video_ids": [
+        "025756256acc580f00a3e13243cce5c8"
+      ]
+    },
+    {
+      "query": "仪器坐标",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "坐标校正",
+      "executed": false,
+      "video_ids": []
+    }
+  ],
+  "fallback_ids": [],
+  "control_top15": [
+    "025756256acc580f00a3e13243cce5c8"
+  ],
+  "shadow_top15": [
+    "025756256acc580f00a3e13243cce5c8"
+  ],
+  "control": {
+    "returned": 1,
+    "relevant": 1,
+    "unlabeled": 0,
+    "recall": 0.16666666666666666,
+    "precision": 1,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "shadow": {
+    "returned": 1,
+    "relevant": 1,
+    "unlabeled": 0,
+    "recall": 0.16666666666666666,
+    "precision": 1,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "diff": {
+    "added_relevant": [],
+    "added_unlabeled": [],
+    "displaced_relevant": []
+  },
+  "first_changed": false,
+  "empty_to_nonempty": false,
+  "model_calls_added_by_shadow": 0
+}

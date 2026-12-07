@@ -1,0 +1,124 @@
+{
+  "complete": true,
+  "arm": "C2",
+  "query_id": "Q057",
+  "query": "CAD图纸怎么放到手簿里？",
+  "expected_match": "Yes",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "endpoint": "https://api.siliconflow.cn/v1/rerank",
+  "candidate_ids": [
+    "70d1f9116af01a7900208ef364a09f2c",
+    "ff49d0d36acf5194008775f20a2ff555"
+  ],
+  "candidate_documents": [
+    "标题：华测仪器云盘数据导入\n品牌：华测\n型号：\n标签：\n简介：华测这期讲用云盘导入数据到手簿，以CAD文件为例。微信小程序搜华测云，传文件得分享码；手簿进CAD放样，云服务输码下载，用文件后左滑点全图显示。",
+    "标题：千寻仪器CAD文件通过无线云盘导入至手簿\n品牌：千寻\n型号：\n标签：\n简介：千寻测呗 APP 支持 CAD 图纸云端存储，上传 DWG 图纸至云盘，手簿联网直接调取云盘文件导入 CAD 底图，无需数据线，用于现场图纸放样作业。"
+  ],
+  "metadata_source": "fixed_b_same_pool_user_message",
+  "input_sha256": "d14a913f2b69565a887e6fbd3ad876682aadfb7ac68fe7eef547ea8c5bb05535",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "request_body": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "query": "CAD图纸怎么放到手簿里？",
+    "documents": [
+      "标题：华测仪器云盘数据导入\n品牌：华测\n型号：\n标签：\n简介：华测这期讲用云盘导入数据到手簿，以CAD文件为例。微信小程序搜华测云，传文件得分享码；手簿进CAD放样，云服务输码下载，用文件后左滑点全图显示。",
+      "标题：千寻仪器CAD文件通过无线云盘导入至手簿\n品牌：千寻\n型号：\n标签：\n简介：千寻测呗 APP 支持 CAD 图纸云端存储，上传 DWG 图纸至云盘，手簿联网直接调取云盘文件导入 CAD 底图，无需数据线，用于现场图纸放样作业。"
+    ],
+    "top_n": 2,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a1efa3e3cb7f7e965b6b90d696a1e0",
+    "results": [
+      {
+        "index": 1,
+        "document": null,
+        "relevance_score": 0.9226754307746887
+      },
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.8080325126647949
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 195,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 195,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "relevance_scores": [
+    {
+      "index": 1,
+      "video_id": "ff49d0d36acf5194008775f20a2ff555",
+      "relevance_score": 0.9226754307746887
+    },
+    {
+      "index": 0,
+      "video_id": "70d1f9116af01a7900208ef364a09f2c",
+      "relevance_score": 0.8080325126647949
+    }
+  ],
+  "final_order": [
+    "ff49d0d36acf5194008775f20a2ff555",
+    "70d1f9116af01a7900208ef364a09f2c"
+  ],
+  "request_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "http_status": 200,
+      "latency_ms": 109,
+      "request_id": "ti_x6fg9n6s80h5ozll4b",
+      "error": ""
+    }
+  ],
+  "request_latency_ms": 109,
+  "input_tokens": 195,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 195,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_x6fg9n6s80h5ozll4b",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "abort": false,
+  "status": "OK",
+  "failure_reason": "",
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 2,
+    "precision_defined": true,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": 0.3333333333333333,
+      "precision": 1,
+      "ndcg": 0.49352327967774806,
+      "hit_at_1": 1
+    },
+    "end_to_end": {
+      "recall": 0.3333333333333333,
+      "precision": 1,
+      "ndcg": 0.49352327967774806,
+      "hit_at_1": 1
+    },
+    "empty_status": "HAS_RESULTS"
+  }
+}

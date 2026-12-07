@@ -1,0 +1,121 @@
+{
+  "architecture": "C2",
+  "query_id": "Q112",
+  "query": "项目里的点位文件怎么变成可以放样的点库？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 20508,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 8,
+      "duration_ms": 8
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 383,
+      "duration_ms": 383
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 383,
+      "end_ms": 383,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 4,
+      "end_ms": 20027,
+      "duration_ms": 20022
+    },
+    {
+      "name": "bge",
+      "start_ms": 20027,
+      "end_ms": 20508,
+      "duration_ms": 481
+    },
+    {
+      "name": "assembly",
+      "start_ms": 20508,
+      "end_ms": 20508,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "650815a96ab798ef00fd62ef044df5ff",
+    "7656f58f6accdbf70021023577434562",
+    "7656f58f6ac9e03a0000d559784db0f3"
+  ],
+  "llm_ids": [],
+  "pool_ids": [
+    "650815a96ab798ef00fd62ef044df5ff",
+    "7656f58f6ac9e03a0000d559784db0f3",
+    "7656f58f6accdbf70021023577434562"
+  ],
+  "order": [
+    "7656f58f6ac9e03a0000d559784db0f3",
+    "650815a96ab798ef00fd62ef044df5ff",
+    "7656f58f6accdbf70021023577434562"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 14,
+      "total": 14
+    },
+    "request_id": "f1207fcf-6c7c-40bd-8c07-4c31f4fa1adf",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "FAILED",
+    "reason": "TIMEOUT",
+    "ranked_by": "",
+    "calls": [
+      {
+        "latency_ms": 6602,
+        "request_id": "049dae32-c48e-4276-92a7-09ac6493f88f",
+        "input_tokens": 359,
+        "output_tokens": 341,
+        "list_price_estimate_cny": 0.001723,
+        "failure": ""
+      },
+      {
+        "latency_ms": 13412,
+        "request_id": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "list_price_estimate_cny": null,
+        "failure": "TIMEOUT"
+      }
+    ]
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "7656f58f6ac9e03a0000d559784db0f3",
+      "650815a96ab798ef00fd62ef044df5ff",
+      "7656f58f6accdbf70021023577434562"
+    ],
+    "call_count": 1,
+    "request_id": "ti_prekk709wkz0mysd9z",
+    "input_tokens": 304,
+    "output_tokens": 0,
+    "list_price_cny": null,
+    "http_status": 200
+  },
+  "metrics": {
+    "recall_at_15": 0,
+    "precision_returned": 0,
+    "ndcg_at_15": 0,
+    "hit_at_1": 0,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "timeout"
+}

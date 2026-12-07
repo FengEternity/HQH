@@ -1,0 +1,119 @@
+{
+  "architecture": "A",
+  "query_id": "Q026",
+  "query": "坡度计算",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 12917,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 4,
+      "duration_ms": 4
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 363,
+      "duration_ms": 363
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 363,
+      "end_ms": 364,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 2,
+      "end_ms": 12917,
+      "duration_ms": 12914
+    },
+    {
+      "name": "rrf",
+      "start_ms": 12917,
+      "end_ms": 12917,
+      "duration_ms": 0
+    },
+    {
+      "name": "assembly",
+      "start_ms": 12917,
+      "end_ms": 12917,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [
+    "70d1f9116af116e2002d560f2fdb0f70"
+  ],
+  "rag_ids": [
+    "70d1f9116af116e2002d560f2fdb0f70"
+  ],
+  "llm_ids": [
+    "70d1f9116af116e2002d560f2fdb0f70"
+  ],
+  "pool_ids": [
+    "70d1f9116af116e2002d560f2fdb0f70"
+  ],
+  "order": [
+    "70d1f9116af116e2002d560f2fdb0f70"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 4,
+      "total": 4
+    },
+    "request_id": "c214dda5-99b8-4c30-a57c-ab0c86a92ba3",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "calls": [
+      {
+        "latency_ms": 3711,
+        "request_id": "fb695e6c-bfa6-4480-9b4b-4b56b011a0bd",
+        "input_tokens": 349,
+        "output_tokens": 204,
+        "list_price_estimate_cny": 0.001165,
+        "failure": ""
+      },
+      {
+        "latency_ms": 3082,
+        "request_id": "8bece3ff-7b4b-42b1-a8d1-f152aab0c8c8",
+        "input_tokens": 570,
+        "output_tokens": 149,
+        "list_price_estimate_cny": 0.001166,
+        "failure": ""
+      },
+      {
+        "latency_ms": 6115,
+        "request_id": "feafccf6-2cdd-439e-9401-8569154c4ad1",
+        "input_tokens": 513,
+        "output_tokens": 269,
+        "list_price_estimate_cny": 0.001589,
+        "failure": ""
+      }
+    ]
+  },
+  "rerank": {
+    "status": "NOT_USED",
+    "reason": "",
+    "order": [],
+    "call_count": 0,
+    "request_id": null
+  },
+  "metrics": {
+    "recall_at_15": 1,
+    "precision_returned": 1,
+    "ndcg_at_15": 1,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

@@ -1,0 +1,198 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q106",
+  "query": "沿着沟渠走一遍，怎么连续留下测量轨迹？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_EMPTY",
+    "ranked_by": "",
+    "proposed_ids": [],
+    "accepted_ids": [],
+    "latency_ms": 9110,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 4,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 359,
+        "completion_tokens": 369,
+        "latency_ms": 4745,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户问：\"沿着沟渠走一遍，怎么连续留下测量轨迹？\"\n\n这是一个关于测量仪器的问题，用户想知道如何沿着沟渠走一遍并连续留下测量轨迹。\n\n我需要把原句改写成更短的词，多次调用 find_videos。\n\n原句：沿着沟渠走一遍，怎么连续留下测量轨迹？\n可能的关键词：\n- 沟渠测量\n- 测量轨迹\n- 连续测量\n- 轨迹记录\n- 沿沟渠\n\n让我改写一下：\n- \"沟渠测量\"\n- \"测量轨迹\"\n- \"连续测量\"\n- \"轨迹记录\"\n\n我应该把这些短查询并行调用，因为它们之间没有依赖关系。\n\n让我想一下更好的短词：\n- \"沟渠\" + \"轨迹\"\n- \"连续轨迹\"\n- \"轨迹测量\"\n- \"沿线测量\"\n\nfind_videos 只认整句连续出现，所以我要用短词。\n\n让我尝试这些查询：\n1. \"沟渠测量\"\n2. \"测量轨迹\"\n3. \"连续测量\"\n4. \"轨迹记录\"\n\n实际上，我应该思考用户真正想找的是什么。\"沿着沟渠走一遍，怎么连续留下测量轨迹\" —— 这听起来像是想要一个\"轨迹测量\"或者\"连续测量\"或者\"沿线测量\"的功能。\n\n让我用这些短查询：\n- \"沟渠测量\"\n- \"轨迹测量\"\n- \"连续轨迹\"\n- \"沿线测量\"\n\n这些可以并行调用。"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 274,
+        "completion_tokens": 303,
+        "latency_ms": 4364,
+        "response_model": "hy3",
+        "content": "[]",
+        "reasoning_content": "用户原句：“沿着沟渠走一遍，怎么连续留下测量轨迹？”\n我需要把原句改写成更短的词，多次调用 find_videos。\n第一次我调用了：\n1. 沟渠测量 -> []\n2. 测量轨迹 -> []\n3. 连续测量 -> []\n4. 轨迹记录 -> 次数用尽，未执行。\n\n根据规则：找齐或次数用尽后，最后一轮只输出一个 JSON 数组，元素是你认定相关的视频 id。id 必须来自本轮 find_videos 返回的卡片，不要自己编。\n\n本轮 find_videos 返回的卡片全是空的（cards: []），而且最后一次因为次数用尽没执行。\n所以相关的视频 id 集合是空的。\n最后一轮只输出一个 JSON 数组，元素是认定的相关视频 id。\n\n既然没有任何卡片返回，id 只能来自返回的卡片，没有卡片就没有 id。\n所以输出应该是 []。\n\n让我确认一下：\n- 调用了4次（实际上前3次执行了，第4次没执行因为预算耗尽，但提示说“工具调用次数已达上限，这次调用没有执行”，前三次返回都是 cards: []）。\n- 找齐或次数用尽后，最后一轮只输出一个 JSON 数组。\n- 元素是你认定相关的视频 id。必须来自本轮 find_videos 返回的卡片。\n- 返回的卡片里没有 id。\n\n所以 JSON 数组是空数组。\n\n输出：\n[]"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": false,
+    "llm_status": "OK_EMPTY",
+    "candidate_ids": [
+      "345cf9926aafabaf00b5db7200724293"
+    ],
+    "order": [
+      "345cf9926aafabaf00b5db7200724293"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.25,
+        "precision": 1,
+        "ndcg": 0.3903800499921017,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.25,
+        "precision": 1,
+        "ndcg": 0.3903800499921017,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 9110,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "345cf9926aafabaf00b5db7200724293"
+    ],
+    "input_sha256": "ef439f3e5a25d94b3df3a5eace6fb15d2e253850f6c04eb00da6bd39a0b0a44e",
+    "order": [
+      "345cf9926aafabaf00b5db7200724293"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.25,
+        "precision": 1,
+        "ndcg": 0.3903800499921017,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.25,
+        "precision": 1,
+        "ndcg": 0.3903800499921017,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 2077,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "345cf9926aafabaf00b5db7200724293"
+    ],
+    "input_sha256": "ef439f3e5a25d94b3df3a5eace6fb15d2e253850f6c04eb00da6bd39a0b0a44e",
+    "order": [
+      "345cf9926aafabaf00b5db7200724293"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.25,
+        "precision": 1,
+        "ndcg": 0.3903800499921017,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.25,
+        "precision": 1,
+        "ndcg": 0.3903800499921017,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 9110,
+      "rank_ms": 2077,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q106",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

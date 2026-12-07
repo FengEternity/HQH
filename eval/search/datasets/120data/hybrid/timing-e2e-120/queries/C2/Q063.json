@@ -1,0 +1,136 @@
+{
+  "architecture": "C2",
+  "query_id": "Q063",
+  "query": "中海达怎么用WiFi连主机？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 14335,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 7,
+      "duration_ms": 7
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 358,
+      "duration_ms": 358
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 358,
+      "end_ms": 359,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 4,
+      "end_ms": 13722,
+      "duration_ms": 13718
+    },
+    {
+      "name": "bge",
+      "start_ms": 13722,
+      "end_ms": 14335,
+      "duration_ms": 612
+    },
+    {
+      "name": "assembly",
+      "start_ms": 14335,
+      "end_ms": 14335,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "95a7b0886ac6fcf300fc472c6ff9cf9f",
+    "c1dc89f26aa8fdd30319553f692b1e89",
+    "d32b92d06aa8fc4401f4e01e4fbd9237",
+    "95a7b0886ac6fe2600fc648c06278644",
+    "d023402f6ac6ff08011926a03b07290f",
+    "c1dc89f26aa8fa980318fffa611f12a2"
+  ],
+  "llm_ids": [
+    "c1dc89f26aa8fdd30319553f692b1e89",
+    "95a7b0886ac6fcf300fc472c6ff9cf9f"
+  ],
+  "pool_ids": [
+    "95a7b0886ac6fcf300fc472c6ff9cf9f",
+    "95a7b0886ac6fe2600fc648c06278644",
+    "c1dc89f26aa8fa980318fffa611f12a2",
+    "c1dc89f26aa8fdd30319553f692b1e89",
+    "d023402f6ac6ff08011926a03b07290f",
+    "d32b92d06aa8fc4401f4e01e4fbd9237"
+  ],
+  "order": [
+    "95a7b0886ac6fcf300fc472c6ff9cf9f",
+    "c1dc89f26aa8fdd30319553f692b1e89",
+    "d023402f6ac6ff08011926a03b07290f",
+    "d32b92d06aa8fc4401f4e01e4fbd9237",
+    "95a7b0886ac6fe2600fc648c06278644",
+    "c1dc89f26aa8fa980318fffa611f12a2"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 10,
+      "total": 10
+    },
+    "request_id": "e8ef3ad3-1c3d-4175-8064-8cbb7639c2bd",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "calls": [
+      {
+        "latency_ms": 6354,
+        "request_id": "447cbc4f-5e30-4a57-aa9f-5803edc30dcb",
+        "input_tokens": 355,
+        "output_tokens": 263,
+        "list_price_estimate_cny": 0.001407,
+        "failure": ""
+      },
+      {
+        "latency_ms": 7357,
+        "request_id": "b01339b4-6ef1-4d2b-a264-32ec8f3a2891",
+        "input_tokens": 630,
+        "output_tokens": 376,
+        "list_price_estimate_cny": 0.002134,
+        "failure": ""
+      }
+    ]
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "95a7b0886ac6fcf300fc472c6ff9cf9f",
+      "c1dc89f26aa8fdd30319553f692b1e89",
+      "d023402f6ac6ff08011926a03b07290f",
+      "d32b92d06aa8fc4401f4e01e4fbd9237",
+      "95a7b0886ac6fe2600fc648c06278644",
+      "c1dc89f26aa8fa980318fffa611f12a2"
+    ],
+    "call_count": 1,
+    "request_id": "ti_dp30bzjcrdsg2wg89a",
+    "input_tokens": 548,
+    "output_tokens": 0,
+    "list_price_cny": null,
+    "http_status": 200
+  },
+  "metrics": {
+    "recall_at_15": 1,
+    "precision_returned": 0.5,
+    "ndcg_at_15": 0.9584925251677545,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

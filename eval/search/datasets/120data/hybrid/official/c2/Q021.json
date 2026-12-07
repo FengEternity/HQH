@@ -1,0 +1,138 @@
+{
+  "complete": true,
+  "arm": "C2",
+  "query_id": "Q021",
+  "query": "千寻面测量",
+  "expected_match": "Yes",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "endpoint": "https://api.siliconflow.cn/v1/rerank",
+  "candidate_ids": [
+    "37138adf6aa900e00235378612b8a0e1",
+    "6d00d0e56aa9511f0002cfd84495d2da",
+    "c1dc89f26aa902e8031a2446592822fc"
+  ],
+  "candidate_documents": [
+    "标题：南方面测量\n品牌：南方\n型号：\n标签：基础测量\n简介：南方 RTK 面测量，工程之星采集地块边界拐点自动构面，实时计算面积周长，保存面要素，高效完成土地确权、堆场等面状测绘作业。",
+    "标题：千寻仪器面测量\n品牌：千寻\n型号：\n标签：基础测量\n简介：千寻仪器本期讲解RTK面测量操作。连接手簿并调整至固定状态，点击测量栏开启面测量，确保手部感高与实际感高一致，开启倾斜测量并输入实际感高。采集过程中保持右上角固定解状态，测点完成后点击“完成”查看数据，进入面库查看测量面详情。",
+    "标题：司南面测量\n品牌：司南\n型号：\n标签：基础测量\n简介：司南 RTK 面测量，测量大师采集地块边界拐点自动构面，实时计算面积周长，保存面要素，完成土地堆场等面状测绘作业。"
+  ],
+  "metadata_source": "fixed_b_same_pool_user_message",
+  "input_sha256": "bc237f31cae68f5b91ce093a379b38ffd6ec774128c474cd803cff33a7d49a57",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "request_body": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "query": "千寻面测量",
+    "documents": [
+      "标题：南方面测量\n品牌：南方\n型号：\n标签：基础测量\n简介：南方 RTK 面测量，工程之星采集地块边界拐点自动构面，实时计算面积周长，保存面要素，高效完成土地确权、堆场等面状测绘作业。",
+      "标题：千寻仪器面测量\n品牌：千寻\n型号：\n标签：基础测量\n简介：千寻仪器本期讲解RTK面测量操作。连接手簿并调整至固定状态，点击测量栏开启面测量，确保手部感高与实际感高一致，开启倾斜测量并输入实际感高。采集过程中保持右上角固定解状态，测点完成后点击“完成”查看数据，进入面库查看测量面详情。",
+      "标题：司南面测量\n品牌：司南\n型号：\n标签：基础测量\n简介：司南 RTK 面测量，测量大师采集地块边界拐点自动构面，实时计算面积周长，保存面要素，完成土地堆场等面状测绘作业。"
+    ],
+    "top_n": 3,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a1efa3d49879069530f7f674ea52f8",
+    "results": [
+      {
+        "index": 1,
+        "document": null,
+        "relevance_score": 0.9943576455116272
+      },
+      {
+        "index": 2,
+        "document": null,
+        "relevance_score": 0.48732149600982666
+      },
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.22408263385295868
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 266,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 266,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "relevance_scores": [
+    {
+      "index": 1,
+      "video_id": "6d00d0e56aa9511f0002cfd84495d2da",
+      "relevance_score": 0.9943576455116272
+    },
+    {
+      "index": 2,
+      "video_id": "c1dc89f26aa902e8031a2446592822fc",
+      "relevance_score": 0.48732149600982666
+    },
+    {
+      "index": 0,
+      "video_id": "37138adf6aa900e00235378612b8a0e1",
+      "relevance_score": 0.22408263385295868
+    }
+  ],
+  "final_order": [
+    "6d00d0e56aa9511f0002cfd84495d2da",
+    "c1dc89f26aa902e8031a2446592822fc",
+    "37138adf6aa900e00235378612b8a0e1"
+  ],
+  "request_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "http_status": 200,
+      "latency_ms": 109,
+      "request_id": "ti_flrpfzp82il1so22pq",
+      "error": ""
+    }
+  ],
+  "request_latency_ms": 109,
+  "input_tokens": 266,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 266,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_flrpfzp82il1so22pq",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "abort": false,
+  "status": "OK",
+  "failure_reason": "",
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 3,
+    "precision_defined": true,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": 1,
+      "precision": 0.3333333333333333,
+      "ndcg": 1,
+      "hit_at_1": 1
+    },
+    "end_to_end": {
+      "recall": 1,
+      "precision": 0.3333333333333333,
+      "ndcg": 1,
+      "hit_at_1": 1
+    },
+    "empty_status": "HAS_RESULTS"
+  }
+}

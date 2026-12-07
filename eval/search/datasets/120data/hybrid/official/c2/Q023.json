@@ -1,0 +1,152 @@
+{
+  "complete": true,
+  "arm": "C2",
+  "query_id": "Q023",
+  "query": "线长测量",
+  "expected_match": "Yes",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "endpoint": "https://api.siliconflow.cn/v1/rerank",
+  "candidate_ids": [
+    "2612439e6aa14a4e0288f6ab1749272b",
+    "345cf9926aafabaf00b5db7200724293",
+    "37138adf6aa90299023589e72b18c17b",
+    "d32b92d06aa8b4d401f036f500b7f489"
+  ],
+  "candidate_documents": [
+    "标题：南方线测量\n品牌：南方\n型号：\n标签：基础测量\n简介：南方 RTK 线测量，工程之星选取边界或断面线，沿线采集特征点，自动生成线要素，实时查看里程偏距，高效完成道路、地籍线状测绘作业。",
+    "标题：千寻仪器线测量\n品牌：千寻\n型号：\n标签：\n简介：千寻 GNSS 手簿测折线实操，固定解状态采集拐点，自动连线，可测道路、边线、沟渠，现场直接保存线路数据，测绘外业必学。",
+    "标题：司南线测量\n品牌：司南\n型号：\n标签：基础测量\n简介：司南 RTK 线测量，测量大师沿地物采集特征点生成线要素，实时查看里程与偏距，高效开展道路、管线等地物线状测绘工作。",
+    "标题：中海达rtk线测量实操\n品牌：中海达\n型号：\n标签：基础测量\n简介：中海达 RTK 线测量教程！边线采集、测量线长实操，测绘外业线要素测量新手教学。"
+  ],
+  "metadata_source": "fixed_b_same_pool_user_message",
+  "input_sha256": "8ca51e05b51aadc69e1e822b24d27116a703b6fa9a0ac2eda01ac146595b60fd",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "request_body": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "query": "线长测量",
+    "documents": [
+      "标题：南方线测量\n品牌：南方\n型号：\n标签：基础测量\n简介：南方 RTK 线测量，工程之星选取边界或断面线，沿线采集特征点，自动生成线要素，实时查看里程偏距，高效完成道路、地籍线状测绘作业。",
+      "标题：千寻仪器线测量\n品牌：千寻\n型号：\n标签：\n简介：千寻 GNSS 手簿测折线实操，固定解状态采集拐点，自动连线，可测道路、边线、沟渠，现场直接保存线路数据，测绘外业必学。",
+      "标题：司南线测量\n品牌：司南\n型号：\n标签：基础测量\n简介：司南 RTK 线测量，测量大师沿地物采集特征点生成线要素，实时查看里程与偏距，高效开展道路、管线等地物线状测绘工作。",
+      "标题：中海达rtk线测量实操\n品牌：中海达\n型号：\n标签：基础测量\n简介：中海达 RTK 线测量教程！边线采集、测量线长实操，测绘外业线要素测量新手教学。"
+    ],
+    "top_n": 4,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a1efa3d56273c0904692be2a99e82b",
+    "results": [
+      {
+        "index": 1,
+        "document": null,
+        "relevance_score": 0.8731197714805603
+      },
+      {
+        "index": 3,
+        "document": null,
+        "relevance_score": 0.8658756613731384
+      },
+      {
+        "index": 2,
+        "document": null,
+        "relevance_score": 0.8158702850341797
+      },
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.7393061518669128
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 303,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 303,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "relevance_scores": [
+    {
+      "index": 1,
+      "video_id": "345cf9926aafabaf00b5db7200724293",
+      "relevance_score": 0.8731197714805603
+    },
+    {
+      "index": 3,
+      "video_id": "d32b92d06aa8b4d401f036f500b7f489",
+      "relevance_score": 0.8658756613731384
+    },
+    {
+      "index": 2,
+      "video_id": "37138adf6aa90299023589e72b18c17b",
+      "relevance_score": 0.8158702850341797
+    },
+    {
+      "index": 0,
+      "video_id": "2612439e6aa14a4e0288f6ab1749272b",
+      "relevance_score": 0.7393061518669128
+    }
+  ],
+  "final_order": [
+    "345cf9926aafabaf00b5db7200724293",
+    "d32b92d06aa8b4d401f036f500b7f489",
+    "37138adf6aa90299023589e72b18c17b",
+    "2612439e6aa14a4e0288f6ab1749272b"
+  ],
+  "request_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "http_status": 200,
+      "latency_ms": 118,
+      "request_id": "ti_0lfvw7w2fq7vl76frj",
+      "error": ""
+    }
+  ],
+  "request_latency_ms": 118,
+  "input_tokens": 303,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 303,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_0lfvw7w2fq7vl76frj",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "abort": false,
+  "status": "OK",
+  "failure_reason": "",
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 4,
+    "precision_defined": true,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": 1,
+      "precision": 1,
+      "ndcg": 1,
+      "hit_at_1": 1
+    },
+    "end_to_end": {
+      "recall": 1,
+      "precision": 1,
+      "ndcg": 1,
+      "hit_at_1": 1
+    },
+    "empty_status": "HAS_RESULTS"
+  }
+}

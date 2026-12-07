@@ -1,0 +1,242 @@
+[
+  {
+    "name": "Q002",
+    "query_id": "Q002",
+    "expected_match": "Yes",
+    "role": "implementation_check",
+    "reason": "TIMEOUT",
+    "bucket": "timeout_with_cards",
+    "judgeable": true,
+    "triggered": true,
+    "calls": [
+      {
+        "query": "项目参数计算",
+        "executed": true,
+        "video_ids": []
+      },
+      {
+        "query": "参数计算",
+        "executed": true,
+        "video_ids": [
+          "2612439e6aa0d5df027dabba60e15ed6",
+          "2f65da756aec4e0c00bd5af3460accd4",
+          "37138adf6aa900e00235378612b8a0e1",
+          "650815a96aafa5e500701ad512cf3789",
+          "d32b92d06aa8c17001f1213444b6d8e0",
+          "ff49d0d36acdd6c5006156bd2b258871"
+        ]
+      },
+      {
+        "query": "项目参数",
+        "executed": true,
+        "video_ids": []
+      }
+    ],
+    "fallback_ids": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "2f65da756aec4e0c00bd5af3460accd4",
+      "37138adf6aa900e00235378612b8a0e1"
+    ],
+    "control_top15": [],
+    "shadow_top15": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "2f65da756aec4e0c00bd5af3460accd4",
+      "37138adf6aa900e00235378612b8a0e1"
+    ],
+    "control": {
+      "returned": 0,
+      "relevant": 0,
+      "unlabeled": 0,
+      "recall": 0,
+      "precision": null,
+      "hit10": 0,
+      "first_relevant_rank": null
+    },
+    "shadow": {
+      "returned": 3,
+      "relevant": 2,
+      "unlabeled": 1,
+      "recall": 0.5,
+      "precision": 0.6666666666666666,
+      "hit10": 1,
+      "first_relevant_rank": 1
+    },
+    "diff": {
+      "added_relevant": [
+        "2612439e6aa0d5df027dabba60e15ed6",
+        "2f65da756aec4e0c00bd5af3460accd4"
+      ],
+      "added_unlabeled": [
+        "37138adf6aa900e00235378612b8a0e1"
+      ],
+      "displaced_relevant": []
+    },
+    "first_changed": true,
+    "empty_to_nonempty": true,
+    "model_calls_added_by_shadow": 0
+  },
+  {
+    "name": "Q069",
+    "query_id": "Q069",
+    "expected_match": "Yes",
+    "role": "implementation_check",
+    "reason": "TIMEOUT",
+    "bucket": "timeout_with_cards",
+    "judgeable": true,
+    "triggered": true,
+    "calls": [
+      {
+        "query": "高程拟合设置",
+        "executed": true,
+        "video_ids": []
+      },
+      {
+        "query": "高程拟合",
+        "executed": true,
+        "video_ids": [
+          "2612439e6aa0d5df027dabba60e15ed6",
+          "2f65da756aec4e0c00bd5af3460accd4",
+          "650815a96aafa5e500701ad512cf3789",
+          "ff49d0d36acdd6c5006156bd2b258871"
+        ]
+      },
+      {
+        "query": "设高程拟合",
+        "executed": true,
+        "video_ids": [
+          "2f65da756aec4e0c00bd5af3460accd4"
+        ]
+      },
+      {
+        "query": "高程拟合参数",
+        "executed": false,
+        "video_ids": []
+      },
+      {
+        "query": "设置高程",
+        "executed": false,
+        "video_ids": []
+      }
+    ],
+    "fallback_ids": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "2f65da756aec4e0c00bd5af3460accd4",
+      "650815a96aafa5e500701ad512cf3789"
+    ],
+    "control_top15": [],
+    "shadow_top15": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "2f65da756aec4e0c00bd5af3460accd4",
+      "650815a96aafa5e500701ad512cf3789"
+    ],
+    "control": {
+      "returned": 0,
+      "relevant": 0,
+      "unlabeled": 0,
+      "recall": 0,
+      "precision": null,
+      "hit10": 0,
+      "first_relevant_rank": null
+    },
+    "shadow": {
+      "returned": 3,
+      "relevant": 3,
+      "unlabeled": 0,
+      "recall": 0.75,
+      "precision": 1,
+      "hit10": 1,
+      "first_relevant_rank": 1
+    },
+    "diff": {
+      "added_relevant": [
+        "2612439e6aa0d5df027dabba60e15ed6",
+        "2f65da756aec4e0c00bd5af3460accd4",
+        "650815a96aafa5e500701ad512cf3789"
+      ],
+      "added_unlabeled": [],
+      "displaced_relevant": []
+    },
+    "first_changed": true,
+    "empty_to_nonempty": true,
+    "model_calls_added_by_shadow": 0
+  },
+  {
+    "name": "Q100",
+    "query_id": "Q100",
+    "expected_match": "Yes",
+    "role": "implementation_check",
+    "reason": "TIMEOUT",
+    "bucket": "timeout_with_cards",
+    "judgeable": true,
+    "triggered": true,
+    "calls": [
+      {
+        "query": "网络差分",
+        "executed": true,
+        "video_ids": []
+      },
+      {
+        "query": "移动站",
+        "executed": true,
+        "video_ids": [
+          "025756256aca38fc001b486954fdf2ef",
+          "2612439e6aa90205033aa34c4b823fe4",
+          "5ff1e8726ac704a2010a438a43fa1155",
+          "650815a96aa94f6f00016a0609338028"
+        ]
+      },
+      {
+        "query": "服务账号",
+        "executed": true,
+        "video_ids": []
+      },
+      {
+        "query": "账号配置",
+        "executed": false,
+        "video_ids": []
+      }
+    ],
+    "fallback_ids": [
+      "025756256aca38fc001b486954fdf2ef",
+      "2612439e6aa90205033aa34c4b823fe4",
+      "5ff1e8726ac704a2010a438a43fa1155"
+    ],
+    "control_top15": [],
+    "shadow_top15": [
+      "025756256aca38fc001b486954fdf2ef",
+      "2612439e6aa90205033aa34c4b823fe4",
+      "5ff1e8726ac704a2010a438a43fa1155"
+    ],
+    "control": {
+      "returned": 0,
+      "relevant": 0,
+      "unlabeled": 0,
+      "recall": 0,
+      "precision": null,
+      "hit10": 0,
+      "first_relevant_rank": null
+    },
+    "shadow": {
+      "returned": 3,
+      "relevant": 1,
+      "unlabeled": 2,
+      "recall": 0.3333333333333333,
+      "precision": 0.3333333333333333,
+      "hit10": 1,
+      "first_relevant_rank": 3
+    },
+    "diff": {
+      "added_relevant": [
+        "5ff1e8726ac704a2010a438a43fa1155"
+      ],
+      "added_unlabeled": [
+        "025756256aca38fc001b486954fdf2ef",
+        "2612439e6aa90205033aa34c4b823fe4"
+      ],
+      "displaced_relevant": []
+    },
+    "first_changed": true,
+    "empty_to_nonempty": true,
+    "model_calls_added_by_shadow": 0
+  }
+]

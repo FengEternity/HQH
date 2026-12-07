@@ -1,0 +1,30 @@
+{
+  "complete": true,
+  "arm": "C1",
+  "query_id": "Q119",
+  "plan": "skip_empty",
+  "status": "NO_CANDIDATES",
+  "order": [],
+  "call_count": 0,
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 0,
+    "precision_defined": false,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": null,
+      "precision": null,
+      "ndcg": null,
+      "hit_at_1": null
+    },
+    "end_to_end": {
+      "recall": null,
+      "precision": null,
+      "ndcg": null,
+      "hit_at_1": null
+    },
+    "empty_status": "EMPTY"
+  }
+}

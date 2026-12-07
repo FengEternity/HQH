@@ -1,0 +1,587 @@
+{
+  "sample_query_ids": [
+    "Q001",
+    "Q009",
+    "Q013",
+    "Q019",
+    "Q012",
+    "Q042",
+    "Q051",
+    "Q058",
+    "Q077",
+    "Q086",
+    "Q081",
+    "Q118"
+  ],
+  "p95_scope": "这 12 条查询的最近秩 P95 等于样本最大值。它只描述这一次独立实测，不是 120 条全库端到端 P95。",
+  "http_auto_retry": false,
+  "architectures": {
+    "A": {
+      "main": {
+        "n": 12,
+        "p50_ms": 15401,
+        "p95_ms": 20024,
+        "p95_index": 11,
+        "p95_is_sample_maximum": true
+      },
+      "excluding_recall_timeout": {
+        "n": 8,
+        "p50_ms": 13052,
+        "p95_ms": 19733,
+        "p95_index": 7,
+        "p95_is_sample_maximum": false
+      },
+      "timeout_query_ids": [
+        "Q001",
+        "Q019",
+        "Q012",
+        "Q058"
+      ],
+      "degraded_query_ids": [],
+      "empty_query_ids": [
+        "Q042"
+      ]
+    },
+    "B": {
+      "main": {
+        "n": 12,
+        "p50_ms": 2740,
+        "p95_ms": 7311,
+        "p95_index": 11,
+        "p95_is_sample_maximum": true
+      },
+      "excluding_recall_timeout": {
+        "n": 12,
+        "p50_ms": 2740,
+        "p95_ms": 7311,
+        "p95_index": 11,
+        "p95_is_sample_maximum": true
+      },
+      "timeout_query_ids": [],
+      "degraded_query_ids": [],
+      "empty_query_ids": [
+        "Q012",
+        "Q042",
+        "Q118"
+      ]
+    },
+    "C1": {
+      "main": {
+        "n": 12,
+        "p50_ms": 17716,
+        "p95_ms": 26319,
+        "p95_index": 11,
+        "p95_is_sample_maximum": true
+      },
+      "excluding_recall_timeout": {
+        "n": 8,
+        "p50_ms": 14059,
+        "p95_ms": 22503,
+        "p95_index": 7,
+        "p95_is_sample_maximum": false
+      },
+      "timeout_query_ids": [
+        "Q019",
+        "Q012",
+        "Q058",
+        "Q118"
+      ],
+      "degraded_query_ids": [],
+      "empty_query_ids": [
+        "Q042"
+      ]
+    },
+    "C2": {
+      "main": {
+        "n": 12,
+        "p50_ms": 16639,
+        "p95_ms": 20712,
+        "p95_index": 11,
+        "p95_is_sample_maximum": true
+      },
+      "excluding_recall_timeout": {
+        "n": 7,
+        "p50_ms": 13817,
+        "p95_ms": 17578,
+        "p95_index": 6,
+        "p95_is_sample_maximum": false
+      },
+      "timeout_query_ids": [
+        "Q001",
+        "Q013",
+        "Q019",
+        "Q012",
+        "Q058"
+      ],
+      "degraded_query_ids": [],
+      "empty_query_ids": [
+        "Q042"
+      ]
+    }
+  },
+  "queries": [
+    {
+      "architecture": "A",
+      "query_id": "Q001",
+      "independent_e2e_wall_ms": 20024,
+      "outcome": "timeout",
+      "recall_reason": "TIMEOUT",
+      "rerank_status": "NOT_USED",
+      "rerank_reason": ""
+    },
+    {
+      "architecture": "A",
+      "query_id": "Q009",
+      "independent_e2e_wall_ms": 19733,
+      "outcome": "ok",
+      "recall_reason": "OK_NONEMPTY",
+      "rerank_status": "NOT_USED",
+      "rerank_reason": ""
+    },
+    {
+      "architecture": "A",
+      "query_id": "Q013",
+      "independent_e2e_wall_ms": 15401,
+      "outcome": "ok",
+      "recall_reason": "OK_NONEMPTY",
+      "rerank_status": "NOT_USED",
+      "rerank_reason": ""
+    },
+    {
+      "architecture": "A",
+      "query_id": "Q019",
+      "independent_e2e_wall_ms": 20015,
+      "outcome": "timeout",
+      "recall_reason": "TIMEOUT",
+      "rerank_status": "NOT_USED",
+      "rerank_reason": ""
+    },
+    {
+      "architecture": "A",
+      "query_id": "Q012",
+      "independent_e2e_wall_ms": 20010,
+      "outcome": "timeout",
+      "recall_reason": "TIMEOUT",
+      "rerank_status": "NOT_USED",
+      "rerank_reason": ""
+    },
+    {
+      "architecture": "A",
+      "query_id": "Q042",
+      "independent_e2e_wall_ms": 10420,
+      "outcome": "empty",
+      "recall_reason": "OK_EMPTY",
+      "rerank_status": "NOT_USED",
+      "rerank_reason": ""
+    },
+    {
+      "architecture": "A",
+      "query_id": "Q051",
+      "independent_e2e_wall_ms": 11822,
+      "outcome": "ok",
+      "recall_reason": "OK_NONEMPTY",
+      "rerank_status": "NOT_USED",
+      "rerank_reason": ""
+    },
+    {
+      "architecture": "A",
+      "query_id": "Q058",
+      "independent_e2e_wall_ms": 20015,
+      "outcome": "timeout",
+      "recall_reason": "TIMEOUT",
+      "rerank_status": "NOT_USED",
+      "rerank_reason": ""
+    },
+    {
+      "architecture": "A",
+      "query_id": "Q077",
+      "independent_e2e_wall_ms": 13387,
+      "outcome": "ok",
+      "recall_reason": "OK_EMPTY",
+      "rerank_status": "NOT_USED",
+      "rerank_reason": ""
+    },
+    {
+      "architecture": "A",
+      "query_id": "Q086",
+      "independent_e2e_wall_ms": 13052,
+      "outcome": "ok",
+      "recall_reason": "OK_EMPTY",
+      "rerank_status": "NOT_USED",
+      "rerank_reason": ""
+    },
+    {
+      "architecture": "A",
+      "query_id": "Q081",
+      "independent_e2e_wall_ms": 9499,
+      "outcome": "ok",
+      "recall_reason": "OK_EMPTY",
+      "rerank_status": "NOT_USED",
+      "rerank_reason": ""
+    },
+    {
+      "architecture": "A",
+      "query_id": "Q118",
+      "independent_e2e_wall_ms": 19724,
+      "outcome": "ok",
+      "recall_reason": "OK_NONEMPTY",
+      "rerank_status": "NOT_USED",
+      "rerank_reason": ""
+    },
+    {
+      "architecture": "B",
+      "query_id": "Q001",
+      "independent_e2e_wall_ms": 3039,
+      "outcome": "ok",
+      "recall_reason": "",
+      "rerank_status": "OK",
+      "rerank_reason": ""
+    },
+    {
+      "architecture": "B",
+      "query_id": "Q009",
+      "independent_e2e_wall_ms": 7311,
+      "outcome": "ok",
+      "recall_reason": "",
+      "rerank_status": "OK",
+      "rerank_reason": ""
+    },
+    {
+      "architecture": "B",
+      "query_id": "Q013",
+      "independent_e2e_wall_ms": 2834,
+      "outcome": "ok",
+      "recall_reason": "",
+      "rerank_status": "OK",
+      "rerank_reason": ""
+    },
+    {
+      "architecture": "B",
+      "query_id": "Q019",
+      "independent_e2e_wall_ms": 7195,
+      "outcome": "ok",
+      "recall_reason": "",
+      "rerank_status": "OK",
+      "rerank_reason": ""
+    },
+    {
+      "architecture": "B",
+      "query_id": "Q012",
+      "independent_e2e_wall_ms": 339,
+      "outcome": "empty",
+      "recall_reason": "",
+      "rerank_status": "NO_CANDIDATES",
+      "rerank_reason": "NO_CANDIDATES"
+    },
+    {
+      "architecture": "B",
+      "query_id": "Q042",
+      "independent_e2e_wall_ms": 290,
+      "outcome": "empty",
+      "recall_reason": "",
+      "rerank_status": "NO_CANDIDATES",
+      "rerank_reason": "NO_CANDIDATES"
+    },
+    {
+      "architecture": "B",
+      "query_id": "Q051",
+      "independent_e2e_wall_ms": 3093,
+      "outcome": "ok",
+      "recall_reason": "",
+      "rerank_status": "OK",
+      "rerank_reason": ""
+    },
+    {
+      "architecture": "B",
+      "query_id": "Q058",
+      "independent_e2e_wall_ms": 5769,
+      "outcome": "ok",
+      "recall_reason": "",
+      "rerank_status": "OK",
+      "rerank_reason": ""
+    },
+    {
+      "architecture": "B",
+      "query_id": "Q077",
+      "independent_e2e_wall_ms": 2495,
+      "outcome": "ok",
+      "recall_reason": "",
+      "rerank_status": "OK",
+      "rerank_reason": ""
+    },
+    {
+      "architecture": "B",
+      "query_id": "Q086",
+      "independent_e2e_wall_ms": 2675,
+      "outcome": "ok",
+      "recall_reason": "",
+      "rerank_status": "OK",
+      "rerank_reason": ""
+    },
+    {
+      "architecture": "B",
+      "query_id": "Q081",
+      "independent_e2e_wall_ms": 2740,
+      "outcome": "ok",
+      "recall_reason": "",
+      "rerank_status": "OK",
+      "rerank_reason": ""
+    },
+    {
+      "architecture": "B",
+      "query_id": "Q118",
+      "independent_e2e_wall_ms": 318,
+      "outcome": "empty",
+      "recall_reason": "",
+      "rerank_status": "NO_CANDIDATES",
+      "rerank_reason": "NO_CANDIDATES"
+    },
+    {
+      "architecture": "C1",
+      "query_id": "Q001",
+      "independent_e2e_wall_ms": 17716,
+      "outcome": "ok",
+      "recall_reason": "OK_NONEMPTY",
+      "rerank_status": "OK",
+      "rerank_reason": ""
+    },
+    {
+      "architecture": "C1",
+      "query_id": "Q009",
+      "independent_e2e_wall_ms": 22503,
+      "outcome": "ok",
+      "recall_reason": "OK_NONEMPTY",
+      "rerank_status": "OK",
+      "rerank_reason": ""
+    },
+    {
+      "architecture": "C1",
+      "query_id": "Q013",
+      "independent_e2e_wall_ms": 22086,
+      "outcome": "ok",
+      "recall_reason": "OK_NONEMPTY",
+      "rerank_status": "OK",
+      "rerank_reason": ""
+    },
+    {
+      "architecture": "C1",
+      "query_id": "Q019",
+      "independent_e2e_wall_ms": 26319,
+      "outcome": "timeout",
+      "recall_reason": "TIMEOUT",
+      "rerank_status": "OK",
+      "rerank_reason": ""
+    },
+    {
+      "architecture": "C1",
+      "query_id": "Q012",
+      "independent_e2e_wall_ms": 20012,
+      "outcome": "timeout",
+      "recall_reason": "TIMEOUT",
+      "rerank_status": "NO_CANDIDATES",
+      "rerank_reason": "NO_CANDIDATES"
+    },
+    {
+      "architecture": "C1",
+      "query_id": "Q042",
+      "independent_e2e_wall_ms": 15883,
+      "outcome": "empty",
+      "recall_reason": "OK_EMPTY",
+      "rerank_status": "NO_CANDIDATES",
+      "rerank_reason": "NO_CANDIDATES"
+    },
+    {
+      "architecture": "C1",
+      "query_id": "Q051",
+      "independent_e2e_wall_ms": 12805,
+      "outcome": "ok",
+      "recall_reason": "OK_NONEMPTY",
+      "rerank_status": "OK",
+      "rerank_reason": ""
+    },
+    {
+      "architecture": "C1",
+      "query_id": "Q058",
+      "independent_e2e_wall_ms": 24947,
+      "outcome": "timeout",
+      "recall_reason": "TIMEOUT",
+      "rerank_status": "OK",
+      "rerank_reason": ""
+    },
+    {
+      "architecture": "C1",
+      "query_id": "Q077",
+      "independent_e2e_wall_ms": 11691,
+      "outcome": "ok",
+      "recall_reason": "OK_EMPTY",
+      "rerank_status": "OK",
+      "rerank_reason": ""
+    },
+    {
+      "architecture": "C1",
+      "query_id": "Q086",
+      "independent_e2e_wall_ms": 14059,
+      "outcome": "ok",
+      "recall_reason": "OK_EMPTY",
+      "rerank_status": "OK",
+      "rerank_reason": ""
+    },
+    {
+      "architecture": "C1",
+      "query_id": "Q081",
+      "independent_e2e_wall_ms": 13570,
+      "outcome": "ok",
+      "recall_reason": "OK_EMPTY",
+      "rerank_status": "OK",
+      "rerank_reason": ""
+    },
+    {
+      "architecture": "C1",
+      "query_id": "Q118",
+      "independent_e2e_wall_ms": 20018,
+      "outcome": "timeout",
+      "recall_reason": "TIMEOUT",
+      "rerank_status": "NO_CANDIDATES",
+      "rerank_reason": "NO_CANDIDATES"
+    },
+    {
+      "architecture": "C2",
+      "query_id": "Q001",
+      "independent_e2e_wall_ms": 20509,
+      "outcome": "timeout",
+      "recall_reason": "TIMEOUT",
+      "rerank_status": "OK",
+      "rerank_reason": ""
+    },
+    {
+      "architecture": "C2",
+      "query_id": "Q009",
+      "independent_e2e_wall_ms": 12910,
+      "outcome": "ok",
+      "recall_reason": "OK_NONEMPTY",
+      "rerank_status": "OK",
+      "rerank_reason": ""
+    },
+    {
+      "architecture": "C2",
+      "query_id": "Q013",
+      "independent_e2e_wall_ms": 20498,
+      "outcome": "timeout",
+      "recall_reason": "TIMEOUT",
+      "rerank_status": "OK",
+      "rerank_reason": ""
+    },
+    {
+      "architecture": "C2",
+      "query_id": "Q019",
+      "independent_e2e_wall_ms": 20712,
+      "outcome": "timeout",
+      "recall_reason": "TIMEOUT",
+      "rerank_status": "OK",
+      "rerank_reason": ""
+    },
+    {
+      "architecture": "C2",
+      "query_id": "Q012",
+      "independent_e2e_wall_ms": 20020,
+      "outcome": "timeout",
+      "recall_reason": "TIMEOUT",
+      "rerank_status": "NO_CANDIDATES",
+      "rerank_reason": "NO_CANDIDATES"
+    },
+    {
+      "architecture": "C2",
+      "query_id": "Q042",
+      "independent_e2e_wall_ms": 15921,
+      "outcome": "empty",
+      "recall_reason": "OK_EMPTY",
+      "rerank_status": "NO_CANDIDATES",
+      "rerank_reason": "NO_CANDIDATES"
+    },
+    {
+      "architecture": "C2",
+      "query_id": "Q051",
+      "independent_e2e_wall_ms": 9215,
+      "outcome": "ok",
+      "recall_reason": "OK_NONEMPTY",
+      "rerank_status": "OK",
+      "rerank_reason": ""
+    },
+    {
+      "architecture": "C2",
+      "query_id": "Q058",
+      "independent_e2e_wall_ms": 20324,
+      "outcome": "timeout",
+      "recall_reason": "TIMEOUT",
+      "rerank_status": "OK",
+      "rerank_reason": ""
+    },
+    {
+      "architecture": "C2",
+      "query_id": "Q077",
+      "independent_e2e_wall_ms": 13817,
+      "outcome": "ok",
+      "recall_reason": "OK_EMPTY",
+      "rerank_status": "OK",
+      "rerank_reason": ""
+    },
+    {
+      "architecture": "C2",
+      "query_id": "Q086",
+      "independent_e2e_wall_ms": 17578,
+      "outcome": "ok",
+      "recall_reason": "OK_NONEMPTY",
+      "rerank_status": "OK",
+      "rerank_reason": ""
+    },
+    {
+      "architecture": "C2",
+      "query_id": "Q081",
+      "independent_e2e_wall_ms": 11148,
+      "outcome": "ok",
+      "recall_reason": "OK_EMPTY",
+      "rerank_status": "OK",
+      "rerank_reason": ""
+    },
+    {
+      "architecture": "C2",
+      "query_id": "Q118",
+      "independent_e2e_wall_ms": 16639,
+      "outcome": "ok",
+      "recall_reason": "OK_NONEMPTY",
+      "rerank_status": "OK",
+      "rerank_reason": ""
+    }
+  ],
+  "calls": {
+    "embed": 48,
+    "recall_A": 26,
+    "recall_C1": 28,
+    "recall_C2": 29,
+    "recall_total": 83,
+    "b_rerank": 9,
+    "c1_rerank": 9,
+    "c2": 10,
+    "pending_verification": 0
+  },
+  "limits": {
+    "embed": 48,
+    "recall_A": 36,
+    "recall_C1": 36,
+    "recall_C2": 36,
+    "b_rerank": 12,
+    "c1_rerank": 12,
+    "c2": 12
+  },
+  "recall_total_limit": 108,
+  "cost": {
+    "hy3_list_price_cny": 0.171394,
+    "hy3_priced_calls": 88,
+    "hy3_unpriced_calls": 13,
+    "embed_list_price_cny": null,
+    "c2_input_tokens": 7630,
+    "c2_unpriced_calls": 10,
+    "c2_list_price_cny": null,
+    "cost_is_bill": false
+  }
+}

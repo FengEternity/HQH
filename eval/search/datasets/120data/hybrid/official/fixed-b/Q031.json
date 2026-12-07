@@ -1,0 +1,139 @@
+{
+  "complete": true,
+  "layer": "fixed-keyword-rag",
+  "query_id": "Q031",
+  "query": "主机固件升级",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "candidate_ids": [
+    "2612439e6aa90205033aa34c4b823fe4",
+    "345cf9926ab7981901c2db921d775eac"
+  ],
+  "input_sha256": "5b12fa5b9b4a6316fe07727af97a2a90612b10fad4e6e9203e091fb1d63b2403",
+  "historical_dual_lane_rrf": {
+    "kind": "historical-dual-lane-rrf",
+    "not_group_a": true,
+    "order": [
+      "345cf9926ab7981901c2db921d775eac",
+      "2612439e6aa90205033aa34c4b823fe4"
+    ],
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 2,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.4,
+        "precision": 1,
+        "ndcg": 0.5531464700081437,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.4,
+        "precision": 1,
+        "ndcg": 0.5531464700081437,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": null,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "2612439e6aa90205033aa34c4b823fe4",
+      "345cf9926ab7981901c2db921d775eac"
+    ],
+    "candidate_ids": [
+      "2612439e6aa90205033aa34c4b823fe4",
+      "345cf9926ab7981901c2db921d775eac"
+    ],
+    "input_sha256": "5b12fa5b9b4a6316fe07727af97a2a90612b10fad4e6e9203e091fb1d63b2403",
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "2612439e6aa90205033aa34c4b823fe4": "DIRECT",
+        "345cf9926ab7981901c2db921d775eac": "DIRECT"
+      },
+      "parsed_ratings": {
+        "2612439e6aa90205033aa34c4b823fe4": "DIRECT",
+        "345cf9926ab7981901c2db921d775eac": "DIRECT"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "2612439e6aa90205033aa34c4b823fe4",
+        "345cf9926ab7981901c2db921d775eac"
+      ],
+      "raw_content": "{\"ratings\": {\"2612439e6aa90205033aa34c4b823fe4\": \"DIRECT\", \"345cf9926ab7981901c2db921d775eac\": \"DIRECT\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"主机固件升级\",\"candidates\":[{\"id\":\"2612439e6aa90205033aa34c4b823fe4\",\"title\":\"南方主机有线升级\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"升级更新\",\"intro\":\"南方 RTK 主机固件有线升级，USB 数据线连接电脑与主机，拷贝固件包至主机存储，重启接收机自动刷写固件，无需网络，升级稳定可靠。\"},{\"id\":\"345cf9926ab7981901c2db921d775eac\",\"title\":\"千寻仪器主机固件无线升级\",\"brand\":\"千寻\",\"model\":\"\",\"tags\":\"\",\"intro\":\"千寻仪器本期教大家如何通过无线模式升级主机固件。主机与手簿连接后，系统自动下载安装包，下载成功弹窗提示，点击确认。重启主机后，指示灯蓝绿闪烁表示升级中，提示音响起即升级完成。\"}]}",
+      "input_sha256": "5b12fa5b9b4a6316fe07727af97a2a90612b10fad4e6e9203e091fb1d63b2403",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 672,
+      "completion_tokens": 49,
+      "latency_ms": 2726,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.000868,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 2,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.4,
+        "precision": 1,
+        "ndcg": 0.5531464700081437,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.4,
+        "precision": 1,
+        "ndcg": 0.5531464700081437,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 2726,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  }
+}

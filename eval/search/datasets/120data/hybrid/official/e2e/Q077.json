@@ -1,0 +1,228 @@
+{
+  "complete": true,
+  "layer": "end-to-end",
+  "query_id": "Q077",
+  "query": "全站仪怎么进行导线测量？",
+  "expected_match": "No",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "shared_llm_recall_once": true,
+  "recall": {
+    "status": "OK",
+    "reason": "OK_EMPTY",
+    "ranked_by": "",
+    "proposed_ids": [],
+    "accepted_ids": [],
+    "latency_ms": 10820,
+    "traces": [
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 2,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 355,
+        "completion_tokens": 322,
+        "latency_ms": 4248,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "用户问：\"全站仪怎么进行导线测量？\"\n\n我需要把原句改写成更短的词，多次调用 find_videos。\n\n原句：\"全站仪怎么进行导线测量？\"\n可以改写成：\n- \"全站仪导线测量\"\n- \"导线测量\"\n- \"全站仪测量\"\n\n根据指示：把「怎么设置账号」收成「账号设置」才查得到。所以应该把\"怎么进行导线测量\"收成\"导线测量\"。\n\n我应该尝试几个查询：\n- \"全站仪导线测量\"\n- \"导线测量\"\n- \"全站仪测量\"\n\n让我同时调用这些查询，因为它们之间没有依赖关系。\n\n等等，指示说\"多次调用 find_videos\"，并且\"找齐或次数用尽后，最后一轮只输出一个 JSON 数组\"。\n\n我可以先并行调用几个相关的查询。让我先试：\n- \"全站仪导线测量\"\n- \"导线测量\"\n- \"全站仪测量\"\n\n实际上，我应该更聚焦。原句是\"全站仪怎么进行导线测量\"，核心是\"导线测量\"，但是加上\"全站仪\"更精确。\n\n让我并行调用：\n1. \"全站仪导线测量\"\n2. \"导线测量\"\n\n然后根据结果再决定。\n\n不过指示说可以多次调用，且独立调用可以放在同一个block。我先放两个查询"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "tool_calls",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role",
+          "tool_calls"
+        ],
+        "structured_tool_calls": 4,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 420,
+        "completion_tokens": 350,
+        "latency_ms": 4346,
+        "response_model": "hy3",
+        "content": "",
+        "reasoning_content": "没有结果。我需要再尝试其他改写方式。全站仪导线测量可能视频里用的是\"全站仪\"和\"导线\"或\"导线平差\"等。让我尝试更短的词。\n\n用户原句：全站仪怎么进行导线测量？\n\n改写：全站仪导线、全站仪测量、导线、全站仪、闭合导线、附合导线、导线平差、导线测量步骤等。\n\n但注意find_videos要求整句连续出现。先把原句收成更短的词多次调用。\n\n尝试：全站仪、导线、导线测量、全站仪导线。已经试过全站仪导线测量和导线测量都没结果。\n\n可能视频里不叫\"导线测量\"而叫\"导线\"或\"导线平差\"或\"导线布设\"。让我再试。\n\n我把\"全站仪怎么进行导线测量\"拆成短词：\n- 全站仪\n- 导线\n- 导线平差\n- 闭合导线\n- 附合导线\n- 导线布设\n\n这些可以并行调用。但注意find_videos只认整句连续出现，短词可能更容易命中。不过短词\"全站仪\"可能返回很多无关卡片。我需要找相关的。\n\n让我并行调用几个"
+      },
+      {
+        "status": "OK",
+        "finish_reason": "stop",
+        "message_keys": [
+          "content",
+          "reasoning_content",
+          "role"
+        ],
+        "structured_tool_calls": 0,
+        "markup_tool_calls": 0,
+        "prompt_tokens": 392,
+        "completion_tokens": 55,
+        "latency_ms": 2224,
+        "response_model": "hy3",
+        "content": "[]",
+        "reasoning_content": "所有 find_videos 调用都返回空或次数耗尽。没有找到任何视频卡片，所以相关视频 id 数组为空。\n\n最后一轮只输出一个 JSON 数组，元素是我认定相关的视频 id。由于没有返回任何卡片，数组为空。"
+      }
+    ],
+    "card_order_used_as_rank": false
+  },
+  "A": {
+    "kind": "group-a-three-lane-rrf",
+    "not_historical_dual_lane": true,
+    "llm_contributed": false,
+    "llm_status": "OK_EMPTY",
+    "candidate_ids": [
+      "2612439e6aa14a4e0288f6ab1749272b",
+      "345cf9926aafabaf00b5db7200724293",
+      "37138adf6aa90299023589e72b18c17b"
+    ],
+    "order": [
+      "345cf9926aafabaf00b5db7200724293",
+      "37138adf6aa90299023589e72b18c17b",
+      "2612439e6aa14a4e0288f6ab1749272b"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 3,
+      "precision_defined": false,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": null,
+        "precision": null,
+        "ndcg": null,
+        "hit_at_1": null
+      },
+      "end_to_end": {
+        "recall": null,
+        "precision": null,
+        "ndcg": null,
+        "hit_at_1": null
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 10820,
+      "rank_ms": 0,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "reused_fixed_pool": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "2612439e6aa14a4e0288f6ab1749272b",
+      "345cf9926aafabaf00b5db7200724293",
+      "37138adf6aa90299023589e72b18c17b"
+    ],
+    "input_sha256": "8ad64deae26ba1fd685326ce09a57dd82f30dd22e36ddd1ec852f651b7eccd41",
+    "order": [
+      "2612439e6aa14a4e0288f6ab1749272b",
+      "345cf9926aafabaf00b5db7200724293",
+      "37138adf6aa90299023589e72b18c17b"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 3,
+      "precision_defined": false,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": null,
+        "precision": null,
+        "ndcg": null,
+        "hit_at_1": null
+      },
+      "end_to_end": {
+        "recall": null,
+        "precision": null,
+        "ndcg": null,
+        "hit_at_1": null
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 2190,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C1": {
+    "kind": "rerank-v2.1",
+    "reused_b_rating": true,
+    "status": "OK",
+    "reason": "",
+    "candidate_ids": [
+      "2612439e6aa14a4e0288f6ab1749272b",
+      "345cf9926aafabaf00b5db7200724293",
+      "37138adf6aa90299023589e72b18c17b"
+    ],
+    "input_sha256": "8ad64deae26ba1fd685326ce09a57dd82f30dd22e36ddd1ec852f651b7eccd41",
+    "order": [
+      "2612439e6aa14a4e0288f6ab1749272b",
+      "345cf9926aafabaf00b5db7200724293",
+      "37138adf6aa90299023589e72b18c17b"
+    ],
+    "call_count": 0,
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 3,
+      "precision_defined": false,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": null,
+        "precision": null,
+        "ndcg": null,
+        "hit_at_1": null
+      },
+      "end_to_end": {
+        "recall": null,
+        "precision": null,
+        "ndcg": null,
+        "hit_at_1": null
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": 10820,
+      "rank_ms": 2190,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "C2": {
+    "arm": "C2",
+    "query_id": "Q077",
+    "status": "BLOCKED",
+    "reason": "NO_DEDICATED_RERANKER",
+    "order": [],
+    "call_count": 0,
+    "complete": true
+  }
+}

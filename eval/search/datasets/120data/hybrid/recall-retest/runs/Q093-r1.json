@@ -1,0 +1,72 @@
+{
+  "query_id": "Q093",
+  "round": 1,
+  "status": "FAILED",
+  "reason": "TIMEOUT",
+  "ranked_by": "",
+  "turns": [
+    {
+      "turn": 1,
+      "latency_ms": 14484,
+      "remaining_ms": 20000,
+      "outcome": "OK"
+    },
+    {
+      "turn": 2,
+      "latency_ms": 5520,
+      "remaining_ms": 5516,
+      "outcome": "TIMEOUT"
+    }
+  ],
+  "tool_queries": [
+    {
+      "query": "接收机更新",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "程序更新",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "固件升级",
+      "executed": true,
+      "video_ids": [
+        "2612439e6aa90205033aa34c4b823fe4",
+        "345cf9926ab7981901c2db921d775eac",
+        "c1dc89f26aa8fdd30319553f692b1e89"
+      ]
+    },
+    {
+      "query": "不连电脑",
+      "executed": false,
+      "video_ids": []
+    }
+  ],
+  "accepted_ids": [],
+  "top15": [
+    "2612439e6aa91474033da2c867ee8bb2"
+  ],
+  "targets": [
+    {
+      "video_id": "345cf9926ab7981901c2db921d775eac",
+      "grade": 3,
+      "tool_found": true,
+      "model_selected": false,
+      "in_top15": false
+    },
+    {
+      "video_id": "c1dc89f26aa8fdd30319553f692b1e89",
+      "grade": 3,
+      "tool_found": true,
+      "model_selected": false,
+      "in_top15": false
+    }
+  ],
+  "gained_relevant": [],
+  "displaced_relevant": [],
+  "unlabeled": [
+    "2612439e6aa91474033da2c867ee8bb2"
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "complete": true,
+  "arm": "C2",
+  "query_id": "Q024",
+  "query": "CAD点放样",
+  "expected_match": "Yes",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "endpoint": "https://api.siliconflow.cn/v1/rerank",
+  "candidate_ids": [
+    "345cf9926ab495c20137a840277ddf80",
+    "345cf9926ab499a601386c5d0996556d",
+    "5ff1e8726ac700340109e2d6330baad3",
+    "650815a96aafc78300737791465cb258",
+    "650815a96ab798ef00fd62ef044df5ff",
+    "7656f58f6ac9e03a0000d559784db0f3",
+    "7656f58f6aca2b750003dcff266a28e0",
+    "7656f58f6accdbf70021023577434562",
+    "7656f58f6acdaa4e0028e8fa5b6018d3",
+    "d32b92d06aa9003801f5167547131844",
+    "f12163ca6ac7012700f720907041fafb"
+  ],
+  "candidate_documents": [
+    "标题：中海达 CAD 点AR点放样  实景点放样\n品牌：中海达\n型号：\n标签：\n简介：中海达 CAD 点 AR 放样，Hi‑Survey 导入 CAD 图纸选取点位，AR 实景叠加设计点位，手簿实景可视化指引找点，直观高效完成现场放样作业。",
+    "标题：中海达RTK仪器CAD点放样\n品牌：中海达\n型号：\n标签：\n简介：采用 Hi‑Survey 软件 CAD 矢量放样，无需实景摄像头与 AR 影像。可导入 DWG/DXF 图纸，图选点位，以导航箭头指引放样，满足工程点位施工放样需求。",
+    "标题：司南仪器CAD实景点放样\n品牌：司南\n型号：\n标签：\n简介：司南仪器 CAD 实景点放样，手簿导入 CAD 图纸，结合实景影像直观选点放样。依托 AR 实景指引，实时显示点位偏差，免去坐标录入，提升施工现场放样效率。",
+    "标题：中海达实景点放样\n品牌：中海达\n型号：\n标签：\n简介：中海达影像 RTK 实景 AR 点放样，Hi-Survey 手簿开启实景，虚拟点位叠加实景画面，直观导航找点，工地施工放样效率更高。",
+    "标题：司南点放样\n品牌：司南\n型号：\n标签：\n简介：司南点放样司南 RTK 点放样，可导入设计坐标，手簿实时指引方向距离，将图纸点位实地标定。支持单人作业，厘米级精度，适配土建、管线等各类工程放样。",
+    "标题：南方仪器CAD点放样\n品牌：南方\n型号：\n标签：\n简介：南方 RTK 工程之星可导入 DWG/DXF 图纸，在平面图纸上选取目标点位放样，手簿显示坐标、方位与距离，无需提前提取坐标，完成工地点位放线作业。",
+    "标题：南方仪器CAD实景点放样\n品牌：南方\n型号：\n标签：\n简介：南方测绘 CAD 实景放样，采用摄像 RTK 融合惯导 + 视觉，工程之星加载 CAD 图纸，AR 叠加实景影像，可视化指引现场厘米级放样。",
+    "标题：千寻仪器AR实景点放样\n品牌：千寻\n型号：\n标签：\n简介：千寻 AR 实景点放样，依托测呗 APP，将设计点位叠加在实景画面，配合千寻厘米级星地增强定位，屏幕直观指引方向，现场快速找到放样点打桩，降低识图难度。",
+    "标题：千寻rtk测绘仪器点放样\n品牌：千寻\n型号：\n标签：\n简介：千寻仪器点放样，在测呗 APP 导入坐标或 CAD 点位，依托千寻厘米级星地增强服务，直观指引方向距离，支持语音播报，快速抵达点位完成工程施工放样。",
+    "标题：中海达CAD点AR放样\n品牌：中海达\n型号：\n标签：进阶教学\n简介：中海达 CAD 点 AR 放样，Hi‑Survey 导入 CAD 图纸选取点位，AR 实景叠加设计点位，手簿实景可视化指引找点，直观高效完成现场放样作业。",
+    "标题：司南仪器CAD点放样\n品牌：司南\n型号：\n标签：\n简介：司南 CAD 点放样，手簿导入 CAD 图纸，直接拾取图上点位开展放样。实时计算偏差，直观指引移动，无需手动录入坐标，提升外业测量放样效率。"
+  ],
+  "metadata_source": "fixed_b_same_pool_user_message",
+  "input_sha256": "409b6a3d6abce3168b34c419b2b117f7196334ea8caea08903011c0280495d04",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "request_body": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "query": "CAD点放样",
+    "documents": [
+      "标题：中海达 CAD 点AR点放样  实景点放样\n品牌：中海达\n型号：\n标签：\n简介：中海达 CAD 点 AR 放样，Hi‑Survey 导入 CAD 图纸选取点位，AR 实景叠加设计点位，手簿实景可视化指引找点，直观高效完成现场放样作业。",
+      "标题：中海达RTK仪器CAD点放样\n品牌：中海达\n型号：\n标签：\n简介：采用 Hi‑Survey 软件 CAD 矢量放样，无需实景摄像头与 AR 影像。可导入 DWG/DXF 图纸，图选点位，以导航箭头指引放样，满足工程点位施工放样需求。",
+      "标题：司南仪器CAD实景点放样\n品牌：司南\n型号：\n标签：\n简介：司南仪器 CAD 实景点放样，手簿导入 CAD 图纸，结合实景影像直观选点放样。依托 AR 实景指引，实时显示点位偏差，免去坐标录入，提升施工现场放样效率。",
+      "标题：中海达实景点放样\n品牌：中海达\n型号：\n标签：\n简介：中海达影像 RTK 实景 AR 点放样，Hi-Survey 手簿开启实景，虚拟点位叠加实景画面，直观导航找点，工地施工放样效率更高。",
+      "标题：司南点放样\n品牌：司南\n型号：\n标签：\n简介：司南点放样司南 RTK 点放样，可导入设计坐标，手簿实时指引方向距离，将图纸点位实地标定。支持单人作业，厘米级精度，适配土建、管线等各类工程放样。",
+      "标题：南方仪器CAD点放样\n品牌：南方\n型号：\n标签：\n简介：南方 RTK 工程之星可导入 DWG/DXF 图纸，在平面图纸上选取目标点位放样，手簿显示坐标、方位与距离，无需提前提取坐标，完成工地点位放线作业。",
+      "标题：南方仪器CAD实景点放样\n品牌：南方\n型号：\n标签：\n简介：南方测绘 CAD 实景放样，采用摄像 RTK 融合惯导 + 视觉，工程之星加载 CAD 图纸，AR 叠加实景影像，可视化指引现场厘米级放样。",
+      "标题：千寻仪器AR实景点放样\n品牌：千寻\n型号：\n标签：\n简介：千寻 AR 实景点放样，依托测呗 APP，将设计点位叠加在实景画面，配合千寻厘米级星地增强定位，屏幕直观指引方向，现场快速找到放样点打桩，降低识图难度。",
+      "标题：千寻rtk测绘仪器点放样\n品牌：千寻\n型号：\n标签：\n简介：千寻仪器点放样，在测呗 APP 导入坐标或 CAD 点位，依托千寻厘米级星地增强服务，直观指引方向距离，支持语音播报，快速抵达点位完成工程施工放样。",
+      "标题：中海达CAD点AR放样\n品牌：中海达\n型号：\n标签：进阶教学\n简介：中海达 CAD 点 AR 放样，Hi‑Survey 导入 CAD 图纸选取点位，AR 实景叠加设计点位，手簿实景可视化指引找点，直观高效完成现场放样作业。",
+      "标题：司南仪器CAD点放样\n品牌：司南\n型号：\n标签：\n简介：司南 CAD 点放样，手簿导入 CAD 图纸，直接拾取图上点位开展放样。实时计算偏差，直观指引移动，无需手动录入坐标，提升外业测量放样效率。"
+    ],
+    "top_n": 11,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a1efa3d5d87c0a9feb6456e693d530",
+    "results": [
+      {
+        "index": 10,
+        "document": null,
+        "relevance_score": 0.9938945174217224
+      },
+      {
+        "index": 1,
+        "document": null,
+        "relevance_score": 0.9922846555709839
+      },
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.9920810461044312
+      },
+      {
+        "index": 9,
+        "document": null,
+        "relevance_score": 0.9903990626335144
+      },
+      {
+        "index": 5,
+        "document": null,
+        "relevance_score": 0.9888407588005066
+      },
+      {
+        "index": 2,
+        "document": null,
+        "relevance_score": 0.9729378819465637
+      },
+      {
+        "index": 8,
+        "document": null,
+        "relevance_score": 0.969639778137207
+      },
+      {
+        "index": 6,
+        "document": null,
+        "relevance_score": 0.9557312726974487
+      },
+      {
+        "index": 4,
+        "document": null,
+        "relevance_score": 0.9388248920440674
+      },
+      {
+        "index": 3,
+        "document": null,
+        "relevance_score": 0.8289831280708313
+      },
+      {
+        "index": 7,
+        "document": null,
+        "relevance_score": 0.21422721445560455
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 998,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 998,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "relevance_scores": [
+    {
+      "index": 10,
+      "video_id": "f12163ca6ac7012700f720907041fafb",
+      "relevance_score": 0.9938945174217224
+    },
+    {
+      "index": 1,
+      "video_id": "345cf9926ab499a601386c5d0996556d",
+      "relevance_score": 0.9922846555709839
+    },
+    {
+      "index": 0,
+      "video_id": "345cf9926ab495c20137a840277ddf80",
+      "relevance_score": 0.9920810461044312
+    },
+    {
+      "index": 9,
+      "video_id": "d32b92d06aa9003801f5167547131844",
+      "relevance_score": 0.9903990626335144
+    },
+    {
+      "index": 5,
+      "video_id": "7656f58f6ac9e03a0000d559784db0f3",
+      "relevance_score": 0.9888407588005066
+    },
+    {
+      "index": 2,
+      "video_id": "5ff1e8726ac700340109e2d6330baad3",
+      "relevance_score": 0.9729378819465637
+    },
+    {
+      "index": 8,
+      "video_id": "7656f58f6acdaa4e0028e8fa5b6018d3",
+      "relevance_score": 0.969639778137207
+    },
+    {
+      "index": 6,
+      "video_id": "7656f58f6aca2b750003dcff266a28e0",
+      "relevance_score": 0.9557312726974487
+    },
+    {
+      "index": 4,
+      "video_id": "650815a96ab798ef00fd62ef044df5ff",
+      "relevance_score": 0.9388248920440674
+    },
+    {
+      "index": 3,
+      "video_id": "650815a96aafc78300737791465cb258",
+      "relevance_score": 0.8289831280708313
+    },
+    {
+      "index": 7,
+      "video_id": "7656f58f6accdbf70021023577434562",
+      "relevance_score": 0.21422721445560455
+    }
+  ],
+  "final_order": [
+    "f12163ca6ac7012700f720907041fafb",
+    "345cf9926ab499a601386c5d0996556d",
+    "345cf9926ab495c20137a840277ddf80",
+    "d32b92d06aa9003801f5167547131844",
+    "7656f58f6ac9e03a0000d559784db0f3",
+    "5ff1e8726ac700340109e2d6330baad3",
+    "7656f58f6acdaa4e0028e8fa5b6018d3",
+    "7656f58f6aca2b750003dcff266a28e0",
+    "650815a96ab798ef00fd62ef044df5ff",
+    "650815a96aafc78300737791465cb258",
+    "7656f58f6accdbf70021023577434562"
+  ],
+  "request_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "http_status": 200,
+      "latency_ms": 186,
+      "request_id": "ti_j2t72hjjgp6ykzmxua",
+      "error": ""
+    }
+  ],
+  "request_latency_ms": 186,
+  "input_tokens": 998,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 998,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_j2t72hjjgp6ykzmxua",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "abort": false,
+  "status": "OK",
+  "failure_reason": "",
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 11,
+    "precision_defined": true,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": 1,
+      "precision": 0.6363636363636364,
+      "ndcg": 0.9950883841893562,
+      "hit_at_1": 1
+    },
+    "end_to_end": {
+      "recall": 1,
+      "precision": 0.6363636363636364,
+      "ndcg": 0.9950883841893562,
+      "hit_at_1": 1
+    },
+    "empty_status": "HAS_RESULTS"
+  }
+}

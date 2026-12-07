@@ -1,0 +1,110 @@
+{
+  "complete": true,
+  "arm": "C2",
+  "query_id": "Q106",
+  "query": "沿着沟渠走一遍，怎么连续留下测量轨迹？",
+  "expected_match": "Yes",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "endpoint": "https://api.siliconflow.cn/v1/rerank",
+  "candidate_ids": [
+    "345cf9926aafabaf00b5db7200724293"
+  ],
+  "candidate_documents": [
+    "标题：千寻仪器线测量\n品牌：千寻\n型号：\n标签：\n简介：千寻 GNSS 手簿测折线实操，固定解状态采集拐点，自动连线，可测道路、边线、沟渠，现场直接保存线路数据，测绘外业必学。"
+  ],
+  "metadata_source": "fixed_b_same_pool_user_message",
+  "input_sha256": "3f445e1d0bbeff2b9aa75a360c243af712f7958ef2c9f298b14c7d1e89d83c21",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "request_body": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "query": "沿着沟渠走一遍，怎么连续留下测量轨迹？",
+    "documents": [
+      "标题：千寻仪器线测量\n品牌：千寻\n型号：\n标签：\n简介：千寻 GNSS 手簿测折线实操，固定解状态采集拐点，自动连线，可测道路、边线、沟渠，现场直接保存线路数据，测绘外业必学。"
+    ],
+    "top_n": 1,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a1efa3f5107850b3d0a239640389d7",
+    "results": [
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.0028464170172810555
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 90,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 90,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "relevance_scores": [
+    {
+      "index": 0,
+      "video_id": "345cf9926aafabaf00b5db7200724293",
+      "relevance_score": 0.0028464170172810555
+    }
+  ],
+  "final_order": [
+    "345cf9926aafabaf00b5db7200724293"
+  ],
+  "request_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "http_status": 200,
+      "latency_ms": 90,
+      "request_id": "ti_wf7lt29h029v4crqzq",
+      "error": ""
+    }
+  ],
+  "request_latency_ms": 90,
+  "input_tokens": 90,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 90,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_wf7lt29h029v4crqzq",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "abort": false,
+  "status": "OK",
+  "failure_reason": "",
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 1,
+    "precision_defined": true,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": 0.25,
+      "precision": 1,
+      "ndcg": 0.3903800499921017,
+      "hit_at_1": 1
+    },
+    "end_to_end": {
+      "recall": 0.25,
+      "precision": 1,
+      "ndcg": 0.3903800499921017,
+      "hit_at_1": 1
+    },
+    "empty_status": "HAS_RESULTS"
+  }
+}

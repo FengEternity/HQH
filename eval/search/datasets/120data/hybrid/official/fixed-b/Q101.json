@@ -1,0 +1,132 @@
+{
+  "complete": true,
+  "layer": "fixed-keyword-rag",
+  "query_id": "Q101",
+  "query": "没有手动搜索设备，能不能快速让手簿和主机配对？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "candidate_ids": [
+    "f12163ca6ac7021800f7337465f0c3eb"
+  ],
+  "input_sha256": "3026b6c1fac79e641e80fa1c75179df9d15caae95f61b60cb3bfe27dd61cc84e",
+  "historical_dual_lane_rrf": {
+    "kind": "historical-dual-lane-rrf",
+    "not_group_a": true,
+    "order": [
+      "f12163ca6ac7021800f7337465f0c3eb"
+    ],
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0,
+        "precision": 0,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "end_to_end": {
+        "recall": 0,
+        "precision": 0,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": null,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "f12163ca6ac7021800f7337465f0c3eb"
+    ],
+    "candidate_ids": [
+      "f12163ca6ac7021800f7337465f0c3eb"
+    ],
+    "input_sha256": "3026b6c1fac79e641e80fa1c75179df9d15caae95f61b60cb3bfe27dd61cc84e",
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "f12163ca6ac7021800f7337465f0c3eb": "PARTIAL"
+      },
+      "parsed_ratings": {
+        "f12163ca6ac7021800f7337465f0c3eb": "PARTIAL"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "f12163ca6ac7021800f7337465f0c3eb"
+      ],
+      "raw_content": "{\"ratings\": {\"f12163ca6ac7021800f7337465f0c3eb\": \"PARTIAL\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"没有手动搜索设备，能不能快速让手簿和主机配对？\",\"candidates\":[{\"id\":\"f12163ca6ac7021800f7337465f0c3eb\",\"title\":\"千寻仪器如何设备连接\",\"brand\":\"千寻\",\"model\":\"\",\"tags\":\"\",\"intro\":\"手簿长按电源键开机。主机长按电源键开机。屏幕向右滑动。找到侧背软件。点击进入。点击左上角菜单。点击设备连接。点击选择使用模式。选择连接主机作用。连接方式推荐使用Wi-Fi。点击搜索。点击选择主机对应SN号。手部与主机连上。\"}]}",
+      "input_sha256": "3026b6c1fac79e641e80fa1c75179df9d15caae95f61b60cb3bfe27dd61cc84e",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 606,
+      "completion_tokens": 30,
+      "latency_ms": 1854,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.000726,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 1,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0,
+        "precision": 0,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "end_to_end": {
+        "recall": 0,
+        "precision": 0,
+        "ndcg": 0,
+        "hit_at_1": 0
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 1854,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  }
+}

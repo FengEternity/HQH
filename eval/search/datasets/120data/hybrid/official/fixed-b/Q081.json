@@ -1,0 +1,153 @@
+{
+  "complete": true,
+  "layer": "fixed-keyword-rag",
+  "query_id": "Q081",
+  "query": "新工地开工，测量坐标系要怎么配？",
+  "expected_match": "Yes",
+  "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+  "candidate_ids": [
+    "025756256acc580f00a3e13243cce5c8",
+    "2f65da756aec4e0c00bd5af3460accd4",
+    "650815a96aafa5e500701ad512cf3789",
+    "ff49d0d36acdd6c5006156bd2b258871"
+  ],
+  "input_sha256": "152e62e9f5c27d656fdef4b379add9b34b9c1c25614bbbb28870c42caf392998",
+  "historical_dual_lane_rrf": {
+    "kind": "historical-dual-lane-rrf",
+    "not_group_a": true,
+    "order": [
+      "650815a96aafa5e500701ad512cf3789",
+      "025756256acc580f00a3e13243cce5c8",
+      "2f65da756aec4e0c00bd5af3460accd4",
+      "ff49d0d36acdd6c5006156bd2b258871"
+    ],
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 4,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.6666666666666666,
+        "precision": 1,
+        "ndcg": 0.7642460814057193,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.6666666666666666,
+        "precision": 1,
+        "ndcg": 0.7642460814057193,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": null,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  },
+  "B": {
+    "kind": "rerank-v2.1",
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "2f65da756aec4e0c00bd5af3460accd4",
+      "650815a96aafa5e500701ad512cf3789",
+      "ff49d0d36acdd6c5006156bd2b258871",
+      "025756256acc580f00a3e13243cce5c8"
+    ],
+    "candidate_ids": [
+      "025756256acc580f00a3e13243cce5c8",
+      "2f65da756aec4e0c00bd5af3460accd4",
+      "650815a96aafa5e500701ad512cf3789",
+      "ff49d0d36acdd6c5006156bd2b258871"
+    ],
+    "input_sha256": "152e62e9f5c27d656fdef4b379add9b34b9c1c25614bbbb28870c42caf392998",
+    "call_count": 1,
+    "rating": {
+      "status": "OK",
+      "reason": "",
+      "json_ok": true,
+      "coverage": 1,
+      "ratings": {
+        "025756256acc580f00a3e13243cce5c8": "PARTIAL",
+        "2f65da756aec4e0c00bd5af3460accd4": "HIGH",
+        "650815a96aafa5e500701ad512cf3789": "HIGH",
+        "ff49d0d36acdd6c5006156bd2b258871": "HIGH"
+      },
+      "parsed_ratings": {
+        "025756256acc580f00a3e13243cce5c8": "PARTIAL",
+        "2f65da756aec4e0c00bd5af3460accd4": "HIGH",
+        "650815a96aafa5e500701ad512cf3789": "HIGH",
+        "ff49d0d36acdd6c5006156bd2b258871": "HIGH"
+      },
+      "missing": [],
+      "extra": [],
+      "illegal": [],
+      "order": [
+        "2f65da756aec4e0c00bd5af3460accd4",
+        "650815a96aafa5e500701ad512cf3789",
+        "ff49d0d36acdd6c5006156bd2b258871",
+        "025756256acc580f00a3e13243cce5c8"
+      ],
+      "raw_content": "{\"ratings\": {\"025756256acc580f00a3e13243cce5c8\": \"PARTIAL\", \"2f65da756aec4e0c00bd5af3460accd4\": \"HIGH\", \"650815a96aafa5e500701ad512cf3789\": \"HIGH\", \"ff49d0d36acdd6c5006156bd2b258871\": \"HIGH\"}}",
+      "response_model": "hy3",
+      "user_message": "{\"query\":\"新工地开工，测量坐标系要怎么配？\",\"candidates\":[{\"id\":\"025756256acc580f00a3e13243cce5c8\",\"title\":\"司南仪器CAD底图矫正\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"\",\"intro\":\"司南导航测量大师底图矫正，选取图纸上至少两个控制点，输入实地真实坐标，自动完成 DWG 底图平移、旋转、缩放，把图纸坐标转为工程施工坐标系，现场直接 CAD 放样。\"},{\"id\":\"2f65da756aec4e0c00bd5af3460accd4\",\"title\":\"华测RTK新建项目和参数计算\",\"brand\":\"华测\",\"model\":\"\",\"tags\":\"\",\"intro\":\"华测这期讲RTK新建项目和参数计算。连接仪器达固定解，新建项目并获取中央子午线。输入控制点，点测量复测，点校正匹配已知点与测量点，设高程拟合后应用参数。\"},{\"id\":\"650815a96aafa5e500701ad512cf3789\",\"title\":\"司南新建项目以及参数计算\",\"brand\":\"司南\",\"model\":\"\",\"tags\":\"\",\"intro\":\"司南新建项目以及参数计算\\n司南 RTK 万象手簿新建项目与参数计算实操，录入控制点、现场采点，计算参数，工地测绘新手一看就会。\"},{\"id\":\"ff49d0d36acdd6c5006156bd2b258871\",\"title\":\"南方仪器新建项目及参数计算（求转换参数）\",\"brand\":\"南方\",\"model\":\"\",\"tags\":\"\",\"intro\":\"南方 RTK 工程之星新建项目，录入椭球与中央子午线，现场采集控制点，输入已知坐标，求解四参数 + 高程拟合，完成大地坐标转施工坐标系，用于测量放样。\"}]}",
+      "input_sha256": "152e62e9f5c27d656fdef4b379add9b34b9c1c25614bbbb28870c42caf392998",
+      "prompt_sha256": "459ac116450d47940ddbf5bace52936c827fecdecc8278a9c450f16c319af538",
+      "params": {
+        "model": "hy3",
+        "temperature": 0,
+        "max_tokens": null,
+        "thinking": {
+          "type": "disabled"
+        },
+        "response_format": "json_schema"
+      },
+      "prompt_tokens": 866,
+      "completion_tokens": 100,
+      "latency_ms": 2781,
+      "call_count": 1,
+      "list_price_estimate_cny": 0.001266,
+      "cost_is_bill": false
+    },
+    "metrics": {
+      "technical_failure": false,
+      "usable": true,
+      "returned": 4,
+      "precision_defined": true,
+      "precision_convention": "N/A",
+      "eval_window": 15,
+      "ranking": {
+        "recall": 0.6666666666666666,
+        "precision": 1,
+        "ndcg": 0.8039780223338813,
+        "hit_at_1": 1
+      },
+      "end_to_end": {
+        "recall": 0.6666666666666666,
+        "precision": 1,
+        "ndcg": 0.8039780223338813,
+        "hit_at_1": 1
+      },
+      "empty_status": "HAS_RESULTS"
+    },
+    "latency": {
+      "keyword_ms": null,
+      "keyword_available": false,
+      "vector_ms": null,
+      "vector_available": false,
+      "llm_recall_ms": null,
+      "rank_ms": 2781,
+      "full_e2e_ms": null,
+      "full_e2e_available": false
+    }
+  }
+}

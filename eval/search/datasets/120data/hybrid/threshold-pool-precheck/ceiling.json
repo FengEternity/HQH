@@ -1,0 +1,74 @@
+{
+  "all": {
+    "queries": 108,
+    "recall_at_15": 0.8593878600823045,
+    "precision_returned": 0.5575022713911605,
+    "ndcg_at_15": 0.8961135384590341,
+    "hit_at_1": 0.9907407407407407,
+    "valid_returns": 108,
+    "no_match_queries": 12,
+    "no_match_nonempty": 5,
+    "no_match_videos": 35
+  },
+  "baseline_kept": {
+    "label": "基线已有返回的理想排序",
+    "queries": 93,
+    "recall_at_15": 0.9101595835466806,
+    "precision_returned": 0.5433332796236023,
+    "ndcg_at_15": 0.9401034372105637,
+    "hit_at_1": 1,
+    "valid_returns": 93,
+    "no_match_queries": 0,
+    "no_match_nonempty": 0,
+    "no_match_videos": 0
+  },
+  "newly_covered": {
+    "label": "降阈值新增覆盖的理想排序",
+    "queries": 15,
+    "recall_at_15": 0.5446031746031745,
+    "precision_returned": 0.6453500203500203,
+    "ndcg_at_15": 0.62337616619955,
+    "hit_at_1": 0.9333333333333333,
+    "valid_returns": 15,
+    "no_match_queries": 0,
+    "no_match_nonempty": 0,
+    "no_match_videos": 0
+  },
+  "a_goal_all": {
+    "queries": 108,
+    "recall_at_15": 0.850977366255144,
+    "precision_returned": 0.5544158516380739,
+    "ndcg_at_15": 0.8347722893707138,
+    "hit_at_1": 0.8703703703703703,
+    "valid_returns": 108,
+    "no_match_queries": 12,
+    "no_match_nonempty": 5,
+    "no_match_videos": 35
+  },
+  "a_goal_baseline_kept": {
+    "label": "基线已有返回的 A",
+    "queries": 93,
+    "recall_at_15": 0.9003925584570747,
+    "precision_returned": 0.5397490502329214,
+    "ndcg_at_15": 0.8750144292647599,
+    "hit_at_1": 0.8817204301075269,
+    "valid_returns": 93,
+    "no_match_queries": 0,
+    "no_match_nonempty": 0,
+    "no_match_videos": 0
+  },
+  "a_goal_newly_covered": {
+    "label": "降阈值新增覆盖的 A",
+    "queries": 15,
+    "recall_at_15": 0.5446031746031745,
+    "precision_returned": 0.6453500203500203,
+    "ndcg_at_15": 0.585271022027627,
+    "hit_at_1": 0.8,
+    "valid_returns": 15,
+    "no_match_queries": 0,
+    "no_match_nonempty": 0,
+    "no_match_videos": 0
+  },
+  "kept_queries": 93,
+  "added_queries": 15
+}

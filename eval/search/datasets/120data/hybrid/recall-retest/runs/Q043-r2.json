@@ -1,0 +1,63 @@
+{
+  "query_id": "Q043",
+  "round": 2,
+  "status": "OK",
+  "reason": "OK_NONEMPTY",
+  "ranked_by": "model",
+  "turns": [
+    {
+      "turn": 1,
+      "latency_ms": 6005,
+      "remaining_ms": 20000,
+      "outcome": "OK"
+    },
+    {
+      "turn": 2,
+      "latency_ms": 6376,
+      "remaining_ms": 13997,
+      "outcome": "OK"
+    }
+  ],
+  "tool_queries": [
+    {
+      "query": "四参数",
+      "executed": true,
+      "video_ids": [
+        "2612439e6aa0d5df027dabba60e15ed6",
+        "ff49d0d36acdd6c5006156bd2b258871"
+      ]
+    },
+    {
+      "query": "四参数计算",
+      "executed": true,
+      "video_ids": []
+    },
+    {
+      "query": "四参数求解",
+      "executed": true,
+      "video_ids": []
+    }
+  ],
+  "accepted_ids": [
+    "2612439e6aa0d5df027dabba60e15ed6",
+    "ff49d0d36acdd6c5006156bd2b258871"
+  ],
+  "top15": [
+    "ff49d0d36acdd6c5006156bd2b258871",
+    "2612439e6aa0d5df027dabba60e15ed6"
+  ],
+  "targets": [
+    {
+      "video_id": "2612439e6aa0d5df027dabba60e15ed6",
+      "grade": 3,
+      "tool_found": true,
+      "model_selected": true,
+      "in_top15": true
+    }
+  ],
+  "gained_relevant": [
+    "2612439e6aa0d5df027dabba60e15ed6"
+  ],
+  "displaced_relevant": [],
+  "unlabeled": []
+}

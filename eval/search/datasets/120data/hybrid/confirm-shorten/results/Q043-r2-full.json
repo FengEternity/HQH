@@ -1,0 +1,16 @@
+{
+  "query_id": "Q043",
+  "round": 2,
+  "arm": "full",
+  "timed_out": false,
+  "latency_ms": 4949,
+  "content": "[\"2612439e6aa0d5df027dabba60e15ed6\",\"ff49d0d36acdd6c5006156bd2b258871\"]",
+  "judged": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "accepted": [
+      "2612439e6aa0d5df027dabba60e15ed6",
+      "ff49d0d36acdd6c5006156bd2b258871"
+    ]
+  }
+}

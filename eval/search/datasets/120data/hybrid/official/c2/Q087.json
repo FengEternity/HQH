@@ -1,0 +1,124 @@
+{
+  "complete": true,
+  "arm": "C2",
+  "query_id": "Q087",
+  "query": "沿着道路边走边记录，怎么形成一条线？",
+  "expected_match": "Yes",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "endpoint": "https://api.siliconflow.cn/v1/rerank",
+  "candidate_ids": [
+    "2612439e6aa14a4e0288f6ab1749272b",
+    "d32b92d06aa8b4d401f036f500b7f489"
+  ],
+  "candidate_documents": [
+    "标题：南方线测量\n品牌：南方\n型号：\n标签：基础测量\n简介：南方 RTK 线测量，工程之星选取边界或断面线，沿线采集特征点，自动生成线要素，实时查看里程偏距，高效完成道路、地籍线状测绘作业。",
+    "标题：中海达rtk线测量实操\n品牌：中海达\n型号：\n标签：基础测量\n简介：中海达 RTK 线测量教程！边线采集、测量线长实操，测绘外业线要素测量新手教学。"
+  ],
+  "metadata_source": "e2e_c1_user_message",
+  "input_sha256": "a5d74a663cf8f6f6ea5d80045dec5e4d182129e1c604e06c6b7e52f00733bd97",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "request_body": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "query": "沿着道路边走边记录，怎么形成一条线？",
+    "documents": [
+      "标题：南方线测量\n品牌：南方\n型号：\n标签：基础测量\n简介：南方 RTK 线测量，工程之星选取边界或断面线，沿线采集特征点，自动生成线要素，实时查看里程偏距，高效完成道路、地籍线状测绘作业。",
+      "标题：中海达rtk线测量实操\n品牌：中海达\n型号：\n标签：基础测量\n简介：中海达 RTK 线测量教程！边线采集、测量线长实操，测绘外业线要素测量新手教学。"
+    ],
+    "top_n": 2,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a1efa3ef47714e8a691127288bc80f",
+    "results": [
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.002254426246508956
+      },
+      {
+        "index": 1,
+        "document": null,
+        "relevance_score": 0.00013789926015306264
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 169,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 169,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "relevance_scores": [
+    {
+      "index": 0,
+      "video_id": "2612439e6aa14a4e0288f6ab1749272b",
+      "relevance_score": 0.002254426246508956
+    },
+    {
+      "index": 1,
+      "video_id": "d32b92d06aa8b4d401f036f500b7f489",
+      "relevance_score": 0.00013789926015306264
+    }
+  ],
+  "final_order": [
+    "2612439e6aa14a4e0288f6ab1749272b",
+    "d32b92d06aa8b4d401f036f500b7f489"
+  ],
+  "request_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "http_status": 200,
+      "latency_ms": 100,
+      "request_id": "ti_0aaqpiwixf5wz2aftn",
+      "error": ""
+    }
+  ],
+  "request_latency_ms": 100,
+  "input_tokens": 169,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 169,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_0aaqpiwixf5wz2aftn",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "abort": false,
+  "status": "OK",
+  "failure_reason": "",
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 2,
+    "precision_defined": true,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": 0.5,
+      "precision": 1,
+      "ndcg": 0.6366824387328317,
+      "hit_at_1": 1
+    },
+    "end_to_end": {
+      "recall": 0.5,
+      "precision": 1,
+      "ndcg": 0.6366824387328317,
+      "hit_at_1": 1
+    },
+    "empty_status": "HAS_RESULTS"
+  }
+}

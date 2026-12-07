@@ -1,0 +1,85 @@
+{
+  "query_id": "Q054",
+  "expected_match": "Yes",
+  "role": "window",
+  "reason": "TIMEOUT",
+  "bucket": "timeout_with_cards",
+  "judgeable": true,
+  "triggered": true,
+  "calls": [
+    {
+      "query": "无线升级",
+      "executed": true,
+      "video_ids": [
+        "2612439e6aa91474033da2c867ee8bb2",
+        "345cf9926ab7981901c2db921d775eac",
+        "650815a96aa951c20001cd165090c2cf",
+        "c1dc89f26aa8fa980318fffa611f12a2",
+        "c1dc89f26aa8fdd30319553f692b1e89",
+        "d023402f6ac6fc190118d5a6548f6881",
+        "d32b92d06aa901b501f5297c434b9ca8",
+        "d32b92d06aa919bb01f6c6fd55a066f8"
+      ]
+    },
+    {
+      "query": "主机升级",
+      "executed": true,
+      "video_ids": [
+        "d32b92d06aa8fc4401f4e01e4fbd9237"
+      ]
+    },
+    {
+      "query": "固件升级",
+      "executed": true,
+      "video_ids": [
+        "2612439e6aa90205033aa34c4b823fe4",
+        "345cf9926ab7981901c2db921d775eac",
+        "c1dc89f26aa8fdd30319553f692b1e89"
+      ]
+    }
+  ],
+  "fallback_ids": [
+    "2612439e6aa91474033da2c867ee8bb2",
+    "d32b92d06aa8fc4401f4e01e4fbd9237",
+    "2612439e6aa90205033aa34c4b823fe4"
+  ],
+  "control_top15": [
+    "345cf9926ab7981901c2db921d775eac"
+  ],
+  "shadow_top15": [
+    "2612439e6aa91474033da2c867ee8bb2",
+    "345cf9926ab7981901c2db921d775eac",
+    "d32b92d06aa8fc4401f4e01e4fbd9237",
+    "2612439e6aa90205033aa34c4b823fe4"
+  ],
+  "control": {
+    "returned": 1,
+    "relevant": 1,
+    "unlabeled": 0,
+    "recall": 0.3333333333333333,
+    "precision": 1,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "shadow": {
+    "returned": 4,
+    "relevant": 1,
+    "unlabeled": 3,
+    "recall": 0.3333333333333333,
+    "precision": 0.25,
+    "hit10": 1,
+    "first_relevant_rank": 2
+  },
+  "diff": {
+    "added_relevant": [],
+    "added_unlabeled": [
+      "2612439e6aa91474033da2c867ee8bb2",
+      "d32b92d06aa8fc4401f4e01e4fbd9237",
+      "2612439e6aa90205033aa34c4b823fe4"
+    ],
+    "displaced_relevant": []
+  },
+  "first_changed": true,
+  "empty_to_nonempty": false,
+  "model_calls_added_by_shadow": 0
+}

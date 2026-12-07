@@ -1,0 +1,110 @@
+{
+  "architecture": "A",
+  "query_id": "Q057",
+  "query": "CAD图纸怎么放到手簿里？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 13260,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 4,
+      "duration_ms": 4
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 347,
+      "duration_ms": 347
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 347,
+      "end_ms": 348,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 2,
+      "end_ms": 13260,
+      "duration_ms": 13257
+    },
+    {
+      "name": "rrf",
+      "start_ms": 13260,
+      "end_ms": 13260,
+      "duration_ms": 0
+    },
+    {
+      "name": "assembly",
+      "start_ms": 13260,
+      "end_ms": 13260,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "ff49d0d36acf5194008775f20a2ff555",
+    "70d1f9116af01a7900208ef364a09f2c"
+  ],
+  "llm_ids": [],
+  "pool_ids": [
+    "70d1f9116af01a7900208ef364a09f2c",
+    "ff49d0d36acf5194008775f20a2ff555"
+  ],
+  "order": [
+    "ff49d0d36acf5194008775f20a2ff555",
+    "70d1f9116af01a7900208ef364a09f2c"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 9,
+      "total": 9
+    },
+    "request_id": "cbe885ef-ad7b-4ce0-be3d-8d5e11bfa71f",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "OK",
+    "reason": "OK_EMPTY",
+    "ranked_by": "",
+    "calls": [
+      {
+        "latency_ms": 6865,
+        "request_id": "f4aacf2d-dc8b-4783-8c00-e6862a113502",
+        "input_tokens": 355,
+        "output_tokens": 313,
+        "list_price_estimate_cny": 0.0016070000000000001,
+        "failure": ""
+      },
+      {
+        "latency_ms": 6389,
+        "request_id": "0d63d1eb-1a28-406e-9840-34f09d4baaf5",
+        "input_tokens": 271,
+        "output_tokens": 293,
+        "list_price_estimate_cny": 0.001443,
+        "failure": ""
+      }
+    ]
+  },
+  "rerank": {
+    "status": "NOT_USED",
+    "reason": "",
+    "order": [],
+    "call_count": 0,
+    "request_id": null
+  },
+  "metrics": {
+    "recall_at_15": 0.3333333333333333,
+    "precision_returned": 1,
+    "ndcg_at_15": 0.49352327967774806,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

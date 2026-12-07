@@ -1,0 +1,109 @@
+{
+  "query_id": "Q024",
+  "expected_match": "Yes",
+  "role": "window",
+  "reason": "TIMEOUT",
+  "bucket": "timeout_with_cards",
+  "judgeable": true,
+  "triggered": true,
+  "calls": [
+    {
+      "query": "CAD点放样",
+      "executed": true,
+      "video_ids": [
+        "345cf9926ab499a601386c5d0996556d",
+        "7656f58f6ac9e03a0000d559784db0f3",
+        "d32b92d06aa9003801f5167547131844",
+        "f12163ca6ac7012700f720907041fafb"
+      ]
+    },
+    {
+      "query": "点放样",
+      "executed": true,
+      "video_ids": [
+        "025756256ac9de0f0000fb366d2a10bf",
+        "345cf9926ab495c20137a840277ddf80",
+        "345cf9926ab499a601386c5d0996556d",
+        "345cf9926ab49eb4013909814d532a20",
+        "5ff1e8726ac700340109e2d6330baad3",
+        "650815a96aafc78300737791465cb258",
+        "650815a96ab798ef00fd62ef044df5ff",
+        "7656f58f6ac9e03a0000d559784db0f3"
+      ]
+    },
+    {
+      "query": "CAD放样",
+      "executed": true,
+      "video_ids": [
+        "345cf9926ab495c20137a840277ddf80",
+        "345cf9926ab499a601386c5d0996556d",
+        "650815a96ab79acf00fd6fb869c5c3c9",
+        "70d1f9116af01a7900208ef364a09f2c",
+        "7656f58f6ac9e03a0000d559784db0f3",
+        "7656f58f6aca2b750003dcff266a28e0",
+        "d32b92d06aa8ff4301f50bd257be4030",
+        "d32b92d06aa9003801f5167547131844"
+      ]
+    }
+  ],
+  "fallback_ids": [
+    "345cf9926ab499a601386c5d0996556d",
+    "025756256ac9de0f0000fb366d2a10bf",
+    "345cf9926ab495c20137a840277ddf80"
+  ],
+  "control_top15": [
+    "7656f58f6ac9e03a0000d559784db0f3",
+    "d32b92d06aa9003801f5167547131844",
+    "f12163ca6ac7012700f720907041fafb",
+    "345cf9926ab499a601386c5d0996556d",
+    "345cf9926ab495c20137a840277ddf80",
+    "5ff1e8726ac700340109e2d6330baad3",
+    "7656f58f6aca2b750003dcff266a28e0",
+    "7656f58f6accdbf70021023577434562",
+    "7656f58f6acdaa4e0028e8fa5b6018d3",
+    "650815a96aafc78300737791465cb258",
+    "650815a96ab798ef00fd62ef044df5ff"
+  ],
+  "shadow_top15": [
+    "345cf9926ab499a601386c5d0996556d",
+    "345cf9926ab495c20137a840277ddf80",
+    "7656f58f6ac9e03a0000d559784db0f3",
+    "d32b92d06aa9003801f5167547131844",
+    "f12163ca6ac7012700f720907041fafb",
+    "025756256ac9de0f0000fb366d2a10bf",
+    "5ff1e8726ac700340109e2d6330baad3",
+    "7656f58f6aca2b750003dcff266a28e0",
+    "7656f58f6accdbf70021023577434562",
+    "7656f58f6acdaa4e0028e8fa5b6018d3",
+    "650815a96aafc78300737791465cb258",
+    "650815a96ab798ef00fd62ef044df5ff"
+  ],
+  "control": {
+    "returned": 11,
+    "relevant": 7,
+    "unlabeled": 4,
+    "recall": 1,
+    "precision": 0.6363636363636364,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "shadow": {
+    "returned": 12,
+    "relevant": 7,
+    "unlabeled": 5,
+    "recall": 1,
+    "precision": 0.5833333333333334,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "diff": {
+    "added_relevant": [],
+    "added_unlabeled": [
+      "025756256ac9de0f0000fb366d2a10bf"
+    ],
+    "displaced_relevant": []
+  },
+  "first_changed": true,
+  "empty_to_nonempty": false,
+  "model_calls_added_by_shadow": 0
+}

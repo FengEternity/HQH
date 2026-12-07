@@ -1,0 +1,115 @@
+{
+  "architecture": "A",
+  "query_id": "Q071",
+  "query": "按距离自动测点怎么设置？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 10272,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 4,
+      "duration_ms": 4
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 331,
+      "duration_ms": 331
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 331,
+      "end_ms": 331,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 2,
+      "end_ms": 10272,
+      "duration_ms": 10270
+    },
+    {
+      "name": "rrf",
+      "start_ms": 10272,
+      "end_ms": 10272,
+      "duration_ms": 0
+    },
+    {
+      "name": "assembly",
+      "start_ms": 10272,
+      "end_ms": 10272,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "d023402f6ac70b1e011ab6ac599bc59e"
+  ],
+  "llm_ids": [],
+  "pool_ids": [
+    "d023402f6ac70b1e011ab6ac599bc59e"
+  ],
+  "order": [
+    "d023402f6ac70b1e011ab6ac599bc59e"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 9,
+      "total": 9
+    },
+    "request_id": "83cdd3e5-b717-4543-99e7-ad9630c41d85",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "OK",
+    "reason": "OK_EMPTY",
+    "ranked_by": "",
+    "calls": [
+      {
+        "latency_ms": 5083,
+        "request_id": "b031898c-d94a-418d-850a-6108bd901745",
+        "input_tokens": 355,
+        "output_tokens": 376,
+        "list_price_estimate_cny": 0.001859,
+        "failure": ""
+      },
+      {
+        "latency_ms": 3894,
+        "request_id": "dc5e702f-fa10-42f3-ad43-194a5e4fe7fb",
+        "input_tokens": 222,
+        "output_tokens": 160,
+        "list_price_estimate_cny": 0.000862,
+        "failure": ""
+      },
+      {
+        "latency_ms": 1286,
+        "request_id": "eb41d72d-583f-4039-abbc-0f09fdf33182",
+        "input_tokens": 468,
+        "output_tokens": 3,
+        "list_price_estimate_cny": 0.00048,
+        "failure": ""
+      }
+    ]
+  },
+  "rerank": {
+    "status": "NOT_USED",
+    "reason": "",
+    "order": [],
+    "call_count": 0,
+    "request_id": null
+  },
+  "metrics": {
+    "recall_at_15": 1,
+    "precision_returned": 1,
+    "ndcg_at_15": 1,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

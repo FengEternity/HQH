@@ -1,0 +1,110 @@
+{
+  "complete": true,
+  "arm": "C2",
+  "query_id": "Q036",
+  "query": "CORS账号设置",
+  "expected_match": "Yes",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "endpoint": "https://api.siliconflow.cn/v1/rerank",
+  "candidate_ids": [
+    "650815a96aa94f6f00016a0609338028"
+  ],
+  "candidate_documents": [
+    "标题：南方仪器cors账号设置\n品牌：南方\n型号：\n标签：cors账号\n简介：南方 RTK 在工程之星配置 CORS 账号，填入 IP、端口、账号密码，选取源节点，保存模板并连接，获取差分信号实现单移动站厘米级外业测量。"
+  ],
+  "metadata_source": "fixed_b_same_pool_user_message",
+  "input_sha256": "be012a1f938eff6b207c6edb8166b4ba204bf4c76a9f3f8efae8b989422641c0",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "request_body": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "query": "CORS账号设置",
+    "documents": [
+      "标题：南方仪器cors账号设置\n品牌：南方\n型号：\n标签：cors账号\n简介：南方 RTK 在工程之星配置 CORS 账号，填入 IP、端口、账号密码，选取源节点，保存模板并连接，获取差分信号实现单移动站厘米级外业测量。"
+    ],
+    "top_n": 1,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a1efa3dc59773b80d6c0994ab95bb8",
+    "results": [
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.9915896058082581
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 83,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 83,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "relevance_scores": [
+    {
+      "index": 0,
+      "video_id": "650815a96aa94f6f00016a0609338028",
+      "relevance_score": 0.9915896058082581
+    }
+  ],
+  "final_order": [
+    "650815a96aa94f6f00016a0609338028"
+  ],
+  "request_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "http_status": 200,
+      "latency_ms": 97,
+      "request_id": "ti_0yvyjqkptaf33osghx",
+      "error": ""
+    }
+  ],
+  "request_latency_ms": 97,
+  "input_tokens": 83,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 83,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_0yvyjqkptaf33osghx",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "abort": false,
+  "status": "OK",
+  "failure_reason": "",
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 1,
+    "precision_defined": true,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": 1,
+      "precision": 1,
+      "ndcg": 1,
+      "hit_at_1": 1
+    },
+    "end_to_end": {
+      "recall": 1,
+      "precision": 1,
+      "ndcg": 1,
+      "hit_at_1": 1
+    },
+    "empty_status": "HAS_RESULTS"
+  }
+}

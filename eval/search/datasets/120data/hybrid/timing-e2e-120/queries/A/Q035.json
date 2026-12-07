@@ -1,0 +1,109 @@
+{
+  "architecture": "A",
+  "query_id": "Q035",
+  "query": "NFC连接",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 12957,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 3,
+      "duration_ms": 3
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 432,
+      "duration_ms": 432
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 432,
+      "end_ms": 432,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 2,
+      "end_ms": 12957,
+      "duration_ms": 12955
+    },
+    {
+      "name": "rrf",
+      "start_ms": 12957,
+      "end_ms": 12957,
+      "duration_ms": 0
+    },
+    {
+      "name": "assembly",
+      "start_ms": 12957,
+      "end_ms": 12957,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [
+    "95a7b0886ac6fe2600fc648c06278644"
+  ],
+  "rag_ids": [],
+  "llm_ids": [
+    "95a7b0886ac6fe2600fc648c06278644"
+  ],
+  "pool_ids": [
+    "95a7b0886ac6fe2600fc648c06278644"
+  ],
+  "order": [
+    "95a7b0886ac6fe2600fc648c06278644"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 4,
+      "total": 4
+    },
+    "request_id": "8171cff0-102a-4edc-b7c8-d10ec99b889b",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "OK",
+    "reason": "OK_NONEMPTY",
+    "ranked_by": "model",
+    "calls": [
+      {
+        "latency_ms": 6204,
+        "request_id": "c0290373-2cc0-4e94-abaa-5d6c51019d27",
+        "input_tokens": 350,
+        "output_tokens": 237,
+        "list_price_estimate_cny": 0.001298,
+        "failure": ""
+      },
+      {
+        "latency_ms": 6747,
+        "request_id": "a13af207-78a0-4778-8108-e3d3e0b2ad77",
+        "input_tokens": 442,
+        "output_tokens": 317,
+        "list_price_estimate_cny": 0.0017100000000000001,
+        "failure": ""
+      }
+    ]
+  },
+  "rerank": {
+    "status": "NOT_USED",
+    "reason": "",
+    "order": [],
+    "call_count": 0,
+    "request_id": null
+  },
+  "metrics": {
+    "recall_at_15": 1,
+    "precision_returned": 1,
+    "ndcg_at_15": 1,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "ok"
+}

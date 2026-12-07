@@ -1,0 +1,966 @@
+{
+  "seed": 20261125,
+  "method": "按查询类型和覆盖分组，组内用固定种子打乱后取约三分之一做验证集",
+  "queries": [
+    {
+      "query_id": "Q001",
+      "split": "validation",
+      "stratum": "DIRECT|kept",
+      "query_type": "DIRECT",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q002",
+      "split": "development",
+      "stratum": "DIRECT|kept",
+      "query_type": "DIRECT",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q003",
+      "split": "development",
+      "stratum": "DIRECT|kept",
+      "query_type": "DIRECT",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q004",
+      "split": "validation",
+      "stratum": "DIRECT|kept",
+      "query_type": "DIRECT",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q005",
+      "split": "validation",
+      "stratum": "DIRECT|kept",
+      "query_type": "DIRECT",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q006",
+      "split": "validation",
+      "stratum": "DIRECT|kept",
+      "query_type": "DIRECT",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q007",
+      "split": "development",
+      "stratum": "DIRECT|kept",
+      "query_type": "DIRECT",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q008",
+      "split": "development",
+      "stratum": "DIRECT|kept",
+      "query_type": "DIRECT",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q009",
+      "split": "development",
+      "stratum": "DIRECT|kept",
+      "query_type": "DIRECT",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q010",
+      "split": "development",
+      "stratum": "DIRECT|kept",
+      "query_type": "DIRECT",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q011",
+      "split": "development",
+      "stratum": "DIRECT|kept",
+      "query_type": "DIRECT",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q012",
+      "split": "development",
+      "stratum": "DIRECT|added",
+      "query_type": "DIRECT",
+      "cohort": "added",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q013",
+      "split": "development",
+      "stratum": "DIRECT|kept",
+      "query_type": "DIRECT",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q014",
+      "split": "development",
+      "stratum": "DIRECT|kept",
+      "query_type": "DIRECT",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q015",
+      "split": "development",
+      "stratum": "DIRECT|kept",
+      "query_type": "DIRECT",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q016",
+      "split": "validation",
+      "stratum": "DIRECT|kept",
+      "query_type": "DIRECT",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q017",
+      "split": "validation",
+      "stratum": "DIRECT|kept",
+      "query_type": "DIRECT",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q018",
+      "split": "development",
+      "stratum": "DIRECT|kept",
+      "query_type": "DIRECT",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q019",
+      "split": "development",
+      "stratum": "DIRECT|kept",
+      "query_type": "DIRECT",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q020",
+      "split": "development",
+      "stratum": "DIRECT|kept",
+      "query_type": "DIRECT",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q021",
+      "split": "validation",
+      "stratum": "DIRECT|kept",
+      "query_type": "DIRECT",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q022",
+      "split": "validation",
+      "stratum": "DIRECT|kept",
+      "query_type": "DIRECT",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q023",
+      "split": "development",
+      "stratum": "DIRECT|kept",
+      "query_type": "DIRECT",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q024",
+      "split": "validation",
+      "stratum": "DIRECT|kept",
+      "query_type": "DIRECT",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q025",
+      "split": "development",
+      "stratum": "DIRECT|kept",
+      "query_type": "DIRECT",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q026",
+      "split": "development",
+      "stratum": "DIRECT|kept",
+      "query_type": "DIRECT",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q027",
+      "split": "development",
+      "stratum": "DIRECT|kept",
+      "query_type": "DIRECT",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q028",
+      "split": "development",
+      "stratum": "DIRECT|kept",
+      "query_type": "DIRECT",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q029",
+      "split": "validation",
+      "stratum": "DIRECT|kept",
+      "query_type": "DIRECT",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q030",
+      "split": "development",
+      "stratum": "DIRECT|kept",
+      "query_type": "DIRECT",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q031",
+      "split": "development",
+      "stratum": "DIRECT|kept",
+      "query_type": "DIRECT",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q032",
+      "split": "validation",
+      "stratum": "DIRECT|kept",
+      "query_type": "DIRECT",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q033",
+      "split": "validation",
+      "stratum": "DIRECT|kept",
+      "query_type": "DIRECT",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q034",
+      "split": "development",
+      "stratum": "DIRECT|kept",
+      "query_type": "DIRECT",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q035",
+      "split": "development",
+      "stratum": "DIRECT|kept",
+      "query_type": "DIRECT",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q036",
+      "split": "development",
+      "stratum": "DIRECT|kept",
+      "query_type": "DIRECT",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q037",
+      "split": "development",
+      "stratum": "DIRECT|nomatch",
+      "query_type": "DIRECT",
+      "cohort": "nomatch",
+      "expected_match": "No"
+    },
+    {
+      "query_id": "Q038",
+      "split": "validation",
+      "stratum": "DIRECT|nomatch",
+      "query_type": "DIRECT",
+      "cohort": "nomatch",
+      "expected_match": "No"
+    },
+    {
+      "query_id": "Q039",
+      "split": "development",
+      "stratum": "DIRECT|nomatch",
+      "query_type": "DIRECT",
+      "cohort": "nomatch",
+      "expected_match": "No"
+    },
+    {
+      "query_id": "Q040",
+      "split": "development",
+      "stratum": "DIRECT|nomatch",
+      "query_type": "DIRECT",
+      "cohort": "nomatch",
+      "expected_match": "No"
+    },
+    {
+      "query_id": "Q041",
+      "split": "validation",
+      "stratum": "NATURAL_LANGUAGE|kept",
+      "query_type": "NATURAL_LANGUAGE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q042",
+      "split": "validation",
+      "stratum": "NATURAL_LANGUAGE|added",
+      "query_type": "NATURAL_LANGUAGE",
+      "cohort": "added",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q043",
+      "split": "development",
+      "stratum": "NATURAL_LANGUAGE|added",
+      "query_type": "NATURAL_LANGUAGE",
+      "cohort": "added",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q044",
+      "split": "development",
+      "stratum": "NATURAL_LANGUAGE|kept",
+      "query_type": "NATURAL_LANGUAGE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q045",
+      "split": "validation",
+      "stratum": "NATURAL_LANGUAGE|kept",
+      "query_type": "NATURAL_LANGUAGE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q046",
+      "split": "development",
+      "stratum": "NATURAL_LANGUAGE|kept",
+      "query_type": "NATURAL_LANGUAGE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q047",
+      "split": "development",
+      "stratum": "NATURAL_LANGUAGE|added",
+      "query_type": "NATURAL_LANGUAGE",
+      "cohort": "added",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q048",
+      "split": "development",
+      "stratum": "NATURAL_LANGUAGE|kept",
+      "query_type": "NATURAL_LANGUAGE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q049",
+      "split": "validation",
+      "stratum": "NATURAL_LANGUAGE|kept",
+      "query_type": "NATURAL_LANGUAGE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q050",
+      "split": "validation",
+      "stratum": "NATURAL_LANGUAGE|kept",
+      "query_type": "NATURAL_LANGUAGE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q051",
+      "split": "validation",
+      "stratum": "NATURAL_LANGUAGE|kept",
+      "query_type": "NATURAL_LANGUAGE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q052",
+      "split": "development",
+      "stratum": "NATURAL_LANGUAGE|kept",
+      "query_type": "NATURAL_LANGUAGE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q053",
+      "split": "validation",
+      "stratum": "NATURAL_LANGUAGE|kept",
+      "query_type": "NATURAL_LANGUAGE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q054",
+      "split": "development",
+      "stratum": "NATURAL_LANGUAGE|kept",
+      "query_type": "NATURAL_LANGUAGE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q055",
+      "split": "development",
+      "stratum": "NATURAL_LANGUAGE|kept",
+      "query_type": "NATURAL_LANGUAGE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q056",
+      "split": "development",
+      "stratum": "NATURAL_LANGUAGE|kept",
+      "query_type": "NATURAL_LANGUAGE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q057",
+      "split": "development",
+      "stratum": "NATURAL_LANGUAGE|kept",
+      "query_type": "NATURAL_LANGUAGE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q058",
+      "split": "validation",
+      "stratum": "NATURAL_LANGUAGE|kept",
+      "query_type": "NATURAL_LANGUAGE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q059",
+      "split": "development",
+      "stratum": "NATURAL_LANGUAGE|kept",
+      "query_type": "NATURAL_LANGUAGE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q060",
+      "split": "validation",
+      "stratum": "NATURAL_LANGUAGE|kept",
+      "query_type": "NATURAL_LANGUAGE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q061",
+      "split": "development",
+      "stratum": "NATURAL_LANGUAGE|kept",
+      "query_type": "NATURAL_LANGUAGE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q062",
+      "split": "development",
+      "stratum": "NATURAL_LANGUAGE|kept",
+      "query_type": "NATURAL_LANGUAGE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q063",
+      "split": "development",
+      "stratum": "NATURAL_LANGUAGE|kept",
+      "query_type": "NATURAL_LANGUAGE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q064",
+      "split": "development",
+      "stratum": "NATURAL_LANGUAGE|kept",
+      "query_type": "NATURAL_LANGUAGE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q065",
+      "split": "development",
+      "stratum": "NATURAL_LANGUAGE|kept",
+      "query_type": "NATURAL_LANGUAGE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q066",
+      "split": "development",
+      "stratum": "NATURAL_LANGUAGE|kept",
+      "query_type": "NATURAL_LANGUAGE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q067",
+      "split": "development",
+      "stratum": "NATURAL_LANGUAGE|kept",
+      "query_type": "NATURAL_LANGUAGE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q068",
+      "split": "validation",
+      "stratum": "NATURAL_LANGUAGE|added",
+      "query_type": "NATURAL_LANGUAGE",
+      "cohort": "added",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q069",
+      "split": "development",
+      "stratum": "NATURAL_LANGUAGE|kept",
+      "query_type": "NATURAL_LANGUAGE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q070",
+      "split": "validation",
+      "stratum": "NATURAL_LANGUAGE|kept",
+      "query_type": "NATURAL_LANGUAGE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q071",
+      "split": "development",
+      "stratum": "NATURAL_LANGUAGE|kept",
+      "query_type": "NATURAL_LANGUAGE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q072",
+      "split": "validation",
+      "stratum": "NATURAL_LANGUAGE|kept",
+      "query_type": "NATURAL_LANGUAGE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q073",
+      "split": "development",
+      "stratum": "NATURAL_LANGUAGE|added",
+      "query_type": "NATURAL_LANGUAGE",
+      "cohort": "added",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q074",
+      "split": "development",
+      "stratum": "NATURAL_LANGUAGE|kept",
+      "query_type": "NATURAL_LANGUAGE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q075",
+      "split": "development",
+      "stratum": "NATURAL_LANGUAGE|added",
+      "query_type": "NATURAL_LANGUAGE",
+      "cohort": "added",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q076",
+      "split": "development",
+      "stratum": "NATURAL_LANGUAGE|kept",
+      "query_type": "NATURAL_LANGUAGE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q077",
+      "split": "development",
+      "stratum": "NATURAL_LANGUAGE|nomatch",
+      "query_type": "NATURAL_LANGUAGE",
+      "cohort": "nomatch",
+      "expected_match": "No"
+    },
+    {
+      "query_id": "Q078",
+      "split": "development",
+      "stratum": "NATURAL_LANGUAGE|nomatch",
+      "query_type": "NATURAL_LANGUAGE",
+      "cohort": "nomatch",
+      "expected_match": "No"
+    },
+    {
+      "query_id": "Q079",
+      "split": "development",
+      "stratum": "NATURAL_LANGUAGE|nomatch",
+      "query_type": "NATURAL_LANGUAGE",
+      "cohort": "nomatch",
+      "expected_match": "No"
+    },
+    {
+      "query_id": "Q080",
+      "split": "validation",
+      "stratum": "NATURAL_LANGUAGE|nomatch",
+      "query_type": "NATURAL_LANGUAGE",
+      "cohort": "nomatch",
+      "expected_match": "No"
+    },
+    {
+      "query_id": "Q081",
+      "split": "development",
+      "stratum": "SEMANTIC_REWRITE|kept",
+      "query_type": "SEMANTIC_REWRITE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q082",
+      "split": "development",
+      "stratum": "SEMANTIC_REWRITE|kept",
+      "query_type": "SEMANTIC_REWRITE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q083",
+      "split": "validation",
+      "stratum": "SEMANTIC_REWRITE|kept",
+      "query_type": "SEMANTIC_REWRITE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q084",
+      "split": "validation",
+      "stratum": "SEMANTIC_REWRITE|added",
+      "query_type": "SEMANTIC_REWRITE",
+      "cohort": "added",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q085",
+      "split": "development",
+      "stratum": "SEMANTIC_REWRITE|kept",
+      "query_type": "SEMANTIC_REWRITE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q086",
+      "split": "validation",
+      "stratum": "SEMANTIC_REWRITE|kept",
+      "query_type": "SEMANTIC_REWRITE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q087",
+      "split": "development",
+      "stratum": "SEMANTIC_REWRITE|kept",
+      "query_type": "SEMANTIC_REWRITE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q088",
+      "split": "development",
+      "stratum": "SEMANTIC_REWRITE|added",
+      "query_type": "SEMANTIC_REWRITE",
+      "cohort": "added",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q089",
+      "split": "validation",
+      "stratum": "SEMANTIC_REWRITE|kept",
+      "query_type": "SEMANTIC_REWRITE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q090",
+      "split": "development",
+      "stratum": "SEMANTIC_REWRITE|added",
+      "query_type": "SEMANTIC_REWRITE",
+      "cohort": "added",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q091",
+      "split": "development",
+      "stratum": "SEMANTIC_REWRITE|kept",
+      "query_type": "SEMANTIC_REWRITE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q092",
+      "split": "validation",
+      "stratum": "SEMANTIC_REWRITE|kept",
+      "query_type": "SEMANTIC_REWRITE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q093",
+      "split": "development",
+      "stratum": "SEMANTIC_REWRITE|added",
+      "query_type": "SEMANTIC_REWRITE",
+      "cohort": "added",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q094",
+      "split": "development",
+      "stratum": "SEMANTIC_REWRITE|kept",
+      "query_type": "SEMANTIC_REWRITE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q095",
+      "split": "validation",
+      "stratum": "SEMANTIC_REWRITE|kept",
+      "query_type": "SEMANTIC_REWRITE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q096",
+      "split": "development",
+      "stratum": "SEMANTIC_REWRITE|kept",
+      "query_type": "SEMANTIC_REWRITE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q097",
+      "split": "validation",
+      "stratum": "SEMANTIC_REWRITE|kept",
+      "query_type": "SEMANTIC_REWRITE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q098",
+      "split": "development",
+      "stratum": "SEMANTIC_REWRITE|added",
+      "query_type": "SEMANTIC_REWRITE",
+      "cohort": "added",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q099",
+      "split": "validation",
+      "stratum": "SEMANTIC_REWRITE|added",
+      "query_type": "SEMANTIC_REWRITE",
+      "cohort": "added",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q100",
+      "split": "validation",
+      "stratum": "SEMANTIC_REWRITE|kept",
+      "query_type": "SEMANTIC_REWRITE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q101",
+      "split": "development",
+      "stratum": "SEMANTIC_REWRITE|kept",
+      "query_type": "SEMANTIC_REWRITE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q102",
+      "split": "development",
+      "stratum": "SEMANTIC_REWRITE|kept",
+      "query_type": "SEMANTIC_REWRITE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q103",
+      "split": "validation",
+      "stratum": "SEMANTIC_REWRITE|kept",
+      "query_type": "SEMANTIC_REWRITE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q104",
+      "split": "validation",
+      "stratum": "SEMANTIC_REWRITE|kept",
+      "query_type": "SEMANTIC_REWRITE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q105",
+      "split": "development",
+      "stratum": "SEMANTIC_REWRITE|kept",
+      "query_type": "SEMANTIC_REWRITE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q106",
+      "split": "development",
+      "stratum": "SEMANTIC_REWRITE|kept",
+      "query_type": "SEMANTIC_REWRITE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q107",
+      "split": "development",
+      "stratum": "SEMANTIC_REWRITE|kept",
+      "query_type": "SEMANTIC_REWRITE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q108",
+      "split": "development",
+      "stratum": "SEMANTIC_REWRITE|kept",
+      "query_type": "SEMANTIC_REWRITE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q109",
+      "split": "development",
+      "stratum": "SEMANTIC_REWRITE|kept",
+      "query_type": "SEMANTIC_REWRITE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q110",
+      "split": "development",
+      "stratum": "SEMANTIC_REWRITE|kept",
+      "query_type": "SEMANTIC_REWRITE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q111",
+      "split": "development",
+      "stratum": "SEMANTIC_REWRITE|kept",
+      "query_type": "SEMANTIC_REWRITE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q112",
+      "split": "development",
+      "stratum": "SEMANTIC_REWRITE|kept",
+      "query_type": "SEMANTIC_REWRITE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q113",
+      "split": "development",
+      "stratum": "SEMANTIC_REWRITE|kept",
+      "query_type": "SEMANTIC_REWRITE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q114",
+      "split": "validation",
+      "stratum": "SEMANTIC_REWRITE|added",
+      "query_type": "SEMANTIC_REWRITE",
+      "cohort": "added",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q115",
+      "split": "development",
+      "stratum": "SEMANTIC_REWRITE|added",
+      "query_type": "SEMANTIC_REWRITE",
+      "cohort": "added",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q116",
+      "split": "development",
+      "stratum": "SEMANTIC_REWRITE|kept",
+      "query_type": "SEMANTIC_REWRITE",
+      "cohort": "kept",
+      "expected_match": "Yes"
+    },
+    {
+      "query_id": "Q117",
+      "split": "development",
+      "stratum": "SEMANTIC_REWRITE|nomatch",
+      "query_type": "SEMANTIC_REWRITE",
+      "cohort": "nomatch",
+      "expected_match": "No"
+    },
+    {
+      "query_id": "Q118",
+      "split": "development",
+      "stratum": "SEMANTIC_REWRITE|nomatch",
+      "query_type": "SEMANTIC_REWRITE",
+      "cohort": "nomatch",
+      "expected_match": "No"
+    },
+    {
+      "query_id": "Q119",
+      "split": "validation",
+      "stratum": "SEMANTIC_REWRITE|nomatch",
+      "query_type": "SEMANTIC_REWRITE",
+      "cohort": "nomatch",
+      "expected_match": "No"
+    },
+    {
+      "query_id": "Q120",
+      "split": "development",
+      "stratum": "SEMANTIC_REWRITE|nomatch",
+      "query_type": "SEMANTIC_REWRITE",
+      "cohort": "nomatch",
+      "expected_match": "No"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "architecture": "C2",
+  "query_id": "Q054",
+  "query": "主机可以无线升级吗？",
+  "http_auto_retry": false,
+  "cache_hit": false,
+  "independent_e2e_wall_ms": 20438,
+  "stage_intervals": [
+    {
+      "name": "keyword",
+      "start_ms": 0,
+      "end_ms": 7,
+      "duration_ms": 7
+    },
+    {
+      "name": "query_embedding",
+      "start_ms": 0,
+      "end_ms": 357,
+      "duration_ms": 357
+    },
+    {
+      "name": "vector_similarity",
+      "start_ms": 357,
+      "end_ms": 357,
+      "duration_ms": 0
+    },
+    {
+      "name": "llm_recall",
+      "start_ms": 4,
+      "end_ms": 20013,
+      "duration_ms": 20009
+    },
+    {
+      "name": "bge",
+      "start_ms": 20013,
+      "end_ms": 20438,
+      "duration_ms": 424
+    },
+    {
+      "name": "assembly",
+      "start_ms": 20438,
+      "end_ms": 20438,
+      "duration_ms": 0
+    }
+  ],
+  "keyword_ids": [],
+  "rag_ids": [
+    "345cf9926ab7981901c2db921d775eac"
+  ],
+  "llm_ids": [],
+  "pool_ids": [
+    "345cf9926ab7981901c2db921d775eac"
+  ],
+  "order": [
+    "345cf9926ab7981901c2db921d775eac"
+  ],
+  "embed": {
+    "ok": true,
+    "calls": 1,
+    "usage": {
+      "input": 7,
+      "total": 7
+    },
+    "request_id": "70b51410-68b6-4182-acf7-674b316d0aa3",
+    "list_price_cny": null,
+    "failure": ""
+  },
+  "recall": {
+    "status": "FAILED",
+    "reason": "TIMEOUT",
+    "ranked_by": "",
+    "calls": [
+      {
+        "latency_ms": 4486,
+        "request_id": "246169d6-b278-4284-84d6-facb4957aef9",
+        "input_tokens": 353,
+        "output_tokens": 228,
+        "list_price_estimate_cny": 0.001265,
+        "failure": ""
+      },
+      {
+        "latency_ms": 15516,
+        "request_id": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "list_price_estimate_cny": null,
+        "failure": "TIMEOUT"
+      }
+    ]
+  },
+  "rerank": {
+    "status": "OK",
+    "reason": "",
+    "order": [
+      "345cf9926ab7981901c2db921d775eac"
+    ],
+    "call_count": 1,
+    "request_id": "ti_hv6nvzc5735cekrv5g",
+    "input_tokens": 103,
+    "output_tokens": 0,
+    "list_price_cny": null,
+    "http_status": 200
+  },
+  "metrics": {
+    "recall_at_15": 0.3333333333333333,
+    "precision_returned": 1,
+    "ndcg_at_15": 0.4692787260227565,
+    "hit_at_1": 1,
+    "window": 15
+  },
+  "included_in_main_percentile": true,
+  "outcome": "timeout"
+}

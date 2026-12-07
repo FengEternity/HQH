@@ -1,0 +1,110 @@
+{
+  "complete": true,
+  "arm": "C2",
+  "query_id": "Q107",
+  "query": "现场测完边界点，怎样把它们连成封闭地块？",
+  "expected_match": "Yes",
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "endpoint": "https://api.siliconflow.cn/v1/rerank",
+  "candidate_ids": [
+    "d32b92d06aa8c17001f1213444b6d8e0"
+  ],
+  "candidate_documents": [
+    "标题：中海达rtk面测量实操\n品牌：中海达\n型号：\n标签：\n简介：中海达 RTK 面测量实操教学，Hi‑Survey 手簿采集边界点，自动计算面积周长，工地测绘简单易懂。"
+  ],
+  "metadata_source": "e2e_c1_user_message",
+  "input_sha256": "32d606146e78568f4947417d001b400d82734c11f3749172707ef539a65b7847",
+  "serialization": "title-brand-model-tags-intro-v1",
+  "request_body": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "query": "现场测完边界点，怎样把它们连成封闭地块？",
+    "documents": [
+      "标题：中海达rtk面测量实操\n品牌：中海达\n型号：\n标签：\n简介：中海达 RTK 面测量实操教学，Hi‑Survey 手簿采集边界点，自动计算面积周长，工地测绘简单易懂。"
+    ],
+    "top_n": 1,
+    "return_documents": false,
+    "max_chunks_per_doc": 1,
+    "overlap_tokens": 0
+  },
+  "raw_response": {
+    "id": "01a1efa3f5647681907f6b58d02e3b35",
+    "results": [
+      {
+        "index": 0,
+        "document": null,
+        "relevance_score": 0.00275341491214931
+      }
+    ],
+    "meta": {
+      "tokens": {
+        "input_tokens": 87,
+        "output_tokens": 0,
+        "image_tokens": 0
+      },
+      "billed_units": {
+        "input_tokens": 87,
+        "output_tokens": 0,
+        "image_tokens": 0,
+        "search_units": 0,
+        "classifications": 0
+      }
+    }
+  },
+  "relevance_scores": [
+    {
+      "index": 0,
+      "video_id": "d32b92d06aa8c17001f1213444b6d8e0",
+      "relevance_score": 0.00275341491214931
+    }
+  ],
+  "final_order": [
+    "d32b92d06aa8c17001f1213444b6d8e0"
+  ],
+  "request_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "http_status": 200,
+      "latency_ms": 82,
+      "request_id": "ti_8srmgz5vht58rmy8y7",
+      "error": ""
+    }
+  ],
+  "request_latency_ms": 82,
+  "input_tokens": 87,
+  "output_tokens": 0,
+  "billed_units": {
+    "input_tokens": 87,
+    "output_tokens": 0,
+    "image_tokens": 0,
+    "search_units": 0,
+    "classifications": 0
+  },
+  "request_id": "ti_8srmgz5vht58rmy8y7",
+  "list_price_cny": null,
+  "cost_is_bill": false,
+  "abort": false,
+  "status": "OK",
+  "failure_reason": "",
+  "metrics": {
+    "technical_failure": false,
+    "usable": true,
+    "returned": 1,
+    "precision_defined": true,
+    "precision_convention": "N/A",
+    "eval_window": 15,
+    "ranking": {
+      "recall": 0.25,
+      "precision": 1,
+      "ndcg": 0.3903800499921017,
+      "hit_at_1": 1
+    },
+    "end_to_end": {
+      "recall": 0.25,
+      "precision": 1,
+      "ndcg": 0.3903800499921017,
+      "hit_at_1": 1
+    },
+    "empty_status": "HAS_RESULTS"
+  }
+}

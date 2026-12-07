@@ -1,0 +1,18 @@
+{
+  "label": "重排等级和分数的可还原性核查",
+  "model_calls": 0,
+  "rule_tested": false,
+  "recommendation": "停止在当前低阈值方案上继续调截断",
+  "c1": {
+    "new": 93,
+    "reuse": 20,
+    "skip_empty": 7,
+    "valid": 20
+  },
+  "c2": {
+    "new": 93,
+    "reuse": 20,
+    "skip_empty": 7,
+    "valid": 20
+  }
+}

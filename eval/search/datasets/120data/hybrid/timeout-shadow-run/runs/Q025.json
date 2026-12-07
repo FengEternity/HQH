@@ -1,0 +1,96 @@
+{
+  "query_id": "Q025",
+  "expected_match": "Yes",
+  "role": "window",
+  "reason": "OK_NONEMPTY",
+  "bucket": "legal_nonempty",
+  "judgeable": true,
+  "triggered": false,
+  "calls": [
+    {
+      "query": "AR实景放样",
+      "executed": true,
+      "video_ids": [
+        "650815a96aafc78300737791465cb258",
+        "d32b92d06aa9003801f5167547131844"
+      ]
+    },
+    {
+      "query": "实景放样",
+      "executed": true,
+      "video_ids": [
+        "025756256aca38fc001b486954fdf2ef",
+        "650815a96aafc78300737791465cb258",
+        "7656f58f6aca2b750003dcff266a28e0",
+        "7656f58f6accdbf70021023577434562",
+        "d32b92d06aa9003801f5167547131844"
+      ]
+    },
+    {
+      "query": "AR放样",
+      "executed": true,
+      "video_ids": [
+        "d32b92d06aa9003801f5167547131844"
+      ]
+    }
+  ],
+  "fallback_ids": [],
+  "control_top15": [
+    "650815a96aafc78300737791465cb258",
+    "d32b92d06aa9003801f5167547131844",
+    "7656f58f6accdbf70021023577434562",
+    "7656f58f6aca2b750003dcff266a28e0",
+    "345cf9926ab495c20137a840277ddf80",
+    "345cf9926ab49eb4013909814d532a20",
+    "5ff1e8726ac700340109e2d6330baad3",
+    "95a7b0886ac8c17d012944450298f83f",
+    "345cf9926ab499a601386c5d0996556d",
+    "f12163ca6ac7012700f720907041fafb",
+    "7656f58f6ac9e03a0000d559784db0f3",
+    "650815a96ab798ef00fd62ef044df5ff",
+    "7656f58f6acdaa4e0028e8fa5b6018d3",
+    "025756256ac9de0f0000fb366d2a10bf"
+  ],
+  "shadow_top15": [
+    "650815a96aafc78300737791465cb258",
+    "d32b92d06aa9003801f5167547131844",
+    "7656f58f6accdbf70021023577434562",
+    "7656f58f6aca2b750003dcff266a28e0",
+    "345cf9926ab495c20137a840277ddf80",
+    "345cf9926ab49eb4013909814d532a20",
+    "5ff1e8726ac700340109e2d6330baad3",
+    "95a7b0886ac8c17d012944450298f83f",
+    "345cf9926ab499a601386c5d0996556d",
+    "f12163ca6ac7012700f720907041fafb",
+    "7656f58f6ac9e03a0000d559784db0f3",
+    "650815a96ab798ef00fd62ef044df5ff",
+    "7656f58f6acdaa4e0028e8fa5b6018d3",
+    "025756256ac9de0f0000fb366d2a10bf"
+  ],
+  "control": {
+    "returned": 14,
+    "relevant": 8,
+    "unlabeled": 6,
+    "recall": 1,
+    "precision": 0.5714285714285714,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "shadow": {
+    "returned": 14,
+    "relevant": 8,
+    "unlabeled": 6,
+    "recall": 1,
+    "precision": 0.5714285714285714,
+    "hit10": 1,
+    "first_relevant_rank": 1
+  },
+  "diff": {
+    "added_relevant": [],
+    "added_unlabeled": [],
+    "displaced_relevant": []
+  },
+  "first_changed": false,
+  "empty_to_nonempty": false,
+  "model_calls_added_by_shadow": 0
+}
