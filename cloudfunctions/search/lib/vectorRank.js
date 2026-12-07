@@ -45,7 +45,7 @@ function usableChunk(video, chunk, modelName) {
   return magnitudeSquared(chunk.embedding) > 0;
 }
 
-function selectVectorHits({ videos, chunks, queryEmbedding, model, threshold }) {
+function selectVectorHits({ videos, chunks, queryEmbedding, model, threshold, limit }) {
   const modelName = model || EMBEDDING_MODEL;
   const floor = typeof threshold === 'number' && Number.isFinite(threshold) ? threshold : null;
   const byId = new Map();
@@ -84,9 +84,10 @@ function selectVectorHits({ videos, chunks, queryEmbedding, model, threshold }) 
     return String(left.video._id).localeCompare(String(right.video._id));
   });
   const passing = floor == null ? hits : hits.filter((hit) => hit.cosine >= floor);
+  const cap = Number.isInteger(limit) && limit > 0 ? limit : 8;
   return {
     expected,
-    hits: passing.slice(0, 8),
+    hits: passing.slice(0, cap),
     indexed,
   };
 }

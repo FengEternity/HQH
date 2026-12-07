@@ -6,6 +6,9 @@
 const EMBEDDING_MODEL = 'kinfra-text-embedding-0.6b';
 const EMBEDDING_DIM = 1024;
 const COSINE_THRESHOLD = 0.678;
+// 方案一只在 AI 搜索的 scheme1 请求里使用。其他入口继续用上面的 0.678。
+const SCHEME1_COSINE_THRESHOLD = 0.5180921763704607;
+const SCHEME1_VECTOR_LIMIT = 30;
 const MAX_INPUT_CHARS = 2000;
 const VECTOR_CAP = 500;
 // 一条嵌入最多试 3 次。批大小取 1，保证整批能在云函数时限内返回。
@@ -13,6 +16,8 @@ const INDEX_BATCH_SIZE = 1;
 
 module.exports = {
   COSINE_THRESHOLD,
+  SCHEME1_COSINE_THRESHOLD,
+  SCHEME1_VECTOR_LIMIT,
   EMBEDDING_DIM,
   EMBEDDING_MODEL,
   INDEX_BATCH_SIZE,
